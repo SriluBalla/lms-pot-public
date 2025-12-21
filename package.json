@@ -1,9 +1,9 @@
 {
-  "name": "my-lms-app",
+  "name": "lms-pot-public",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://sriluballa.github.io/my-lms-app/",
+  "homepage": "https://sriluballa.github.io/lms-pot-public/",
   "scripts": {
     "lint": "eslint .",
     "lint:unused": "LINT_SCOPE=unused eslint .",
