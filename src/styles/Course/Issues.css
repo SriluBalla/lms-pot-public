@@ -1,0 +1,193 @@
+/* ====== ISSUE ========== */
+.issue-card {
+  display: grid;
+  grid-template-areas:
+    "title title"
+    "description issue-img"
+    "expected-result actual-result"
+    "env review"
+    "issue-msg issue-msg";
+  grid-template-columns: 2fr 2fr;
+  gap: 3px;
+  margin-bottom: 70px;
+}
+
+.checkcase-card {
+  display: grid;
+  grid-template-areas:
+    "title title"
+    "description issue-img"
+    "checkcase-steps checkcase-steps"
+    "env review"
+    "issue-msg issue-msg";
+  grid-template-columns: 2fr 2fr;
+  gap: 3px;
+  margin-bottom: 70px;
+}
+
+.issue-form {
+  display: grid;
+  grid-template-areas:
+    "title title"
+    "description env"
+    "description issue-img"
+    "expected-result actual-result"
+    "submit submit"
+    "issue-msg issue-msg";
+  grid-template-columns: 2fr 2fr;
+  gap: 3px;
+  margin-bottom: 70px;
+}
+
+.checkcase-form {
+  display: grid;
+  grid-template-areas:
+    "title title"
+    "description description"
+    "checkcase-steps checkcase-steps"
+    "issue-img submit"
+    "checkcase-msg checkcase-msg";
+  grid-template-columns: 2fr 2fr;
+  gap: 3px;
+  margin-bottom: 70px;
+}
+
+/* Grid areas */
+.title {
+  grid-area: title;
+  padding-left: 3rem;
+}
+.description {
+  grid-area: description;
+  padding: 2rem;
+}
+.env {
+  grid-area: env;
+  padding-left: 2rem;
+}
+.issue-img {
+  grid-area: issue-img;
+  padding: 2rem;
+}
+.review {
+  grid-area: review;
+  padding-left: 2rem;
+}
+.actual-result {
+  grid-area: actual-result;
+  padding-left: 2rem;
+}
+.expected-result {
+  grid-area: expected-result;
+  padding-left: 2rem;
+}
+.checkcase-steps {
+  grid-area: checkcase-steps;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.step-row {
+  display: grid;
+  grid-template-areas: "text-field text-field delete-step-btn";
+  grid-template-columns: 2fr 2fr 0.1fr;
+}
+.delete-step-btn {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  margin-left: 0.5rem;
+  align-self: flex-start;
+}
+.delete-step-btn:hover {
+  color: darkred;
+}
+
+.group-steps {
+  display: flex;
+}
+.step-default {
+  background-color: #d6f5df;
+  padding: 1rem;
+}
+.step-alt {
+  background-color: #a6d8b4; 
+  padding: 1rem;
+}
+
+.submit {
+  grid-area: submit;
+  text-align: center;
+}
+.issue-img img {
+  height: auto;
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Issue row inside env */
+.issue-row {
+  display: grid;
+  grid-template-areas: "issue-label issue-value";
+  grid-template-columns: 0.5fr 1fr;
+}
+
+.issue-value {
+  font-weight: bold;
+}
+
+/* ====== Hashtags======== */
+.hashtag-selector {
+  margin-top: 1rem;
+}
+.tag-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.tag-label {
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+.custom-tag-input input {
+  margin-right: 0.5rem;
+}
+.selected-tags {
+  margin-top: 1rem;
+  color: #333;
+}
+
+/* ✅ Responsive adjustment */
+@media (max-width: 768px) {
+  .issue-card {
+    grid-template-areas:
+      "title"
+      "description"
+      "issue-img"
+      "expected-result"
+      "actual-result"
+      "env"
+      "review"
+      "issue-msg";
+    grid-template-columns: 1fr;
+  }
+
+  .title,
+  .description,
+  .issue-img,
+  .expected-result,
+  .actual-result,
+  .env,
+  .review,
+  .issue-msg {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .issue-img img {
+    width: 100%;
+    height: auto;
+  }
+}

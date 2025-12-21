@@ -1,0 +1,185 @@
+/* ====== LMS Colors ======== */
+.head-color {
+  background: white;
+}
+
+.course-color {
+  background: #e6f2ff;
+  /* border: 1px solid #0986bc; */
+}
+
+.sql-color {
+  background: #dcfbcc;
+  border: 1px solid #3fa70b;
+}
+
+.drawback {
+  background: #fcecec;
+  /* border: 1px solid red; */
+}
+
+.dont {
+  background: linear-gradient(to top, rgb(249, 221, 221), rgb(219, 249, 219));
+  border: 1px solid green;
+}
+
+.best-practices {
+  background: #bbfae2;
+  /* border: 1px solid #0f8156; */
+}
+
+.examples {
+  background: #f0e8fa;
+  /* border: 1px solid purple; */
+}
+
+.check-list {
+  background: #faf7df;
+  /* border-left: 4px solid #df4cab; */
+}
+
+.prsn {
+  background: #dbfee5;
+  /* border-right: 4px solid rgb(8, 62, 21); */
+}
+
+/* ====== Colors and borders ======== */
+.blue {
+  background: #7ecbeb;
+  border-left: 4px solid #0986bc;
+}
+
+.blue-r {
+  background: #7ecbeb;
+  border-right: 4px solid #0986bc;
+}
+
+.lite-blue {
+  background: #e6f2ff;
+  border-left: 4px solid #0986bc;
+}
+
+.lite-blue-r {
+  background: #dbedfa;
+  border-right: 4px solid #0986bc;
+}
+
+.side-lite-blue-r {
+  border-right: 4px solid #0986bc;
+}
+
+.orange {
+  background: #fff0e6;
+  border-left: 4px solid orange;
+}
+
+.violet {
+  background: rgb(185, 185, 251);
+  border-left: 4px solid navy;
+}
+
+.purple {
+  background: #f0e6ff;
+  border-left: 4px solid purple;
+}
+
+.yellow {
+  background: #fff7cc;
+  border-left: 4px solid #df4cab;
+}
+
+.red {
+  background: #ffe6e6;
+  border-left: 4px solid red;
+}
+
+.green {
+  background: #bbfae2;
+  border-left: 4px solid #0f8156;
+}
+
+.guiding-principle {
+  background: rgb(220, 236, 212);
+  border-left: 4px solid rgb(34, 85, 7);
+}
+
+.bgPoem {
+  background: white;
+  border-right: 4px solid black;
+}
+
+.issue-example {
+  background: rgb(244, 245, 216);
+  border-left: 4px solid rgb(239, 16, 16);
+  border-bottom: 4px solid rgb(73, 11, 11);
+  padding: 1rem;
+  margin: 0.5rem;
+}
+
+.pro-tip {
+  background: rgb(250 253 250);
+  border-left: 4px solid rgb(34, 85, 7);
+  padding: 1rem;
+  margin: 0.5rem;
+}
+
+.black {
+  background: black;
+}
+
+/* Styles for specific column borders */
+.column.red-c {
+  border-color: red;
+}
+
+.column.green-c {
+  border-color: green;
+}
+
+.column.blue-c {
+  border-color: blue;
+}
+
+.column.yellow-c {
+  border-color: yellow;
+}
+
+.column.purple-c {
+  border-color: purple;
+}
+
+.column.brown-c {
+  border-color: brown;
+}
+
+/* ======= FONTS ======= */
+.anno-red {
+  color: red;
+  font-weight: 700;
+}
+
+.anno-blue {
+  color: blue;
+  font-weight: 700;
+}
+
+.anno-green {
+  color: green;
+  font-weight: 700;
+}
+
+.anno-yellow {
+  color: yellow;
+  font-weight: 700;
+}
+
+.anno-purple {
+  color: purple;
+  font-weight: 700;
+}
+
+/* Allows long filenames to wrap nicely */
+.wrap-anywhere {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}

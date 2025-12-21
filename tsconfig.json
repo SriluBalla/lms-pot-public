@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "useDefineForClassFields": true,
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": false,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+
+   "paths": {
+      "@/*": ["src/*"], 
+      "@hero/*": ["src/components/Hero/*"]
+    },
+    // --- END: Path Mapping for Custom Aliases ---
+    
+    "types": [] 
+  },
+  
+  "include": ["src/**/*", "vite.config.js"]
+}

@@ -1,0 +1,66 @@
+/* ====== Cards ======== */
+
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.member-card {
+  background: #9fddf8;
+}
+
+.member-card.public img:hover {
+  background: none;
+  transform: scale(2);
+}
+
+.member-card.assign {
+  background: #57e475;
+}
+
+.member-card.review {
+  background: #c49acd;
+}
+
+.member-card {
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+  border: 1px solid #ddd;
+  transition: transform 0.2s ease;
+  min-width: 250px;
+  max-width: 350px;
+}
+
+.profile-card {
+  word-wrap: break-word;
+}
+
+.member-card:hover {
+  transform: translateY(-5px);
+}
+
+.card.user-profile {
+  width: 50%;
+}
+
+/* ====== Public Member Profile ======== */
+.profile-body {
+  display: grid;
+  grid-template-columns: 1fr 2fr; 
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto; 
+  padding: 2rem;
+}
+
+.profile-edit {
+  background: #9fddf8;
+  border-left: 4px solid #085576;
+  padding: 3rem;
+}
+

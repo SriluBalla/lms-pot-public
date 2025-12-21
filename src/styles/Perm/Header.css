@@ -1,0 +1,211 @@
+/* ===== HEADER WRAPPER ===== */
+* {
+  font-family: Tahoma, Verdana, sans-serif;
+}
+
+header {
+  align-items: center;
+  background: #5fdcef;
+  border-color: #0a8bb7;
+  border-radius: 5px;
+  display: flex;
+  /* Use a minimum height and `height: auto` to allow for wrapping on smaller screens */
+  min-height: 80px;
+  height: auto;
+  justify-content: space-between;
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 0 1rem;
+  position: relative;
+  top: 0;
+  /* Use `width: 100%` with `box-sizing` for full-width responsiveness */
+  width: 100%;
+  box-sizing: border-box;
+  z-index: 100;
+}
+
+/* ===== LOGO SECTION ===== */
+.logo {
+  align-items: center;
+  background: linear-gradient(to top, #3091db, #1e9f8a);
+  background-clip: text;
+  color: transparent;
+  display: flex;
+  font-weight: bold;
+  text-decoration: none;
+  -webkit-background-clip: text;
+}
+
+.logo img {
+  height: 80px;
+  margin-right: 20px;
+  padding: 8px 16px;
+  width: auto;
+}
+
+.logo:hover {
+  background: none;
+  color: #040327;
+  transform: scale(1.5);
+}
+
+#logoText {
+  background: linear-gradient(to top, #064864, #0a574a);
+  background-clip: text;
+  color: transparent;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+  -webkit-background-clip: text;
+}
+
+#logoText:hover {
+  background: #0a8bb7;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  padding: 6px 10px;
+}
+
+/* ===== MENU Link blocks ===== */
+.role-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem; /* Spacing between links */
+  padding: 0.5rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+}
+
+/* Color coding by role type */
+.role-user {
+  background: linear-gradient(to top, #66bae6, #ddacf0);
+}
+
+.role-course {
+  background: linear-gradient(to top, #d4dfe6, #e1d2e7);
+}
+
+.role-member {
+  background: linear-gradient(to top, #93ec8d, #8cf9c8);
+}
+
+.role-leader {
+  background: linear-gradient(to top, #f7ffb0, #b6f76c);
+}
+
+.role-admin {
+  background: linear-gradient(to top, #f5b4b4, #f5f191);
+}
+
+.role-exam {
+  background: linear-gradient(to top, #c35858, #faa3a3);
+}
+
+/* ===== NAVBAR CONTENT ===== */
+.nav__link {
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  display: block;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+.nav__link:hover {
+  background: #0a8bb7;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  padding: 6px 10px;
+}
+
+.nav-button {
+  background: linear-gradient(to top, #3091db, #2eeccd);
+  border: 2px solid #2eeccd;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 8px 16px;
+  transition: background 0.3s ease-in-out;
+}
+
+.nav-button:hover {
+  background: #0a8bb7;
+  color: white;
+}
+
+.navbar__container {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+}
+
+/* ===== PROFILE DROPDOWN ===== */
+.profile-dropdown {
+  display: inline-block;
+  position: relative;
+}
+
+.profile-icon {
+  cursor: pointer;
+  height: 50px;
+  margin-right: 20px;
+  width: auto;
+}
+
+.profile-menu {
+  background: linear-gradient(to top, #79dfee, #5fdcef);
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+  opacity: 1;
+  padding: 1rem;
+  position: absolute;
+  right: 0%;
+  transition: all 0.3s ease-in-out;
+}
+
+.profile-menu button:hover {
+  background: #0a8bb7;
+  color: white;
+}
+
+.role-tag {
+  font-weight: bold;
+}
+
+/* ===== MOBILE STYLES ===== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    justify-content: center;
+    padding: 1rem;
+  }
+
+  .logo img {
+    display: none;
+  }
+  
+  #logoText {
+    font-size: 1.5rem;
+  }
+  
+  .navbar__container {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .profile-icon {
+    display: inline-block;
+    height: 40px;
+    margin: 10px auto;
+  }
+
+  .profile-menu {
+    position: static;
+    min-width: auto;
+    text-align: center;
+  }
+}

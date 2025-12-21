@@ -1,0 +1,35 @@
+/* Base: mobile-first (stacked) */
+.comparison-columns {
+  display: grid;
+  grid-template-columns: 1fr; /* Stacked by default on mobile */
+  gap: 1rem;
+}
+
+.column {
+  width: 100%;
+  background: #f9f9f9;
+  padding: 1rem;
+  border-left: 5px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+/* Titles and content */
+.column-title {
+  margin: 0 0 0.5rem 0;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+
+/*
+  Desktop View: Always use two columns of equal size.
+  The repeat(2, 1fr) rule ensures exactly two columns
+  that each take up 50% of the available space.
+*/
+@media (min-width: 768px) {
+  .comparison-columns {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}

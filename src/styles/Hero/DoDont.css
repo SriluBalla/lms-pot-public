@@ -1,0 +1,108 @@
+/* Container */
+.dodont {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Layout: mobile-first stacking */
+.dodont {
+  grid-template-columns: 1fr; /* Stacked by default */
+}
+
+/* Desktop: side-by-side */
+@media (min-width: 768px) {
+  .dodont {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Panels */
+.dodont__panel {
+  border: 1px solid var(--dod-border, #e2e8f0);
+  border-radius: 0.75rem;
+  background: var(--dod-bg, #f8fafc);
+  padding: 1rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+/* Headers */
+.dodont__header {
+  display: flex;
+  align-items: center; /* Align items vertically */
+  gap: 0.5rem;
+  padding: 1rem; /* Use a consistent padding */
+  max-height: 10px;
+}
+
+/* Titles and content */
+.dodont__title {
+  margin: 0;
+  font-weight: 600;
+}
+.dodont__content img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+.dodont__content p {
+  margin: 0.25rem 0;
+}
+
+/* Color hooks */
+.dodont--do {
+  --dod-border: #86efac;
+  --dod-bg: #f0fdf4; /* Lighter background for 'Do' */
+  color: #166534;
+}
+.dodont--dont {
+  --dod-border: #fca5a5;
+  --dod-bg: #fff5f5; /* Lighter background for 'Don't' */
+  color: #991b1b;
+}
+
+/* Re-using header color variables */
+.dodont--do .dodont__header {
+  background: #bbf7d0;
+}
+.dodont--dont .dodont__header {
+  background: #fecaca;
+}
+
+/* Badges */
+.dodont__badge {
+  display: inline-flex;
+  align-items: center;
+  font-weight: 700;
+  padding: 0.125rem 0.5rem;
+  border-radius: 999px;
+  line-height: 1.1;
+  background: #f1f5f9; /* Default background for badges */
+}
+.dodont--do .dodont__badge {
+  color: #166534;
+}
+.dodont--dont .dodont__badge {
+  color: #991b1b;
+}
+
+/* Optional: Alignment classes (can be added to .dodont) */
+.dodont--align-top .dodont__panel {
+  align-self: start;
+}
+.dodont--align-center .dodont__panel {
+  align-self: center;
+}
+.dodont--align-stretch .dodont__panel {
+  align-self: stretch;
+}
+
+/* Print-friendly */
+@media print {
+  .dodont__panel {
+    page-break-inside: avoid;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

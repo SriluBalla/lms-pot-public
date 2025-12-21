@@ -1,0 +1,63 @@
+/* Container */
+.sf {
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 1rem;
+}
+
+/* 50/50 split (mobile-first stack) */
+.sf-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Desktop: two equal columns */
+@media (min-width: 768px) {
+  .sf-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+}
+
+/* Order utilities */
+.sf-left .sf-media { order: 0; }
+.sf-left .sf-copy  { order: 1; }
+.sf-right .sf-copy { order: 0; }
+.sf-right .sf-media{ order: 1; }
+
+/* Media */
+.sf-media {
+  width: 100%;
+}
+.sf-media-link {
+  display: block;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.sf-img {
+  display: block;
+  width: 100%;
+  height: auto;            /* preserve aspect ratio */
+  border-radius: 10px;
+  object-fit: cover;       /* if you later constrain height, it will crop nicely */
+}
+
+/* Copy */
+.sf-copy {
+  width: 100%;
+}
+.sf-title {
+  margin: 0 0 0.5rem 0;
+  text-align: center;
+  font-weight: 800;
+  font-size: clamp(1.25rem, 1rem + 1.2vw, 2rem);
+  color: #0b2a3c;
+}
+.sf-text {
+  margin: 0.25rem 0 0;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: #082230;
+  text-align: left;
+}
+

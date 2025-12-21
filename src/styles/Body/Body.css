@@ -1,0 +1,145 @@
+/* ======== GLOBAL STYLES =========== */
+* {
+  font-family: Georgia, serif;
+  color: black;
+  box-sizing: border-box; 
+  line-height: 1.5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0; /* Remove default body margin */
+  overflow-x: hidden; /* Prevent horizontal scrollbar from overflowing content */
+}
+
+/* ======== LAYOUT CONTAINERS =========== */
+.body__outline {
+  flex-wrap: wrap; /* Allows items to wrap onto the next line */
+  justify-content: space-between;
+  max-width: 1200px;
+  min-width: 320px;
+  margin: 0 auto; /* Centers the container */
+  padding: 0.5rem;
+  
+}
+
+
+/* ======== TYPOGRAPHY & ALIGNMENT =========== */
+.left {
+  text-align: left;
+}
+.center {
+  text-align: center;
+}
+.right {
+  text-align: right;
+}
+.heading {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+p {
+  margin-bottom: 1.25rem;
+  word-spacing: normal;
+}
+
+.pad {
+  padding: 1rem;
+}
+
+/* ======= AUTH ======== */
+.login {
+  margin: 100px;
+  padding: 3rem;
+}
+
+/* ======== MANIFESTO SECTION =========== */
+.manifesto-section {
+  padding: 2rem 1rem; /* Adjust padding for smaller screens */
+  background: #ffffff;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.manifesto-section h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.manifesto-points {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.manifesto-poem {
+  font-style: italic;
+  font-weight: bold;
+  line-height: 1.8;
+  padding: 1rem;
+  text-align: left;
+}
+
+.manifesto-poem p {
+  margin: 0.5rem 0;
+}
+
+.principle {
+  margin-bottom: 2.5rem;
+}
+
+.principle h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #1a1a1a;
+}
+
+.principle p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.principle ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin: 0.5rem 0 1rem 0;
+}
+
+/* ======== MOBILE RESPONSIVENESS =========== */
+@media screen and (max-width: 768px) {
+  .body__outline {
+    flex-direction: column; /* Stacks items vertically on small screens */
+    padding: 1rem; /* Increase padding for better touch targets/readability */
+  }
+
+  .profile-body {
+    grid-template-columns: 1fr; /* Stacks columns into a single column */
+    padding: 0 1rem; /* Adjust padding */
+  }
+
+  .manifesto-section h2 {
+    font-size: 1.75rem; /* Slightly smaller heading on mobile */
+  }
+
+  .principle h3 {
+    font-size: 1.2rem; /* Slightly smaller heading on mobile */
+  }
+
+  .principle p {
+    font-size: 0.95rem; /* Slightly smaller body text for readability */
+  }
+}
+
+/* Further Mobile Adjustments (e.g., for very small phones) */
+@media screen and (max-width: 480px) {
+  .manifesto-section {
+    padding: 1rem; /* Tighter padding on very small screens */
+  }
+}

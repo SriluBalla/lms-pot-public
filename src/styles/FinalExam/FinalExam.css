@@ -1,0 +1,262 @@
+ {
+  font-family: Tahoma, Verdana, sans-serif;
+}
+
+.final-exam-frame {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f9f9f9;
+}
+
+/* =========== HEADER ======== */
+
+.fe-header {
+  align-items: center;
+  display: flex;
+  width: 1200px;
+}
+
+.fe-header img {
+  height: 80px;
+  margin-right: 20px;
+  padding: 8px 16px;
+  width: auto;
+}
+
+.fe-logo-text- {
+  background-clip: text;
+  color: transparent;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+  -webkit-background-clip: text;
+}
+
+/* =========== EXAM HEADER ======== */
+.final-exam-main-content {
+  align-items: center;
+  display: flex;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.timer-label {
+  color: #555;
+}
+.timer-value {
+  color: #d9534f;
+}
+
+.qst-progress-text {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #003366;
+}
+
+.progress-tracker {
+  background-color: #e6f7ff;
+  border: 2px solid #b3d7ff;
+}
+
+.finalExam-buttons {
+  background-color: #b8efae;
+  border: 2px solid #b3d7ff;
+}
+
+.timer-box {
+  background-color: #f8f6c5;
+  border: 2px solid #b3d7ff;
+}
+
+.progress-tracker,
+.finalExam-buttons,
+.timer-box,
+.final-exm,
+.ddl-certs {
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 1rem;
+  text-align: center;
+  padding: 0.75rem;
+  border-radius: 8px;
+  width: 1050px;
+}
+
+.finalExamDisplay {
+  margin: 1rem;
+  padding: 0.75rem;
+  padding-left: 1.5rem;
+  border-radius: 8px;
+  width: 1000px;
+}
+
+/* ======= Buttons ======= */
+.nav-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.submit-btn:disabled {
+  background-color: #a5d6a7;
+  cursor: not-allowed;
+}
+
+/* ========== Footer ============ */
+
+.fe-footer {
+  align-items: center;
+  display: flex;
+  width: 100%;
+}
+
+/* =========== Admin Config ============= */
+
+.exam-access {
+  display: grid;
+  grid-template-areas:
+    "admin-setup profile-card"
+    "generate-code email-code";
+  grid-template-columns: 2fr 2fr;
+  gap: 10px;
+  width: 1000px;
+}
+
+.combo-option {
+  background: white;
+  color: #110a99;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.practice-quiz-config,
+.final-exam-config {
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.config-row {
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+}
+
+.bg-grey {
+  background: #e4e896;
+}
+
+.bg-white {
+  background: #bad687;
+}
+
+.chapter-name {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #003366;
+}
+
+.horizontal-questions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.type-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0.5rem;
+  border-radius: 6px;
+  min-width: 140px;
+}
+
+/* ======== Final Submit Page ======== */
+
+.final-results {
+  background-color: white;
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.text-success {
+  color: green;
+}
+.text-fail {
+  color: darkred;
+}
+
+.results-table {
+  width: 100%;
+  margin-top: 1rem;
+  border-collapse: collapse;
+}
+.results-table th,
+.results-table td {
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+}
+
+/* ========== Results page ========== */
+.cert-result-group {
+  margin-bottom: 50px;
+}
+
+.attempt-wrapper {
+  background: white;
+  padding: 20px;
+  margin-bottom: 25px;
+  border: 5px solid #39e9cc;
+}
+
+/* ========== MEDIA QUERIES ========== */
+@media (max-width: 768px) {
+  .fe-logo-text- {
+    font-size: 1.4rem;
+  }
+
+  .fe-header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .final-exam-main-content {
+    padding: 1rem;
+  }
+
+  .progress-tracker,
+  .finalExam-buttons,
+  .timer-box,
+  .finalExamDisplay {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .fe-header img {
+    height: 50px;
+  }
+
+  .fe-logo-text- {
+    font-size: 1.2rem;
+  }
+
+  .chapter-name {
+    font-size: 1rem;
+  }
+
+  .type-block {
+    min-width: 100%;
+  }
+}

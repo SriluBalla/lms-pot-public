@@ -1,0 +1,386 @@
+import Callout from "@hero/Callout";
+import CourseContent from "@hero/CourseContent";
+import PrsnUttar from "@hero/PrsnUttar";
+import { memo } from "react";
+
+const BASE = import.meta.env.BASE_URL;
+
+function SuggestedResult() {
+  return (
+    <>
+      <CourseContent
+        colorClass="head-color"
+        heading="Suggested Result & Questions"
+        headingLevel="h1"
+        id="alternative-expected-results"
+      ></CourseContent>
+
+      <CourseContent id="suggested-question-expected">
+        <section aria-labelledby="alternative-expected-results">
+          <p>
+            When the <strong>Expected Result</strong> isn’t known, keep the
+            ticket actionable by recording either a{" "}
+            <strong>Suggested Result</strong> (your best, reasoned proposal) or
+            a <strong>Question</strong> (a concise request for a decision).
+            Label them explicitly so triage understands certainty and next
+            steps.
+          </p>
+        </section>
+      </CourseContent>
+
+      <CourseContent
+        imageSrc={`${BASE}images/lms/issue/elements/ExpectedAlt.png`}
+        imageAlt="Expected, Suggested, and Question paths"
+        heading="Alternatives to Expected Results"
+        id="alternatives-expected-results"
+      >
+        <section aria-labelledby="alternatives-expected-results">
+          <p>
+            Teams often inherit applications with missing or incomplete
+            requirements. Modernizing legacy products isn’t just a UI
+            refresh—older code can introduce compatibility issues, outdated
+            patterns, and unclear functionality.
+          </p>
+
+          <p>
+            During active development, some features may not be fully defined.
+            Even then, testers can note outcomes that are obviously wrong,
+            suboptimal, or inconsistent with similar features.
+          </p>
+
+          <h3>Practical Alternatives</h3>
+          <ul>
+            <li>
+              <strong>Document a Suggested Result:</strong> describe the outcome
+              that best fits user needs, industry practice, or patterns from
+              comparable features.
+            </li>
+            <li>
+              <strong>Raise a Question:</strong> ask product or development to
+              clarify the intended behavior when it’s ambiguous.
+            </li>
+          </ul>
+
+          <Callout type="info" title="Suggested Result vs. Question" compact>
+            If the correct behavior isn’t confirmed, don’t label it{" "}
+            <strong>Expected Result</strong>. Prefix with{" "}
+            <strong>Suggested:</strong> (your reasoned expectation) or{" "}
+            <strong>Question:</strong> (clarification needed). This flags the
+            item as not yet authoritative during triage.
+          </Callout>
+        </section>
+      </CourseContent>
+
+      <CourseContent
+        heading="Suggested Result"
+        headingLevel="h1"
+        id="suggested-result-guidance"
+      >
+        <section aria-labelledby="suggested-result-guidance">
+          <p>
+            When the <strong>expected result</strong> is unknown and the team
+            lacks clear product guidance, the reporter can still keep the ticket
+            actionable by proposing a <strong>Suggested Result</strong>. A
+            suggested result is not a guess—it’s a reasoned, evidence-based
+            proposal that gives the team something concrete to discuss, refine,
+            or confirm.
+          </p>
+
+          <p>Good suggested results draw from:</p>
+          <ul>
+            <li>
+              <strong>Similar features in the product:</strong> align with
+              behavior already established elsewhere to maintain consistency.
+            </li>
+            <li>
+              <strong>Core functionality:</strong> ask,{" "}
+              <em>
+                “What outcome best supports the product’s fundamental purpose?”
+              </em>
+            </li>
+            <li>
+              <strong>Non-functional expectations:</strong> apply standards like
+              usability, performance, accessibility, or security that are
+              universally relevant.
+            </li>
+            <li>
+              <strong>Established quality practices:</strong> reference industry
+              norms (e.g., input validation, error messaging, accessibility
+              guidelines) when local requirements are unclear.
+            </li>
+          </ul>
+
+          <Callout type="tip" title="Why This Matters" compact>
+            <ul>
+              <li>Prevents the issue from stalling in ambiguity.</li>
+              <li>
+                Provides a starting point for collaboration across QA, dev, and
+                product.
+              </li>
+              <li>
+                Helps triage by distinguishing between a missing requirement and
+                a confirmed defect.
+              </li>
+              <li>
+                Ensures the team can converge quickly on what “good” looks like.
+              </li>
+            </ul>
+          </Callout>
+        </section>
+      </CourseContent>
+
+      <CourseContent
+        colorClass="examples"
+        heading="Examples of Suggested Results"
+        id="suggested-results-examples"
+      >
+        <section aria-labelledby="suggested-results-examples">
+          <ul>
+            <li>
+              <strong>✅ Consistency in Validation:</strong>{" "}
+              <span>
+                Registration page enforces strict field checks, but login pages
+                across
+                <strong> Web, iOS, and Android</strong> are inconsistent.{" "}
+                <span className="anno-green">
+                  Apply registration validations
+                </span>{" "}
+                across all login pages → ensures a uniform user experience.
+              </span>
+            </li>
+
+            <li>
+              <strong>📧 Standardize Input Rules:</strong> If email validation
+              differs across the app,{" "}
+              <span className="anno-green">propose a consistent pattern</span>{" "}
+              based on <u>well-known best practices</u>. Extend to phone
+              numbers, names, and addresses.
+            </li>
+
+            <li>
+              <strong>📂 Align New Features:</strong> If an Archive feature is
+              introduced without behavior defined, suggest mirroring the{" "}
+              <span className="anno-green">confirmation flow</span> from{" "}
+              <strong>Delete</strong> to maintain interaction consistency.
+            </li>
+
+            <li>
+              <strong>⚡ Performance Targets:</strong> For high-resolution
+              images with no documented requirement, suggest a{" "}
+              <span className="anno-green">2-second load time</span> baseline
+              aligned with similar features.
+            </li>
+
+            <li>
+              <span className="example-icon">📏</span>
+              <strong className="highlight">Follow Standards:</strong> For
+              industry-governed areas (error messages, accessibility), propose
+              behavior consistent with best practices—e.g.,{" "}
+              <span className="action">
+                lockout after 3 failed login attempts
+              </span>
+              .
+            </li>
+
+            <li>
+              <span className="example-icon">📝</span>
+              <strong className="highlight">Clarity in Language:</strong> Record
+              suggested results in the{" "}
+              <span className="action">same concise, testable style</span> used
+              for expected results → easy to read and act on.
+            </li>
+          </ul>
+        </section>
+      </CourseContent>
+
+      <CourseContent
+        imageSrc={`${BASE}images/lms/issue/elements/IssueQ.png`}
+        imageAlt="Card illustrating a clarifying question in place of an expected result"
+        heading="Question"
+        headingLevel="h1"
+        id="question"
+      >
+        <section aria-labelledby="question">
+          <p>
+            With multiple projects in flight, knowledge gaps are inevitable.
+            These may stem from decision fatigue, missing docs, or unclear
+            guidelines. If the product team isn’t readily available, progress
+            can stall.
+          </p>
+
+          <h4>When to Use a Question</h4>
+          <p>
+            When behavior is ambiguous, document a <strong>Question</strong> in
+            place of a concrete expected result. It acts as a placeholder that
+            prompts product/development to clarify intent.
+          </p>
+
+          <h4>Include a Suggested Result</h4>
+          <p>
+            When possible, include a <strong>Suggested Result</strong> alongside
+            the question based on your best understanding. This provides a
+            provisional reference until the product team confirms or refines it.
+          </p>
+
+          <h4>Workflow Impact</h4>
+          <ol>
+            <li>Review the question noted in the issue.</li>
+            <li>Confirm the intended behavior or propose adjustments.</li>
+            <li>Update the ticket with the finalized expected result.</li>
+            <li>
+              Proceed with development/fixes aligned to the clarified intent.
+            </li>
+          </ol>
+        </section>
+      </CourseContent>
+
+      <CourseContent
+        colorClass="examples"
+        heading="Examples of Well-Written Questions"
+        id="question-examples"
+      >
+        <section aria-labelledby="question-examples">
+          <p>
+            Use these when the expected result is unclear and input is needed
+            from product or development. Each example is concise, actionable,
+            and easy to scan.
+          </p>
+
+          <h3>Clarifying Expected Behavior</h3>
+          <ul>
+            <li>
+              <strong>@product</strong> Could you confirm the intended behavior
+              when the user clicks <code>Continue</code> after completing the
+              form?
+            </li>
+            <li>
+              <strong>@product</strong> What should happen if a user enters an
+              invalid phone number on registration? Should an error appear, and
+              what should it say?
+            </li>
+            <li>
+              <strong>@product</strong> How should <code>Archive</code> work?
+              Should it mirror <code>Delete</code> or <code>Edit</code>?
+            </li>
+          </ul>
+
+          <h3>Seeking Feedback on a Suggested Result</h3>
+          <ul>
+            <li>
+              <strong>@product</strong> Please review the suggested result for
+              this feature; it’s based on patterns in the payments module.
+            </li>
+            <li>
+              <strong>@product</strong> Proposed: reuse the registration page’s
+              email validation rules on all login pages. Does this match the
+              intended standard?
+            </li>
+            <li>
+              <strong>@product</strong> Proposed: add a confirmation message
+              before deleting an item. Does this align with the product vision?
+            </li>
+          </ul>
+
+          <h3>Confirming Technical Feasibility</h3>
+          <ul>
+            <li>
+              <strong>@developer</strong> Is it feasible to apply the
+              registration form’s validation logic across all login pages?
+            </li>
+            <li>
+              <strong>@developer</strong> Can we target a{" "}
+              <strong>2-second</strong> image-load time without harming overall
+              performance?
+            </li>
+            <li>
+              <strong>@developer</strong> Can we implement a temporary lockout
+              after three failed login attempts?
+            </li>
+          </ul>
+
+          <h3>Clarifying Cross-Platform Behavior</h3>
+          <ul>
+            <li>
+              <strong>@product</strong> Should <code>Save Draft</code> behave
+              the same on Web, iOS, and Android?
+            </li>
+            <li>
+              <strong>@developer</strong> If <code>Quicklinks</code> work on
+              Web, should mobile apps match that behavior?
+            </li>
+          </ul>
+
+          <h3>Addressing Ambiguities in New Features</h3>
+          <ul>
+            <li>
+              <strong>@product</strong> For <code>Wishlist</code>, are purchased
+              items removed automatically or left until manually deleted?
+            </li>
+            <li>
+              <strong>@developer</strong> When a user uploads <code>.xls</code>,
+              should we convert to <code>.xlsx</code> for storage?
+            </li>
+          </ul>
+        </section>
+      </CourseContent>
+
+      <PrsnUttar
+        heading="Suggested Result & Questions"
+        id="qa-suggested-result"
+        data-testid="qa-suggested-result"
+        qaPairs={[
+          {
+            question:
+              "When should I use a Suggested Result instead of an Expected Result?",
+            answer:
+              "Use a Suggested Result when the correct behavior isn’t confirmed. It keeps the ticket actionable with a reasoned, testable proposal.",
+          },
+          {
+            question: "What makes a Suggested Result credible (not a guess)?",
+            answer:
+              "Base it on analogous features in the product, core functionality, non-functional standards (usability, performance, accessibility, security), or established industry practices.",
+          },
+          {
+            question: "How do I label uncertainty so triage understands it?",
+            answer:
+              "Prefix clearly: “Suggested:” for your proposed outcome or “Question:” when you need a decision. Don’t label uncertain items as Expected Result.",
+          },
+          {
+            question: "Why propose anything if requirements are missing?",
+            answer:
+              "A concrete proposal prevents the issue from stalling, gives teams a starting point to refine, and distinguishes a missing requirement from a confirmed defect.",
+          },
+          {
+            question:
+              "What’s an example of a good Suggested Result from this module?",
+            answer:
+              "Apply consistent email validation across Web, iOS, and Android based on known best practices—or mirror the Delete confirmation flow for a new Archive feature.",
+          },
+          {
+            question: "When should I raise a Question instead?",
+            answer:
+              "If behavior is ambiguous and you lack authority to decide, write a concise Question to product/dev to confirm intent. Include a Suggested Result if you can.",
+          },
+          {
+            question:
+              "How do Suggested Results help triage and prioritization?",
+            answer:
+              "They surface the intended direction (e.g., 2-second image load target, consistent validations), enabling faster alignment on severity, scope, and next steps.",
+          },
+          {
+            question: "What should a Question include to be actionable?",
+            answer:
+              "A single decision point, relevant context, and—ideally—a brief Suggested Result (e.g., mirror existing pattern) for quick confirm/refine.",
+          },
+          {
+            question: "How do we close the loop once a decision is made?",
+            answer:
+              "Update the ticket: replace the Suggested/Question with the finalized Expected Result, then proceed with development and verification against that standard.",
+          },
+        ]}
+      />
+    </>
+  );
+}
+
+export default memo(SuggestedResult);

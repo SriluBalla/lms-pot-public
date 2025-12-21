@@ -1,0 +1,133 @@
+/* ====== CHECKBOX ======== */
+.checkbox-form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-top: 20px;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-bottom: 25px;
+}
+
+.qst-opt {
+  display: inline;
+  flex-direction: column;
+}
+
+.check-box {
+  height: 20px;
+  width: auto;
+}
+
+
+/* ====== Question Styling  
+Do not lose this code ====== */
+
+.add-question-wrapper {
+  width: 80%; 
+  max-width: 80%; 
+  margin: 0 auto; 
+  padding: 20px;
+}
+
+.card-qst {
+  border-radius: 20px;
+  flex-direction: column;
+  margin-bottom: 50px;
+  padding-bottom: 25px;
+  padding-top: 25px;
+  padding-left: 50px;
+  padding-right: 50px;
+  width: 1000px;
+}
+
+.check-grade {
+  width: 5%;
+  height: 25px;
+}
+
+.check-grade:hover {
+  background-color: 5px solid #2785ad;
+}
+
+.qst-head {
+  font-weight: bold;
+  margin: 25px;
+}
+
+.qst-false {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: red;
+}
+.qst-true {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: green;
+}
+.radio-button {
+  width: 10%;
+}
+.radio-row {
+  display: flex;
+}
+.match-row {
+  display: flex;
+  padding-bottom: 2%;
+  gap: 2%;
+}
+
+/* ============= */
+.option-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.ddl-chapter {
+  margin: 25px;
+  width: auto;
+}
+
+.table-match {
+  text-align: center;
+}
+
+.table-match th,
+.table-match td {
+  width: 50%;
+}
+
+/* ====== MEDIA QUERIES FOR RESPONSIVENESS ====== */
+@media (max-width: 768px) {
+  .check-grade,
+  .radio-button {
+    width: auto;
+  }
+
+  .ddl-chapter {
+    width: 90%;
+  }
+
+  .card-qst {
+    padding: 20px;
+  }
+
+  .checkbox-form {
+    padding: 20px 5vw;
+  }
+}
+
+@media (max-width: 480px) {
+  .option-row,
+  .radio-row,
+  .match-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .qst-false,
+  .qst-true {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,65 @@
+.ribbon-container {
+  align-items: center;
+  display: flex;
+  background: linear-gradient(to top, #064864, #0a574a);
+  box-sizing: border-box;
+  padding: 10px;
+  overflow: hidden;
+  position: relative;
+  /* `width: auto` works, but using 100% can be more explicit for responsiveness. */
+  width: 100%;
+  white-space: nowrap;
+}
+
+.ribbon-static {
+  flex-shrink: 0;
+  color: white;
+  padding-right: 15px;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+.ribbon-scroll {
+  /* Removed the fixed `width: 1200px` to allow it to be fluid. */
+  /* `flex-grow: 1` handles the width responsively now. */
+  flex-grow: 1;
+  overflow: hidden;
+  position: relative;
+  height: 1.2em;
+}
+
+.scroll-text {
+  display: inline-block;
+  color: white;
+  padding-left: 100%;
+  animation: scroll-left 20s linear infinite;
+  will-change: transform;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* Pause animation on hover if desired */
+.scroll-text:hover {
+  text-align: center;
+  animation-play-state: paused;
+}
+
+/* Media query for smaller screens, like mobile devices */
+@media (max-width: 600px) {
+  .ribbon-container {
+    padding: 8px; /* Slightly less padding on mobile */
+    font-size: 0.9em; /* Smaller font size to fit content */
+  }
+
+  .ribbon-static {
+    margin-right: 10px;
+    padding-right: 10px;
+  }
+}

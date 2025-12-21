@@ -1,0 +1,124 @@
+/* ======== TEXT INPUT ============ */
+
+* {
+  border-radius: 5px;
+}
+
+/* ======== DROP DOWN LIST / SELECT ============ */
+.group-two {
+  display: flex;
+  gap: 25px;
+}
+
+select,
+.combo-box,
+.ddl-select,
+.date-field {
+  font-size: 1.1rem;
+  height: auto;
+  padding: 10px;
+}
+
+/* ======== DISPLAY TEXT ============ */
+
+em {
+  font-size: 0.9rem;
+  color: #666;
+  padding-bottom: 2px;
+}
+
+.role-display {
+  margin-top: 15px;
+  margin-bottom: 30px;
+  font-size: 1rem;
+}
+
+label {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+#yearsExperience {
+  width: 30%;
+  margin-bottom: 5px;
+}
+
+/* ======== INPUT / TEXT FIELD ============ */
+
+input {
+  width: 90%;
+  padding: 8px;
+  font-size: 1.1rem;
+  border: 1px solid #073c53;
+}
+
+/* ======== PASSWORD TOGGLE HIDE SHOW ============ */
+
+.toggle-password {
+  background: none;
+  border: none;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #011e3d;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.btn-toggle-intro {
+  background: none;
+  border: none;
+  color: #04416b;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 0;
+  margin-left: 4px;
+}
+
+/* ========= Rich Text Editor ======== */
+
+.editor-toolbar {
+  display: flex;
+  gap: 10px;
+  padding: 0.5rem;
+  border: 2px solid #2eeccd;
+  border-radius: 4px 4px 0 0;
+}
+
+.editor-toolbar button {
+  background: linear-gradient(to top, #3091db, #2eeccd);
+  border: 1.5px solid #ccc;
+  border-radius: 3px;
+  cursor: pointer;
+  padding: 0.3rem 0.5rem;
+}
+
+.editor-placeholder {
+  color: #075044;
+  padding: 1rem;
+  position: absolute;
+  pointer-events: none;
+}
+
+.editor-input {
+  border: 2px solid #2eeccd;
+  min-height: 200px;
+  outline: none;
+  font-size: 1rem;
+  padding: 1rem;
+  background-color: #fff;
+  overflow: auto;
+  height: 200px;
+  width: 100%;
+}
+
+/* ====== TEXT BOXES ======= */
+.text-area {
+  width: 95%;
+  height: 5rem;
+  background-color: white;
+  font-size: 1rem;
+}

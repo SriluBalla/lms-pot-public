@@ -1,0 +1,23 @@
+/* ======== Lists and UL, LI =========== */
+
+.list {
+  list-style-type: circle;
+}
+
+ul {
+  margin-top: 2rem;
+}
+.bullet-no {
+  list-style: none;
+  margin-top: 2rem;
+}
+
+.bookmark {
+  cursor: pointer;
+  font-size: 1.25rem;
+  text-indent: 50px;
+}
+
+li {
+  margin-bottom: 1rem;
+}
