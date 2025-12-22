@@ -65,10 +65,6 @@ import MyExamsResults from "../pages/Member/MyExamsResults.jsx";
 import MyFinalExam from "../pages/Member/MyFinalExam.jsx";
 import MyFinalExamResults from "../pages/Member/MyFinalExamResults.jsx";
 
-// 🧑‍🏫 Leader Pages
-import GradeCheckCasesPage from "../pages/Leader/GradeCheckCases.jsx";
-import GradeIssuesPage from "../pages/Leader/GradeIssues.jsx";
-import GradeQuestions from "../pages/Leader/GradeQuestions.jsx";
 
 const routes = [
   // 🌐 Public
@@ -148,20 +144,6 @@ const routes = [
     path,
     element: (
       <ProtectedRoute allowedRoles={["superadmin", "admin", "lead", "member"]}>
-        {element}
-      </ProtectedRoute>
-    ),
-  })),
-
-  // 🧑‍🏫 Leader
-  ...[
-    ["/admin-grade-issues", <GradeIssuesPage />],
-    ["/admin-grade-checkcases", <GradeCheckCasesPage />],
-    ["/admin-grade-questions", <GradeQuestions />],
-  ].map(([path, element]) => ({
-    path,
-    element: (
-      <ProtectedRoute allowedRoles={["superadmin", "admin", "lead"]}>
         {element}
       </ProtectedRoute>
     ),
