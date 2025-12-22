@@ -19,9 +19,16 @@ const ApprovedCheckCases = () => {
           .from("qa_check_cases")
           .select("*")
           .eq("approved", true)
-          .order("approved_at", { ascending: false });
+          // FIXED: Changed 'approved_at' to 'reviewed_at' based on your DB schema
+          .order("reviewed_at", { ascending: false });
 
         if (caseError) throw caseError;
+
+        if (!casesRaw || casesRaw.length === 0) {
+           setCheckCases([]);
+           setLoading(false);
+           return;
+        }
 
         const caseIds = casesRaw.map((c) => c.id);
         const creatorIds = [...new Set(casesRaw.map((c) => c.created_by))];
