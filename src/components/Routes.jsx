@@ -43,7 +43,6 @@ import SqlQueries from "../pages/Public/Courses/Helpers/SqlQueries/01_SqlQueries
 
 // 🔐 Auth Pages
 import Register from "../pages/Auth/Register.jsx";
-import SignIn from "../pages/Auth/SignIn.jsx";
 import SignUpIn from "../pages/Auth/SignUpIn.jsx";
 
 // 👤 User Pages
@@ -67,53 +66,63 @@ import MyFinalExamResults from "../pages/Member/MyFinalExamResults.jsx";
 
 
 const routes = [
-  // 🌐 Public
+  // 🌐 Public (only Home and Auth pages remain public)
   { path: "/", element: <Home /> },
-  { path: "/signin", element: <SignIn /> },
   { path: "/signup-signin", element: <SignUpIn /> },
   { path: "/register", element: <Register /> },
-  { path: "/qa-to-pot/*", element: <QAtoPot /> },
-  { path: "/why/*", element: <Why /> },
-  { path: "/practice-chapter-quiz", element: <ChapterQuizPractice /> },
-  { path: "/pot-manifesto", element: <PotManifesto /> },
-  { path: "/*", element: <NotFound /> },
 
-  // 🏫 Knowledge Blocks
-  { path: "/knowledge-paths", element: <POTCourses /> },
-  { path: "/pot-roadmap", element: <PotRoadMapPage /> },
-  { path: "/sample-course", element: <SampleCourse /> },
-  { path: "/qc-history", element: <QCHistory /> },
-  
-  // 🏫 Knowledge Blocks > Other Topics
-{ path: "/other-topics-sdlc", element: <SDLC /> },
-{ path: "/other-topics-sdlc-agile", element: <AgileSdlc /> },
-{ path: "/other-topics-agile-disaster-stories", element: <AgileStories /> },
+  // All other Public pages require a logged-in user (wrap with ProtectedRoute)
+  ...[
+    ["/qa-to-pot/*", <QAtoPot />],
+    ["/why/*", <Why />],
+    ["/practice-chapter-quiz", <ChapterQuizPractice />],
+    ["/pot-manifesto", <PotManifesto />],
+    ["/*", <NotFound />],
 
-  // 🏫 Knowledge Blocks > Technical Issue Reporting
-  { path: "/issue-test-search", element: <TestSearch /> },
-  { path: "/issue-technical-report", element: <ElementsOfIssue /> },
-  { path: "/issue-screen-shots", element: <ScreenShot /> },
-  { path: "/issue-screen-shots-advanced", element: <ScreenShotAdvanced /> },
-  { path: "/issue-videos", element: <IssueVideos /> },
-  { path: "/issue-logs-files", element: <AttachLogFiles /> },
-  { path: "/issue-data-prereq", element: <DataPreReq /> },
-  { path: "/issue-retest-report", element: <RetestReport /> },
-  { path: "/issue-life-cycle", element: <IssueLifeCycle /> },
-  { path: "/issue-prioritization-guide", element: <IPMatrix /> },
+    // Knowledge Blocks
+    ["/knowledge-paths", <POTCourses />],
+    ["/pot-roadmap", <PotRoadMapPage />],
+    ["/sample-course", <SampleCourse />],
+    ["/qc-history", <QCHistory />],
 
-  // 🏫 Knowledge Blocks > Product Owner in Test
-  { path: "/defining-pot", element: <DefiningPot /> },
-  { path: "/core-responsibilities", element: <CoreResponsibilities /> },
-  { path: "/scope-skills-scaling", element: <ScopeSkillsScaling /> },
+    // Other Topics
+    ["/other-topics-sdlc", <SDLC />],
+    ["/other-topics-sdlc-agile", <AgileSdlc />],
+    ["/other-topics-agile-disaster-stories", <AgileStories />],
 
-  // 🏫 Knowledge Blocks > SQL Queries
-  { path: "/course-sql-queries", element: <SqlQueries /> },
-  { path: "/course-browser-console", element: <BrowserJS /> },
-  { path: "/course-api-curl", element: <APIcurl /> },
+    // Technical Issue Reporting
+    ["/issue-test-search", <TestSearch />],
+    ["/issue-technical-report", <ElementsOfIssue />],
+    ["/issue-screen-shots", <ScreenShot />],
+    ["/issue-screen-shots-advanced", <ScreenShotAdvanced />],
+    ["/issue-videos", <IssueVideos />],
+    ["/issue-logs-files", <AttachLogFiles />],
+    ["/issue-data-prereq", <DataPreReq />],
+    ["/issue-retest-report", <RetestReport />],
+    ["/issue-life-cycle", <IssueLifeCycle />],
+    ["/issue-prioritization-guide", <IPMatrix />],
 
+    // Product Owner in Test
+    ["/defining-pot", <DefiningPot />],
+    ["/core-responsibilities", <CoreResponsibilities />],
+    ["/scope-skills-scaling", <ScopeSkillsScaling />],
 
+    // Helpers / SQL
+    ["/course-sql-queries", <SqlQueries />],
+    ["/course-browser-console", <BrowserJS />],
+    ["/course-api-curl", <APIcurl />],
+  ].map(([path, element]) => ({
+    path,
+    element: (
+      <ProtectedRoute
+        allowedRoles={["superadmin", "admin", "lead", "member", "user"]}
+      >
+        {element}
+      </ProtectedRoute>
+    ),
+  })),
 
-  // 👤 User
+  // 👤 User (existing)
   ...[
     ["/profile", <Profile />],
     ["/member-profiles", <MemberProfiles />],
@@ -130,7 +139,7 @@ const routes = [
     ),
   })),
 
-  // 👤 Member
+  // 👤 Member (existing)
   ...[
     ["/submit-issues", <SubmitIssues />],
     ["/submit-checkcases", <SubmitCheckCase />],

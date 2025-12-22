@@ -49,7 +49,7 @@ const ProtectedRoute = ({ children, allowedRoles = [] }) => {
   if (loading) return <p>Loading...</p>;
 
   if (!user || (allowedRoles.length && !allowedRoles.includes(role))) {
-    return <Navigate to="/signin" replace />;
+    return <Navigate to="/signup-signin" replace />;
   }
 
   return children;
