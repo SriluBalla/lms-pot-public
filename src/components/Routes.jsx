@@ -79,14 +79,6 @@ import AdminExamLinks from "../pages/Admin/UserManagement/AdminExamLinks.jsx";
 import AssignRolesPage from "../pages/Admin/UserManagement/AssignRolesPage.jsx";
 import ReviewUserPage from "../pages/Admin/UserManagement/ReviewUserPage.jsx";
 
-// 👥 Admin Pages > Exam Config Pages
-import FinalExamConfigPage from "../pages/FinalExam/Configure/FinalExamConfigPage.jsx";
-import AdminPracticeConfigPage from "../pages/FinalExam/Configure/PracticeQuizConfigPage.jsx";
-
-// 👥 Admin Pages > Exam Config Pages
-import AdminFinalExam from "../pages/FinalExam/Exam/AdminExamPage.jsx";
-import AdminExamResults from "../pages/FinalExam/Exam/AdminExamResults.jsx";
-import AdminGenerateExamAccess from "../pages/FinalExam/Exam/AdminGenerateExamAccess.jsx";
 
 const routes = [
   // 🌐 Public
@@ -187,14 +179,9 @@ const routes = [
 
   // 🧪 Admin-only
   ...[
-    ["/admin-config-practice-quiz", <AdminPracticeConfigPage />],
-    ["/admin-config-final-exam", <FinalExamConfigPage />],
-    ["/admin-final-exam", <AdminFinalExam />],
     ["/admin-assign-user-role", <AssignRolesPage />],
     ["/admin-review-user-page", <ReviewUserPage />],
-    ["/admin-generate-exam-access", <AdminGenerateExamAccess />],
     ["/admin-exam-links", <AdminExamLinks />],
-    ["/admin-exam-result", <AdminExamResults />],
     ["/admin-add-questions", <AddQuestions />],
     ["/admin-edit-questions", <EditQuestions />],
   ].map(([path, element]) => ({
