@@ -58,8 +58,6 @@ const Header = () => {
         .select("role", { head: false, count: undefined })
         .eq("user_id", user.id)
         .single();
-      // console.log("profileData", profileData);
-      // console.log("profileError", profileError);
 
       if (!roleError && roleData?.role) {
         setUserRole(roleData.role.toLowerCase());
@@ -105,39 +103,19 @@ const Header = () => {
     { label: "My Exam Results", to: "/my-exams-results" },
     { label: "My Certificates", to: "/my-certificates" },
   ];
-  const leaderLinks = [
-    { label: "Grade Questions", to: "/admin-grade-questions" },
-    { label: "Grade Issues", to: "/admin-grade-issues" },
-    { label: "Grade Check Cases", to: "/admin-grade-checkcases" },
-  ];
-  const adminLinks = [
-    { label: "Add Questions", to: "/admin-add-questions" },
-    { label: "Edit Questions", to: "/admin-edit-questions" },
-
-    { label: "User Role Assign", to: "/admin-assign-user-role" },
-    { label: "User Profile Review", to: "/admin-review-user-page" },
-  ];
+  
+  // These links will show for everyone EXCEPT "user"
   const examLinks = [
-    { label: "Configure Practice Quiz", to: "/admin-config-practice-quiz" },
-    { label: "Configure Final Exam", to: "/admin-config-final-exam" },
-
-    { label: "Admin Generate Exam Access", to: "/admin-generate-exam-access" },
-    { label: "Admin Exam Links", to: "/admin-exam-links" },
-    { label: "Admin Final Exam", to: "/admin-final-exam" },
+    { label: "Final Exam", to: "/admin-final-exam" },
   ];
 
   const roleHierarchy = {
     user: [...userLinks, ...courseLinks],
-    member: [...userLinks, ...memberLinks],
-    leader: [...userLinks, ...memberLinks, ...leaderLinks],
-    admin: [...userLinks, ...memberLinks, ...leaderLinks, ...adminLinks],
-    superadmin: [
-      ...userLinks,
-      ...memberLinks,
-      ...leaderLinks,
-      ...adminLinks,
-      ...examLinks,
-    ],
+    // Added examLinks to all these roles
+    member: [...userLinks, ...memberLinks, ...examLinks],
+    leader: [...userLinks, ...memberLinks, ...examLinks],
+    admin: [...userLinks, ...memberLinks, ...examLinks],
+    superadmin: [...userLinks, ...memberLinks, ...examLinks],
   };
 
   const navLinks = roleHierarchy[userRole] || userLinks;
@@ -212,63 +190,34 @@ const Header = () => {
                 {["member", "leader", "admin", "superadmin"].includes(
                   userRole
                 ) && (
-                  <div className="role-section role-member">
-                    {memberLinks.map((link) => (
-                      <NavLink
-                        key={link.to}
-                        className="nav__link"
-                        to={link.to}
-                        onClick={() => setDropdownOpen(false)}
-                      >
-                        {link.label}
-                      </NavLink>
-                    ))}
-                  </div>
-                )}
+                  <>
+                    <div className="role-section role-member">
+                      {memberLinks.map((link) => (
+                        <NavLink
+                          key={link.to}
+                          className="nav__link"
+                          to={link.to}
+                          onClick={() => setDropdownOpen(false)}
+                        >
+                          {link.label}
+                        </NavLink>
+                      ))}
+                    </div>
 
-                {["leader", "admin", "superadmin"].includes(userRole) && (
-                  <div className="role-section role-leader">
-                    {leaderLinks.map((link) => (
-                      <NavLink
-                        key={link.to}
-                        className="nav__link"
-                        to={link.to}
-                        onClick={() => setDropdownOpen(false)}
-                      >
-                        {link.label}
-                      </NavLink>
-                    ))}
-                  </div>
-                )}
-
-                {["admin", "superadmin"].includes(userRole) && (
-                  <div className="role-section role-admin">
-                    {adminLinks.map((link) => (
-                      <NavLink
-                        key={link.to}
-                        className="nav__link"
-                        to={link.to}
-                        onClick={() => setDropdownOpen(false)}
-                      >
-                        {link.label}
-                      </NavLink>
-                    ))}
-                  </div>
-                )}
-                {["admin", "superadmin"].includes(userRole) && (
-                  <div className="role-section role-exam">
-                    {examLinks.map((link) => (
-                      <NavLink
-                        key={link.to}
-                        target="_blank"
-                        className="nav__link"
-                        to={link.to}
-                        onClick={() => setDropdownOpen(false)}
-                      >
-                        {link.label}
-                      </NavLink>
-                    ))}
-                  </div>
+                    {/* NEW SECTION: Only shows for member+ */}
+                    <div className="role-section role-exam">
+                      {examLinks.map((link) => (
+                        <NavLink
+                          key={link.to}
+                          className="nav__link"
+                          to={link.to}
+                          onClick={() => setDropdownOpen(false)}
+                        >
+                          {link.label}
+                        </NavLink>
+                      ))}
+                    </div>
+                  </>
                 )}
               </div>
             )}

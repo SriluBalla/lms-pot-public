@@ -17,13 +17,13 @@ const Footer = () => {
 
       {/* Footer menu, toggled visible/hidden */}
       <div className={`footer-menu ${menuOpen ? "open" : ""}`}>
-        <Link to="/issue-practice" className="footer_link">
+        <Link to="/submit-issues" className="footer_link">
           Issue Practice
         </Link>
         <Link to="/approved-issues" className="footer_link">
           Approved Issues
         </Link>
-        <Link to="/checkcase-practice" className="footer_link">
+        <Link to="/submit-checkcases" className="footer_link">
           Check Case Practice
         </Link>
         <Link to="/approved-checkcases" className="footer_link">
