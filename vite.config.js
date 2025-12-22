@@ -64,5 +64,5 @@ export default defineConfig({
 
   // Optional: Add other general server or build configurations here as needed.
   // For example, if your deploy path requires a base:
-  base: '/lms-pot-public/',
+  // base: '/lms-pot-public/',
 });
