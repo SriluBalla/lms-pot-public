@@ -70,16 +70,6 @@ import GradeCheckCasesPage from "../pages/Leader/GradeCheckCases.jsx";
 import GradeIssuesPage from "../pages/Leader/GradeIssues.jsx";
 import GradeQuestions from "../pages/Leader/GradeQuestions.jsx";
 
-// 🛠 Admin Pages > Question Management
-import AddQuestions from "../pages/Admin/QuestionManagement/AddQuestions.jsx";
-import EditQuestions from "../pages/Admin/QuestionManagement/EditQuestions.jsx";
-
-// 👥 Admin Pages > User Management
-import AdminExamLinks from "../pages/Admin/UserManagement/AdminExamLinks.jsx";
-import AssignRolesPage from "../pages/Admin/UserManagement/AssignRolesPage.jsx";
-import ReviewUserPage from "../pages/Admin/UserManagement/ReviewUserPage.jsx";
-
-
 const routes = [
   // 🌐 Public
   { path: "/", element: <Home /> },
@@ -177,21 +167,6 @@ const routes = [
     ),
   })),
 
-  // 🧪 Admin-only
-  ...[
-    ["/admin-assign-user-role", <AssignRolesPage />],
-    ["/admin-review-user-page", <ReviewUserPage />],
-    ["/admin-exam-links", <AdminExamLinks />],
-    ["/admin-add-questions", <AddQuestions />],
-    ["/admin-edit-questions", <EditQuestions />],
-  ].map(([path, element]) => ({
-    path,
-    element: (
-      <ProtectedRoute allowedRoles={["superadmin", "admin"]}>
-        {element}
-      </ProtectedRoute>
-    ),
-  })),
 ];
 
 export default routes;
