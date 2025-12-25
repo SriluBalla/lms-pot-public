@@ -9,36 +9,36 @@ import QAtoPot from "../pages/Public/QAtoPot.jsx";
 import Why from "../pages/Public/Why.jsx";
 
 // 🏫 Knowledge Blocks
-import POTCourses from "../pages/Public/Courses/POTCourses.jsx";
-import QCHistory from "../pages/Public/Courses/QaQcHistory/01_QC-History.jsx";
-import SampleCourse from "../pages/Public/Courses/Sample/01_Sample.jsx";
+import POTCourses from "../pages/Courses/POTCourses.jsx";
+import QCHistory from "../pages/Courses/QaQcHistory/01_QC-History.jsx";
+import SampleCourse from "../pages/Courses/Sample/01_Sample.jsx";
 
 // 🏫 Knowledge Blocks > Other Topics
-import AgileSdlc from "../pages/Public/Courses/OtherTopics/AgileSdlc/01_AgileSdlc.jsx";
-import AgileStories from "../pages/Public/Courses/OtherTopics/AgileStories/01_AgileStories.jsx";
-import SDLC from "../pages/Public/Courses/OtherTopics/SDLC/01_SDLC.jsx";
+import AgileSdlc from "../pages/Courses/OtherTopics/AgileSdlc/01_AgileSdlc.jsx";
+import AgileStories from "../pages/Courses/OtherTopics/AgileStories/01_AgileStories.jsx";
+import SDLC from "../pages/Courses/OtherTopics/SDLC/01_SDLC.jsx";
 
 // 🏫 Knowledge Blocks > Technical Issue Reporting
-import DataPreReq from "../pages/Public/Courses/TechnicalIssue/DataPreReq/01_DataPreReq.jsx";
-import ElementsOfIssue from "../pages/Public/Courses/TechnicalIssue/Elements/01_ElementsIssue.jsx";
-import IssueLifeCycle from "../pages/Public/Courses/TechnicalIssue/LifeCycle/01_LifeCycle.jsx";
-import AttachLogFiles from "../pages/Public/Courses/TechnicalIssue/LogsFiles/01_LogFiles.jsx";
-import IPMatrix from "../pages/Public/Courses/TechnicalIssue/PIMatrix/01_IPMatrix.jsx";
-import RetestReport from "../pages/Public/Courses/TechnicalIssue/ReTest/01_Retest.jsx";
-import ScreenShot from "../pages/Public/Courses/TechnicalIssue/ScreenShots/01_ScreenShots.jsx";
-import ScreenShotAdvanced from "../pages/Public/Courses/TechnicalIssue/ScreenShotsAdvanced/01_SSAdvanced.jsx";
-import TestSearch from "../pages/Public/Courses/TechnicalIssue/TestSearch/01_TestSearch.jsx";
-import IssueVideos from "../pages/Public/Courses/TechnicalIssue/Video/01_IssueVideos.jsx";
+import DataPreReq from "../pages/Courses/TechnicalIssue/DataPreReq/01_DataPreReq.jsx";
+import ElementsOfIssue from "../pages/Courses/TechnicalIssue/Elements/01_ElementsIssue.jsx";
+import IssueLifeCycle from "../pages/Courses/TechnicalIssue/LifeCycle/01_LifeCycle.jsx";
+import AttachLogFiles from "../pages/Courses/TechnicalIssue/LogsFiles/01_LogFiles.jsx";
+import IPMatrix from "../pages/Courses/TechnicalIssue/PIMatrix/01_IPMatrix.jsx";
+import RetestReport from "../pages/Courses/TechnicalIssue/ReTest/01_Retest.jsx";
+import ScreenShot from "../pages/Courses/TechnicalIssue/ScreenShots/01_ScreenShots.jsx";
+import ScreenShotAdvanced from "../pages/Courses/TechnicalIssue/ScreenShotsAdvanced/01_SSAdvanced.jsx";
+import TestSearch from "../pages/Courses/TechnicalIssue/TestSearch/01_TestSearch.jsx";
+import IssueVideos from "../pages/Courses/TechnicalIssue/Video/01_IssueVideos.jsx";
 
 // 🏫 Knowledge Blocks > Technical Issue Reporting
-import CoreResponsibilities from "../pages/Public/Courses/ProductOwnerInTest/CoreResponsibilities/01_CoreResponsibilities.jsx";
-import DefiningPot from "../pages/Public/Courses/ProductOwnerInTest/DefiningPOT/01_DefiningPOT.jsx";
-import ScopeSkillsScaling from "../pages/Public/Courses/ProductOwnerInTest/ScopeSkillsScaling/01_ScopeSkillsScaling.jsx";
+import CoreResponsibilities from "../pages/Courses/ProductOwnerInTest/CoreResponsibilities/01_CoreResponsibilities.jsx";
+import DefiningPot from "../pages/Courses/ProductOwnerInTest/DefiningPOT/01_DefiningPOT.jsx";
+import ScopeSkillsScaling from "../pages/Courses/ProductOwnerInTest/ScopeSkillsScaling/01_ScopeSkillsScaling.jsx";
 
 // 🏫 Knowledge Blocks > Helpers
-import APIcurl from "../pages/Public/Courses/Helpers/APICurl/01_APIcurl.jsx";
-import BrowserJS from "../pages/Public/Courses/Helpers/BrowserJs/01_BrowserJS.jsx";
-import SqlQueries from "../pages/Public/Courses/Helpers/SqlQueries/01_SqlQueries.jsx";
+import APIcurl from "../pages/Courses/Helpers/APICurl/01_APIcurl.jsx";
+import BrowserJS from "../pages/Courses/Helpers/BrowserJs/01_BrowserJS.jsx";
+import SqlQueries from "../pages/Courses/Helpers/SqlQueries/01_SqlQueries.jsx";
 
 
 // 🔐 Auth Pages
@@ -70,13 +70,15 @@ const routes = [
   { path: "/", element: <Home /> },
   { path: "/signup-signin", element: <SignUpIn /> },
   { path: "/register", element: <Register /> },
+  { path: "/qa-to-pot", element: <QAtoPot /> },
+  { path: "/why/*", element: <Why /> },
+  { path: "/pot-manifesto", element: <PotManifesto /> },
+
 
   // All other Public pages require a logged-in user (wrap with ProtectedRoute)
   ...[
-    ["/qa-to-pot/*", <QAtoPot />],
-    ["/why/*", <Why />],
+
     ["/practice-chapter-quiz", <ChapterQuizPractice />],
-    ["/pot-manifesto", <PotManifesto />],
     ["/*", <NotFound />],
 
     // Knowledge Blocks
