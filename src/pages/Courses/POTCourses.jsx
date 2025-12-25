@@ -14,7 +14,7 @@ const POTCourses = () => {
 
   return (
     <Layout
-      title="Courses"
+      heading="Courses"
       description="Browse available courses"
       keywords={["courses", "learning", "online"]}
       image={`${import.meta.env.BASE_URL}images/auth/register-banner.png`}
@@ -51,88 +51,19 @@ const POTCourses = () => {
             data-testid="course-list-technical-issue"
           >
             <CourseCard
-              title="Defining POT"
+              heading="Defining POT"
               path="/defining-pot"
               dataTestId="defining-pot"
             />
             <CourseCard
-              title="Core Responsibilities"
+              heading="Core Responsibilities"
               path="/core-responsibilities"
               dataTestId="core-responsibilities"
             />
             <CourseCard
-              title="Scope, Skills, and Scaling"
+              heading="Scope, Skills, and Scaling"
               path="/scope-skills-scaling"
               dataTestId="scope-skills-scaling"
-            />
-          </ul>
-
-          <hr aria-hidden="true" />
-
-          <HeroHeading
-            heading="Technical Issue Reporting"
-            headingLevel="h3"
-            id="technical-issue-heading"
-            align="left"
-            dataTestId="heading-technical-issue"
-          />
-          <hr aria-hidden="true" />
-
-          <ul
-            className="course-list-horizontal"
-            aria-labelledby="technical-issue-heading"
-            data-testid="course-list-technical-issue"
-          >
-            <CourseCard
-              title="Test, Search, Report"
-              path="/issue-test-search"
-              dataTestId="course-test-search"
-            />
-            <CourseCard
-              title="Elements of an Issue"
-              path="/issue-technical-report"
-              dataTestId="course-elements-issue"
-            />
-            <CourseCard
-              title="Screenshots"
-              path="/issue-screen-shots"
-              dataTestId="course-screenshots"
-            />
-            <CourseCard
-              title="Screenshots Advanced"
-              path="/issue-screen-shots-advanced"
-              dataTestId="course-screenshots-advanced"
-            />
-
-            <CourseCard
-              title="Videos"
-              path="/issue-videos"
-              dataTestId="course-videos"
-            />
-            <CourseCard
-              title="Files and Logs"
-              path="/issue-logs-files"
-              dataTestId="course-files-logs"
-            />
-            <CourseCard
-              title="Data and Prerequisites"
-              path="/issue-data-prereq"
-              dataTestId="course-data-prereq"
-            />
-            <CourseCard
-              title="Re-Test and Report"
-              path="/issue-retest-report"
-              dataTestId="course-retest-report"
-            />
-            <CourseCard
-              title="Issue Life Cycle"
-              path="/issue-life-cycle"
-              dataTestId="course-lifecycle"
-            />
-            <CourseCard
-              title="Software Issue Prioritization Guide"
-              path="/issue-prioritization-guide"
-              dataTestId="course-prioritization-guide"
             />
           </ul>
 
@@ -154,18 +85,18 @@ const POTCourses = () => {
             data-testid="course-list-other-heading"
           >
             <CourseCard
-              title="SDLC"
+              heading="SDLC"
               path="/other-topics-sdlc"
               dataTestId="course-other-topics-sdlc"
             />
 
             <CourseCard
-              title="SDLC - Agile"
+              heading="SDLC - Agile"
               path="/other-topics-sdlc-agile"
               dataTestId="course-other-topics-sdlc-agile"
             />
             <CourseCard
-              title="Agile Disaster Stories"
+              heading="Agile Disaster Stories"
               path="/other-topics-agile-disaster-stories"
               dataTestId="course-other-topics-agile-disaster-stories"
             />
@@ -188,18 +119,18 @@ const POTCourses = () => {
             data-testid="course-list-check-case"
           >
             <CourseCard
-              title="SDLC"
+              heading="SDLC"
               path="/check-case-sdlc"
               dataTestId="course-check-case-sdlc"
             />
 
             <CourseCard
-              title="SDLC - Agile"
+              heading="SDLC - Agile"
               path="/check-case-sdlc-agile"
               dataTestId="course-check-case-sdlc-agile"
             />
             <CourseCard
-              title="Agile Disaster Stories"
+              heading="Agile Disaster Stories"
               path="/check-case-agile-disaster-stories"
               dataTestId="course-check-case-agile-disaster-stories"
             />
@@ -222,13 +153,13 @@ const POTCourses = () => {
           >
 
             <CourseCard
-              title="API Checking"
+              heading="API Checking"
               path="/API-types"
               disabled
               dataTestId="course-api-checking"
             />
             <CourseCard
-              title="Functional Testing"
+              heading="Functional Testing"
               path="/functional-testing"
               disabled
               dataTestId="course-functional-testing"
@@ -252,19 +183,19 @@ const POTCourses = () => {
           >
 
             <CourseCard
-              title="SQL Queries"
+              heading="SQL Queries"
               path="/course-sql-queries"
               dataTestId="course-sql-queries"
             />
 
             <CourseCard
-              title="Browser Console & JavaScript"
+              heading="Browser Console & JavaScript"
               path="/course-browser-console"
               dataTestId="course-browser-console"
             />
 
             <CourseCard
-              title="cURL & API / Log Analysis & Debugging"
+              heading="cURL & API / Log Analysis & Debugging"
               path="/course-api-curl"
 
               dataTestId="course-api-curl"

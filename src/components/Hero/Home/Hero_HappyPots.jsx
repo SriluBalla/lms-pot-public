@@ -19,7 +19,6 @@ function HeroHappyPots() {
         colorClass="lite-blue"
         imageAlt="Product Owner in Test™"
         heading="Product Owner in Test™ (POT)"
-        headingLevel="h1"
       >
         <p>
           The role software development forgot—until now. Every product gets a

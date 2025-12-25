@@ -6,25 +6,6 @@ function toValidHeading(level) {
   return `h${n >= 1 && n <= 6 ? n : 2}`;
 }
 
-/**
- * SimpleFeature — a minimal 50/50 image + text promo block.
- *
- * Props:
- * - imageSrc       (string, required)
- * const isExternal = imgSrc.startsWith('http');
-const fullImageSrc = isExternal ? imgSrc : `${import.meta.env.BASE_URL}${imgSrc}`;
- * - imageAlt       (string, required)
- * - imageHref      (string, optional)  // makes image clickable
- * - heading        (string, optional)
- * - headingLevel   (1-6 | "h1"-"h6", default "h2")
- * - text           (string, optional)  // short copy
- * - children       (node, optional)    // if you want custom JSX instead of 'text'
- * - imagePosition  ("left" | "right", default "right")
- * - colorClass     (string, optional)  // reuse your palette classes
- * - className      (string, optional)
- * - ariaLabel      (string, optional)  // if provided, section gets role="region"
- * - dataTestId     (string, optional)
- */
 export default function HeroSimple({
   imageSrc,
   imageAlt,

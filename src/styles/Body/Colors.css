@@ -108,6 +108,14 @@
   border-right: 4px solid black;
 }
 
+.issue-course{
+  background: rgb(246, 225, 223);
+  border-left: 4px solid rgb(239, 16, 16);
+  border-bottom: 4px solid rgb(73, 11, 11);
+  padding: 1rem;
+  margin: 0.5rem;
+}
+
 .issue-example {
   background: rgb(244, 245, 216);
   border-left: 4px solid rgb(239, 16, 16);
