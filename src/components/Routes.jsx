@@ -19,6 +19,7 @@ import AgileStories from "../pages/Courses/OtherTopics/AgileStories/01_AgileStor
 import SDLC from "../pages/Courses/OtherTopics/SDLC/01_SDLC.jsx";
 
 // 🏫 Knowledge Blocks > Technical Issue Reporting
+import TechnicalIssueKB from "@/pages/Courses/TechnicalIssue/TechnicalIssueKB.jsx";
 import DataPreReq from "../pages/Courses/TechnicalIssue/DataPreReq/01_DataPreReq.jsx";
 import ElementsOfIssue from "../pages/Courses/TechnicalIssue/Elements/01_ElementsIssue.jsx";
 import IssueLifeCycle from "../pages/Courses/TechnicalIssue/LifeCycle/01_LifeCycle.jsx";
@@ -73,6 +74,7 @@ const routes = [
   { path: "/qa-to-pot", element: <QAtoPot /> },
   { path: "/why/*", element: <Why /> },
   { path: "/pot-manifesto", element: <PotManifesto /> },
+  { path: "/kb-technical-issue", element: <TechnicalIssueKB /> },
 
 
   // All other Public pages require a logged-in user (wrap with ProtectedRoute)

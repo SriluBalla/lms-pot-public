@@ -1,11 +1,20 @@
 import HeroSimple from "@/components/Hero/HeroSimple";
+import ScrollingRibbon from "@components/Hero/HeroRibbon";
 import { memo } from "react";
 
 function HeroTestingRole() {
   return (
     <>
+      <ScrollingRibbon
+        staticText="🔥 POT brings: "
+        scrollText="Deep product understanding • 
+            Clear check cases that are written to check known functionality • 
+            It does not recommend test scripts written based on assumptions • 
+            Issues are not frowned on • Issues are seen as opportunities to improve •
+             A relentless focus on behavior, experience, and impact •"
+      />
       <HeroSimple
-        imageSrc={`${import.meta.env.BASE_URL}images/hero/QC-QA.gif`}
+        imageSrc={`images/hero/QC-QA.gif`}
         imageAlt="QA to Product Owner in Test™"
         imageHref="#/why/"
         imagePosition="right"

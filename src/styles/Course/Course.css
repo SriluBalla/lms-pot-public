@@ -1,3 +1,38 @@
+/* .course-card {
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  border: 1px solid #ccc;
+  padding: 16px;
+  border-radius: 8px;
+  list-style: none;
+  background-color: #fff;
+  gap: 20px; 
+} */
+
+
+/* Left side container */
+.card-content {
+  display: flex;
+  flex-direction: column; /* Stacks the Heading and Button vertically */
+  align-items: flex-start;
+  flex: 1; /* Takes up remaining space */
+}
+
+/* Right side image container */
+.card-image img {
+  width: 100px; /* Adjust size as needed */
+  height: 100px;
+  object-fit: cover; /* Prevents image distortion */
+  border-radius: 4px;
+}
+
+/* Disabled state styling (optional refinement) */
+.course-card.disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
 /* Scroll-margin for anchor links to account for fixed header */
 .course-content [id] {
   scroll-margin-top: 88px;

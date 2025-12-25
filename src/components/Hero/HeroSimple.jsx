@@ -11,6 +11,8 @@ function toValidHeading(level) {
  *
  * Props:
  * - imageSrc       (string, required)
+ * const isExternal = imgSrc.startsWith('http');
+const fullImageSrc = isExternal ? imgSrc : `${import.meta.env.BASE_URL}${imgSrc}`;
  * - imageAlt       (string, required)
  * - imageHref      (string, optional)  // makes image clickable
  * - heading        (string, optional)
@@ -38,6 +40,7 @@ export default function HeroSimple({
   dataTestId,
   id = "",
 }) {
+  const fullImageSrc = `${import.meta.env.BASE_URL}${imageSrc}`;
   const uid = useId();
   const HeadingTag = toValidHeading(headingLevel);
   const base = id || (heading ? heading.toLowerCase().replace(/\s+/g, "-") : "simple-feature");
@@ -48,10 +51,10 @@ export default function HeroSimple({
     <div className="sf-media">
       {imageHref ? (
         <a href={imageHref} className="sf-media-link" aria-label={imageAlt}>
-          <img src={imageSrc} alt={imageAlt} className="sf-img" loading="lazy" />
+          <img src={fullImageSrc} alt={imageAlt} className="sf-img" loading="lazy" />
         </a>
       ) : (
-        <img src={imageSrc} alt={imageAlt} className="sf-img" loading="lazy" />
+        <img src={fullImageSrc} alt={imageAlt} className="sf-img" loading="lazy" />
       )}
     </div>
   );
