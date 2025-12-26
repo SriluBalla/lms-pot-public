@@ -12,9 +12,7 @@ function IssueVerifiedReady() {
         heading="✅ Verified / Ready for Environment"
         headingLevel="h1"
         id="issue-verified-ready"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/lifecycle/ReadyForEnv.png`}
+        imageSrc={`images/lms/issue/lifecycle/ReadyForEnv.png`}
         imageAlt="Verified stage ready for promotion to next environment"
         data-testid="issue-verified-ready"
       >
@@ -146,9 +144,7 @@ function IssueVerifiedReady() {
         heading="🚀 In Production / Closed"
         headingLevel="h1"
         id="issue-in-production-closed"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/lifecycle/InProd.png`}
+        imageSrc={`images/lms/issue/lifecycle/InProd.png`}
         imageAlt="Fix validated in production and issue closed"
         data-testid="issue-in-production-closed"
       >
@@ -283,9 +279,7 @@ function IssueVerifiedReady() {
         heading="🔄 Reopened"
         headingLevel="h1"
         id="issue-reopened"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/lifecycle/ReOpen.png`}
+        imageSrc={`images/lms/issue/lifecycle/ReOpen.png`}
         imageAlt="Reopened stage when a previously fixed issue fails and returns to development"
         data-testid="issue-reopened"
       >

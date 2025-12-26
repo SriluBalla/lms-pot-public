@@ -12,9 +12,7 @@ function ScreenshotsIntro() {
         id="screenshots-intro"
         dataTestId="screenshots-intro"
         ariaLabel="Screenshots — page introduction"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/Screenshot.png`}
+        imageSrc={`images/lms/issue/screenshot/Screenshot.png`}
         imageAlt="Screenshots"
       >
         <section aria-labelledby="screenshots-intro">
@@ -76,9 +74,7 @@ function ScreenshotsIntro() {
         dataTestId="why-screenshots"
         ariaLabel="Why include screenshots"
         heading="Why Include Screenshots for screenshots"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-ui.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-ui.png`}
         imageAlt="Why Include Screenshots"
       >
         <section aria-labelledby="why-screenshots">
@@ -118,9 +114,7 @@ function ScreenshotsIntro() {
         dataTestId="when-screenshot-helps"
         ariaLabel="When a screenshot helps most"
         heading="When does a Screenshot help the most"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-CrossDevice.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-CrossDevice.png`}
         imageAlt="When a Screenshot Helps Most"
       >
         <section aria-labelledby="when-screenshot-helps">
@@ -161,9 +155,7 @@ function ScreenshotsIntro() {
         ariaLabel="Illustrative examples for screenshots"
         colorClass="examples"
         heading="Illustrative Examples for screenshots"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-Intermittent.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Intermittent.png`}
         imageAlt="Illustrative Examples"
       >
         <section aria-labelledby="screenshot-examples">

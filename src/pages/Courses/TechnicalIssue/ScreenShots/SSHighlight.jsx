@@ -80,9 +80,7 @@ function SSHighlight() {
         ariaLabel="Red boxes — problem areas"
         heading={<span className="anno-red">Red Boxes — Problem Areas</span>}
         headingLevel="h2"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-RedBox.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-RedBox.png`}
         imageAlt="Example red box highlighting a misaligned button in a form"
         imagePosition="right"
       >
@@ -172,9 +170,7 @@ function SSHighlight() {
         ariaLabel="Blue boxes — context or correct reference"
         heading={<span className="anno-blue">Blue Boxes — Context</span>}
         headingLevel="h2"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-BlueBox.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-BlueBox.png`}
         imageAlt="Example blue box highlighting correct total as reference"
         imagePosition="right"
       >
@@ -239,9 +235,7 @@ function SSHighlight() {
         dataTestId="red-arrows"
         ariaLabel="Red arrows — cause and effect"
         heading={<span className="anno-red">Red Arrows — Cause → Effect</span>}
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-RedArrow.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-RedArrow.png`}
         imageAlt="Example red arrow connecting button click to error message"
       >
         <section aria-labelledby="red-arrows">
@@ -309,9 +303,7 @@ function SSHighlight() {
         dataTestId="green-boxes"
         ariaLabel="Green boxes — expected or resolved state"
         heading={<span className="anno-green">Green Boxes — Resolved</span>}
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-GreenBox.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-GreenBox.png`}
         imageAlt="Example green box highlighting corrected subtotal after fix"
       >
         <section aria-labelledby="green-boxes">
@@ -369,9 +361,7 @@ function SSHighlight() {
         ariaLabel="Green arrows — resolution flow"
         heading={<span className="anno-green">Green Arrows — Resolution</span>}
         headingLevel="h2"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-GreenArrow.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-GreenArrow.png`}
         imageAlt="Example green arrow connecting action to corrected behavior"
         imagePosition="right"
       >
@@ -403,9 +393,7 @@ function SSHighlight() {
         ariaLabel="Annotation text guidelines"
         heading={<span className="anno-gray">Annotation Text</span>}
         headingLevel="h1"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-AnnoText.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-AnnoText.png`}
         imageAlt="Annotation Text describing issue"
       >
         <section aria-labelledby="annotation-text">
@@ -465,9 +453,7 @@ function SSHighlight() {
         ariaLabel="Drawbacks of annotation text in screenshots"
         heading="Drawbacks of Annotation Text"
         colorClass="drawback"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-AnnoBad.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-AnnoBad.png`}
         imageAlt="Example showing poor annotation practices on screenshots"
       >
         <section aria-labelledby="annotation-text-drawbacks">

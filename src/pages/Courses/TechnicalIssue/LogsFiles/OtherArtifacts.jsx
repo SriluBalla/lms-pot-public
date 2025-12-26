@@ -10,9 +10,7 @@ function OtherArtifacts() {
       <hr />
 
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/fileslogs/Other_Artifacts.png`}
+        imageSrc={`images/lms/issue/fileslogs/Other_Artifacts.png`}
         imagePosition="right"
         colorClass="lite-blue-r"
         imageAlt="Other artifacts supporting issue reports"

@@ -24,7 +24,7 @@ function FixedScope() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-FixedScopeContract.png`}
+        imageSrc={`images/lms/other-topics/agile-stories/CC-FixedScopeContract.png`}
         imageAlt="Rigid contract document shackling a flexible scrum board"
         heading="The Anti-Pattern: Contract Negotiation Dictatorship"
         colorClass="purple"

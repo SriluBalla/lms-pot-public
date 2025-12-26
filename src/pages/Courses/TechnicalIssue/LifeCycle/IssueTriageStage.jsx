@@ -10,9 +10,7 @@ function IssueTriageStage() {
     <>
       <CourseContent
         id="issue-stage-triage"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/lifecycle/IssueTriage.png`}
+        imageSrc={`images/lms/issue/lifecycle/IssueTriage.png`}
         imageAlt="Triage stage in the issue life cycle"
         data-testid="issue-stage-triage"
         heading="📝 Triage"
@@ -155,9 +153,7 @@ function IssueTriageStage() {
 
       <CourseContent
         id="issue-triage-outcomes"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/lifecycle/TOutcomes.png`}
+        imageSrc={`images/lms/issue/lifecycle/TOutcomes.png`}
         imageAlt="Triage stage in the issue life cycle"
         data-testid="issue-triage-outcomes"
         heading="📝 Triage Outcomes"

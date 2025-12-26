@@ -12,7 +12,7 @@ function VideoVsGif() {
 
       {/* Intro (h1, image mandatory, course-color) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/video/V-Gif.png`}
+        imageSrc={`images/lms/issue/video/V-Gif.png`}
         imageAlt="Video vs GIF usage in defect reporting"
         imagePosition="right"
         heading="🎬 Video vs GIF — When to Use Each"

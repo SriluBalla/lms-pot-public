@@ -192,7 +192,7 @@ export default function Introduction() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/intro.png`}
+        imageSrc={`images/lms/other-topics/intro.png`}
         imageAlt="Product-based Check Cases"
         imagePosition="right"
         colorClass="lite-blue-r"

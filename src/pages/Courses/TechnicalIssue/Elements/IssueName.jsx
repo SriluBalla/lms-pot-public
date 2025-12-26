@@ -31,7 +31,7 @@ function IssueName() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/elements/BadBug.png`}
+        imageSrc={`images/lms/issue/elements/BadBug.png`}
         imageAlt="Examples of poorly written issue titles shown on a screen"
         colorClass="drawback"
         heading="Examples of Poor Issue Names"
@@ -131,7 +131,7 @@ function IssueName() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/elements/IssueParts.png`}
+        imageSrc={`images/lms/issue/elements/IssueParts.png`}
         imageAlt="Diagram labeling the parts that form a precise issue title"
         colorClass="best-practices"
         heading="Recommended Issue Names and Their Parts"

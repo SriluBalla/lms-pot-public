@@ -12,7 +12,7 @@ function SSMultiApp() {
 
       {/* Intro (h1, default color, image REQUIRED) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-Ap-Ap.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Ap-Ap.png`}
         imageAlt="Collage of multiple applications showing end-to-end issue flow"
         heading="Multiple Application Screenshots"
         headingLevel="h1"
@@ -144,7 +144,7 @@ function SSMultiApp() {
         headingLevel="h3"
         id="multi-app-examples"
         data-testid="course-content--multi-app-examples"
-        imageSrc={`${BASE}images/lms/issue/screenshot/MultiApp-Examples.png`}
+        imageSrc={`images/lms/issue/screenshot/MultiApp-Examples.png`}
         imageAlt="Case studies illustrating multi-application evidence patterns"
       >
         <section

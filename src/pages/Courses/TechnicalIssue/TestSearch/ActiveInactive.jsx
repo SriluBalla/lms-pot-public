@@ -18,7 +18,7 @@ function ActiveInactive() {
       />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/search/Closed-tickets.png`}
+        imageSrc={`images/lms/issue/search/Closed-tickets.png`}
         imageAlt="Closed tickets list illustrating how to reference past issues"
         colorClass="lite-blue-r"
         heading="Handling Inactive (Closed) Tickets for the Matching Issue"
@@ -129,7 +129,7 @@ function ActiveInactive() {
       />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/search/ActiveTicket.png`}
+        imageSrc={`images/lms/issue/search/ActiveTicket.png`}
         imageAlt="Handling active issue tickets with collaboration and clarity"
         id="active-issue-tickets"
         heading="How to Contribute to Active Tickets"

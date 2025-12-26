@@ -19,7 +19,7 @@ function SegragatedTeams() {
       ></CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/SegragatedTeams.png`}
+        imageSrc={`images/lms/issue/retest/SegragatedTeams.png`}
         imageAlt="Bridging the gap between development and testing"
         id="why-mindset-matters"
         data-testid="segregated-mindset"

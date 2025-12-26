@@ -11,9 +11,7 @@ function AttachFiles() {
 
       {/* Intro (defaults: h2 + course-color) */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/fileslogs/SS-Attach.png`}
+        imageSrc={`images/lms/issue/fileslogs/SS-Attach.png`}
         imageAlt="Attaching files and artifacts to issues"
         heading="Attaching Files to Issues — What & When"
         id="attaching-files-to-issues"
@@ -99,9 +97,7 @@ function AttachFiles() {
 
       {/* Best Practices */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/fileslogs/E-Golden.png`}
+        imageSrc={`images/lms/issue/fileslogs/E-Golden.png`}
         imageAlt="Golden rules for attaching evidence"
         colorClass="best-practices"
         heading="Golden Rules to Capture Files and Logs"
@@ -316,9 +312,7 @@ function AttachFiles() {
 
       {/* Redaction & Safety (best practices tone) */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/fileslogs/E-Redact.png`}
+        imageSrc={`images/lms/issue/fileslogs/E-Redact.png`}
         imageAlt="Redaction and safety for attachments"
         heading="Redaction & Safety"
         colorClass="drawback"

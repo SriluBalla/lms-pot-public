@@ -11,7 +11,7 @@ function FixScope() {
       <hr />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/ConfirmScope.png`}
+        imageSrc={`images/lms/issue/retest/ConfirmScope.png`}
         imageAlt="Confirming scope of a fix before retesting"
         heading="Confirm Fix Scope"
         headingLevel="h1"
@@ -122,7 +122,7 @@ function FixScope() {
       />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/SMissedScope.png`}
+        imageSrc={`images/lms/issue/retest/SMissedScope.png`}
         imageAlt="Story about missing scope in retesting"
         heading="Story: When Scope Wasn’t Confirmed"
         headingLevel="h2"

@@ -16,7 +16,7 @@ function SafeVsNexus() {
         dataTestId="safe-vs-nexus-heading"
       />
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/agile/SafeVsNexus.png`}
+        imageSrc={`images/lms/other-topics/agile/SafeVsNexus.png`}
         imageAlt="Safe vs Nexus"
         id="safe-vs-nexus-comparison"
         dataTestId="safe-vs-nexus-comparison"

@@ -24,7 +24,7 @@ function AnnualPlanningPrison() {
             </CourseContent>
 
             <CourseContent
-                imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-AnnualPlanningPrison.png`}
+                imageSrc={`images/lms/other-topics/agile-stories/CC-AnnualPlanningPrison.png`}
                 imageAlt="VP angrily pointing at a multi-year roadmap on a calendar that conflicts with a security alert"
                 heading="The Anti-Pattern: Treating the Roadmap as Law"
                 colorClass="purple"

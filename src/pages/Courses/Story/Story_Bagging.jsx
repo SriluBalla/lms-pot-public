@@ -5,7 +5,7 @@ function StoryBagging() {
   return (
     <>
       <CourseContent
-        imageSrc={`${BASE}images/lms/qa-stories/Bagging-Area.png`}
+        imageSrc={`images/lms/qa-stories/Bagging-Area.png`}
         imagePosition="left"
         colorClass="purple"
         imageAlt="Unexpected item in bagging area"

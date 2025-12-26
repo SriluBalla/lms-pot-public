@@ -12,9 +12,7 @@ function SetTicketStatus() {
       <hr />
 
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/retest/OneFunction.png`}
+        imageSrc={`images/lms/issue/retest/OneFunction.png`}
         imageAlt="Focus on the Product function, not individual components"
         heading="UI is Fixed, but Backend Still Has Issues"
         id="retest-ui-backend"
@@ -113,9 +111,7 @@ function SetTicketStatus() {
       <hr />
 
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/retest/TeamValidation.png`}
+        imageSrc={`images/lms/issue/retest/TeamValidation.png`}
         imageAlt="Critical issue requiring double validation"
         heading="Fix Verified, But Needs Double Validation (Critical Issues)"
         id="retest-double-validation"

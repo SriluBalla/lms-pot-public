@@ -17,7 +17,7 @@ function IssueSteps() {
       ></CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/elements/IssueSteps.png`}
+        imageSrc={`images/lms/issue/elements/IssueSteps.png`}
         imageAlt="Steps involved in reproducing an issue"
         id="issue-steps"
       >
@@ -260,7 +260,7 @@ function IssueSteps() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/elements/Issue1.png`}
+        imageSrc={`images/lms/issue/elements/Issue1.png`}
         imageAlt="Example bug report template"
         colorClass="check-list"
         heading="📝 Template"

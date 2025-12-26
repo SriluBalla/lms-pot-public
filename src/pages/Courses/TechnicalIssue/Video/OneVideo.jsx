@@ -13,7 +13,7 @@ function VideoEvidence() {
 
       {/* Intro (h1, image mandatory) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/video/V-Overview.png`}
+        imageSrc={`images/lms/issue/video/V-Overview.png`}
         imageAlt="Video capture of UI with DevTools and timestamps"
         heading="Video Evidence for Bugs & UX"
         headingLevel="h1"
@@ -104,7 +104,7 @@ function VideoEvidence() {
         heading="Examples for Video Evidence"
         headingLevel="h3"
         id="video-examples"
-        imageSrc={`${BASE}images/lms/issue/video/V-Examples.png`}
+        imageSrc={`images/lms/issue/video/V-Examples.png`}
         imageAlt="Video examples: toasts, animations, intermittent bugs"
       >
         <section aria-labelledby="video-examples">

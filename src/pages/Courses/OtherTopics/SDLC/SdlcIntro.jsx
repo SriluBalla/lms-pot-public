@@ -88,7 +88,7 @@ function SdlcIntro() {
         ]}
       />
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/sdlc/CC-SDLCTimeline.png`}
+        imageSrc={`images/lms/other-topics/sdlc/CC-SDLCTimeline.png`}
         imageAlt="Six Decades SDLC Timeline"
         heading="Six Decades of Evolution"
         id="sdlc-six-decades"

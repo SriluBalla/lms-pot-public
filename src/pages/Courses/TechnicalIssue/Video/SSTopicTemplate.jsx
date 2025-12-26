@@ -24,7 +24,7 @@ function SSTopicTemplate() {
 
       {/* Intro (h1, course-color default, image mandatory) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-${SLUG}.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-${SLUG}.png`}
         imageAlt={`${TOPIC} screenshots overview`}
         heading={`${TOPIC} Screenshots`}
         headingLevel="h1"
@@ -117,7 +117,7 @@ function SSTopicTemplate() {
         headingLevel="h3"
         id={`${SLUG}-examples`}
         data-testid={`course-content--${SLUG}-examples`}
-        imageSrc={`${BASE}images/lms/issue/screenshot/${SLUG}-Examples.png`}
+        imageSrc={`images/lms/issue/screenshot/${SLUG}-Examples.png`}
         imageAlt={`Examples for ${TOPIC} screenshots`}
       >
         <section

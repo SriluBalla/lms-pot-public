@@ -12,7 +12,7 @@ function SSMultiBrowser() {
 
       {/* Intro (h1, default color, image mandatory) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-Browsers.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Browsers.png`}
         imageAlt="Multi-browser comparison of an issue"
         heading="Multi-Browser Issue Screenshots"
         headingLevel="h1"
@@ -106,7 +106,7 @@ function SSMultiBrowser() {
         colorClass="examples"
         id="multi-browser-examples"
         data-testid="course-content--multi-browser-examples"
-        imageSrc={`${BASE}images/lms/issue/screenshot/MB-Examples.png`}
+        imageSrc={`images/lms/issue/screenshot/MB-Examples.png`}
         imageAlt="Examples of issues across multiple browsers"
       >
         <section

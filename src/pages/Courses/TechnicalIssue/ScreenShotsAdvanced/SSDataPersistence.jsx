@@ -14,7 +14,7 @@ function SSDataPersistence() {
         heading="Data Persistence Issue Screenshots"
         headingLevel="h1"
         id="ss-data"
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-DataPersistence.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-DataPersistence.png`}
         imageAlt="Before and after states of a form save showing missing persisted data"
       >
         <section aria-labelledby="ss-data">
@@ -61,7 +61,7 @@ function SSDataPersistence() {
         heading="How to Do It: Best Practices for Data Persistence Evidence"
         headingLevel="h2"
         id="ss-data-best"
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-Data-Best.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Data-Best.png`}
         imageAlt="Before and after states of a form save showing missing persisted data"
       >
         <section aria-labelledby="ss-data-best">
@@ -157,7 +157,7 @@ function SSDataPersistence() {
         heading="Examples — Mini Case Studies"
         headingLevel="h3"
         id="ss-data-examples"
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-DataPer-Flow.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-DataPer-Flow.png`}
         imageAlt="Sequences for lost form data, empty carts, and failed autosave"
       >
         <section aria-labelledby="ss-data-examples">
@@ -329,7 +329,7 @@ function SSDataPersistence() {
         heading="Checklist for Data Persistence Evidence"
         headingLevel="h4"
         id="ss-data-checklist"
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-Data-Check.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Data-Check.png`}
         imageAlt="Before and after states of a form save showing missing persisted data"
       >
         <section aria-labelledby="ss-data-checklist">

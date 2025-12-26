@@ -11,7 +11,7 @@ function NonFunctionalQuickPass() {
       <hr />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/NonFunctional.png`}
+        imageSrc={`images/lms/issue/retest/NonFunctional.png`}
         imageAlt="Quick non-functional validation after a fix"
         heading="Non-Functional Impacts – Quick Pass"
         headingLevel="h1"
@@ -115,7 +115,7 @@ function NonFunctionalQuickPass() {
       />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/SNonFunctional.png`}
+        imageSrc={`images/lms/issue/retest/SNonFunctional.png`}
         imageAlt="Story about a silent performance regression"
         heading="Story: The Silent Performance Regression"
         headingLevel="h2"

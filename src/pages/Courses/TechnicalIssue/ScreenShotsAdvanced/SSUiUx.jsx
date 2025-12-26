@@ -12,7 +12,7 @@ function UiUxDiscrepancies() {
 
       {/* Intro (h1, course-color default, image mandatory) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/UI-Annotated.png`}
+        imageSrc={`images/lms/issue/screenshot/UI-Annotated.png`}
         imageAlt="Annotated UI comparison example"
         heading="UI/UX Screenshots"
         headingLevel="h1"
@@ -54,7 +54,7 @@ function UiUxDiscrepancies() {
 
       {/* Best Practices (1) — Detection & Categorization */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/UI-Categories.png`}
+        imageSrc={`images/lms/issue/screenshot/UI-Categories.png`}
         imageAlt="Categories of UI/UX"
         heading="Detection & Categorization for UI/UX screenshots"
         id="uiux-best-categorization"
@@ -153,7 +153,7 @@ function UiUxDiscrepancies() {
 
       {/* Examples (h3, examples) — mini case studies */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/UIUX-Examples.png`}
+        imageSrc={`images/lms/issue/screenshot/UIUX-Examples.png`}
         imageAlt="Examples of UI/UX issues with annotations"
         colorClass="examples"
         heading="Examples for UI/UX screenshots"

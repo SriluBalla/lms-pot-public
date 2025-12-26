@@ -65,9 +65,7 @@ function IPGuide() {
       />
 
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/ipg/Issue-Priority-Guide.png`}
+        imageSrc={`images/lms/issue/ipg/Issue-Priority-Guide.png`}
         imageAlt="Software Issue Prioritization Guide"
       >
         <p>

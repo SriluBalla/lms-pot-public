@@ -14,7 +14,7 @@ function SSWorkflowCollage() {
         heading="Workflow Collage"
         headingLevel="h1"
         id="ss-workflow-collage"
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-Ap-Ap.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Ap-Ap.png`}
         imageAlt="Workflow collage showing multiple application screens arranged with arrows"
       >
         <section aria-labelledby="ss-workflow-collage">
@@ -73,7 +73,7 @@ function SSWorkflowCollage() {
         heading="How to Do It: Best Practices for Workflow Collages"
         headingLevel="h2"
         id="ss-workflow-best-practices"
-        imageSrc={`${BASE}images/lms/issue/screenshot/Wfl-Best.png`}
+        imageSrc={`images/lms/issue/screenshot/Wfl-Best.png`}
         imageAlt="Workflow collage best practices with annotations and sequence examples"
       >
         <section aria-labelledby="ss-workflow-best-practices">
@@ -170,7 +170,7 @@ function SSWorkflowCollage() {
         heading="Examples — Mini Case Studies for Workflow Collages"
         headingLevel="h3"
         id="ss-workflow-examples"
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-Annotated.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Annotated.png`}
         imageAlt="Annotated collage example with arrows, highlights, and labels"
       >
         <section aria-labelledby="ss-workflow-examples">
@@ -287,7 +287,7 @@ function SSWorkflowCollage() {
 
       {/* Drawbacks — full section since we have >5 distinct points */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/Wfl-Bad.png`}
+        imageSrc={`images/lms/issue/screenshot/Wfl-Bad.png`}
         imageAlt="Annotated collage Drawbacks"
         colorClass="drawback"
         heading="Drawbacks and Risks for Workflow Collages"

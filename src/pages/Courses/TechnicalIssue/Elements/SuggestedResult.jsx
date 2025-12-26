@@ -29,7 +29,7 @@ function SuggestedResult() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/elements/ExpectedAlt.png`}
+        imageSrc={`images/lms/issue/elements/ExpectedAlt.png`}
         imageAlt="Expected, Suggested, and Question paths"
         heading="Alternatives to Expected Results"
         id="alternatives-expected-results"
@@ -194,7 +194,7 @@ function SuggestedResult() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/elements/IssueQ.png`}
+        imageSrc={`images/lms/issue/elements/IssueQ.png`}
         imageAlt="Card illustrating a clarifying question in place of an expected result"
         heading="Question"
         headingLevel="h1"

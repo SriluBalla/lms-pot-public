@@ -57,9 +57,7 @@ function SSHighlight() {
         ariaLabel="Red boxes — problem areas"
         heading={<span className="anno-red">Red Boxes — Problem Areas</span>}
         headingLevel="h2"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-RedBox.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-RedBox.png`}
         imageAlt="Red Boxes — Problem Areas"
         imagePosition="right"
       >
@@ -161,9 +159,7 @@ function SSHighlight() {
           </span>
         }
         headingLevel="h2"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-BlueBox.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-BlueBox.png`}
         imageAlt="Blue Boxes — Correct / Setup Context"
         imagePosition="right"
       >
@@ -241,9 +237,7 @@ function SSHighlight() {
         ariaLabel="Red arrows — cause and effect"
         heading={<span className="anno-red">Red Arrows — Cause → Effect</span>}
         headingLevel="h2"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-RedArrow.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-RedArrow.png`}
         imageAlt="Red Arrows — Cause to Effect"
         imagePosition="right"
       >

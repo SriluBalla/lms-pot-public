@@ -11,7 +11,7 @@ function SetUpEnv() {
       <hr />
 
       <CourseContent
-  imageSrc={`${BASE}images/lms/issue/retest/RightEnv.png`}
+  imageSrc={`images/lms/issue/retest/RightEnv.png`}
   imageAlt="Setting up the correct environment before retesting"
   heading="Set Up the Right Environment"
   headingLevel="h1"
@@ -89,7 +89,7 @@ function SetUpEnv() {
 
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/SRightEnv.png`}
+        imageSrc={`images/lms/issue/retest/SRightEnv.png`}
         imageAlt="Story about testing the wrong build"
         heading="Story: Testing the Wrong Build"
         headingLevel="h2"

@@ -16,6 +16,7 @@ export default function CourseContent({
   
   children,
 }) {
+    const fullImageSrc = `${import.meta.env.BASE_URL}${imageSrc}`;
   const isLeft = imagePosition === "left";
   const [isOpen, setIsOpen] = useState(false);
 
@@ -50,12 +51,12 @@ export default function CourseContent({
       {heading && React.createElement(HeadingTag, { id: headingId, className: "title" }, heading)}
 
       <div className="hero-wrap-content-container">
-        {imageSrc && (
+        {fullImageSrc && (
           <div className={`hero-image-float ${isLeft ? "float-left" : "float-right"}`}>
             <figure>
                 <img
                   className="hero-floated-img rounded-lg w-full"
-                  src={imageSrc}
+                  src={fullImageSrc}
                   alt={imageAlt}
                   onClick={() => setIsOpen(true)}
                 />
@@ -68,7 +69,7 @@ export default function CourseContent({
         {isOpen && createPortal(
           <div className="img-zoom-overlay" onClick={() => setIsOpen(false)}>
             <div className="img-zoom-inner">
-              <img className="img-zoom-content" src={imageSrc} alt={imageAlt} onClick={(e) => e.stopPropagation()} />
+              <img className="img-zoom-content" src={fullImageSrc} alt={imageAlt} onClick={(e) => e.stopPropagation()} />
               <div className="img-zoom-tooltip">Click outside to close the image</div>
             </div>
           </div>,

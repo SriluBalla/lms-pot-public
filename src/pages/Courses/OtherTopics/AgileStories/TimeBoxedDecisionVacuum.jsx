@@ -24,7 +24,7 @@ function TimeBoxedDecisionVacuum() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-TimeBoxedDecision.png`}
+        imageSrc={`images/lms/other-topics/agile-stories/CC-TimeBoxedDecision.png`}
         imageAlt="Scrum Master insisting on a fixed time limit during a critical design discussion"
         heading="The Anti-Pattern: Process Rigidity Over Value"
         colorClass="purple"

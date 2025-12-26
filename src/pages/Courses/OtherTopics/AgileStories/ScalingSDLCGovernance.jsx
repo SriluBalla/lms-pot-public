@@ -24,7 +24,7 @@ function ScalingSDLCGovernance() {
             </CourseContent>
 
             <CourseContent
-                imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-FundingModelShift.png`}
+                imageSrc={`images/lms/other-topics/agile-stories/CC-FundingModelShift.png`}
                 imageAlt="Comparison table showing the shift from Project Funding to Value Stream Funding"
                 heading="The Challenge of Enterprise Governance"
                 colorClass="purple"

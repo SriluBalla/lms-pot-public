@@ -11,7 +11,7 @@ function SSPage() {
       {/* SINGLE PAGE */}
       <hr />
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-Page.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Page.png`}
         imageAlt="Single Page Screenshot"
         heading="Single Page Screenshot"
         headingLevel="h1"
@@ -53,7 +53,7 @@ function SSPage() {
       {/* SINGLE PAGE — Examples */}
       <CourseContent
         colorClass="course-color"
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-Page-Example.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Page-Example.png`}
         imageAlt="Single-page screenshot examples with URL/tab anchors visible"
         heading="Single Page Screenshots — Examples"
         headingLevel="h3"
@@ -149,7 +149,7 @@ function SSPage() {
       <hr />
       {/* MULTIPLE PAGES */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-Pages.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Pages.png`}
         imageAlt="Multiple Pages Screenshot"
         heading="Multiple Pages Screenshot"
         headingLevel="h1"
@@ -187,7 +187,7 @@ function SSPage() {
 
       {/* MULTIPLE PAGES — Examples */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-MultiPage.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-MultiPage.png`}
         imageAlt="Multi-page composite examples arranged in user-flow order"
         heading="Multiple Pages Screenshots — Examples"
         headingLevel="h3"

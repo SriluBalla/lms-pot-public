@@ -19,7 +19,7 @@ function NonReporter() {
       ></CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/NonReporter.png`}
+        imageSrc={`images/lms/issue/retest/NonReporter.png`}
         imageAlt="Non-Reporter retesting a fix"
         id="non-reporter-retest"
       >

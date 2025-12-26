@@ -91,7 +91,7 @@ function ElementsOfIssue() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/elements/Jira.png`}
+        imageSrc={`images/lms/issue/elements/Jira.png`}
         imageAlt="Purpose of an issue ticket"
         imagePosition="right"
         heading="Purpose of an issue ticket"

@@ -12,7 +12,7 @@ function EphemeralMessages() {
 
       {/* Intro (h1, course-color default, image mandatory) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/EphMess2.png`}
+        imageSrc={`images/lms/issue/screenshot/EphMess2.png`}
         imageAlt="Ephemeral message (toast) appearing after a user action"
         heading="Ephemeral Message Screenshots"
         headingLevel="h1"
@@ -111,7 +111,7 @@ function EphemeralMessages() {
 
       {/* Examples (h3, examples) — mini case studies */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/EphMess.png`}
+        imageSrc={`images/lms/issue/screenshot/EphMess.png`}
         imageAlt="Ephemeral messages in different placements"
         colorClass="examples"
         heading="Examples for Ephemeral Message screenshots"

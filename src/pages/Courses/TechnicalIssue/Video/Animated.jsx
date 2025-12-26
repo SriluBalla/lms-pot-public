@@ -11,7 +11,7 @@ function Animated() {
       {/* Intro (h1, course-color, image mandatory) */}
       <hr />
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-Trans.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Trans.png`}
         imageAlt="Animated sequence recording example"
         imagePosition="right"
         heading="Capturing Issues in Dynamic Content or Transitions"

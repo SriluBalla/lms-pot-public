@@ -12,7 +12,7 @@ function VideoNaming() {
 
       {/* Intro (h1, course-color, image mandatory) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/video/V-Name.png`}
+        imageSrc={`images/lms/issue/video/V-Name.png`}
         imageAlt="Clear, structured file names for bug evidence videos"
         heading="File Naming for Videos"
         headingLevel="h1"

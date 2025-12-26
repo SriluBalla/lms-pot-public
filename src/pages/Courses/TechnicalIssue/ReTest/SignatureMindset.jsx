@@ -9,7 +9,7 @@ function SignatureMindset() {
   return (
     <>
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/Bug-SignOff.png`}
+        imageSrc={`images/lms/issue/retest/Bug-SignOff.png`}
         imageAlt="Tester carefully validating a ticket before sign-off"
         heading="Retesting With Purpose"
         id="retest-introduction"

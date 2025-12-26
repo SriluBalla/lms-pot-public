@@ -16,9 +16,7 @@ function SetTicketStatus() {
         id="set-ticket-head"
       ></CourseContent>
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/retest/FixStatus.png`}
+        imageSrc={`images/lms/issue/retest/FixStatus.png`}
         imageAlt="Fix Status for Retested Tickets"
         id="set-ticket-status"
       >
@@ -39,9 +37,7 @@ function SetTicketStatus() {
       <CourseContent
         heading="Closed in a Lower Environment"
         id="final-closure-lower-env"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/retest/CloseLower.png`}
+        imageSrc={`images/lms/issue/retest/CloseLower.png`}
         imageAlt="Closing an issue after verification in a lower (non-production) environment"
         data-testid="final-closure-lower-env"
       >
@@ -191,9 +187,7 @@ function SetTicketStatus() {
 
       <hr />
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/retest/NoFix.png`}
+        imageSrc={`images/lms/issue/retest/NoFix.png`}
         imageAlt="Issue reproducing as originally described"
         heading="Issue is Not Resolved"
         id="retest-not-fixed"
@@ -302,9 +296,7 @@ function SetTicketStatus() {
 
       <hr />
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/retest/FixChanged.png`}
+        imageSrc={`images/lms/issue/retest/FixChanged.png`}
         imageAlt="Feature works but behavior is different than before"
         heading="Issue is Resolved, But Behavior Has Changed"
         id="retest-behavior-changed"
@@ -397,9 +389,7 @@ function SetTicketStatus() {
       <hr />
 
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/retest/IssueFixed.png`}
+        imageSrc={`images/lms/issue/retest/IssueFixed.png`}
         imageAlt="Fix verified with no regression issues found"
         heading="Issue Resolved without Issues"
         id="resolved-no-issues"

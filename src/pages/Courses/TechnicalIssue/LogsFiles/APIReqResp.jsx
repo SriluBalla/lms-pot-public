@@ -9,9 +9,7 @@ function APIReqResp() {
     <>
       <hr />
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/fileslogs/API-Payload.png`}
+        imageSrc={`images/lms/issue/fileslogs/API-Payload.png`}
         imageAlt="API request and response payloads"
         heading="API Requests / Responses: Exact Payloads & Status Codes"
         id="api-request-response"

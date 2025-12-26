@@ -9,9 +9,7 @@ export default function Authentication() {
         headingLevel="h1"
       ></CourseContent>
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/defect-report/SS-Auth1.png`}
+        imageSrc={`images/lms/defect-report/SS-Auth1.png`}
         imageAlt="Illustration representing authentication and authorization failure"
         imagePosition="right"
         colorClass="lite-blue-r"

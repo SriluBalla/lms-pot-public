@@ -16,7 +16,7 @@ function WaterSpiral() {
         dataTestId="sdlc-heading"
       ></CourseContent>
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/sdlc/CC-Waterfall.png`}
+        imageSrc={`images/lms/other-topics/sdlc/CC-Waterfall.png`}
         imageAlt="The River of No Return - Waterfall Misread"
         colorClass="purple"
         heading="🌊 The River of No Return: Winston Royce, Waterfall, and the Industry's Misread"
@@ -83,7 +83,7 @@ function WaterSpiral() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/sdlc/CC-Spiral.png`}
+        imageSrc={`images/lms/other-topics/sdlc/CC-Spiral.png`}
         imageAlt="The Spiral Model representing iterative risk management"
         colorClass="purple"
         heading="🌀 Mitigating Uncertainty: How Barry Boehm's Spiral Model Addressed Waterfall Risk"
@@ -180,7 +180,7 @@ function WaterSpiral() {
 
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/sdlc/CC-Devops.png`}
+        imageSrc={`images/lms/other-topics/sdlc/CC-Devops.png`}
         imageAlt="DevOps infinite loop representing CI/CD automation"
         colorClass="purple"
         heading="🔄 Mitigating Instability: How the DevOps Model Addressed Continuous Delivery Risk"

@@ -11,7 +11,7 @@ function PrepareTestData() {
       <hr />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/PrepData.png`}
+        imageSrc={`images/lms/issue/retest/PrepData.png`}
         imageAlt="Preparing precise, intentional test data for retest"
         heading="Prepare Test Data"
         headingLevel="h1"
@@ -120,7 +120,7 @@ function PrepareTestData() {
       />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/SPrepData.png`}
+        imageSrc={`images/lms/issue/retest/SPrepData.png`}
         imageAlt="Story about wrong data breaking the retest"
         heading="Story: The Wrong Data Breaks the Retest"
         headingLevel="h2"

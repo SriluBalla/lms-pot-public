@@ -12,7 +12,7 @@ function VideoEditing() {
 
       {/* Intro (h1, default course color, image mandatory) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/video/V-Edit.png`}
+        imageSrc={`images/lms/issue/video/V-Edit.png`}
         imageAlt="Video editing for defect reporting"
         id="video-editing-recommendations"
         heading="Video Editing Recommendations"

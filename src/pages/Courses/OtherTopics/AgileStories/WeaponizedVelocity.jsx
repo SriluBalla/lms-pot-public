@@ -26,7 +26,7 @@ function WeaponizedVelocity() {
             </CourseContent>
 
             <CourseContent
-                imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-WeaponizedVeolcity.png`}
+                imageSrc={`images/lms/other-topics/agile-stories/CC-WeaponizedVeolcity.png`}
                 imageAlt="Team having a heated discussion about breaking down a complex security story"
                 heading="The Anti-Pattern: Weaponized Velocity"
                 colorClass="purple"

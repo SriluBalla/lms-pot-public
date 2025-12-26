@@ -14,9 +14,7 @@ function SSBest() {
         heading="Best Practices for Attaching Screenshots"
         headingLevel="h1"
         id="evidence-overview"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-Final.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Final.png`}
         imageAlt="Full-page capture with URL/tab, DevTools panel, and subtle annotations"
         imagePosition="right"
       >

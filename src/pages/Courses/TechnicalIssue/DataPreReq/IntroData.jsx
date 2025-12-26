@@ -16,7 +16,7 @@ function IntroData() {
       />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/prereq/KTrans.png`}
+        imageSrc={`images/lms/issue/prereq/KTrans.png`}
         imageAlt="Knowledge Preservation"
         heading="🧠 Knowledge Preservation"
         headingLevel="h3"
@@ -53,7 +53,7 @@ function IntroData() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/prereq/T-Data.png`}
+        imageSrc={`images/lms/issue/prereq/T-Data.png`}
         imageAlt="Data in Issue Reporting"
         id="data-in-issues"
       >
@@ -71,7 +71,7 @@ function IntroData() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/prereq/SsVsText.png`}
+        imageSrc={`images/lms/issue/prereq/SsVsText.png`}
         imageAlt="Screenshot vs Text Data"
         colorClass="drawback"
         heading="🖼️ Screenshots Are Not Enough"

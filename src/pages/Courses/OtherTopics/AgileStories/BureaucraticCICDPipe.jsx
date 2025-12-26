@@ -24,7 +24,7 @@ function BureaucraticCICDPipe() {
             </CourseContent>
 
             <CourseContent
-                imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-BureaucraticCICDPipe.png`}
+                imageSrc={`images/lms/other-topics/agile-stories/CC-BureaucraticCICDPipe.png`}
                 imageAlt="Automated pipeline connecting to a locked bureaucratic gate guarded by multiple approvers"
                 heading="The Anti-Pattern: Manual Control at the Finish Line"
                 colorClass="purple"

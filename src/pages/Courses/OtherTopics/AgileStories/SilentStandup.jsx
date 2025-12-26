@@ -25,7 +25,7 @@ function SilentStandup() {
       </CourseContent>
 
       <CourseContent
-       imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-SilentStandup.png`}
+       imageSrc={`images/lms/other-topics/agile-stories/CC-SilentStandup.png`}
         imageAlt="Team standing in a silent circle during a daily stand-up meeting"
         heading="The Anti-Pattern: The Ritualistic Stand-up"
         colorClass="purple"

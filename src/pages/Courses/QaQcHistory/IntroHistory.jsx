@@ -6,9 +6,7 @@ export default function Introduction() {
   return (
     <>
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/qc-history/Pharmacy.png`}
+        imageSrc={`images/lms/qc-history/Pharmacy.png`}
         colorClass="lite-blue-r"
         imageAlt="Manufacturing Quality Control"
         heading="Quality Control (QC) in Manufacturing"
@@ -120,9 +118,7 @@ export default function Introduction() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/qc-history/QC-Manufacturing.png`}
+        imageSrc={`images/lms/qc-history/QC-Manufacturing.png`}
         imageAlt="Quality Control in Manufacturing"
         colorClass="lite-blue-r"
         heading="Key Aspects of Quality Control in Manufacturing"
@@ -229,9 +225,7 @@ export default function Introduction() {
         ]}
       />
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/qc-history/IceCream.png`}
+        imageSrc={`images/lms/qc-history/IceCream.png`}
         imageAlt="Quality Control in Manufacturing"
         colorClass="lite-blue-r"
         heading="Manufacturing R&amp;D and the Role of QC Checklists"

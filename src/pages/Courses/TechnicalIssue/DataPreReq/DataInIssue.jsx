@@ -11,7 +11,7 @@ function DataInIssue() {
     <>
       <hr />
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/prereq/Bad-Tdata.png`}
+        imageSrc={`images/lms/issue/prereq/Bad-Tdata.png`}
         imageAlt="Test Data in Tickets"
         headingLevel="h1"
         heading="📊 Data in Issue Tickets"
@@ -153,7 +153,7 @@ function DataInIssue() {
       <hr />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/prereq/Data-InSteps.png`}
+        imageSrc={`images/lms/issue/prereq/Data-InSteps.png`}
         imageAlt="Test data listed in action steps"
         heading="🧪 Test Data in Action Steps"
         id="data-in-action-steps"

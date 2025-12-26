@@ -5,9 +5,7 @@ function StoryLoginSSO() {
   return (
     <>
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/retest/Login-Fail.png`}
+        imageSrc={`images/lms/issue/retest/Login-Fail.png`}
         imagePosition="right"
         imageAlt="Login validation example with SSO dependency"
         colorClass="red"

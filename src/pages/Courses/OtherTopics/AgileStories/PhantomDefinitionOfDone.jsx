@@ -24,7 +24,7 @@ function PhantomDefinitionOfDone() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-PhantomDoD.png`}
+        imageSrc={`images/lms/other-topics/agile-stories/CC-PhantomDoD.png`}
         imageAlt="Compromising Quality Standards"
         heading="The Anti-Pattern: Compromising Quality Standards"
         colorClass="purple"

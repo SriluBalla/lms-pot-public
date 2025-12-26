@@ -24,7 +24,7 @@ function IsolatedDecisionMaker() {
             </CourseContent>
 
             <CourseContent
-                imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-IsolatedDecisionMaker.png`}
+                imageSrc={`images/lms/other-topics/agile-stories/CC-IsolatedDecisionMaker.png`}
                 imageAlt="A senior executive leaning over a Product Owner's desk to make a snap decision"
                 heading="The Anti-Pattern: Backlog Driven by Fear"
                 colorClass="purple"

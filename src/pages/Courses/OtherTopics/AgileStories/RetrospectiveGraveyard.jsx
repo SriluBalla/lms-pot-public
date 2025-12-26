@@ -24,7 +24,7 @@ function RetrospectiveGraveyard() {
             </CourseContent>
 
             <CourseContent
-                imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-RetrospectiveGraveyard.png`}
+                imageSrc={`images/lms/other-topics/agile-stories/CC-RetrospectiveGraveyard.png`}
                 imageAlt="Team sitting around a whiteboard with many old, unresolved action items"
                 heading="The Anti-Pattern: The Futile Retrospective"
                 colorClass="purple"

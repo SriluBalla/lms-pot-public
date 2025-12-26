@@ -11,7 +11,7 @@ function RefreshMemory() {
       <hr />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/RefreshMemory.png`}
+        imageSrc={`images/lms/issue/retest/RefreshMemory.png`}
         imageAlt="Reproducing the issue to refresh memory before retesting"
         heading="Reproduce to Refresh Memory"
         headingLevel="h1"
@@ -99,7 +99,7 @@ function RefreshMemory() {
       />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/SRefreshMemory.png`}
+        imageSrc={`images/lms/issue/retest/SRefreshMemory.png`}
         imageAlt="Story about missing the original failure during retest"
         heading="Story: The Missed Failure"
         headingLevel="h2"

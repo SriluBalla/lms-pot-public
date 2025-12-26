@@ -12,7 +12,7 @@ function ErrorMessages() {
 
       {/* Intro (h1, course-color default, image mandatory) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/ErrMess.png`}
+        imageSrc={`images/lms/issue/screenshot/ErrMess.png`}
         imageAlt="Error messages example"
         heading="Error Message Screenshots"
         headingLevel="h1"
@@ -54,7 +54,7 @@ function ErrorMessages() {
 
       {/* Best Practices (h2, best-practices) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/GoodError.png`}
+        imageSrc={`images/lms/issue/screenshot/GoodError.png`}
         imageAlt="Recommended error capture method"
         colorClass="best-practices"
         heading="Best Practices for Error Message screenshots"
@@ -102,7 +102,7 @@ function ErrorMessages() {
 
       {/* Examples (h3, examples) — mini case studies */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/BadError.png`}
+        imageSrc={`images/lms/issue/screenshot/BadError.png`}
         imageAlt="Ineffective error capture method"
         colorClass="examples"
         heading="Examples for Error Message screenshots"

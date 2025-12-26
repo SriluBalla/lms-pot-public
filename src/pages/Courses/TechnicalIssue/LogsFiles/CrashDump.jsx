@@ -12,9 +12,7 @@ function CrashDumps() {
     <>
       <hr />
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/fileslogs/Crash-Dump.png`}
+        imageSrc={`images/lms/issue/fileslogs/Crash-Dump.png`}
         imagePosition="right"
         colorClass="lite-blue-r"
         imageAlt="Crash dumps for low-level crash analysis"

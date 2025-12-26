@@ -11,7 +11,7 @@ function BlastRadiusDependencies() {
       <hr />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/BlastRadius.png`}
+        imageSrc={`images/lms/issue/retest/BlastRadius.png`}
         imageAlt="Blast radius and dependency checks around a fix"
         heading="Blast Radius & Dependencies"
         headingLevel="h1"
@@ -123,7 +123,7 @@ function BlastRadiusDependencies() {
       />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/SBlastRadius.png`}
+        imageSrc={`images/lms/issue/retest/SBlastRadius.png`}
         imageAlt="Story about a login fix causing downstream checkout issues"
         heading="Story: The Login Ripple Effect"
         headingLevel="h2"

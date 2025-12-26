@@ -45,9 +45,7 @@ function SSName() {
         heading="System-Generated File Names"
         headingLevel="h2"
         colorClass="drawback"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-Name.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Name.png`}
         imageAlt="Examples of system-generated file names compared to meaningful renamed files"
       >
         <section
@@ -151,9 +149,7 @@ function SSName() {
         ariaLabel="How to create descriptive evidence file names"
         heading="Descriptive File Names — What to Include"
         headingLevel="h2"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-NameGood.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-NameGood.png`}
         imageAlt="Annotated example showing how a descriptive filename maps to UI context"
       >
         <section

@@ -12,9 +12,7 @@ function IssueAssignStage() {
         headingLevel="h1"
         id="issue-open-to-dev"
         data-testid="issue-open-to-dev"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/lifecycle/IssueOpen.png`}
+        imageSrc={`images/lms/issue/lifecycle/IssueOpen.png`}
         imageAlt="Open for DEV in the issue life cycle"
       >
         <section
@@ -87,9 +85,7 @@ function IssueAssignStage() {
         heading="👩‍💻 In Progress / In Development"
         headingLevel="h1"
         id="issue-in-progress"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/lifecycle/InDev.png`}
+        imageSrc={`images/lms/issue/lifecycle/InDev.png`}
         imageAlt="In Progress stage where a developer is actively resolving an assigned issue"
         data-testid="issue-in-progress"
       >
@@ -186,9 +182,7 @@ function IssueAssignStage() {
         heading="✅ Fixed / Ready for Retest"
         headingLevel="h1"
         id="issue-fixed-ready"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/lifecycle/IssueReady.png`}
+        imageSrc={`images/lms/issue/lifecycle/IssueReady.png`}
         imageAlt="Code marked fixed and deployed to test environment for QA retest"
         data-testid="issue-fixed-ready"
       >

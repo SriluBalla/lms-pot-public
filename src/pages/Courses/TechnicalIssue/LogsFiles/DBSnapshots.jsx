@@ -10,9 +10,7 @@ function DBSnapshots() {
     <>
       <hr />
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/fileslogs/DB-Snapshot.png`}
+        imageSrc={`images/lms/issue/fileslogs/DB-Snapshot.png`}
         colorClass="lite-blue-r"
         imageAlt="Database snapshot and queries for persistence validation"
         heading="DB Snapshots / Queries: Validates Persistence State"

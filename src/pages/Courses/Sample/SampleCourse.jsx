@@ -11,9 +11,7 @@ function SampleCourse() {
   return (
     <>
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/qc/Manufacturing_QC.png`}
+        imageSrc={`images/lms/qc/Manufacturing_QC.png`}
         imagePosition="right"
         imageAlt="Manufacturing Quality Control"
         colorClass="lite-blue-r"

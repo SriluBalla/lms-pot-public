@@ -4,9 +4,7 @@ export default function Accessibility() {
   return (
     <>
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/defect-report/SS-Accessibility.png`}
+        imageSrc={`images/lms/defect-report/SS-Accessibility.png`}
         imageAlt="Screenshot for Accessibility reader"
         imagePosition="right"
         colorClass="lite-blue-r"
@@ -231,9 +229,7 @@ export default function Accessibility() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/defect-report/SS-DevTool.png`}
+        imageSrc={`images/lms/defect-report/SS-DevTool.png`}
         imageAlt="Dev tools in Screenshots"
         imagePosition="right"
         colorClass="lite-blue-r"

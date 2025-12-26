@@ -9,9 +9,7 @@ export default function APIssues() {
         id="api-overview"
       ></CourseContent>
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/defect-report/SS-Api-Steps.png`}
+        imageSrc={`images/lms/defect-report/SS-Api-Steps.png`}
         imageAlt="API request/response overview"
         imagePosition="right"
         colorClass="lite-blue-r"
@@ -51,9 +49,7 @@ export default function APIssues() {
 
       {/* 2) Evidence pattern (general) */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/defect-report/SS-Api-Dev.png`}
+        imageSrc={`images/lms/defect-report/SS-Api-Dev.png`}
         imagePosition="right"
         colorClass="lite-blue-r"
         imageAlt="API request/response in devtools"
@@ -92,9 +88,7 @@ export default function APIssues() {
 
       {/* 3) Missing or incorrect data */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/defect-report/SS-Api-Pay.png`}
+        imageSrc={`images/lms/defect-report/SS-Api-Pay.png`}
         imageAlt="API payload with missing fields"
         imagePosition="right"
         colorClass="lite-blue-r"
@@ -133,9 +127,7 @@ export default function APIssues() {
 
       {/* 4) Contract mismatch */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/defect-report/SS-Api-Contract.png`}
+        imageSrc={`images/lms/defect-report/SS-Api-Contract.png`}
         imageAlt="Contract mismatch example"
         imagePosition="right"
         colorClass="lite-blue-r"
@@ -175,9 +167,7 @@ export default function APIssues() {
 
       {/* 5) Endpoint not found (404) */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/defect-report/SS-Api-404.png`}
+        imageSrc={`images/lms/defect-report/SS-Api-404.png`}
         imageAlt="404 endpoint not found"
         imagePosition="right"
         colorClass="lite-blue-r"
@@ -212,9 +202,7 @@ export default function APIssues() {
 
       {/* 6) Incorrect HTTP method (405) */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/defect-report/SS-Api-405.png`}
+        imageSrc={`images/lms/defect-report/SS-Api-405.png`}
         imageAlt="HTTP method mismatch"
         imagePosition="right"
         colorClass="lite-blue-r"
@@ -249,9 +237,7 @@ export default function APIssues() {
 
       {/* 7) Validation errors (400) */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/defect-report/SS-Api-400.png`}
+        imageSrc={`images/lms/defect-report/SS-Api-400.png`}
         imageAlt="Validation errors"
         imagePosition="right"
         colorClass="lite-blue-r"
@@ -293,9 +279,7 @@ export default function APIssues() {
 
       {/* 8) Unexpected error codes (401/403) */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/defect-report/SS-Api-403.png`}
+        imageSrc={`images/lms/defect-report/SS-Api-403.png`}
         imageAlt="Auth/permission issues"
         imagePosition="right"
         colorClass="lite-blue-r"
@@ -330,9 +314,7 @@ export default function APIssues() {
 
       {/* 9) Slow responses / performance */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/defect-report/SS-Api-Slow.png`}
+        imageSrc={`images/lms/defect-report/SS-Api-Slow.png`}
         imageAlt="Slow API response"
         imagePosition="right"
         colorClass="lite-blue-r"
@@ -366,9 +348,7 @@ export default function APIssues() {
 
       {/* 10) Rate limiting (429) */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/defect-report/SS-Api-429.png`}
+        imageSrc={`images/lms/defect-report/SS-Api-429.png`}
         imageAlt="429 rate limiting"
         imagePosition="right"
         colorClass="lite-blue-r"

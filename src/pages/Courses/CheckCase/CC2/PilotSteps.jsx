@@ -6,7 +6,7 @@ const BASE = import.meta.env.BASE_URL;
 export default function PilotSteps() {
   return (
     <CourseContent
-      imageSrc={`${BASE}images/lms/other-topics/pilot.png`}
+      imageSrc={`images/lms/other-topics/pilot.png`}
       imageAlt="Pilot steps for navigation"
       imagePosition="right"
       colorClass="lite-blue-r"

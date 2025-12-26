@@ -24,7 +24,7 @@ function CommunicationFilter() {
             </CourseContent>
 
             <CourseContent
-                imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-CommunicationFilter.png`}
+                imageSrc={`images/lms/other-topics/agile-stories/CC-CommunicationFilter.png`}
                 imageAlt="Message being distorted as it passes through multiple departments and people"
                 heading="The Anti-Pattern: Siloed Interpretation"
                 colorClass="purple"

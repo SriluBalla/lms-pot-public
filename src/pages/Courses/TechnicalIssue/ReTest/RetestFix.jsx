@@ -11,7 +11,7 @@ function RetestFix() {
       <hr />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/RetestFix.png`}
+        imageSrc={`images/lms/issue/retest/RetestFix.png`}
         imageAlt="Retesting the fix"
         heading="Retest the Fix"
         headingLevel="h1"
@@ -109,7 +109,7 @@ function RetestFix() {
       />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/SRetestFix.png`}
+        imageSrc={`images/lms/issue/retest/SRetestFix.png`}
         imageAlt="Story about a vanishing bug with no evidence"
         heading="Story: The Vanishing Bug"
         headingLevel="h2"

@@ -18,7 +18,7 @@ function IntroPreReq() {
       />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/prereq/Prerequisites.png`}
+        imageSrc={`images/lms/issue/prereq/Prerequisites.png`}
         colorClass="course-color"
         imageAlt="Test Case Prerequisites"
         heading="⚙️ Managing Preconditions (Prerequisites)"

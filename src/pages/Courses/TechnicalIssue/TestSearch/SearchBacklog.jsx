@@ -20,7 +20,7 @@ function SearchBacklog() {
 
       {/* Intro */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/search/Search2.png`}
+        imageSrc={`images/lms/issue/search/Search2.png`}
         imageAlt="Search existing tickets before creating a new one"
         heading="Searching the Backlog Before Logging a New Issue"
         id="search-backlog-intro"
@@ -87,7 +87,7 @@ function SearchBacklog() {
 
       {/* Effective vs Poor Search examples */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/search/SearchGood.png`}
+        imageSrc={`images/lms/issue/search/SearchGood.png`}
         imageAlt="Effective backlog search using targeted keywords and filters"
         heading="Examples of an Effective Backlog Search"
         id="search-backlog-effective"
@@ -162,7 +162,7 @@ function SearchBacklog() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/search/SearchBad.png`}
+        imageSrc={`images/lms/issue/search/SearchBad.png`}
         imageAlt="Poor backlog search showing vague keyword results"
         heading="Example of a Poor Backlog Search"
         id="search-backlog-poor"

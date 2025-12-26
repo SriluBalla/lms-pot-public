@@ -24,7 +24,7 @@ function ForcedEstimates() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-ForcedEstimates.png`}
+        imageSrc={`images/lms/other-topics/agile-stories/CC-ForcedEstimates.png`}
         imageAlt="VP angrily changing a planning poker estimate on a board to a much lower number"
         heading="The Anti-Pattern: Estimates as Dictated Targets"
         colorClass="purple"

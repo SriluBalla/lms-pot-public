@@ -10,7 +10,7 @@ function DocumentMeticulously() {
     <>
       <hr />
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/TDocument.png`}
+        imageSrc={`images/lms/issue/retest/TDocument.png`}
         imageAlt="Documenting retest results meticulously"
         heading="Document Meticulously"
         headingLevel="h1"
@@ -143,7 +143,7 @@ function DocumentMeticulously() {
       />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/STDocument.png`}
+        imageSrc={`images/lms/issue/retest/STDocument.png`}
         imageAlt="Story about vague retest documentation"
         heading="Story: The Vague Notes"
         headingLevel="h2"
@@ -176,7 +176,7 @@ function DocumentMeticulously() {
       <hr />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/DecideStatus.png`}
+        imageSrc={`images/lms/issue/retest/DecideStatus.png`}
         imageAlt="Deciding on the correct ticket status after retesting"
         heading="Decide on Status"
         headingLevel="h1"
@@ -228,7 +228,7 @@ function DocumentMeticulously() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/SDecideStatus.png`}
+        imageSrc={`images/lms/issue/retest/SDecideStatus.png`}
         imageAlt="Story about closing under deadline pressure"
         heading="Story: The Deadline Closure"
         headingLevel="h2"
@@ -262,7 +262,7 @@ function DocumentMeticulously() {
       <hr />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/retest/ShareProgress.png`}
+        imageSrc={`images/lms/issue/retest/ShareProgress.png`}
         imageAlt="Sharing retest results and progressing the ticket"
         heading="Share and Progress"
         headingLevel="h1"

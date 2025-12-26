@@ -10,9 +10,7 @@ function Localization() {
 
       {/* Intro (h1, course-color default, image mandatory) */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/L-Scenarios.png`}
+        imageSrc={`images/lms/issue/screenshot/L-Scenarios.png`}
         imageAlt="Common localization and internationalization issues"
         heading="Localization and Internationalization Screenshots"
         headingLevel="h1"
@@ -92,9 +90,7 @@ function Localization() {
 
       {/* Best Practices (h2, best-practices) */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/L-KeyScenarios.png`}
+        imageSrc={`images/lms/issue/screenshot/L-KeyScenarios.png`}
         imageAlt="Key localization scenarios"
         heading="Best Practices for Localization and Internationalization screenshots"
         headingLevel="h2"
@@ -144,9 +140,7 @@ function Localization() {
 
       {/* Examples (h3, examples) — mini case studies */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/L-Examples.png`}
+        imageSrc={`images/lms/issue/screenshot/L-Examples.png`}
         imageAlt="Localization sample examples"
         heading="Examples for Localization and Internationalization screenshots"
         headingLevel="h3"
@@ -254,9 +248,7 @@ function Localization() {
 
       {/* Checklist (h4, check-list) */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-Local.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Local.png`}
         imageAlt="Localization issue with overflowing text"
         heading="Checklist for Localization and Internationalization screenshots"
         headingLevel="h4"

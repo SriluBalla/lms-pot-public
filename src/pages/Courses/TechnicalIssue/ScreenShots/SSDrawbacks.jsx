@@ -37,9 +37,7 @@ function SSDrawback() {
         colorClass="drawback"
         heading="Capturing Only the Problem Element for screenshots"
         headingLevel="h3"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-NoContext.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-NoContext.png`}
         imageAlt="Capturing Only the Problem Element"
       >
         <section aria-labelledby="pitfall-over-cropping">
@@ -75,9 +73,7 @@ function SSDrawback() {
         colorClass="drawback"
         heading="Cluttered Screenshot for screenshots"
         headingLevel="h3"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-Clutter.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Clutter.png`}
         imageAlt="Cluttered screenshot with unrelated applications in Screenshot"
         imagePosition="right"
       >
@@ -158,9 +154,7 @@ function SSDrawback() {
         colorClass="red"
         heading="Screenshots — Common Mistake: Inconsistent Highlighting for screenshots"
         headingLevel="h1"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-Irrelevant.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Irrelevant.png`}
         imageAlt="Common Mistake: Inconsistent Highlighting"
         imagePosition="right"
       >
@@ -207,9 +201,7 @@ function SSDrawback() {
         colorClass="red"
         heading="Screenshots — Common Mistake: Overuse of Annotations for screenshots"
         headingLevel="h2"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-Clutt.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Clutt.png`}
         imageAlt="Common Mistake: Overuse of Annotations"
         imagePosition="right"
       >
@@ -251,9 +243,7 @@ function SSDrawback() {
         colorClass="red"
         heading="Screenshots — Common Mistake: System-Generated File Names for screenshots"
         headingLevel="h2"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-Name.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Name.png`}
         imageAlt="Common Mistake: System-Generated File Names"
       >
         <section aria-labelledby="file-names-system">

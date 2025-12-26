@@ -24,7 +24,7 @@ function AbsentStakeholder() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-AbsentStakeholder.png`}
+        imageSrc={`images/lms/other-topics/agile-stories/CC-AbsentStakeholder.png`}
         imageAlt="A key stakeholder only showing up at the end of a long sprint to reject the feature"
         heading="The Anti-Pattern: The Gatekeeper Mentality"
         colorClass="purple"

@@ -9,9 +9,7 @@ function IssueLifeCycle() {
     <>
       <CourseContent
         id="issue-life-cycle"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/lifecycle/IssueCycle.png`}
+        imageSrc={`images/lms/issue/lifecycle/IssueCycle.png`}
         imageAlt="Issue life cycle stages"
       >
         <section aria-labelledby="issue-life-cycle">
@@ -82,9 +80,7 @@ function IssueLifeCycle() {
       </CourseContent>
       <CourseContent
         id="issue-stage-new"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/lifecycle/IssueNew.png`}
+        imageSrc={`images/lms/issue/lifecycle/IssueNew.png`}
         imageAlt="New = the begining in issue life cycle"
         data-testid="issue-stage-new"
         heading="🆕 NEW"

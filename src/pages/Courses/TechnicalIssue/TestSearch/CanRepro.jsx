@@ -20,7 +20,7 @@ function CanRepro() {
 
       {/* Variations (defaults: h2 + course-color) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/search/IssueReproduction.png`}
+        imageSrc={`images/lms/issue/search/IssueReproduction.png`}
         imageAlt="Reproducing the issue across variations"
         heading="Test with Variations"
         id="reproduce-with-different-data"
@@ -114,7 +114,7 @@ function CanRepro() {
 
       {/* Human Error (defaults: h2 + course-color) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/search/EliminateError.png`}
+        imageSrc={`images/lms/issue/search/EliminateError.png`}
         imageAlt="Eliminate human error during testing"
         heading="Eliminate Human Error in Testing"
         id="eliminate-human-error"

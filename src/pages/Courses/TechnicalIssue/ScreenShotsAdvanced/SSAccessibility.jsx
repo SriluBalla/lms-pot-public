@@ -13,9 +13,7 @@ function SSAccessibility() {
         heading="Accessibility Screenshots"
         headingLevel="h1"
         id="ss-accessibility"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-Accessibility.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Accessibility.png`}
         imageAlt="High-contrast mode and screen reader output displayed with the app UI"
       >
         <section aria-labelledby="ss-accessibility">
@@ -99,9 +97,7 @@ function SSAccessibility() {
         heading="Examples for Accessibility screenshots"
         headingLevel="h3"
         id="ss-accessibility-examples"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-Accessibility-Examples.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Accessibility-Examples.png`}
         imageAlt="Examples of missing alt text, color contrast failures, and keyboard traps"
       >
         <section aria-labelledby="ss-accessibility-examples">

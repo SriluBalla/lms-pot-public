@@ -24,7 +24,7 @@ function MultiHomingDeveloper() {
             </CourseContent>
 
             <CourseContent
-                imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-MultiHomingDeveloper.png`}
+                imageSrc={`images/lms/other-topics/agile-stories/CC-MultiHomingDeveloper.png`}
                 imageAlt="Developer juggling multiple computers, phones, and task lists, showing high context-switching"
                 heading="The Anti-Pattern: Resource Utilization Over Focus"
                 colorClass="purple"

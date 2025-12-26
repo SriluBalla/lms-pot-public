@@ -12,7 +12,7 @@ function SQLWikis() {
     <>
       <hr />
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/prereq/Data-SQL.png`}
+        imageSrc={`images/lms/issue/prereq/Data-SQL.png`}
         imageAlt="Using SQL to provide reproducible test data"
         heading="⛁ SQL Queries for Test Data"
         id="data-sql-steps"
@@ -230,7 +230,7 @@ function SQLWikis() {
    SECTION: Test Data in Wikis
    =============================== */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/prereq/Data-Wikis.png`}
+        imageSrc={`images/lms/issue/prereq/Data-Wikis.png`}
         imageAlt="Test data maintained in wikis"
         heading="📚 Test Data in Wikis — Shared & Organized"
         id="data-wikis"

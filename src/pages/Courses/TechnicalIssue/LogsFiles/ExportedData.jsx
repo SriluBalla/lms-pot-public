@@ -10,9 +10,7 @@ function ExportedData() {
       <hr />
 
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/fileslogs/Exported-Data.png`}
+        imageSrc={`images/lms/issue/fileslogs/Exported-Data.png`}
         imageAlt="Exported data highlighting mismatches"
         heading="Exported Data: Shows Data Mismatch Clearly"
         headingLevel="h1"
@@ -129,9 +127,7 @@ function ExportedData() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/prereq/Email-Chat.png`}
+        imageSrc={`images/lms/issue/prereq/Email-Chat.png`}
         imageAlt="Email and Chat Histories"
         heading="Email & Chat Histories: Reference, Not Evidence"
         id="email-chat-reference"

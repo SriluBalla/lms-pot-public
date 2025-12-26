@@ -20,7 +20,7 @@ function Audience() {
       />
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/search/Audience.png`}
+        imageSrc={`images/lms/issue/search/Audience.png`}
         imageAlt="Write tickets for an entire array of audience"
         colorClass="lite-blue-r"
         id="audience-for-issue-ticket"

@@ -10,9 +10,7 @@ function DesignReferences() {
       <hr />
 
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/fileslogs/Design_Reference.png`}
+        imageSrc={`images/lms/issue/fileslogs/Design_Reference.png`}
         imagePosition="right"
         colorClass="lite-blue-r"
         imageAlt="Design mockups compared with actual implementation"

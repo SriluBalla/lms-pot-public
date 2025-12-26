@@ -6,9 +6,7 @@ function StoryGrace() {
   return (
     <>
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/defect-report/Grace.png`}
+        imageSrc={`images/lms/defect-report/Grace.png`}
         imagePosition="right"
         colorClass="purple"
         imageAlt="Grace Hopper catching the first Software bug"

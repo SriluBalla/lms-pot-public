@@ -6,9 +6,7 @@ function SSAdvancedIntro() {
     <>
       {/* Page Intro */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SSAdv.png`}
+        imageSrc={`images/lms/issue/screenshot/SSAdv.png`}
         imageAlt="Screenshots for various scenarios"
         id="screenshots-adv-intro"
       >

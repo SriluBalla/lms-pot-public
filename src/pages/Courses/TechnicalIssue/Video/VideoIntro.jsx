@@ -9,9 +9,7 @@ function VideoIntro() {
     <>
       {/* Intro */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/video/ScreenRecord.png`}
+        imageSrc={`images/lms/issue/video/ScreenRecord.png`}
         imageAlt="Screen recording moments for intermittent and animated issues"
         heading="Videos as Evidence"
         headingLevel="h1"
@@ -199,9 +197,7 @@ function VideoIntro() {
 
       {/* Illustrative Example (kept from original) */}
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/video/V-Time.png`}
+        imageSrc={`images/lms/issue/video/V-Time.png`}
         imageAlt="Recording shows exact sequence and timing of user actions"
         colorClass="examples"
         heading="Illustrative Example"
@@ -235,9 +231,7 @@ function VideoIntro() {
         heading="Examples for Video Evidence"
         headingLevel="h3"
         id="video-examples"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/video/V-Example.png`}
+        imageSrc={`images/lms/issue/video/V-Example.png`}
         imageAlt="Video examples: toasts, animations, intermittent bugs"
       >
         <section aria-labelledby="video-examples">

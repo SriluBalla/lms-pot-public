@@ -28,7 +28,7 @@ function AgileIntro() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/agile/CC-AgileValues.png`}
+        imageSrc={`images/lms/other-topics/agile/CC-AgileValues.png`}
         imageAlt="Four Agile values: Individuals, Working Software, Customer Collaboration, Responding to Change"
         id="agile-values"
         dataTestId="agile-values"
@@ -71,7 +71,7 @@ function AgileIntro() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/agile/CC-AgilePrinciples.png`}
+        imageSrc={`images/lms/other-topics/agile/CC-AgilePrinciples.png`}
         imageAlt="Twelve Agile principles grouped by focus"
         id="agile-principles"
         dataTestId="agile-principles"

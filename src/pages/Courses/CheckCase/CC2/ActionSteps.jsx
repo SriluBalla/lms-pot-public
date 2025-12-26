@@ -8,7 +8,7 @@ export default function ActionSteps() {
   return (
     <>
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/action-steps.png`}
+        imageSrc={`images/lms/other-topics/action-steps.png`}
         imageAlt="Writing Action Steps"
         imagePosition="left"
         colorClass="lite-blue-r"

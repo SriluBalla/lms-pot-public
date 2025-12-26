@@ -16,9 +16,7 @@ function SSTime() {
         ariaLabel="Time and timing evidence in screenshots and tickets"
         heading="Capture Date/Time in Screenshots"
         headingLevel="h1"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/SS-Time.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Time.png`}
         imageAlt="Screenshot annotated with visible clock, timezone, and timestamps"
         imagePosition="right"
       >
@@ -128,9 +126,7 @@ function SSTime() {
         ariaLabel="Examples of time-sensitive defects and how to capture them"
         colorClass="examples"
         heading="Examples"
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/screenshot/T-Scenarios.png`}
+        imageSrc={`images/lms/issue/screenshot/T-Scenarios.png`}
         imageAlt="Examples for capturing timestamps in screenshots"
       >
         <section aria-labelledby="time-examples" className="wrap-anywhere">

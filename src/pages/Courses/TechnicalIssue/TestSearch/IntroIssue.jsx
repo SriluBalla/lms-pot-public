@@ -38,7 +38,7 @@ function IssueIntro() {
 
       {/* Capture Screenshots */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/search/Screenshot.png`}
+        imageSrc={`images/lms/issue/search/Screenshot.png`}
         imageAlt="Capture clear screenshots that show the behavior"
         heading="Capture Screenshots"
         id="take-a-screenshot"
@@ -63,7 +63,7 @@ function IssueIntro() {
 
       {/* Record Screen Sessions */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/search/ScreenRecord.png`}
+        imageSrc={`images/lms/issue/search/ScreenRecord.png`}
         imageAlt="Record screen sessions for dynamic or timing-related issues"
         heading="Record Screen Sessions"
         id="screen-recording"
@@ -92,7 +92,7 @@ function IssueIntro() {
 
       {/* Retrace & Document Steps */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/search/RetraceSteps.png`}
+        imageSrc={`images/lms/issue/search/RetraceSteps.png`}
         imageAlt="Retrace and document steps for reproducibility"
         heading="Retrace and Document Steps"
         id="retrace-your-steps"
@@ -221,7 +221,7 @@ function IssueIntro() {
 
       {/* Not Reproducible */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/search/NotReproducible.png`}
+        imageSrc={`images/lms/issue/search/NotReproducible.png`}
         imageAlt="Log a ticket even if the issue is not reproducible"
         heading="When the Issue Cannot Be Reproduced"
         headingLevel="h3"

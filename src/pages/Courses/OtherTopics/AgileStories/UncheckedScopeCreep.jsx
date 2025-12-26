@@ -24,7 +24,7 @@ function UncheckedScopeCreep() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-UncheckedScopeCreep.png`}
+        imageSrc={`images/lms/other-topics/agile-stories/CC-UncheckedScopeCreep.png`}
         imageAlt="Product Owner under a pile of heavy new feature requests during a sprint"
         heading="The Anti-Pattern: The Lie of the Sprint Commitment"
         colorClass="purple"

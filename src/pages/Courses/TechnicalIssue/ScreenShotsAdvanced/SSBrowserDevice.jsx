@@ -12,7 +12,7 @@ function SSBrowserDevice() {
 
       {/* Intro (h1, default color, image mandatory) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-Browser.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Browser.png`}
         imageAlt="Comparison of browser and device-specific issues"
         heading="Browser & Device-Specific Issues"
         headingLevel="h1"
@@ -107,7 +107,7 @@ function SSBrowserDevice() {
         colorClass="examples"
         id="browser-device-examples"
         data-testid="course-content--browser-device-examples"
-        imageSrc={`${BASE}images/lms/issue/screenshot/BD-Examples.png`}
+        imageSrc={`images/lms/issue/screenshot/BD-Examples.png`}
         imageAlt="Examples of browser and device-specific issues"
       >
         <section

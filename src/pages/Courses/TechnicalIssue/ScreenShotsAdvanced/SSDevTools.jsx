@@ -14,7 +14,7 @@ function SSDevTools() {
         heading="Side-by-Side Browser DevTools"
         headingLevel="h1"
         id="ss-devtools"
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-DevTools.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-DevTools.png`}
         imageAlt="UI and Chrome DevTools side by side showing console errors and failed network requests"
       >
         <section aria-labelledby="ss-devtools">
@@ -60,7 +60,7 @@ function SSDevTools() {
         heading="How to Do It: Best Practices for Side-by-Side DevTools Screenshots"
         headingLevel="h2"
         id="ss-devtools-best-practices"
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-DevTools-Best.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-DevTools-Best.png`}
         imageAlt="Best practices overlay showing Console, Network, and Styles panels captured with the UI"
       >
         <section aria-labelledby="ss-devtools-best-practices">
@@ -138,7 +138,7 @@ function SSDevTools() {
         heading="Examples — Mini Case Studies"
         headingLevel="h3"
         id="ss-devtools-examples"
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-DevTools-Examples.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-DevTools-Examples.png`}
         imageAlt="Annotated examples of console errors, network failures, and CSS overrides"
       >
         <section aria-labelledby="ss-devtools-examples">

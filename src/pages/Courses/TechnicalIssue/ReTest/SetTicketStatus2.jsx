@@ -11,9 +11,7 @@ function SetTicketStatus() {
     <>
       <hr />
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/retest/RegIssue.png`}
+        imageSrc={`images/lms/issue/retest/RegIssue.png`}
         imageAlt="Regression found after issue fix"
         heading="Issue Resolved, Regression Issues Found"
         id="issue-regression-found"
@@ -85,9 +83,7 @@ function SetTicketStatus() {
       <hr />
 
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/retest/EnvFail.png`}
+        imageSrc={`images/lms/issue/retest/EnvFail.png`}
         imageAlt="Pass in QA, fail in Stage due to environment drift"
         heading="Issue Resolved in One Environment, Failing in Another"
         id="retest-env-drift"
@@ -264,9 +260,7 @@ function SetTicketStatus() {
 
       <hr />
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/retest/PerfImpact.png`}
+        imageSrc={`images/lms/issue/retest/PerfImpact.png`}
         imageAlt="Functional fix works but usability or performance suffers"
         heading="Issue Fixed, But Performance or Usability Impacted"
         id="retest-performance-impacted"

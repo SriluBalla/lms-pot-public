@@ -24,7 +24,7 @@ function HardeningSprintDeathTrap() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/agile-stories/CC-HardeningSprint.png`}
+        imageSrc={`images/lms/other-topics/agile-stories/CC-HardeningSprint.png`}
         imageAlt="Team fighting a fire in an emergency meeting just before a launch deadline"
         heading="The Anti-Pattern: Deferring Quality"
         colorClass="purple"

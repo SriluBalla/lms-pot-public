@@ -10,9 +10,7 @@ function ConfigEnvFiles() {
       <hr />
 
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/fileslogs/Config-Env.png`}
+        imageSrc={`images/lms/issue/fileslogs/Config-Env.png`}
         imagePosition="right"
         colorClass="lite-blue-r"
         imageAlt="Configuration and environment files troubleshooting"

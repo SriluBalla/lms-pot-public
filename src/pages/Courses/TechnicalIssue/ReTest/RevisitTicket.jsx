@@ -9,9 +9,7 @@ function RevisitTicket() {
     <>
       <hr />
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/retest/RevisitTicket.png`}
+        imageSrc={`images/lms/issue/retest/RevisitTicket.png`}
         imageAlt="Reviewing ticket details and history"
         heading="Revisit the Ticket"
         headingLevel="h1"
@@ -93,9 +91,7 @@ function RevisitTicket() {
       />
 
       <CourseContent
-        imageSrc={`${
-          import.meta.env.BASE_URL
-        }images/lms/issue/retest/Story_WrongThing.png`}
+        imageSrc={`images/lms/issue/retest/Story_WrongThing.png`}
         imageAlt="Cautionary tale about verifying the wrong thing"
         heading="Story: When the Wrong Thing Gets Verified"
         headingLevel="h3"

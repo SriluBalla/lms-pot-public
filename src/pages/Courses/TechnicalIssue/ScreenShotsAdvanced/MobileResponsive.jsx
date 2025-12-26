@@ -12,7 +12,7 @@ function MobileResponsive() {
 
       {/* Intro (h1, course-color default, image mandatory) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/SS-Mobile.png`}
+        imageSrc={`images/lms/issue/screenshot/SS-Mobile.png`}
         imageAlt="Mobile devices or responsive views"
         heading="Mobile Responsive Screenshots"
         headingLevel="h1"
@@ -54,7 +54,7 @@ function MobileResponsive() {
 
       {/* Best Practices (h2, best-practices) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/M-Best.png`}
+        imageSrc={`images/lms/issue/screenshot/M-Best.png`}
         imageAlt="Best practices for mobile responsive screenshots"
         colorClass="best-practices"
         heading="Best Practices for Mobile Responsive Screenshots"
@@ -110,7 +110,7 @@ function MobileResponsive() {
 
       {/* Examples (h3, examples) */}
       <CourseContent
-        imageSrc={`${BASE}images/lms/issue/screenshot/M-Examples.png`}
+        imageSrc={`images/lms/issue/screenshot/M-Examples.png`}
         imageAlt="Examples of mobile responsive issues"
         colorClass="examples"
         heading="Examples for Mobile Responsive Screenshots"

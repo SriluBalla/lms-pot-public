@@ -30,7 +30,7 @@ function ScaledAgile() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`${BASE}images/lms/other-topics/agile/CC-GovernanceChallenge.png`}
+        imageSrc={`images/lms/other-topics/agile/CC-GovernanceChallenge.png`}
         imageAlt="Enterprise governance and portfolio alignment"
         heading="The Challenge of Enterprise Governance"
         id="scaled-governance-challenge"
@@ -73,7 +73,7 @@ function ScaledAgile() {
       />
 
       <CourseContent
-      imageSrc={`${BASE}images/lms/other-topics/agileFGovernanceChallenge.png`}
+      imageSrc={`images/lms/other-topics/agileFGovernanceChallenge.png`}
         imageAlt="Enterprise governance and portfolio alignment"
         heading="The Scaling Solution: Introducing Nexus"
         id="nexus-coordination"
