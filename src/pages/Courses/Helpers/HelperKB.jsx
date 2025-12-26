@@ -1,0 +1,85 @@
+import CourseCard from "@components/LMS/CourseCard";
+import Layout from "@components/Layout/Layout";
+import HeroHeading from "@hero/HeroHeading";
+import { useNavigate } from "react-router-dom";
+
+const HelperKB = () => {
+  const navigate = useNavigate();
+
+  const handleClick = (path, disabled) => {
+    if (!disabled) {
+      navigate(path);
+    }
+  };
+
+  return (
+    <Layout
+      heading="Courses"
+      description="Browse available courses"
+      keywords={["courses", "learning", "online"]}
+      image={`${import.meta.env.BASE_URL}images/auth/register-banner.png`}
+    >
+      <div
+        className="body__outline"
+        id="courses-home"
+        aria-label="Courses Home"
+        data-testid="courses-home"
+      >
+        <div
+          className="main-body"
+          role="main"
+          aria-labelledby="knowledge-paths"
+        >
+          <HeroHeading
+            heading="Copy Paste Helpers"
+            id="copy-paste-helpers"
+            dataTestId="heading-copy-paste-helpers"
+          />
+
+
+          <hr aria-hidden="true" />
+
+
+          <CourseCard
+            heading="SQL Queries"
+            path="/course-sql-queries"
+            dataTestId="course-sql-queries"
+            // imageSrc={`images/lms/issue/kb/SearchIssue.png`}
+            // imgAlt="Test search Report"
+            colorClass="helper-course"
+          >
+            <p> </p>
+          </CourseCard>
+
+          <CourseCard
+            heading="Browser Console & JavaScript"
+            path="/course-browser-console"
+              dataTestId="course-browser-console"
+            // imageSrc={`images/lms/issue/elements/IssueParts.png`}
+            // imgAlt="Test search Report"
+            colorClass="helper-course"
+          >
+            <p> </p>
+          </CourseCard>
+
+          <CourseCard
+            heading="CURL & API / Log Analysis & Debugging"
+            path="/course-api-curl"
+              dataTestId="course-api-curl"
+            // imageSrc={`images/lms/issue/screenshot/M-Best.png`}
+            // imgAlt="Test search Report"
+            colorClass="helper-course"
+          >
+            <p> </p>
+          </CourseCard>
+
+
+          <hr aria-hidden="true" />
+
+        </div>
+      </div>
+    </Layout>
+  );
+};
+
+export default HelperKB;

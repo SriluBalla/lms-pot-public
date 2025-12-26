@@ -1,7 +1,6 @@
 import CourseCard from "@components/LMS/CourseCard";
 import Layout from "@components/Layout/Layout";
 import HeroHeading from "@hero/HeroHeading";
-import HeroSimple from "@hero/HeroSimple";
 import { useNavigate } from "react-router-dom";
 
 // import "@styles/Course/Course.css"; 

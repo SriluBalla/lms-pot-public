@@ -37,6 +37,7 @@ import DefiningPot from "../pages/Courses/ProductOwnerInTest/DefiningPOT/01_Defi
 import ScopeSkillsScaling from "../pages/Courses/ProductOwnerInTest/ScopeSkillsScaling/01_ScopeSkillsScaling.jsx";
 
 // 🏫 Knowledge Blocks > Helpers
+import HelperKB from "../pages/Courses/Helpers/HelperKB.jsx";
 import APIcurl from "../pages/Courses/Helpers/APICurl/01_APIcurl.jsx";
 import BrowserJS from "../pages/Courses/Helpers/BrowserJs/01_BrowserJS.jsx";
 import SqlQueries from "../pages/Courses/Helpers/SqlQueries/01_SqlQueries.jsx";
@@ -75,6 +76,7 @@ const routes = [
   { path: "/why/*", element: <Why /> },
   { path: "/pot-manifesto", element: <PotManifesto /> },
   { path: "/kb-technical-issue", element: <TechnicalIssueKB /> },
+  { path: "/kb-helpers", element: <HelperKB /> },
 
 
   // All other Public pages require a logged-in user (wrap with ProtectedRoute)

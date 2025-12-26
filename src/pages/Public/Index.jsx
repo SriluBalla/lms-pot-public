@@ -3,6 +3,8 @@ import HeroHappyPots from "@components/Hero/Home/Hero_HappyPots";
 import HeroManifesto from "@components/Hero/Home/Hero_Manifesto";
 import HeroTestingRole from "@components/Hero/Home/Hero_TestingRole";
 import HeroTechnicalIssue from "@components/Hero/Home/Hero_TechnicalIssue";
+import HeroHelpers from "@components/Hero/Home/Hero_Helpers";
+
 import Layout from "@components/Layout/Layout";
 import "@styles/main.css";
 
@@ -23,6 +25,8 @@ const Home = () => {
           <HeroTestingRole />
          
           <HeroTechnicalIssue />
+
+          <HeroHelpers />
         </div>
       </div>
     </Layout>

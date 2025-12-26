@@ -28,17 +28,18 @@ function HeroTechnicalIssue() {
         headingLevel="h1"
       >
         <p>
-          The role software development forgot—until now. Every product gets a
-          Product Owner. But who takes ownership after it's built?
+          Issue and bugs have been described in many ways over the years. This
+          knowledge block standardizes the way technical issues are documented
+          and reported.
         </p>
         <p>
           The Product Owner in Test (POT) steps in when the product is real, not
           theoretical— when features are working, data is flowing, and behavior
-          can be observed, challenged, and improved.
+          can be observed, challenged, and improved. 
         </p>
         <p>
           <strong>
-            QA is about Catching bugs. POT is Product Responsibility
+            POTs also need to master the art of documenting technical issues.
           </strong>
         </p>
       </HeroSimple>

@@ -167,43 +167,6 @@ const POTCourses = () => {
           </ul>
 
           <hr aria-hidden="true" />
-          <HeroHeading
-            heading="Helpers to Copy Paste to make your life easy"
-            headingLevel="h3"
-            id="sql-queries"
-            align="left"
-            dataTestId="sql-queries"
-          />
-          <hr aria-hidden="true" />
-
-          <ul
-            className="course-list-horizontal"
-            aria-labelledby="sql-queriesheading"
-            data-testid="course-sql-queries"
-          >
-
-            <CourseCard
-              heading="SQL Queries"
-              path="/course-sql-queries"
-              dataTestId="course-sql-queries"
-            />
-
-            <CourseCard
-              heading="Browser Console & JavaScript"
-              path="/course-browser-console"
-              dataTestId="course-browser-console"
-            />
-
-            <CourseCard
-              heading="cURL & API / Log Analysis & Debugging"
-              path="/course-api-curl"
-
-              dataTestId="course-api-curl"
-            />
-
-          </ul>
-
-          <hr aria-hidden="true" />
 
         </div>
       </div>
