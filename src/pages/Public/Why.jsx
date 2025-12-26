@@ -18,7 +18,7 @@ const Why = () => {
           <HeroSimple
             id="rethink-role"
             aria-labelledby="rethink-role"
-            imageSrc={`${import.meta.env.BASE_URL}images/why/qcBefore.png`}
+            imageSrc={`images/why/qcBefore.png`}
             colorClass="lite-blue-r"
             imageAlt="Quality Control in manufacturing and other sectors"
             heading="Rethinking the Testing Role in Software Development"
@@ -58,7 +58,7 @@ const Why = () => {
           <HeroSimple
             id="automation"
             aria-labelledby="automation"
-            imageSrc={`${import.meta.env.BASE_URL}images/why/automation.png`}
+            imageSrc={`images/why/automation.png`}
             imagePosition="left"
             colorClass="blue"
             imageAlt="Automation is a tool that does what you tell it to do"
@@ -77,7 +77,7 @@ const Why = () => {
           <HeroSimple
             id="standardization"
             aria-labelledby="standardization"
-            imageSrc={`${import.meta.env.BASE_URL}images/why/tc_confusion.png`}
+            imageSrc={`images/why/tc_confusion.png`}
             imagePosition="right"
             colorClass="lite-blue-r"
             imageAlt="It is hard to understand someone else's test cases or bug reports"
@@ -95,7 +95,7 @@ const Why = () => {
           <HeroSimple
             id="process-confusion"
             aria-labelledby="process-confusion"
-            imageSrc={`${import.meta.env.BASE_URL}images/why/redGreen.png`}
+            imageSrc={`images/why/redGreen.png`}
             imagePosition="left"
             colorClass="blue"
             imageAlt="Can't understand test cases"
@@ -112,7 +112,7 @@ const Why = () => {
           <HeroSimple
             id="final-step"
             aria-labelledby="final-step"
-            imageSrc={`${import.meta.env.BASE_URL}images/why/finalStep.png`}
+            imageSrc={`images/why/finalStep.png`}
             imagePosition="right"
             colorClass="lite-blue"
             imageAlt="QA is seen as bug catchers and a final step"
@@ -129,7 +129,7 @@ const Why = () => {
           <HeroSimple
             id="tickets"
             aria-labelledby="tickets"
-            imageSrc={`${import.meta.env.BASE_URL}images/why/chimera.png`}
+            imageSrc={`images/why/chimera.png`}
             imagePosition="left"
             colorClass="blue"
             imageAlt="Living in the tickets and stories"
@@ -145,7 +145,7 @@ const Why = () => {
           <HeroSimple
             id="marginalized"
             aria-labelledby="marginalized"
-            imageSrc={`${import.meta.env.BASE_URL}images/why/testBefore.png`}
+            imageSrc={`images/why/testBefore.png`}
             imagePosition="right"
             colorClass="lite-blue"
             imageAlt="We are still expected to document test cases to something that is not yet built"
@@ -163,7 +163,7 @@ const Why = () => {
           <HeroSimple
             id="scapegoat"
             aria-labelledby="scapegoat"
-            imageSrc={`${import.meta.env.BASE_URL}images/why/scapegoat.png`}
+            imageSrc={`images/why/scapegoat.png`}
             imagePosition="left"
             colorClass="blue"
             imageAlt="QA is scapegoat"
@@ -179,7 +179,7 @@ const Why = () => {
           <HeroSimple
             id="org-understanding"
             aria-labelledby="org-understanding"
-            imageSrc={`${import.meta.env.BASE_URL}images/why/bomb.png`}
+            imageSrc={`images/why/bomb.png`}
             imagePosition="right"
             colorClass="lite-blue"
             imageAlt="No one listens to the Tester"
@@ -195,7 +195,7 @@ const Why = () => {
           <HeroSimple
             id="impact"
             aria-labelledby="impact"
-            imageSrc={`${import.meta.env.BASE_URL}images/why/blameQA.png`}
+            imageSrc={`images/why/blameQA.png`}
             imagePosition="left"
             colorClass="blue"
             imageAlt="The blame game"
@@ -212,7 +212,7 @@ const Why = () => {
           <HeroSimple
             id="new-role"
             aria-labelledby="new-role"
-            imageSrc={`${import.meta.env.BASE_URL}images/why/HappyPots_Blue.png`}
+            imageSrc={`images/why/HappyPots_Blue.png`}
             imagePosition="right"
             colorClass="lite-blue-r"
             imageAlt="The answer is Product Owner in Test™"
