@@ -1,4 +1,4 @@
-import "@styles/Hero/Hero_Simple.css"; // add the CSS below
+import "@styles/Hero/Hero_Simple.css";
 import { useId } from "react";
 
 function toValidHeading(level) {
@@ -7,8 +7,8 @@ function toValidHeading(level) {
 }
 
 export default function HeroSimple({
-  imageSrc,
-  imageAlt,
+  imageSrc = "",
+  imageAlt = "",
   imageHref,
   heading,
   headingLevel = "h2",
@@ -44,7 +44,14 @@ export default function HeroSimple({
     <div className="sf-copy">
       {heading && (
         <HeadingTag id={headingId} className="sf-title">
-          {heading}
+          {imageHref ? (
+            /* If imageHref exists, make heading a link */
+            <a href={imageHref} className="sf-heading-link">
+              {heading}
+            </a>
+          ) : (
+            heading
+          )}
         </HeadingTag>
       )}
       {text && <p className="sf-text">{text}</p>}

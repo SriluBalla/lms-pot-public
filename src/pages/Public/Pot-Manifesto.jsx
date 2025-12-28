@@ -46,7 +46,7 @@ const PotManifesto = () => {
           <b>Complete Product Exploration</b> not <i>Isolated Verification</i>
         </>
       ),
-      colorClass: "navy",
+      colorClass: "violet",
     },
     {
       id: "check-cases-after-exploration",

@@ -20,32 +20,48 @@
 }
 
 /* Order utilities */
-.sf-left .sf-media { order: 0; }
-.sf-left .sf-copy  { order: 1; }
-.sf-right .sf-copy { order: 0; }
-.sf-right .sf-media{ order: 1; }
+.sf-left .sf-media {
+  order: 0;
+}
+
+.sf-left .sf-copy {
+  order: 1;
+}
+
+.sf-right .sf-copy {
+  order: 0;
+}
+
+.sf-right .sf-media {
+  order: 1;
+}
 
 /* Media */
 .sf-media {
   width: 100%;
 }
+
 .sf-media-link {
   display: block;
   border-radius: 10px;
   overflow: hidden;
 }
+
 .sf-img {
   display: block;
   width: 100%;
-  height: auto;            /* preserve aspect ratio */
+  height: auto;
+  /* preserve aspect ratio */
   border-radius: 10px;
-  object-fit: cover;       /* if you later constrain height, it will crop nicely */
+  object-fit: cover;
+  /* if you later constrain height, it will crop nicely */
 }
 
 /* Copy */
 .sf-copy {
   width: 100%;
 }
+
 .sf-title {
   margin: 0 0 0.5rem 0;
   text-align: center;
@@ -53,6 +69,7 @@
   font-size: clamp(1.25rem, 1rem + 1.2vw, 2rem);
   color: #0b2a3c;
 }
+
 .sf-text {
   margin: 0.25rem 0 0;
   font-size: 1rem;
@@ -61,10 +78,27 @@
   text-align: left;
 }
 
-/* Add these to @styles/Hero/Hero_Simple.css */
+/* Add/Update in @styles/Hero/Hero_Simple.css */
+
+.sf-heading-link {
+  color: inherit;
+  /* Inherit the heading color */
+  text-decoration: none;
+  /* No underline */
+  cursor: pointer;
+  /* Shows hand cursor */
+  transition: opacity 0.2s ease;
+}
+
+.sf-heading-link:hover {
+  text-decoration: none;
+  /* ENSURES no underline on hover */
+  opacity: 0.7;
+  /* Adds a slight fade so they know it's clickable */
+}
 
 /* 1. Make the Image and Heading look clickable */
-.clickable-area, 
+.clickable-area,
 .clickable-text {
   cursor: pointer;
   transition: opacity 0.2s ease;
@@ -78,9 +112,11 @@
 /* 2. Style the Button */
 .sf-button {
   display: inline-block;
-  margin-top: 16px; /* Space between text and button */
+  margin-top: 16px;
+  /* Space between text and button */
   padding: 10px 20px;
-  background-color: #007bff; /* Change to your brand color */
+  background-color: #007bff;
+  /* Change to your brand color */
   color: white;
   border: none;
   border-radius: 4px;
@@ -91,5 +127,6 @@
 }
 
 .sf-button:hover {
-  background-color: #0056b3; /* Darker shade on hover */
+  background-color: #0056b3;
+  /* Darker shade on hover */
 }

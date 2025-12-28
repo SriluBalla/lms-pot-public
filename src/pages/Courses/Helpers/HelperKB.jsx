@@ -1,4 +1,4 @@
-import CourseCard from "@components/LMS/CourseCard";
+import HeroSimple from "@hero/HeroSimple";
 import Layout from "@components/Layout/Layout";
 import HeroHeading from "@hero/HeroHeading";
 import { useNavigate } from "react-router-dom";
@@ -40,38 +40,38 @@ const HelperKB = () => {
           <hr aria-hidden="true" />
 
 
-          <CourseCard
+          <HeroSimple
             heading="SQL Queries"
-            path="/course-sql-queries"
+            imageHref="#/course-sql-queries"
             dataTestId="course-sql-queries"
             // imageSrc={`images/lms/issue/kb/SearchIssue.png`}
             // imgAlt="Test search Report"
             colorClass="helper-course"
           >
             <p> </p>
-          </CourseCard>
+          </HeroSimple>
 
-          <CourseCard
+          <HeroSimple
             heading="Browser Console & JavaScript"
-            path="/course-browser-console"
+            imageHref="#/course-browser-console"
               dataTestId="course-browser-console"
             // imageSrc={`images/lms/issue/elements/IssueParts.png`}
             // imgAlt="Test search Report"
             colorClass="helper-course"
           >
             <p> </p>
-          </CourseCard>
+          </HeroSimple>
 
-          <CourseCard
+          <HeroSimple
             heading="CURL & API / Log Analysis & Debugging"
-            path="/course-api-curl"
+            imageHref="#/course-api-curl"
               dataTestId="course-api-curl"
             // imageSrc={`images/lms/issue/screenshot/M-Best.png`}
             // imgAlt="Test search Report"
             colorClass="helper-course"
           >
             <p> </p>
-          </CourseCard>
+          </HeroSimple>
 
 
           <hr aria-hidden="true" />
