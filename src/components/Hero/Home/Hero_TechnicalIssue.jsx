@@ -19,7 +19,7 @@ function HeroTechnicalIssue() {
           "
       />
       <HeroSimple
-        imageSrc={`images/hero/TechnicalIssue.gif`}
+        imageSrc={`images/lms/issue/kb/IssueLifeCycle.png`}
         imageHref="#/kb-technical-issue/"
         imagePosition="left"
         colorClass="blue-r"
@@ -28,18 +28,14 @@ function HeroTechnicalIssue() {
         headingLevel="h1"
       >
         <p>
-          Issue and bugs have been described in many ways over the years. This
-          knowledge block standardizes the way technical issues are documented
-          and reported.
+          Issues and bugs have been described in many ways over the years. But no where has issue reporting been standardized to ensure clarity, reproducibility, and actionability. standardized. 
         </p>
         <p>
-          The Product Owner in Test (POT) steps in when the product is real, not
-          theoretical— when features are working, data is flowing, and behavior
-          can be observed, challenged, and improved. 
+          The Product Owner in Test (POT) believes if the issue cannot be described properly, it cannot be fixed properly.
         </p>
         <p>
           <strong>
-            POTs also need to master the art of documenting technical issues.
+            The POT masters the art of documenting technical issues.
           </strong>
         </p>
       </HeroSimple>

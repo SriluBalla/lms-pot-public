@@ -108,18 +108,18 @@
   border-right: 4px solid black;
 }
 
-.helper-course{
-  background: rgb(223, 246, 231);
-  border-left: 4px solid rgb(6, 151, 33);
-  border-bottom: 4px solid rgb(3, 51, 18);
+.auth-course{
+  background:  rgb(247, 185, 134);
+  border-left: 4px solid  rgb(190, 14, 43);
+  border-bottom: 4px solid rgb(52, 3, 11);
   padding: 1rem;
   margin: 0.5rem;
 }
 
 .issue-course{
-  background: rgb(246, 225, 223);
-  border-left: 4px solid rgb(239, 16, 16);
-  border-bottom: 4px solid rgb(73, 11, 11);
+  background:  rgb(247, 216, 216);
+  border-left: 4px solid red;
+  border-bottom: 4px solid  rgb(31, 3, 3);
   padding: 1rem;
   margin: 0.5rem;
 }

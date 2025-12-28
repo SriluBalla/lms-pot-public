@@ -26,12 +26,11 @@ const Authentication = () => {
       <div style={{ display: "flex", alignItems: "flex-start" }}>
         <div className="body__outline">
           <div className="main-body">
-            <HeroHeading colorClass="" heading="📘 Sample" />
+            <HeroHeading colorClass="" heading="📘 Authentication (The Gatekeeper)" />
 
             <div className="course-content-toc">
               <div style={{ width: "250px", marginLeft: "1rem" }}>
                 <TableOfContents
-                  title="📘 Sample"
                   containerSelector=".body__outline"
                   className="toc"
                   stickyOffset={STICKY_OFFSET}

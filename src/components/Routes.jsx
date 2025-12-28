@@ -38,6 +38,8 @@ import IssueVideos from "@courses/TechnicalIssue/Video/01_IssueVideos.jsx";
 
 // 🏫 Knowledge Blocks > Technical Issue Reporting
 import IdentityAccessKB from "@courses/Test_IdentityAccess/IdentityAccessKB.jsx";
+import Authentication from "@courses/Test_IdentityAccess/Authentication/01_Authentication.jsx";
+
 
 // 🏫 Knowledge Blocks > Helpers - Copy Paste - SQL, etc.
 import HelperKB from "@courses/Helpers/HelperKB.jsx";
@@ -114,15 +116,19 @@ const routes = [
     ["/issue-life-cycle", <IssueLifeCycle />],
     ["/issue-prioritization-guide", <IPMatrix />],
 
-    // Product Owner in Test
-    ["/defining-pot", <DefiningPot />],
-    ["/core-responsibilities", <CoreResponsibilities />],
-    ["/scope-skills-scaling", <ScopeSkillsScaling />],
+    // Identity Access Management
+    ["/auth-authentication", <Authentication />],
+    ["/issue-test-search", <TestSearch />],
 
     // Helpers / SQL
     ["/course-sql-queries", <SqlQueries />],
     ["/course-browser-console", <BrowserJS />],
     ["/course-api-curl", <APIcurl />],
+
+    // Product Owner in Test
+    ["/defining-pot", <DefiningPot />],
+    ["/core-responsibilities", <CoreResponsibilities />],
+    ["/scope-skills-scaling", <ScopeSkillsScaling />],
   ].map(([path, element]) => ({
     path,
     element: (

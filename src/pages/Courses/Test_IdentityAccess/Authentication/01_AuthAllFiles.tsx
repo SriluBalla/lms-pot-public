@@ -10,12 +10,12 @@ const wrap = (
   );
 };
 
-const SampleCourse = lazy(() => import("./SampleCourse"));
+const AuthCourse = lazy(() => import("./AuthCourse"));
 
 
 
 export const AuthAllFiles = [
   
-  wrap(SampleCourse), 
+  wrap(AuthCourse), 
   
 ];

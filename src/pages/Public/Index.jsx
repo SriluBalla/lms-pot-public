@@ -1,10 +1,9 @@
-import ScrollingRibbon from "@components/Hero/HeroRibbon";
-import HeroHappyPots from "@components/Hero/Home/Hero_HappyPots";
-import HeroManifesto from "@components/Hero/Home/Hero_Manifesto";
-import HeroTestingRole from "@components/Hero/Home/Hero_TestingRole";
-import HeroTechnicalIssue from "@components/Hero/Home/Hero_TechnicalIssue";
-import HeroHelpers from "@components/Hero/Home/Hero_Helpers";
-
+import HeroHappyPots from "@hero/Home/Hero_HappyPots";
+import HeroManifesto from "@hero/Home/Hero_Manifesto";
+import HeroTestingRole from "@hero/Home/Hero_TestingRole";
+import HeroTechnicalIssue from "@hero/Home/Hero_TechnicalIssue";
+import HeroIdentityAccess from "@hero/Home/Hero_IdentityAccess";
+import HeroHelpers from "@hero/Home/Hero_Helpers";
 import Layout from "@components/Layout/Layout";
 import "@styles/main.css";
 
@@ -17,16 +16,18 @@ const Home = () => {
     >
       <div className="body__outline">
         <div className="main-body">
-        
+
           <HeroHappyPots />
-          
+
           <HeroManifesto />
-          
+
           <HeroTestingRole />
-         
+
           <HeroTechnicalIssue />
 
           <HeroHelpers />
+
+          <HeroIdentityAccess />
         </div>
       </div>
     </Layout>
