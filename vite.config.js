@@ -22,6 +22,8 @@ export default defineConfig({
       "@hook": path.resolve(__dirname, "./src/hooks"),
       "@unit": path.resolve(__dirname, "./src/unitHelper"),
       "@pages": path.resolve(__dirname, "./src/pages"),
+      "@courses": path.resolve(__dirname, "./src/pages/Courses"),
+
     },
   },
   // --------------------------------
