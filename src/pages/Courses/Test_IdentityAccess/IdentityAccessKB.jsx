@@ -2,9 +2,7 @@ import HeroSimple from "@hero/HeroSimple";
 import Layout from "@components/Layout/Layout";
 import HeroHeading from "@hero/HeroHeading";
 import { useNavigate } from "react-router-dom";
-
-// import "@styles/Course/Course.css"; 
-
+import "@styles/Hero/Hero_Simple.css"; 
 
 const IdentityAccessKB = () => {
   const navigate = useNavigate();

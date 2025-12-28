@@ -1,4 +1,4 @@
-import CourseCard from "@components/LMS/CourseCard";
+import HeroSimple from "@hero/HeroSimple";
 import Layout from "@components/Layout/Layout";
 import HeroHeading from "@hero/HeroHeading";
 import { useNavigate } from "react-router-dom";
@@ -50,19 +50,19 @@ const POTCourses = () => {
             aria-labelledby="technical-issue-heading"
             data-testid="course-list-technical-issue"
           >
-            <CourseCard
+            <HeroSimple
               heading="Defining POT"
-              path="/defining-pot"
+              imageHref="#/defining-pot"
               dataTestId="defining-pot"
             />
-            <CourseCard
+            <HeroSimple
               heading="Core Responsibilities"
-              path="/core-responsibilities"
+              imageHref="#/core-responsibilities"
               dataTestId="core-responsibilities"
             />
-            <CourseCard
+            <HeroSimple
               heading="Scope, Skills, and Scaling"
-              path="/scope-skills-scaling"
+              imageHref="#/scope-skills-scaling"
               dataTestId="scope-skills-scaling"
             />
           </ul>
@@ -84,20 +84,20 @@ const POTCourses = () => {
             aria-labelledby="other-topics-heading"
             data-testid="course-list-other-heading"
           >
-            <CourseCard
+            <HeroSimple
               heading="SDLC"
-              path="/other-topics-sdlc"
+              imageHref="#/other-topics-sdlc"
               dataTestId="course-other-topics-sdlc"
             />
 
-            <CourseCard
+            <HeroSimple
               heading="SDLC - Agile"
-              path="/other-topics-sdlc-agile"
+              imageHref="#/other-topics-sdlc-agile"
               dataTestId="course-other-topics-sdlc-agile"
             />
-            <CourseCard
+            <HeroSimple
               heading="Agile Disaster Stories"
-              path="/other-topics-agile-disaster-stories"
+              imageHref="#/other-topics-agile-disaster-stories"
               dataTestId="course-other-topics-agile-disaster-stories"
             />
           </ul>
@@ -118,20 +118,20 @@ const POTCourses = () => {
             aria-labelledby="check-case-heading"
             data-testid="course-list-check-case"
           >
-            <CourseCard
+            <HeroSimple
               heading="SDLC"
-              path="/check-case-sdlc"
+              imageHref="#/check-case-sdlc"
               dataTestId="course-check-case-sdlc"
             />
 
-            <CourseCard
+            <HeroSimple
               heading="SDLC - Agile"
-              path="/check-case-sdlc-agile"
+              imageHref="#/check-case-sdlc-agile"
               dataTestId="course-check-case-sdlc-agile"
             />
-            <CourseCard
+            <HeroSimple
               heading="Agile Disaster Stories"
-              path="/check-case-agile-disaster-stories"
+              imageHref="#/check-case-agile-disaster-stories"
               dataTestId="course-check-case-agile-disaster-stories"
             />
           </ul>
@@ -152,15 +152,15 @@ const POTCourses = () => {
             data-testid="course-func-test-heading"
           >
 
-            <CourseCard
+            <HeroSimple
               heading="API Checking"
-              path="/API-types"
+              imageHref="#/API-types"
               disabled
               dataTestId="course-api-checking"
             />
-            <CourseCard
+            <HeroSimple
               heading="Functional Testing"
-              path="/functional-testing"
+              imageHref="#/functional-testing"
               disabled
               dataTestId="course-functional-testing"
             />
