@@ -27,11 +27,13 @@ function HeroIdentityAccess() {
         headingLevel="h1"
       >
 
-        <p>Many testers believe that if a user can log in with the right password and gets blocked with the wrong one, the job is done. But authentication is merely the front door.</p>
+        <p>If a user can log in with the right password and gets blocked with the wrong one, is the job done?</p>
 
-        <p>True Quality Assurance in Identity & Access Management (IAM) asks the deeper questions:</p>
+        <p>No. Authentication is merely the front door.</p>
 
-        <p>In this module, we move beyond the "Happy Path" of verifying credentials. We explore the complex lifecycle of a user session—from the moment the key turns, to the moment the connection is severed.</p>
+        <p>Product Owner in Test asks deeper questions to learn about Identity & Access Management (IAM)</p>
+
+        <p>There are no "Happy Paths" or "Negative Paths" of verifying credentials. Explore the complex lifecycle of a user session—from the moment the key turns, to the moment the connection is severed.</p>
 
         <p><strong>Identity is not just a Login Form.</strong></p>
 

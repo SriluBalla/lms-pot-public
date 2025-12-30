@@ -1,11 +1,11 @@
 import PrintButton from "@components/LMS/PrintButton";
 import Callout from "@hero/Callout";
 import CourseContent from "@hero/CourseContent";
+import IssueExample from "@hero/IssueExample";
 import HeroColumn from "@hero/HeroColumn";
 import HeroTable from "@hero/HeroTable";
 import PrsnUttar from "@hero/PrsnUttar";
 import { memo } from "react";
-const BASE = import.meta.env.BASE_URL;
 
 function SampleCourse() {
   return (
@@ -43,25 +43,123 @@ function SampleCourse() {
       </CourseContent>
 
       <HeroTable
-        heading="3️⃣ Steps to Reproduce"
-        id="core-steps"
-        colorClass="lite-blue-r"
-        headers={["Do", "Don’t"]}
-        accessors={["col1", "col2"]}
-        rows={[
-          {
-            col1:
-              "1) Go to <code>https://app.example.com</code> and sign in as <em>role</em> <strong>Standard User</strong><br/>" +
-              "2) Open <em>page</em> <strong>Cart</strong> → click <em>button</em> <strong>Add to Cart</strong><br/>" +
-              "3) Change <em>field</em> <strong>Quantity</strong> to <code>2</code> <span style='font-weight:600'>&nbsp;=&gt;&nbsp;</span> <em>field</em> <strong>Quantity</strong> shows <code>2</code>",
-            col2: "“Click around until the error appears.” • “Do the usual flow.” • Combine multiple actions in one step • Use generic labels like “button” with no name",
-          },
-          {
-            col1: "Use exact UI labels (<em>button</em> <strong>Save</strong>, <em>link</em> <strong>Continue</strong>, <em>field</em> <strong>Email</strong>) and keep naming consistent.",
-            col2: "Skip data/environment. Omit expected checks. Change labels mid-flow.",
-          },
-        ]}
-      />
+              colorClass="course-color"
+              heading="Do's and Don'ts — Minimizing Human Error in Testing"
+              id="human-error-dodont"
+              headers={["Area", "✅ Do", "⛔ Don’t"]}
+              accessors={["area", "do", "dont"]}
+              data-testid="hero-table--human-error-dodont"
+              rows={[
+                {
+                  area: "Database State",
+                  do: (
+                    <ul data-testid="list--do--database-state">
+                      <li>
+                        Inspect and validate critical DB entries before running tests.
+                      </li>
+                    </ul>
+                  ),
+                  dont: (
+                    <ul data-testid="list--dont--database-state">
+                      <li>Assume the database already contains expected values.</li>
+                    </ul>
+                  ),
+                },
+                {
+                  area: "Test Data",
+                  do: (
+                    <ul data-testid="list--do--test-data">
+                      <li>
+                        Store data in controlled locations and re-verify before use.
+                      </li>
+                      <li>Use version control for test data where possible.</li>
+                    </ul>
+                  ),
+                  dont: (
+                    <ul data-testid="list--dont--test-data">
+                      <li>
+                        Rely blindly on shared fixtures or sample data that may
+                        change.
+                      </li>
+                    </ul>
+                  ),
+                },
+                {
+                  area: "Configuration Settings",
+                  do: (
+                    <ul data-testid="list--do--config">
+                      <li>
+                        Document feature flags and environment variables per
+                        environment.
+                      </li>
+                      <li>Verify configurations at the start of each test cycle.</li>
+                    </ul>
+                  ),
+                  dont: (
+                    <ul data-testid="list--dont--config">
+                      <li>
+                        Ignore small config changes that can shift system behavior.
+                      </li>
+                    </ul>
+                  ),
+                },
+                {
+                  area: "Build Stability",
+                  do: (
+                    <ul data-testid="list--do--build-stability">
+                      <li>
+                        Confirm build stability with developers before executing
+                        tests.
+                      </li>
+                    </ul>
+                  ),
+                  dont: (
+                    <ul data-testid="list--dont--build-stability">
+                      <li>
+                        Test against unstable builds with partial or experimental
+                        code.
+                      </li>
+                    </ul>
+                  ),
+                },
+                {
+                  area: "Business Requirements",
+                  do: (
+                    <ul data-testid="list--do--requirements">
+                      <li>
+                        Track requirement changes and align tests to the latest specs.
+                      </li>
+                    </ul>
+                  ),
+                  dont: (
+                    <ul data-testid="list--dont--requirements">
+                      <li>
+                        Use outdated requirements that may mislabel correct behavior
+                        as an issue.
+                      </li>
+                    </ul>
+                  ),
+                },
+                {
+                  area: "Design Files",
+                  do: (
+                    <ul data-testid="list--do--design">
+                      <li>
+                        Verify that design files are the latest approved versions.
+                      </li>
+                    </ul>
+                  ),
+                  dont: (
+                    <ul data-testid="list--dont--design">
+                      <li>
+                        Reference outdated mock-ups or prototypes during UI/UX
+                        testing.
+                      </li>
+                    </ul>
+                  ),
+                },
+              ]}
+            />
        <PrsnUttar
                 heading="Quick Reference: Data & Prerequisites"
                 id="cheatsheet-qacontent"
@@ -112,6 +210,20 @@ function SampleCourse() {
           </>
         }
       />
+      <IssueExample
+                heading="Before: Incomplete Preconditions in Issue"
+                HeadingTag="h3"
+                className="issue-list"
+                symptom="Login loop after password reset reminder."
+                evidence="Screenshot attached (loop.png)."
+                impact="User cannot log in; potential lockout."
+                why="Unknown."
+                attach="loop.png"
+                issueTitle="User stuck in login loop"
+                expected={`User logs in successfully after entering correct credentials.`}
+                actual={`User is redirected back to login screen repeatedly.`}
+              />
+
       <PrintButton
         target="#cheat-elements-core"
         label="🖨 Print Core Elements"

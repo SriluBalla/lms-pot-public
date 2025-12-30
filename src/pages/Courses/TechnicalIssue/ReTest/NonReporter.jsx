@@ -214,7 +214,6 @@ function NonReporter() {
         ]}
       />
 
-      {/* Merged operational guidance (replacing DoDonts + ProTips) */}
       <CourseContent
         id="non-reporter-operational"
         heading="Operational Essentials"
