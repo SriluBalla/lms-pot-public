@@ -11,9 +11,10 @@ const wrap = (
 };
 
 const AuthIntro = lazy(() => import("./AuthIntro"));
+const AuthCore = lazy(() => import("./AuthCore"));
 
 export const AuthAllFiles = [
   
   wrap(AuthIntro), 
-  
+  wrap(AuthCore), 
 ];

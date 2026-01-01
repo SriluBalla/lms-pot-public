@@ -124,6 +124,14 @@
   margin: 0.5rem;
 }
 
+.helper-course{
+  background:  rgb(216, 247, 227);
+  border-left: 4px solid rgb(20, 150, 44);
+  border-bottom: 4px solid  rgb(5, 31, 3);
+  padding: 1rem;
+  margin: 0.5rem;
+}
+
 .issue-example {
   background: rgb(244, 245, 216);
   border-left: 4px solid rgb(239, 16, 16);
