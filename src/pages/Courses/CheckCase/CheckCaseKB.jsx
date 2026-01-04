@@ -3,7 +3,7 @@ import Layout from "@components/Layout/Layout";
 import HeroHeading from "@hero/HeroHeading";
 import { useNavigate } from "react-router-dom";
 
-const HelperKB = () => {
+const CheckCaseKB = () => {
   const navigate = useNavigate();
 
   const handleClick = (path, disabled) => {
@@ -17,7 +17,6 @@ const HelperKB = () => {
       heading="Courses"
       description="Browse available courses"
       keywords={["courses", "learning", "online"]}
-      image={`${import.meta.env.BASE_URL}images/auth/register-banner.png`}
     >
       <div
         className="body__outline"
@@ -31,22 +30,20 @@ const HelperKB = () => {
           aria-labelledby="knowledge-paths"
         >
           <HeroHeading
-            heading="Copy Paste Helpers"
-            id="copy-paste-helpers"
-            dataTestId="heading-copy-paste-helpers"
+            heading="📚 Check Case Design and Documentation"
+            id="check-case-kb"
+            dataTestId="heading-check-case-kb"
           />
-
 
           <hr aria-hidden="true" />
 
-
           <HeroSimple
-            heading="SQL Queries"
-            imageHref="#/course-sql-queries"
-            dataTestId="course-sql-queries"
-            // imageSrc={`images/lms/issue/kb/SearchIssue.png`}
-            // imgAlt="Test search Report"
-            colorClass="helper-course"
+            heading="Product Lifecycle"
+            imageHref="#/check-case-product-life-cycle"
+            dataTestId="check-case-product-life-cycle"
+            imageSrc={`images/lms/issue/kb/SearchIssue.png`}
+            imgAlt="Test search Report"
+            colorClass="check-course"
           >
             <p> </p>
           </HeroSimple>
@@ -57,7 +54,7 @@ const HelperKB = () => {
               dataTestId="course-browser-console"
             // imageSrc={`images/lms/issue/elements/IssueParts.png`}
             // imgAlt="Test search Report"
-            colorClass="helper-course"
+            colorClass="check-course"
           >
             <p> </p>
           </HeroSimple>
@@ -68,11 +65,10 @@ const HelperKB = () => {
               dataTestId="course-api-curl"
             // imageSrc={`images/lms/issue/screenshot/M-Best.png`}
             // imgAlt="Test search Report"
-            colorClass="helper-course"
+            colorClass="check-course"
           >
             <p> </p>
           </HeroSimple>
-
 
           <hr aria-hidden="true" />
 
@@ -82,4 +78,4 @@ const HelperKB = () => {
   );
 };
 
-export default HelperKB;
+export default CheckCaseKB;

@@ -1,0 +1,133 @@
+import PrintButton from "@components/LMS/PrintButton";
+import Callout from "@hero/Callout";
+import CourseContent from "@hero/CourseContent";
+import HeroColumn from "@hero/HeroColumn";
+import HeroTable from "@hero/HeroTable";
+import { memo } from "react";
+
+function ProductIntro() {
+  return (
+    <>
+      <CourseContent
+        imageSrc={`images/lms/checkcase/productlife/ProductLifecycle.png`}
+        imageAlt="Product Life Cycle Illustration"
+        id="product-lifecycle-intro"
+      >
+        <p>
+          The Product Life Cycle (PLC) defines the stages a product moves through from its initial conception to its eventual withdrawal from the market. Understanding these stages is essential for a Product Owner in Test (POT) to align testing strategies with business objectives.
+        </p>
+
+        <p>
+          Rather than viewing testing as a phase that occurs only after code is written, a POT integrates into the ecosystem at any point on the curve. The focus is on "reducing ambiguity" and "optimizing the feedback loop" based on the product's current maturity.
+        </p>
+
+        <Callout type="info" title="The POT Perspective" compact>
+          The role of a Product Owner in Test is to serve as a quality consultant. The objective is to leverage existing artifacts and people to protect the product's value, regardless of the entry point.
+        </Callout>
+      </CourseContent>
+
+      <HeroColumn
+        heading="The POT Strategic Shift"
+        colorClass="lite-blue"
+        notes="A Product Owner in Test (POT) does not wait for a 'Ready for Test' status. The scope is to proactively map the product's health and logic, regardless of the current development phase."
+        columns={[
+          {
+            title: "Traditional QA Entry:",
+            colorClass: "red-c",
+            content: (
+              <>
+                <ul>
+                  <li>Waits for requirements to be finalized before reviewing.</li>
+                  <li>Focuses on verifying code against specific Jira tickets.</li>
+                  <li>Measures success by the number of bugs found or test cases executed.</li>
+                  <li>Operates primarily within the 'Testing' phase of the SDLC.</li>
+                </ul>
+              </>
+            ),
+          },
+          {
+            title: "POiT Entry (Any Stage):",
+            colorClass: "green-c",
+            content: (
+              <>
+                <ul>
+                  <li>
+                    <strong>Audits Logic:</strong> Identifies gaps in PRDs and mocks during the Intro phase.
+                  </li>
+                  <li>
+                    <strong>Protects Value:</strong> Prioritizes automation for the "Golden Path" during Growth.
+                  </li>
+                  <li>
+                    <strong>Monitors Reality:</strong> Uses production logs and analytics in Maturity to guide testing.
+                  </li>
+                  <li>
+                    <strong>Preserves Knowledge:</strong> Documents system behavior and migration risks during Decline.
+                  </li>
+                  <li>
+                    <strong>Enables Teams:</strong> Focuses on making the product testable and the process efficient.
+                  </li>
+                </ul>
+              </>
+            ),
+          },
+        ]}
+      />
+
+      <HeroTable
+        colorClass="course-color"
+        heading="Knowledge Acquisition by PLC Stage"
+        id="plc-stage-artifacts"
+        headers={["PLC Phase", "Primary Truth Source", "Strategic Partners"]}
+        accessors={["phase", "artifacts", "partners"]}
+        rows={[
+          {
+            phase: "Introduction",
+            artifacts: (
+              <ul>
+                <li>Project Charter & Vision</li>
+                <li>Lean Canvas & PRDs</li>
+                <li>Figma Prototypes</li>
+              </ul>
+            ),
+            partners: "Product Managers, UX Designers",
+          },
+          {
+            phase: "Growth",
+            artifacts: (
+              <ul>
+                <li>Active JIRA/Backlog</li>
+                <li>API Specifications</li>
+                <li>Automation Suites</li>
+              </ul>
+            ),
+            partners: "Developers, DevOps, Support",
+          },
+          {
+            phase: "Maturity",
+            artifacts: (
+              <ul>
+                <li>Sentry/Datadog Logs</li>
+                <li>Usage Analytics</li>
+                <li>SLA/Compliance Docs</li>
+              </ul>
+            ),
+            partners: "SREs, Data Analysts",
+          },
+          {
+            phase: "Decline",
+            artifacts: (
+              <ul>
+                <li>Migration Mappings</li>
+                <li>Legacy Bug Backlog</li>
+                <li>Legal/GDPR Specs</li>
+              </ul>
+            ),
+            partners: "Migration Teams, Legal Counsel",
+          },
+        ]}
+      />
+    </>
+  );
+}
+
+export default memo(ProductIntro);

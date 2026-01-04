@@ -116,6 +116,14 @@
   margin: 0.5rem;
 }
 
+.check-course{
+  background:  rgb(247, 247, 180);
+  border-left: 4px solid yellow;
+  border-bottom: 4px solid  orange;
+  padding: 1rem;
+  margin: 0.5rem;
+}
+
 .issue-course{
   background:  rgb(247, 216, 216);
   border-left: 4px solid red;

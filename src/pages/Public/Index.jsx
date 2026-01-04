@@ -6,6 +6,7 @@ import HeroIdentityAccess from "@hero/Home/Hero_IdentityAccess";
 import HeroHelpers from "@hero/Home/Hero_Helpers";
 import Layout from "@components/Layout/Layout";
 import "@styles/main.css";
+import Hero_CheckCase from "@/components/Hero/Home/Hero_CheckCase";
 
 const Home = () => {
   return (
@@ -27,7 +28,8 @@ const Home = () => {
 
           <HeroHelpers />
 
-          <HeroIdentityAccess />
+          <Hero_CheckCase />
+          {/* <HeroIdentityAccess /> */}
         </div>
       </div>
     </Layout>

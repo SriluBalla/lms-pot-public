@@ -40,6 +40,10 @@ import IssueVideos from "@courses/TechnicalIssue/Video/01_IssueVideos.jsx";
 import IdentityAccessKB from "@courses/Test_IdentityAccess/IdentityAccessKB.jsx";
 import Authentication from "@courses/Test_IdentityAccess/Authentication/01_Authentication.jsx";
 
+// 🏫 Knowledge Blocks > Technical Issue Reporting
+import CheckCaseKB from "@courses/CheckCase/CheckCaseKB.jsx";
+import ProductLifeCycle from "@courses/CheckCase/ProductLifeCycle/01_ProductLife.jsx";
+
 
 // 🏫 Knowledge Blocks > Helpers - Copy Paste - SQL, etc.
 import HelperKB from "@courses/Helpers/HelperKB.jsx";
@@ -83,7 +87,7 @@ const routes = [
   { path: "/kb-technical-issue", element: <TechnicalIssueKB /> },
   { path: "/kb-helpers", element: <HelperKB /> },
   { path: "/kb-identity-access", element: <IdentityAccessKB /> },
-
+  { path: "/kb-check-case", element: <CheckCaseKB /> },
   // 🔐 Auth}
 
 
@@ -124,6 +128,10 @@ const routes = [
     ["/course-sql-queries", <SqlQueries />],
     ["/course-browser-console", <BrowserJS />],
     ["/course-api-curl", <APIcurl />],
+
+     // Check Case Design and Documentation
+    ["/check-case-product-life-cycle", <ProductLifeCycle />],
+   
 
     // Product Owner in Test
     ["/defining-pot", <DefiningPot />],
