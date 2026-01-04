@@ -29,7 +29,8 @@ function ProductIntro() {
       <HeroColumn
         heading="The POT Strategic Shift"
         colorClass="lite-blue"
-        notes="A Product Owner in Test (POT) does not wait for a 'Ready for Test' status. The scope is to proactively map the product's health and logic, regardless of the current development phase."
+        notes="A Product Owner in Test (POT) does not wait for a 'Ready for Test' status. The scope is to proactively map the product's health and logic, regardless of the current development phase.
+        A POT ocuses on the PRODUCT, not just the project process. They use deep software expertise to ensure the 'Golden Path' logic is secured against future conflicts."
         columns={[
           {
             title: "Traditional QA Entry:",
@@ -77,30 +78,30 @@ function ProductIntro() {
         colorClass="course-color"
         heading="Knowledge Acquisition by Product Life Cycle Stages"
         id="plc-stage-artifacts"
-        headers={["PLC Phase", "Primary Truth Source", "Strategic Partners"]}
+        headers={["PLC Phase", "POT Truth Source", "Strategic Partners"]}
         accessors={["phase", "artifacts", "partners"]}
         rows={[
           {
             phase: "Introduction",
             artifacts: (
-              <ul>
-                <li>Project Charter & Vision</li>
-                <li>Lean Canvas & PRDs</li>
-                <li>Figma Prototypes</li>
+               <ul>
+                <li>System Architecture & DB Schemas </li>
+                <li>API Specifications & Contracts </li>
+                <li>PRDs & Lean Canvas </li>
               </ul>
             ),
-            partners: "Product Managers, UX Designers",
+            partners: "Architects, Lead Devs, Product Managers ",
           },
           {
             phase: "Growth",
             artifacts: (
-              <ul>
-                <li>Active JIRA/Backlog</li>
-                <li>API Specifications</li>
-                <li>Automation Suites</li>
+               <ul>
+                <li>Source Code & Unit Tests </li>
+                <li>Active JIRA/Backlog </li>
+                <li>Automation Integration points </li>
               </ul>
             ),
-            partners: "Developers, DevOps, Support",
+            partners: "Developers, DevOps, Support Engineers",
           },
           {
             phase: "Maturity",
@@ -118,7 +119,7 @@ function ProductIntro() {
             artifacts: (
               <ul>
                 <li>Migration Mappings</li>
-                <li>Legacy Bug Backlog</li>
+                <li>Legacy Bug Backlog, Legacy Knowledge Wikis</li>
                 <li>Legal/GDPR Specs</li>
               </ul>
             ),
