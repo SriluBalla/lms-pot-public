@@ -11,11 +11,18 @@ const wrap = (
 };
 
 const ProductIntro = lazy(() => import("./ProductIntro"));
-
-
+const PhaseOneIntro = lazy(() => import("./PhaseOneIntro"));
+const PhaseTwoGrowth = lazy(() => import("./PhaseTwoGrowth"));
+const PhaseThreeMaturity = lazy(() => import("./PhaseThreeMaturity"));
+const PhaseFourDecline = lazy(() => import("./PhaseFourDecline"));
+const PLCheatSheet = lazy(() => import("./PLCheatSheet"));
 
 export const ProductLifeAllFiles = [
   
   wrap(ProductIntro), 
-  
+  wrap(PhaseOneIntro),
+  wrap(PhaseTwoGrowth),
+  wrap(PhaseThreeMaturity),
+  wrap(PhaseFourDecline),
+  wrap(PLCheatSheet),
 ];

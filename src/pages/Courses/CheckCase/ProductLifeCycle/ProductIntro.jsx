@@ -9,8 +9,8 @@ function ProductIntro() {
   return (
     <>
       <CourseContent
-        imageSrc={`images/lms/checkcase/productlife/ProductLifecycle.png`}
-        imageAlt="Product Life Cycle Illustration"
+        imageSrc={`images/lms/checkcase/productlife/SPLC.png`}
+        imageAlt="Software Product Life Cycle"
         id="product-lifecycle-intro"
       >
         <p>
@@ -75,7 +75,7 @@ function ProductIntro() {
 
       <HeroTable
         colorClass="course-color"
-        heading="Knowledge Acquisition by PLC Stage"
+        heading="Knowledge Acquisition by Product Life Cycle Stages"
         id="plc-stage-artifacts"
         headers={["PLC Phase", "Primary Truth Source", "Strategic Partners"]}
         accessors={["phase", "artifacts", "partners"]}
