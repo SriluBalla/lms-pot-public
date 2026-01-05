@@ -36,21 +36,20 @@ import ScreenShotAdvanced from "@courses/TechnicalIssue/ScreenShotsAdvanced/01_S
 import TestSearch from "@courses/TechnicalIssue/TestSearch/01_TestSearch.jsx";
 import IssueVideos from "@courses/TechnicalIssue/Video/01_IssueVideos.jsx";
 
-// 🏫 Knowledge Blocks > Technical Issue Reporting
-import IdentityAccessKB from "@courses/Test_IdentityAccess/IdentityAccessKB.jsx";
-import Authentication from "@courses/Test_IdentityAccess/Authentication/01_Authentication.jsx";
-
-// 🏫 Knowledge Blocks > Technical Issue Reporting
+// 🏫 Knowledge Blocks > Product Based Check Cases
 import CheckCaseKB from "@courses/CheckCase/CheckCaseKB.jsx";
 import ProductLifeCycle from "@courses/CheckCase/ProductLifeCycle/01_ProductLife.jsx";
+import TCvsCC from "@courses/CheckCase/TCvsCC/01_TCvsCC.jsx";
 
+// 🏫 Knowledge Blocks > Testing - Authentication 
+import IdentityAccessKB from "@courses/Test_IdentityAccess/IdentityAccessKB.jsx";
+import Authentication from "@courses/Test_IdentityAccess/Authentication/01_Authentication.jsx";
 
 // 🏫 Knowledge Blocks > Helpers - Copy Paste - SQL, etc.
 import HelperKB from "@courses/Helpers/HelperKB.jsx";
 import APIcurl from "@courses/Helpers/APICurl/01_APIcurl.jsx";
 import BrowserJS from "@courses/Helpers/BrowserJs/01_BrowserJS.jsx";
 import SqlQueries from "@courses/Helpers/SqlQueries/01_SqlQueries.jsx";
-
 
 // 🔐 Auth Pages
 import Register from "@pages/Auth/Register.jsx";
@@ -120,6 +119,10 @@ const routes = [
     ["/issue-life-cycle", <IssueLifeCycle />],
     ["/issue-prioritization-guide", <IPMatrix />],
 
+     // Product based Check Case Design and Documentation
+    ["/check-case-product-life-cycle", <ProductLifeCycle />],
+    ["/check-case-tc-vs-cc", <TCvsCC />],
+    
     // Identity Access Management
     ["/auth-authentication", <Authentication />],
     ["/issue-test-search", <TestSearch />],
@@ -129,9 +132,6 @@ const routes = [
     ["/course-browser-console", <BrowserJS />],
     ["/course-api-curl", <APIcurl />],
 
-     // Check Case Design and Documentation
-    ["/check-case-product-life-cycle", <ProductLifeCycle />],
-   
 
     // Product Owner in Test
     ["/defining-pot", <DefiningPot />],

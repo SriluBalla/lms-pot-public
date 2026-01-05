@@ -49,14 +49,22 @@ const CheckCaseKB = () => {
           </HeroSimple>
 
           <HeroSimple
-            heading="Browser Console & JavaScript"
-            imageHref="#/course-browser-console"
-            dataTestId="course-browser-console"
-            // imageSrc={`images/lms/issue/elements/IssueParts.png`}
-            // imgAlt="Test search Report"
+            heading="Test Case vs Check Case"
+            imageHref="#/check-case-tc-vs-cc"
+            dataTestId="course-check-case-tc-vs-cc"
+            imageSrc={`images/lms/checkcase/tcvscc/TCvsCC.png`}
+            imgAlt="Test Case vs Check Case"
             colorClass="check-course"
           >
-            <p> </p>
+            <p>
+              Software quality practices have long been a "hand-me-down" from the manufacturing era.
+              In manufacturing, a stable design is locked in before production, and a checklist is used to validate that the output matches the original blueprint.
+              However, software is unique; it is developed only once and is constantly evolving.
+            </p>
+
+            <p>
+              To bridge this gap, the POT framework introduces the <strong> Check Case</strong> to capture the dynamic nature of software products.
+            </p>
           </HeroSimple>
 
           <HeroSimple
