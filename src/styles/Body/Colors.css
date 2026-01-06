@@ -117,9 +117,9 @@
 }
 
 .check-course{
-  background:  rgb(247, 247, 180);
-  border-left: 4px solid yellow;
-  border-bottom: 4px solid  orange;
+  background:  rgb(240, 246, 215);
+  border-left: 4px solid rgb(206, 240, 133);
+  border-bottom: 4px solid  rgb(141, 232, 88);
   padding: 1rem;
   margin: 0.5rem;
 }

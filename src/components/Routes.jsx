@@ -10,7 +10,6 @@ import Why from "@pages/Public/Why.jsx";
 
 // 🏫 Knowledge Blocks
 import POTCourses from "@courses/POTCourses.jsx";
-import QCHistory from "@courses/QaQcHistory/01_QC-History.jsx";
 import SampleCourse from "@courses/Sample/01_Sample.jsx";
 
 // 🏫 Knowledge Blocks > Product Owner in Test
@@ -39,6 +38,7 @@ import IssueVideos from "@courses/TechnicalIssue/Video/01_IssueVideos.jsx";
 // 🏫 Knowledge Blocks > Product Based Check Cases
 import CheckCaseKB from "@courses/CheckCase/CheckCaseKB.jsx";
 import ProductLifeCycle from "@courses/CheckCase/ProductLifeCycle/01_ProductLife.jsx";
+import QCHistory from "@courses/CheckCase/QaQcHistory/01_QC-History.jsx";
 import TCvsCC from "@courses/CheckCase/TCvsCC/01_TCvsCC.jsx";
 
 // 🏫 Knowledge Blocks > Testing - Authentication 
@@ -100,7 +100,6 @@ const routes = [
     ["/knowledge-paths", <POTCourses />],
     ["/pot-roadmap", <PotRoadMapPage />],
     ["/sample-course", <SampleCourse />],
-    ["/qc-history", <QCHistory />],
 
     // Other Topics
     ["/other-topics-sdlc", <SDLC />],
@@ -121,7 +120,9 @@ const routes = [
 
      // Product based Check Case Design and Documentation
     ["/check-case-product-life-cycle", <ProductLifeCycle />],
+    ["/check-case-qc-history", <QCHistory />],
     ["/check-case-tc-vs-cc", <TCvsCC />],
+
     
     // Identity Access Management
     ["/auth-authentication", <Authentication />],
