@@ -7,7 +7,6 @@ export default function Introduction() {
     <>
       <CourseContent
         imageSrc={`images/lms/qc-history/Pharmacy.png`}
-        colorClass="lite-blue-r"
         imageAlt="Manufacturing Quality Control"
         heading="Quality Control (QC) in Manufacturing"
         headingLevel="h1"
@@ -30,7 +29,6 @@ export default function Introduction() {
       </CourseContent>
 
       <CourseContent
-        colorClass="lite-blue-r"
         heading="The Origin of Quality Control"
         headingLevel="h1"
         id="origin-of-qc"
@@ -120,7 +118,6 @@ export default function Introduction() {
       <CourseContent
         imageSrc={`images/lms/qc-history/QC-Manufacturing.png`}
         imageAlt="Quality Control in Manufacturing"
-        colorClass="lite-blue-r"
         heading="Key Aspects of Quality Control in Manufacturing"
         headingLevel="h3"
         id="manufacturing-qc-key-aspects"
@@ -188,7 +185,7 @@ export default function Introduction() {
       <HeroTable
         heading="QC in Manufacturing"
         id="qc-benefits"
-        colorClass="lite-blue-r"
+        colorClass="course-color"
         headers={["Benefit", "Why It Matters", "Example in Manufacturing"]}
         accessors={["col1", "col2", "col3"]}
         rows={[
@@ -227,7 +224,6 @@ export default function Introduction() {
       <CourseContent
         imageSrc={`images/lms/qc-history/IceCream.png`}
         imageAlt="Quality Control in Manufacturing"
-        colorClass="lite-blue-r"
         heading="Manufacturing R&amp;D and the Role of QC Checklists"
         id="manufacturing-rd-qc"
       >

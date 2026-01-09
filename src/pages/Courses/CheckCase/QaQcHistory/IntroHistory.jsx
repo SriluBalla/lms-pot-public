@@ -13,6 +13,17 @@ export default function Introduction() {
         headingLevel="h1"
         id="manufacturing-qc"
       >
+
+        <p>
+          {" "}
+          Quality Assurance (QA) in software may feel like a purely modern
+          discipline, but its roots stretch back to the manufacturing floors and
+          pharmaceutical laboratories of the last century. Much like Scrum and
+          Agile borrowed concepts from lean production, today’s QA processes
+          evolved directly from the quality control methodologies developed for
+          physical goods.{" "}
+        </p>{" "}
+
         <p>
           Quality control (QC) in manufacturing is the systematic process of
           ensuring products meet pre-defined quality standards and
@@ -35,15 +46,7 @@ export default function Introduction() {
         headingLevel="h1"
         id="origin-of-qc"
       >
-        <p>
-          {" "}
-          Quality Assurance (QA) in software may feel like a purely modern
-          discipline, but its roots stretch back to the manufacturing floors and
-          pharmaceutical laboratories of the last century. Much like Scrum and
-          Agile borrowed concepts from lean production, today’s QA processes
-          evolved directly from the quality control methodologies developed for
-          physical goods.{" "}
-        </p>{" "}
+
         <h3>From Factory Floors to Checklists</h3>{" "}
         <p>
           {" "}

@@ -83,16 +83,33 @@ const routes = [
   { path: "/qa-to-pot", element: <QAtoPot /> },
   { path: "/why/*", element: <Why /> },
   { path: "/pot-manifesto", element: <PotManifesto /> },
+  
+  // Moved to Public: Technical Issue Reporting
   { path: "/kb-technical-issue", element: <TechnicalIssueKB /> },
+  { path: "/issue-test-search", element: <TestSearch /> },
+  { path: "/issue-technical-report", element: <ElementsOfIssue /> },
+  { path: "/issue-screen-shots", element: <ScreenShot /> },
+  { path: "/issue-screen-shots-advanced", element: <ScreenShotAdvanced /> },
+  { path: "/issue-videos", element: <IssueVideos /> },
+  { path: "/issue-logs-files", element: <AttachLogFiles /> },
+  { path: "/issue-data-prereq", element: <DataPreReq /> },
+  { path: "/issue-retest-report", element: <RetestReport /> },
+  { path: "/issue-life-cycle", element: <IssueLifeCycle /> },
+  { path: "/issue-prioritization-guide", element: <IPMatrix /> },
+
+  // Moved to Public: Product based Check Case Design and Documentation
+  { path: "/kb-check-case", element: <CheckCaseKB /> },
+  { path: "/check-case-product-life-cycle", element: <ProductLifeCycle /> },
+  { path: "/check-case-qc-history", element: <QCHistory /> },
+  { path: "/check-case-tc-vs-cc", element: <TCvsCC /> },
+
   { path: "/kb-helpers", element: <HelperKB /> },
   { path: "/kb-identity-access", element: <IdentityAccessKB /> },
-  { path: "/kb-check-case", element: <CheckCaseKB /> },
-  // 🔐 Auth}
-
+  
+  // 🔐 Auth
 
   // All other Public pages require a logged-in user (wrap with ProtectedRoute)
   ...[
-
     ["/practice-chapter-quiz", <ChapterQuizPractice />],
     ["/*", <NotFound />],
 
@@ -106,33 +123,13 @@ const routes = [
     ["/other-topics-sdlc-agile", <AgileSdlc />],
     ["/other-topics-agile-disaster-stories", <AgileStories />],
 
-    // Technical Issue Reporting
-    ["/issue-test-search", <TestSearch />],
-    ["/issue-technical-report", <ElementsOfIssue />],
-    ["/issue-screen-shots", <ScreenShot />],
-    ["/issue-screen-shots-advanced", <ScreenShotAdvanced />],
-    ["/issue-videos", <IssueVideos />],
-    ["/issue-logs-files", <AttachLogFiles />],
-    ["/issue-data-prereq", <DataPreReq />],
-    ["/issue-retest-report", <RetestReport />],
-    ["/issue-life-cycle", <IssueLifeCycle />],
-    ["/issue-prioritization-guide", <IPMatrix />],
-
-     // Product based Check Case Design and Documentation
-    ["/check-case-product-life-cycle", <ProductLifeCycle />],
-    ["/check-case-qc-history", <QCHistory />],
-    ["/check-case-tc-vs-cc", <TCvsCC />],
-
-    
-    // Identity Access Management
-    ["/auth-authentication", <Authentication />],
-    ["/issue-test-search", <TestSearch />],
-
     // Helpers / SQL
     ["/course-sql-queries", <SqlQueries />],
     ["/course-browser-console", <BrowserJS />],
     ["/course-api-curl", <APIcurl />],
 
+    // Identity Access Management
+    ["/auth-authentication", <Authentication />],
 
     // Product Owner in Test
     ["/defining-pot", <DefiningPot />],

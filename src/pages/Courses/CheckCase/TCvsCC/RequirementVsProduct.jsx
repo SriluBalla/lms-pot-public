@@ -11,7 +11,6 @@ function RequirementVsProduct() {
         imageSrc={`images/lms/checkcase/tcvscc/TCvsCC.png`}
         imageAlt="Exploratory Testing vs Systematic Checking"
         imagePosition="right"
-        colorClass="lite-blue-r"
         heading="Requirement-Assumed vs. Product-Explored"
         headingLevel="h1"
         id="requirement-vs-product"
@@ -38,7 +37,7 @@ function RequirementVsProduct() {
 
       <HeroColumn
         heading="The Methodology Gap"
-        colorClass="lite-blue-r"
+        colorClass="course-color"
         notes="Requirement-based testing creates 'Tunnel Vision,' whereas Product-based checking ensures 'Holistic Quality'."
         columns={[
           {
@@ -103,9 +102,7 @@ function RequirementVsProduct() {
       />
 
       <CourseContent
-        colorClass="lite-blue-r"
         heading="Understanding the 'Robot' Mindset"
-        headingLevel="h2"
         id="robot-mindset"
       >
         <p>

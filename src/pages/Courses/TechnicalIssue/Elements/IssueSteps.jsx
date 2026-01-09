@@ -126,7 +126,7 @@ function IssueSteps() {
       >
         <p>
           In cases where the issue involves a lengthy or complex set of steps,
-          it may be more practical to reference the test case or multiple test
+          it may be more practical to reference the check case or multiple check
           cases that already outline all the steps. Providing a link to the
           check case in the issue description allows team members to access all
           necessary details without overwhelming the report with excessive

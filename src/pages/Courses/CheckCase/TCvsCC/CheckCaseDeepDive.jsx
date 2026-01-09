@@ -14,7 +14,7 @@ function CheckCaseDeepDive() {
         id="check-case-shift"
       >
         <p>
-          To address the gaps left by traditional manufacturing-derived testing,
+          To address the gaps left by traditional manufacturing-derived test cases,
           the <strong>Product Owner in Test (POT)</strong> framework introduces the <strong>Check Case</strong>.
           Unlike a traditional test case, which is a prediction of how a requirement should work,
           a Check Case is a record of how the product <em>actually</em> behaves.
@@ -28,7 +28,7 @@ function CheckCaseDeepDive() {
 
       <HeroColumn
         heading="The Fallacy of Requirement-Assumed Test Cases"
-        colorClass="lite-blue-r"
+        colorClass="course-color"
         notes="Traditional software testing often mirrors manufacturing by creating documentation as soon as requirements are signed off."
         columns={[
           {
@@ -64,9 +64,7 @@ function CheckCaseDeepDive() {
 
 
       <CourseContent
-        colorClass="lite-blue-r"
         heading="Talk to the Robot (Language)"
-        headingLevel="h2"
         id="robot-language"
       >
         <p>
@@ -122,22 +120,18 @@ function CheckCaseDeepDive() {
       />
 
       <CourseContent
-        colorClass="lite-blue-r"
         heading="Deep Verification: GUI & Data"
-        headingLevel="h2"
         id="deep-verification"
       >
         <p>
           While traditional cases check for "success," Check Cases verify the
-          <strong>sanctity of the system</strong>.
+          <strong> sanctity of the system</strong>.
         </p>
 
         <ul>
           <li><strong>WYSWIG Results:</strong> Use "What You See Is What I Get" descriptions, verifying page titles, logos, and error messages verbatim.</li>
-          <li><strong>SQL Verification:</strong> Provide exact SQL queries to verify data in the database (e.g., <code>SELECT * FROM Users WHERE username = '...'</code>).</li>
+          <li><strong> SQL Verification:</strong> Provide exact SQL queries to verify data in the database (e.g., <code>SELECT * FROM Users WHERE username = '...'</code>).</li>
         </ul>
-      </CourseContent>
-
 
       <IssueExample
         heading="The Transformation: From Vague to Precise"
@@ -155,6 +149,7 @@ function CheckCaseDeepDive() {
         Vague credentials and undefined "success" criteria lead to inconsistent
         testing results across different team members.
       </Callout>
+</CourseContent>
 
       <CourseContent
         heading="The Bottleneck: Why Traditional Test Execution Fails"
@@ -186,7 +181,7 @@ function CheckCaseDeepDive() {
 
       <HeroColumn
         heading="Common Execution Headaches"
-        colorClass="lite-blue-r"
+        colorClass="course-color"
         notes="Vague documentation and missing data are the primary causes of execution fatigue."
         columns={[
           {
@@ -219,9 +214,7 @@ function CheckCaseDeepDive() {
       />
 
       <CourseContent
-        colorClass="lite-blue-r"
         heading="The POT Solution: Standardized Execution"
-        headingLevel="h2"
         id="pot-solution"
       >
         <p>

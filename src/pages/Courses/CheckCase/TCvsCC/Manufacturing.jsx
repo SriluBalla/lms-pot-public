@@ -8,7 +8,7 @@ export default function Manufacture() {
       <HeroTable
         heading="Benefits of Quality Control"
         id="qc-benefits"
-        colorClass="lite-blue-r"
+        colorClass="course-color"
         headers={["Benefit", "Why It Matters", "Example in Manufacturing"]}
         accessors={["col1", "col2", "col3"]}
         rows={[
@@ -25,7 +25,7 @@ export default function Manufacture() {
         ]}
       />
       <HeroColumn
-        colorClass="blue"
+        colorClass="course-color"
         heading="Manufacturing R&amp;D Life Cycle vs Software Development Life Cycle"
         columns={[
           {
