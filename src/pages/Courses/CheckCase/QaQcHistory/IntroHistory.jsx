@@ -134,7 +134,7 @@ export default function Introduction() {
             <b>Checking:</b> Products are examined at multiple points along the
             production line—via visual inspection, mechanical testing, or
             chemical/material analysis—to ensure compliance with requirements.
-            <i>Example:</i> In electronics, solder joints are inspected under
+            <em>Example:</em> In electronics, solder joints are inspected under
             microscopes; in pharmaceuticals, chemical composition is tested to
             meet FDA standards.
           </li>

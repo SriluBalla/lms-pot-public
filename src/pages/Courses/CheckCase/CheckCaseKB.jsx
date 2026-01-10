@@ -82,17 +82,16 @@ const CheckCaseKB = () => {
             <p> The Software Product Life Cycle (SPLC) represents the developmental journey of a product from its initial conceptualization through to its eventual retirement or migration. Regardless of the entry point, a Product Owner in Test (POT) must prioritize the acquisition of high-fidelity inputs—such as logic models, technical contracts, or production telemetry—to ensure they can proactively protect the system's "Golden Path" and maintain a shared understanding of success across the team. </p>
           </HeroSimple>
 
-
-
-          <HeroSimple
-            heading="CURL & API / Log Analysis & Debugging"
-            imageHref="#/course-api-curl"
-            dataTestId="course-api-curl"
-            // imageSrc={`images/lms/issue/screenshot/M-Best.png`}
-            // imgAlt="Test search Report"
+        <HeroSimple
+            heading="Elements of a Check Case"
+            imageHref="#/check-case-elements"
+            dataTestId="check-case-elements"
+            imageSrc={`images/lms/checkcase/kb/CCElements.png`}
+            imgAlt="Software Check Case"
             colorClass="check-course"
           >
-            <p> </p>
+            <p> A Check case has 3 Required elements and 3 Optional elements. Find out what they are
+           </p>
           </HeroSimple>
 
           <hr aria-hidden="true" />

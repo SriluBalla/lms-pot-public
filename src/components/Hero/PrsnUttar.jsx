@@ -26,7 +26,7 @@ export default function PrsnUttar({
     >
       {heading && (
         <HeadingTag className="title">
-          Prasna Uttar — {heading}
+          Prsn Uttar — {heading}
         </HeadingTag>
       )}
 

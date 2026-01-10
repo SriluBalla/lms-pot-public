@@ -42,7 +42,7 @@ function WeaponizedVelocity() {
                         Jeff’s team consistently ranks lowest. Rakesh publicly questions Jeff’s manager, demanding to know why Jeff's team is <strong>lacking efficiency.</strong> Under this pressure, Jeff recognizes the system is flawed: a complex story point requiring weeks of security work scores the same as a simple marketing story point on Rakesh's chart.
                     </p>
                     <p>
-                        To avoid public humiliation and defend her manager, Jeff starts lobbying Annie (PO) to break down difficult, large stories into many smaller, less realistic chunks. The goal is no longer to deliver integrated customer value, but solely to <i>inflate</i> the visible number of <strong>"Done" items</strong> and thus the team's velocity score.
+                        To avoid public humiliation and defend her manager, Jeff starts lobbying Annie (PO) to break down difficult, large stories into many smaller, less realistic chunks. The goal is no longer to deliver integrated customer value, but solely to <em>inflate</em> the visible number of <strong>"Done" items</strong> and thus the team's velocity score.
                     </p>
 
                     <Callout type="warning" title="The Failure and Principles Betrayed">

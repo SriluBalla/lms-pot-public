@@ -216,7 +216,7 @@ const QAtoPOT = () => {
                   <>
                     The POT is independent of the engineering or product team.
                     The POT owns nothing but the product — not the team, not the
-                    release gates, not the tickets — just the <i>truth</i> of
+                    release gates, not the tickets — just the <em>truth</em> of
                     the product.
                   </>
                 ),
@@ -234,7 +234,7 @@ const QAtoPOT = () => {
                 colorClass: "red-c",
                 content: (
                   <>
-                    QA often performs <i>checking</i> — validating pass/fail
+                    QA often performs <em>checking</em> — validating pass/fail
                     criteria against requirements.
                   </>
                 ),
@@ -244,7 +244,7 @@ const QAtoPOT = () => {
                 colorClass: "green-c",
                 content: (
                   <>
-                    POT performs <i>testing</i> — an exploratory, creative,
+                    POT performs <em>testing</em> — an exploratory, creative,
                     human activity to discover how the product behaves beyond
                     its requirements.
                   </>

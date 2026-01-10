@@ -43,7 +43,7 @@ export const ToolbarPlugin = () => {
         onClick={() => applyFormat("italic")}
         title="Italic"
       >
-        <i>I</i>
+        <em>I</em>
       </button>
       <button
         type="button"

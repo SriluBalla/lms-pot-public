@@ -40,6 +40,8 @@ import CheckCaseKB from "@courses/CheckCase/CheckCaseKB.jsx";
 import ProductLifeCycle from "@courses/CheckCase/ProductLifeCycle/01_ProductLife.jsx";
 import QCHistory from "@courses/CheckCase/QaQcHistory/01_QC-History.jsx";
 import TCvsCC from "@courses/CheckCase/TCvsCC/01_TCvsCC.jsx";
+import ElementsCheckCase from "@courses/CheckCase/Elements/01_ElementsCheckCase.jsx";
+
 
 // 🏫 Knowledge Blocks > Testing - Authentication 
 import IdentityAccessKB from "@courses/Test_IdentityAccess/IdentityAccessKB.jsx";
@@ -102,6 +104,7 @@ const routes = [
   { path: "/check-case-product-life-cycle", element: <ProductLifeCycle /> },
   { path: "/check-case-qc-history", element: <QCHistory /> },
   { path: "/check-case-tc-vs-cc", element: <TCvsCC /> },
+  { path: "/check-case-elements", element: <ElementsCheckCase /> },
 
   { path: "/kb-helpers", element: <HelperKB /> },
   { path: "/kb-identity-access", element: <IdentityAccessKB /> },

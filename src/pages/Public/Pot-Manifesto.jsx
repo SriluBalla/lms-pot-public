@@ -16,7 +16,7 @@ const PotManifesto = () => {
       id: "product-over-process",
       title: (
         <>
-          <b>Product</b> over <i>Process</i>
+          <b>Product</b> over <em>Process</em>
         </>
       ),
       colorClass: "lite-blue",
@@ -25,7 +25,7 @@ const PotManifesto = () => {
       id: "opportunities-to-improve",
       title: (
         <>
-          <b>Opportunities to Improve</b> not <i>Bugs to Squash</i>
+          <b>Opportunities to Improve</b> not <em>Bugs to Squash</em>
         </>
       ),
       colorClass: "orange",
@@ -34,7 +34,7 @@ const PotManifesto = () => {
       id: "how-does-it-work",
       title: (
         <>
-          <b>How does It Work?</b> not <i>Pass or Fail</i>
+          <b>How does It Work?</b> not <em>Pass or Fail</em>
         </>
       ),
       colorClass: "green",
@@ -43,7 +43,7 @@ const PotManifesto = () => {
       id: "complete-product-exploration",
       title: (
         <>
-          <b>Complete Product Exploration</b> not <i>Isolated Verification</i>
+          <b>Complete Product Exploration</b> not <em>Isolated Verification</em>
         </>
       ),
       colorClass: "violet",
@@ -53,7 +53,7 @@ const PotManifesto = () => {
       title: (
         <>
           <b>Check Cases After Exploration</b> not{" "}
-          <i>Test Cases From Assumptions</i>
+          <em>Test Cases From Assumptions</em>
         </>
       ),
       colorClass: "purple",
@@ -95,7 +95,7 @@ const PotManifesto = () => {
           colorClass="lite-blue"
           heading={
             <>
-              Product <em>Over</em> <i>Process</i>
+              Product <em>Over</em> <em>Process</em>
             </>
           }
           listItems={[
@@ -119,7 +119,7 @@ const PotManifesto = () => {
           colorClass="orange"
           heading={
             <>
-              Opportunities to Improve, <em>Not</em> <i>Bugs to Squash</i>
+              Opportunities to Improve, <em>Not</em> <em>Bugs to Squash</em>
             </>
           }
           listItems={[
@@ -142,7 +142,7 @@ const PotManifesto = () => {
           colorClass="green"
           heading={
             <>
-              How Does It Work? <em>Not</em> <i>Pass or Fail</i>
+              How Does It Work? <em>Not</em> <em>Pass or Fail</em>
             </>
           }
           listItems={[
@@ -165,7 +165,7 @@ const PotManifesto = () => {
           heading={
             <>
               Complete Product Exploration, <em>Not</em>{" "}
-              <i>Isolated Verification</i>
+              <em>Isolated Verification</em>
             </>
           }
           listItems={[
@@ -190,7 +190,7 @@ const PotManifesto = () => {
           heading={
             <>
               Check Cases After Exploration,<em> Not </em>{" "}
-              <i>Test Cases From Assumptions</i>
+              <em>Test Cases From Assumptions</em>
             </>
           }
           listItems={[

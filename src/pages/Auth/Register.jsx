@@ -54,10 +54,10 @@ const Register = () => {
           description={
             <>
               {" "}
-              <i>
+              <em>
                 We ask for your full name so that we can personalize your
                 certification documents.{" "}
-              </i>
+              </em>
               This name will appear exactly as you enter it on any certificates
               you earn through the Product Owner in Test™ platform. Please make
               sure it reflects your legal or preferred professional name — it’s
@@ -72,10 +72,10 @@ const Register = () => {
           heading="📝 Prefered Name"
           description={
             <>
-              <i>
+              <em>
                 This is the name you'd like us to use when addressing you on the
                 platform.{" "}
-              </i>{" "}
+              </em>{" "}
               It could be a shortened version of your name, a nickname, or any
               name you feel most comfortable being called. We’ll use this name
               in communications, dashboards, and anywhere we greet or refer to
@@ -91,7 +91,7 @@ const Register = () => {
             <>
               <p>
                 {" "}
-                <i>Use a personal email you have long-term access to.</i> This
+                <em>Use a personal email you have long-term access to.</em> This
                 will be your primary login credential and the only way to
                 recover your account if needed. We won’t use your email for
                 marketing or notifications —{" "}
@@ -111,10 +111,10 @@ const Register = () => {
           heading="🔐 Password"
           description={
             <>
-              <i>
+              <em>
                 Minimum 8 chars, Maximum 50 chars with uppercase, lowercase,
                 number, special char
-              </i>
+              </em>
             </>
           }
         />
@@ -134,12 +134,12 @@ const Register = () => {
           heading="📸 A profile image"
           description={
             <>
-              <i>
+              <em>
                 Add a photo of yourself so we can identify you and personalize
                 your experience. This isn’t about looks — it’s about identity,
                 presence, and recognition. A clear, professional photo is
                 perfect.{" "}
-              </i>
+              </em>
               Your profile image helps us (and eventually the community) put a
               face to your name. It brings a human touch to your presence on the
               platform — whether you're earning certifications, participating in
@@ -153,10 +153,10 @@ const Register = () => {
           description={
             <>
               <p>
-                <i>
+                <em>
                   Tell us how long you’ve worked in software development, QA, or
                   related fields.
-                </i>{" "}
+                </em>{" "}
                 This helps us better understand your level of expertise so we
                 can tailor guidance, challenges, and certification pathways
                 accordingly. Whether you’re just starting out or bring decades
@@ -172,7 +172,7 @@ const Register = () => {
           description={
             <>
               <p>
-                <i>Share anything you'd like us to know about you.</i>This is
+                <em>Share anything you'd like us to know about you.</em>This is
                 your space to tell us, in your own words, who you are. You might
                 mention your current role, what brought you to this platform,
                 your goals, passions, or anything that helps us understand you
@@ -191,9 +191,9 @@ const Register = () => {
           heading="📅 Birth Day and Month"
           description={
             <>
-              <i>
+              <em>
                 We ask for your birth day and month so we can celebrate you!
-              </i>
+              </em>
               Just like we honor achievements, we also want to recognize you as
               a person. Sharing your birthday (no year needed) allows us to show
               a little appreciation on your special day — a simple gesture to
@@ -206,10 +206,10 @@ const Register = () => {
           heading="🔗 LinkedIn or GitHub or a Blog"
           description={
             <>
-              <i>
+              <em>
                 Share a link to your professional profile or portfolio — if you
                 have one
-              </i>
+              </em>
               Whether it’s your LinkedIn, GitHub, blog, or portfolio site, this
               optional field helps us get a deeper sense of your work,
               background, and interests. It’s especially helpful if you’re

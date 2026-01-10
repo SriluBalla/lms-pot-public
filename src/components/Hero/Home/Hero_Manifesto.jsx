@@ -21,21 +21,21 @@ function HeroManifesto() {
         headingLevel="h1"
       >
         <p>
-          <strong>Product</strong> over <i>Process</i>
+          <strong>Product</strong> over <em>Process</em>
         </p>
         <p>
-          <strong>Opportunities to Improve</strong> not <i>Bugs to Squash</i>
+          <strong>Opportunities to Improve</strong> not <em>Bugs to Squash</em>
         </p>
         <p>
-          <strong>How does It Work?</strong> not <i>Pass or Fail</i>
+          <strong>How does It Work?</strong> not <em>Pass or Fail</em>
         </p>
         <p>
           <strong>Complete Product Exploration</strong> not{" "}
-          <i>Isolated Verification</i>
+          <em>Isolated Verification</em>
         </p>
         <p>
           <strong>Check Cases After Exploration</strong> not{" "}
-          <i>Test Cases From Assumptions</i>
+          <em>Test Cases From Assumptions</em>
         </p>
       </HeroSimple>
     </>
