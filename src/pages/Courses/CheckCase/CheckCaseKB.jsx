@@ -90,10 +90,21 @@ const CheckCaseKB = () => {
             imgAlt="Check Case Elements"
             colorClass="check-course"
           >
-            <p> A Check case has 3 Required elements and 3 Optional elements. Find out what they are
+            <p> There is something deeper. A Check Case isn’t just a list of what to do; it is a Functional Contract of how a feature exists in reality. To be a true Check Case, it must be built with a specific architecture that transforms "testing" into "documented truth.
            </p>
           </HeroSimple>
 
+          <HeroSimple
+            heading="Check Case Steps"
+            imageHref="#/check-case-steps"
+            dataTestId="check-case-steps"
+            imageSrc={`images/lms/checkcase/kb/CCCCStepsPrereq.png`}
+            imgAlt="Check Case action steps and navigation steps"
+            colorClass="check-course"
+          >
+            <p> 
+           </p>
+          </HeroSimple>
           <HeroSimple
             heading="Check Case Prerequisites and Data"
             imageHref="#/check-case-prereq"
