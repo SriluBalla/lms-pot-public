@@ -41,6 +41,8 @@ import ProductLifeCycle from "@courses/CheckCase/ProductLifeCycle/01_ProductLife
 import QCHistory from "@courses/CheckCase/QaQcHistory/01_QC-History.jsx";
 import TCvsCC from "@courses/CheckCase/TCvsCC/01_TCvsCC.jsx";
 import ElementsCheckCase from "@courses/CheckCase/Elements/01_ElementsCheckCase.jsx";
+import CCSteps from "@courses/CheckCase/CCSteps/01_CCSteps.jsx";
+import CCDataPreReq from "@courses/CheckCase/DataPreReq/01_CCDataPreReq.jsx";
 
 
 // 🏫 Knowledge Blocks > Testing - Authentication 
@@ -105,6 +107,8 @@ const routes = [
   { path: "/check-case-qc-history", element: <QCHistory /> },
   { path: "/check-case-tc-vs-cc", element: <TCvsCC /> },
   { path: "/check-case-elements", element: <ElementsCheckCase /> },
+  { path: "/check-case-steps", element: <CCSteps /> },
+  { path: "/check-case-prereq", element: <CCDataPreReq /> },
 
   { path: "/kb-helpers", element: <HelperKB /> },
   { path: "/kb-identity-access", element: <IdentityAccessKB /> },
