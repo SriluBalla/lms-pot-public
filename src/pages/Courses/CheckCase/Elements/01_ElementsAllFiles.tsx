@@ -11,8 +11,7 @@ const wrap = (
 };
 const ElementsOfCheckCase = lazy(() => import("./ElementsOfCheckCase"));
 const CheckCaseName = lazy(() => import("./CheckCaseName"));
-const ActionSteps = lazy(() => import("./ActionSteps"));
-const ExpectedResult = lazy(() => import("./ExpectedResult"));
+const OrderOfExecution = lazy(() => import("./OrderOfExecution"));
 const ElementsCheatSheet = lazy(() => import("./ElementsCheatSheet"));
 // const EmailNotification = lazy(() => import("./Template"));
 
@@ -21,8 +20,7 @@ const ElementsCheatSheet = lazy(() => import("./ElementsCheatSheet"));
 export const ElementsAllFiles = [
   wrap(ElementsOfCheckCase), 
   wrap(CheckCaseName), 
-  wrap(ActionSteps), 
-  wrap(ExpectedResult),
+  wrap(OrderOfExecution),
   wrap(ElementsCheatSheet), 
   // wrap(EmailNotification),
 ];

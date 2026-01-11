@@ -87,7 +87,19 @@ const CheckCaseKB = () => {
             imageHref="#/check-case-elements"
             dataTestId="check-case-elements"
             imageSrc={`images/lms/checkcase/kb/CCElements.png`}
-            imgAlt="Software Check Case"
+            imgAlt="Check Case Elements"
+            colorClass="check-course"
+          >
+            <p> A Check case has 3 Required elements and 3 Optional elements. Find out what they are
+           </p>
+          </HeroSimple>
+
+          <HeroSimple
+            heading="Check Case Prerequisites and Data"
+            imageHref="#/check-case-prereq"
+            dataTestId="check-case-prereq"
+            imageSrc={`images/lms/checkcase/kb/CCPrereq.png`}
+            imgAlt="Check Case Pre-Requisites and Data"
             colorClass="check-course"
           >
             <p> A Check case has 3 Required elements and 3 Optional elements. Find out what they are

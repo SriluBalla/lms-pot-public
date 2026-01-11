@@ -15,6 +15,7 @@ function CheckCaseName() {
         headingLevel="h1"
         id="name-title-head"
         data-testid="name-title-head"
+        colorClass="color-head"
       />
 
       <CourseContent id="name-title-summary" data-testid="name-title-summary">
@@ -32,45 +33,41 @@ function CheckCaseName() {
       <CourseContent
         imageSrc={`images/lms/check-case/elements/BadCheckName.png`}
         imageAlt="Examples of poorly written check case titles shown on a screen"
-        heading="Examples of Poor Check Case Names"
+        heading="🚫 Examples of Poor Check Case Names"
         colorClass="red"
         id="bad-check-names"
         data-testid="bad-check-names"
       >
         <section aria-labelledby="bad-check-names">
           <p>
-            First, let’s examine some real-world check case names to understand
-            why these naming styles fail to provide clear functional direction.
+            Poor names often read like "to-do" lists or vague internal notes. They fail
+            because they lack context, hierarchy, and a clear "Pass" criteria.
           </p>
 
           <ol aria-label="Poor check case name examples">
-            <li>
-              Test the new PadMonitor change in the password update area
-            </li>
-            <li>Verify if the file imports correctly when analyzing</li>
-            <li>
-              Check that Data Wizard allows the user to select the correct match type
-            </li>
-            <li>See if blocking the mapping works</li>
-            <li>
-              Make sure Dispatcher handles URLs with spaces
-            </li>
-            <li>Check if updated times in projects are all correct</li>
-            <li>Testing drag to refresh on Android tablets</li>
-            <li>
-              Verify that primary actions aren't cut off in the UX modal
-            </li>
+            <li>Check if the login works.</li>
+            <li>Verify the password update area for the new change.</li>
+            <li>Test file imports.</li>
+            <li>Data Wizard selection check.</li>
+            <li>See if the blocker works on the mapping page.</li>
+            <li>Make sure Dispatcher handles URLs with spaces.</li>
+            <li>Check if updated times in projects are all correct.</li>
+            <li>Testing drag to refresh on Android tablets.</li>
+            <li>Verify that primary actions aren't cut off in the UX modal.</li>
+            <li>Fix the bug where the user can't save.</li>
+            <li>Requirement #405 verification.</li>
+            <li>UI Check - Homepage.</li>
           </ol>
 
           <Callout
             type="danger"
-            title="Name/Summary explains nothing"
+            title="Why These Fail"
             compact
             data-testid="callout-poor-names"
           >
-            These names are vague instructions or sentences rather than concise
-            identifiers. They lack a structured hierarchy, making them difficult
-            to filter or organize in a repository.
+            These names are <strong>sentential instructions</strong> rather than
+            <strong>structured identifiers</strong>. They are impossible to sort,
+            difficult to search, and provide no immediate "address" for the feature.
           </Callout>
         </section>
       </CourseContent>
@@ -83,6 +80,21 @@ function CheckCaseName() {
       >
         <section aria-labelledby="why-bad-check-names">
           <ul aria-label="Reasons names are poor">
+            <li>
+              <strong>Instructional Tone:</strong> "Check if..." or "Verify that..." is redundant. Every Check Case is a verification.
+            </li>
+            <li>
+              <strong>Missing Application:</strong> If you have 5 products, "Login Check" tells the team nothing about which system is being tested.
+            </li>
+            <li>
+              <strong>Non-Functional Bloat:</strong> Including "Android Tablet" in the name makes the check brittle. The logic of "Drag to Refresh" should be documented once, regardless of the device.
+            </li>
+            <li>
+              <strong>Referencing 'Bugs' or 'Tickets':</strong> Tickets (e.g., #405) are temporary; the Product Truth is permanent. Documentation should outlive the bug fix.
+            </li>
+            <li>
+              <strong>Sentences vs. Hierarchy:</strong> Sentences are hard to scan. Hierarchies (separated by colons) are machine-readable and visually organized.
+            </li>
             <li>
               <strong>Verify functionality:</strong> too vague; which function, in which module?
             </li>
@@ -120,8 +132,7 @@ function CheckCaseName() {
       <CourseContent
         imageSrc={`images/lms/check-case/elements/CheckCaseParts.png`}
         imageAlt="Diagram labeling the parts that form a precise Check Case title"
-        colorClass="course-color"
-        heading="Recommended Check Case Names and Their Parts"
+        heading="Recommended Check Case Names with Parts"
         id="parts-of-a-check-name"
         data-testid="parts-of-a-check-name"
       >
@@ -137,9 +148,6 @@ function CheckCaseName() {
               <strong>Feature:</strong> The specific functional capability (Auth, Checkout, Search).
             </li>
             <li>
-              <strong>Data / User:</strong> The specific persona or dataset (Admin, Guest User, Valid Coupon).
-            </li>
-            <li>
               <strong>Scenario:</strong> The specific condition being checked (Successful Login, Boundary Value).
             </li>
             <li>
@@ -150,7 +158,7 @@ function CheckCaseName() {
 
         <Callout
           type="tip"
-          title="Separate each part"
+          title="Formatting Tip"
           compact
           data-testid="separate-parts"
           listItems={[
@@ -158,49 +166,6 @@ function CheckCaseName() {
             "🔡 Use Title Case for areas/features; keep the verification concise.",
           ]}
         />
-      </CourseContent>
-
-      <CourseContent
-        heading="The Separation of Product Truth and Execution Context"
-        id="product-vs-platform-logic"
-      >
-        <section>
-          <p>
-            In the POT™ framework, Check Case names are strictly focused on <strong>functionality</strong>.
-            Unlike Issue reports, Check Cases do not carry the device or platform in their names.
-            This is because platforms and devices are non-functional variables—they are swappable,
-            updatable, and will shift as technology evolves.
-          </p>
-
-          <ul className="bullet-no">
-            <li>
-              <strong>Focus on Functionality:</strong> Validating a requirement is not our final goal.
-              Our goal is to document the <strong> product truth</strong> at the moment of documentation.
-              The core logic—how the application processes data or handles a user state—is the
-              stable heart of the check.
-            </li>
-            <li>
-              <strong>Cycles Handle Context: </strong> Do not fear missing out on non-functional details.
-              These are covered during execution cycles. Whether a check is run on
-              <em>Chrome/Windows</em> or <em>iOS/Safari</em> is a detail of the <strong>execution</strong>,
-              not a detail of the functionality itself.
-            </li>
-          </ul>
-
-          <Callout type="warning" title="Avoid Bloated Steps" compact>
-            Including instructions like "Run these steps on all browsers" inside a single
-            Check Case makes the documentation bloated and fundamentally inaccurate.
-          </Callout>
-
-          <p>
-            If a check passes on two browsers but fails on one specific device, a single
-            "Pass/Fail" status on a bloated Check Case cannot accurately represent the state
-            of the product. By keeping the Check Case focused strictly on
-            <strong> Functionality</strong>, you ensure that failures are recorded exactly
-            where they occurred—in the execution record. This preserves the Check Case as a
-            clean, durable "Source of Truth" for how the product is designed to behave.
-          </p>
-        </section>
       </CourseContent>
 
       <CourseContent
@@ -249,43 +214,8 @@ function CheckCaseName() {
         </section>
       </CourseContent>
 
-      <PrsnUttar
-        heading="Check Case Name"
-        id="check-case-name-qa"
-        data-testid="check-case-name-qa"
-        qaPairs={[
-          {
-            question: "Why should the Check Case name start with the product name?",
-            answer:
-              "It establishes an immediate 'address.' It ensures that stakeholders, developers, and testers know exactly which application the functional requirement belongs to without opening the file.",
-          },
-          {
-            question:
-              "Isn’t the product name obvious if the folder is named after the product?",
-            answer:
-              "Folders can be moved or renamed, and files are often viewed in flat lists (like in search results or test runners). Including the product name in the title ensures the context is never lost, regardless of where the file is viewed.",
-          },
-          {
-            question:
-              "How does this naming support the Product Owner in Test™ role?",
-            answer:
-              "It turns the test repository into a searchable functional specification. The POT uses these names to communicate coverage and progress to business stakeholders using their language.",
-          },
-          {
-            question: "Does it help with automation?",
-            answer:
-              "Yes. Most test runners allow you to filter tests by name. A structured name allows you to run all cases for a specific product or feature with a simple keyword filter.",
-          },
-          {
-            question: "How does this practice future-proof the project?",
-            answer:
-              "It prevents the 'test debt' that occurs when legacy cases become unidentifiable. New teams can immediately understand the purpose of a check based solely on its name.",
-          },
-        ]}
-      />
-
       <CourseContent
-        colorClass="course-color"
+        colorClass="green"
         heading="Recommended Check Case Names"
         id="recommended-check-names"
         data-testid="recommended-check-names"
@@ -364,21 +294,54 @@ function CheckCaseName() {
       </CourseContent>
 
       <CourseContent
-        colorClass="course-color"
         heading="🔑 Conclusion"
         id="check-names-conclusion"
         data-testid="check-names-conclusion"
       >
         <section aria-labelledby="check-names-conclusion">
           <p>
-            A Check Case name is the anchor of the functional requirement. It
-            sets the expectation, defines the scope, and ensures the product's
-            behavior can be tracked and validated across its entire lifecycle.
-            In the POT™ framework, clear names are the foundation of product
-            mastery and quality assurance.
+            The Check Case name is the <strong>Anchor</strong> of the functional requirement.
+            It is not a sentence; it is a <strong>Path to the Truth</strong>. In the
+            POT™ framework, we name for scale, for searchability, and for
+            professional clarity.
           </p>
         </section>
       </CourseContent>
+
+      <PrsnUttar
+        heading="Check Case Name"
+        id="check-case-name-qa"
+        data-testid="check-case-name-qa"
+        qaPairs={[
+          {
+            question: "Why should the Check Case name start with the product name?",
+            answer:
+              "It establishes an immediate 'address.' It ensures that stakeholders, developers, and testers know exactly which application the functional requirement belongs to without opening the file.",
+          },
+          {
+            question:
+              "Isn’t the product name obvious if the folder is named after the product?",
+            answer:
+              "Folders can be moved or renamed, and files are often viewed in flat lists (like in search results or test runners). Including the product name in the title ensures the context is never lost, regardless of where the file is viewed.",
+          },
+          {
+            question:
+              "How does this naming support the Product Owner in Test™ role?",
+            answer:
+              "It turns the test repository into a searchable functional specification. The POT uses these names to communicate coverage and progress to business stakeholders using their language.",
+          },
+          {
+            question: "Does it help with automation?",
+            answer:
+              "Yes. Most test runners allow you to filter tests by name. A structured name allows you to run all cases for a specific product or feature with a simple keyword filter.",
+          },
+          {
+            question: "How does this practice future-proof the project?",
+            answer:
+              "It prevents the 'test debt' that occurs when legacy cases become unidentifiable. New teams can immediately understand the purpose of a check based solely on its name.",
+          },
+        ]}
+      />
     </>
   );
 }

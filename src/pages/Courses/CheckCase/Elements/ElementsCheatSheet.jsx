@@ -4,7 +4,6 @@ import CourseContent from "@hero/CourseContent";
 import HeroColumn from "@hero/HeroColumn";
 import HeroTable from "@hero/HeroTable";
 import PrsnUttar from "@hero/PrsnUttar";
-import DOMPurify from "dompurify";
 import { memo } from "react";
 
 function ElementsCheatSheet() {
@@ -22,122 +21,93 @@ function ElementsCheatSheet() {
       >
         <CourseContent
           colorClass="head-color"
-          heading="🧭 Elements of a Check Case — Core (Required) Cheat Sheet"
+          heading="🧭 Elements of a Check Case — Cheat Sheet"
           headingLevel="h1"
           id="check-core-cheat-sheet"
-        ></CourseContent>
+        >
+            <p>
+                A Check Case is a <strong>Functional Contract</strong>. These elements ensure the Product Truth is documented with zero ambiguity, serving as a blueprint for both stakeholders and automation engineers.
+            </p>
+        </CourseContent>
 
         <section aria-labelledby="check-overview">
           <HeroTable
-            heading="1️⃣ Core Elements at a Glance"
+            heading="1️⃣ The Core Four Pillars"
             id="check-overview"
             colorClass="lite-blue-r"
-            headers={["Element", "What to Include", "Why It Matters"]}
+            headers={["Pillar", "Definition", "POT™ Strategic Value"]}
             accessors={["col1", "col2", "col3"]}
             rows={[
               {
-                col1: "Name (Title)",
-                col2: "Product: Part / Feature: Scenario: Verification",
-                col3: "The 'Address'—instantly identifies the product and functional scope.",
+                col1: "1. Name (Identity)",
+                col2: "Product: Area / Feature: Scenario: Verification",
+                col3: "The 'Address'—instantly identifies functional scope and environment-agnostic context.",
               },
               {
-                col1: "Action Steps",
-                col2: "Numbered, single-action steps using exact UI labels",
-                col3: "Eliminates local jargons; provides a blueprint for automation.",
+                col1: "2. Order (Sequence)",
+                col2: "Logical chronological sorting (e.g., 001, 002...)",
+                col3: "Establishes System State; enables Data Continuity (Yesterday's Pass = Today's Setup).",
               },
               {
-                col1: "Expected Result",
-                col2: "Observable, measurable Product Truth (UI, DB, or API state)",
-                col3: "Defines the success contract and removes subjective guessing.",
+                col1: "3. Navigation (Path)",
+                col2: "Bulleted breadcrumbs + integrated results",
+                col3: "Separates pathing 'Blocks' from actual feature 'Failures'.",
+              },
+              {
+                col1: "4. Action (Truth)",
+                col2: "Numbered atomic movements + integrated results",
+                col3: "The definitive blueprint for automation; documents the 360-degree Truth (UI, API, DB).",
               },
             ]}
           />
         </section>
 
-
-
         <section aria-labelledby="check-name">
           <HeroTable
-            heading="2️⃣ Name (Title) — Product Centric"
+            heading="2️⃣ Naming Patterns — The 'Functional Address'"
             id="check-name"
             colorClass="lite-blue-r"
-            headers={["Pattern", "Good Example", "Weak Example"]}
+            headers={["Pattern Type", "POT™ Gold Standard Example", "Vague (Avoid)"]}
             accessors={["col1", "col2", "col3"]}
             rows={[
               {
                 col1: (
                   <code>
-                    Product: <em>part</em> / <em>feature</em>: scenario: verification
+                    App: Module / Feature: Scenario: Verification
                   </code>
                 ),
                 col2: (
                   <>
-                    Retail: <em>page</em> <strong>Cart</strong> /{" "}
-                    <em>feature</em> <strong>Quantity</strong>: add items to cart:
-                    Total matches no.of items
+                    <strong>LMS: Auth / Login:</strong> Valid Admin: redirects to Dashboard
                   </>
                 ),
-                col3: (
-                  <ul aria-label="Weak check titles">
-                    <li>Check Cart</li>
-                    <li>Test quantity button</li>
-                    <li>Verify it works</li>
-                  </ul>
-                ),
+                col3: "Check if login works",
               },
               {
                 col1: (
                   <code>
-                    Product: module / function: <em>sub-module</em>: outcome
+                    App: Component: Function: Action: Persisted Truth
                   </code>
                 ),
                 col2: (
                   <>
-                    Com: <em>module</em> <strong>Assessment</strong> /{" "}
-                    <em>function</em> <strong>Edit</strong>: <em>sub-module</em>{" "}
-                    <strong>Save</strong>: changes should persist to DB
+                    <strong>Retail: Cart: Quantity:</strong> Increase Item: persists total to DB
                   </>
                 ),
-                col3: (
-                  <ul aria-label="More weak titles">
-                    <li>Assessment Test</li>
-                    <li>Check Save Logic</li>
-                    <li>Functionality test</li>
-                  </ul>
-                ),
+                col3: "Verify the quantity button",
               },
               {
                 col1: (
-                  <>
-                    Product: Component: Feature: (<em>user role</em>): verification
-                  </>
+                  <><strong>POT™ Naming Tip</strong></>
                 ),
                 col2: (
                   <>
-                    Retail: <strong>Checkout</strong>: <strong>Promo code</strong> (user{" "}
-                    <strong>Guest</strong>): apply 20% discount
+                    Always lead with the <strong>Product Name</strong>. Use colons or slashes to create a machine-readable hierarchy.
                   </>
-                ),
-                col3: (
-                  <ul aria-label="Generic weak titles">
-                    <li>Login verification</li>
-                    <li>Promo check</li>
-                    <li>UI test</li>
-                  </ul>
-                ),
-              },
-              {
-                col1: (
-                  <><strong>POT™ Tip</strong>,
-                  </>
-                ),
-
-                col2: (
-                  <>Use the name as a address to the product and its features. It begins with the Product, moves through the Area and Feature, and concludes with the Scenario and Verification.bout the <strong>Functionality</strong>.</>
                 ),
                 col3: (
                   <>
-                    There is no need to use Verify, Test, Check etc. in the Check Case name. that is wasted real estate. The check case's whole purpose is to verify and check the the functionality is not broken.
+                    Never include "Android", "Chrome", or Ticket Numbers (e.g., #405) in the name.
                   </>
                 )
               }
@@ -145,217 +115,87 @@ function ElementsCheatSheet() {
           />
         </section>
 
-        <section aria-labelledby="check-steps">
+        <section aria-labelledby="check-order">
           <HeroTable
-            heading="3️⃣ Action Steps"
-            id="check-steps"
+            heading="3️⃣ Order of Execution — Path Optimization"
+            id="check-order"
             colorClass="lite-blue-r"
-            headers={["Do", "Don’t"]}
+            headers={["Dos (Path Optimization)", "Avoids (Alphabetical Chaos)"]}
             accessors={["col1", "col2"]}
             rows={[
               {
-                col1: (
-                  <>
-                    <ol aria-label="Good check step pattern">
-                      <li>
-                        Login as <em>role</em> <strong>Admin</strong>
-                      </li>
-                      <li>
-                        Go to <em>Url Path</em> <strong> /admin-settings</strong>
-                      </li>
-                      <li>
-                        Go to <em>page</em> <strong>Settings</strong>
-                        <br />
-                        click <em>link gear</em> <strong>Settings</strong>
-                      </li>
-                      <li>
-                        Type in <em>field</em> <strong>Search</strong> ={" "}
-                        <code>"Srilu"</code>{" "}
-                      </li>
-                    </ol>
-                  </>
-                ),
-                col2: (
-                  <>
-                    <ul aria-label="Common step mistakes">
-                      <li>Use 'If/Else' or branching logic.</li>
-                      <li>Combine multiple pages in one step.</li>
-                      <li>Use vague labels like "Submit" if the button says "Save".</li>
-                      <li>Rely on "standard" flow without breadcrumbs.</li>
-                    </ul>
-                  </>
-                ),
+                col1: "Sort by User Journey: Register > Login > Profile.",
+                col2: "Default Alphabetical Sorting (separates linked features).",
               },
               {
-                col1: (
-                  <>
-                    Use atomic actions and exact labels. Each step should be a single user movement.
-                  </>
-                ),
-                col2: (
-                  <>
-                    Assume the user knows where the feature is hidden.
-                  </>
-                ),
+                col1: "Use Numbered Prefixes (01, 02) to force sequence logic.",
+                col2: "Placing 'Cleanup' or 'Delete' actions before 'Usage' actions.",
+              },
+              {
+                col1: "Establish State Dependency: Case 01 outcome creates Case 02 setup.",
+                col2: "Fragmented logic that requires frequent context-switching or redundant logins.",
               },
             ]}
-          />
-        </section>
-
-        <section aria-labelledby="check-truth">
-          <HeroTable
-            heading="4️⃣ Expected Result (Product Truth)"
-            id="check-truth"
-            colorClass="lite-blue-r"
-            headers={["The Truth (Success Criteria)", "Verification Type"]}
-            accessors={["col1", "col2"]}
-            rows={[
-              {
-                col1: (
-                  <>
-                    Banner <code>"Saved successfully"</code> appears;
-                    record persists in table after refresh.
-                  </>
-                ),
-                col2: (
-                  <>Visual/Persistence</>
-                ),
-              },
-              {
-                col1: (
-                  <>
-                    Dashboard renders within <code>{" < "} 2s</code>;
-                    Welcome message displays user's first name.
-                  </>
-                ),
-                col2: (
-                  <>Performance/Identity</>
-                ),
-              },
-              {
-                col1: (
-                  <>
-                    File <code>sales_Q4.csv</code> (~2.3 MB) saves to
-                    Downloads with 15 columns.
-                  </>
-                ),
-                col2: (
-                  <>Data/Export</>
-                ),
-              },
-            ]}
-          />
-        </section>
-
-        <section aria-label="Micro-Templates">
-          <HeroColumn
-            allowHtml
-            sanitizeHtml={(html) => DOMPurify.sanitize(html)}
-            colorClass="blue"
-            heading="5️⃣ Micro-Templates"
-            qa={
-              <section aria-label="Check Case – Templates">
-                <b>Structured Name</b>
-                <ul>
-                  <li>
-                    Product: Module / Feature: Scenario: Verification
-                  </li>
-                  <li>
-                    Retail: Cart / Quantity: Increase Item: total should update accurately
-                  </li>
-                </ul>
-                <b>Atomic Step</b>
-                <ul>
-                  <li>
-                    Click <em>button</em> <strong>Add to Cart</strong> ➡️
-                    Toast "Added" appears
-                  </li>
-                </ul>
-                <b>Final Truth</b>
-                <ul>
-                  <li>
-                    Expected: The <em>field</em> <strong>Total</strong> displays
-                    calculated sum of items + 7% tax.
-                  </li>
-                </ul>
-              </section>
-            }
-            pot={
-              <section aria-label="POT™ Documentation Standards">
-                <b>POT™ Standards</b>
-                <ul>
-                  <li>Document the <strong>Product Truth</strong>, not just requirements.</li>
-                  <li>Use exact UI labels (Case/Punctuation matters).</li>
-                  <li>Include <strong>SQL Setup</strong> for data-dependent checks.</li>
-                  <li>
-                    Avoid "Wait" steps; use "Wait until observable state."
-                  </li>
-                </ul>
-              </section>
-            }
           />
         </section>
 
         <CourseContent
           colorClass="course-color"
-          heading="📋 Final Check Case Checklist"
+          heading="📋 The Core Four Pillars Checklist"
           headingLevel="h3"
           id="check-final-checklist"
         >
           <section aria-labelledby="check-final-checklist">
             <ul>
               <li>
-                ✅ <strong>Name</strong> is product-centric and ignores non-functional cycles.
+                ✅ <strong>Name:</strong> Is it an environment-agnostic, functional address starting with the Product?
               </li>
               <li>
-                ✅ <strong>Steps</strong> are atomic, linear, and use exact UI labels.
+                ✅ <strong>Order:</strong> Does the sequence mirror the logical Product Journey?
               </li>
               <li>
-                ✅ <strong>Setup</strong> (SQL/Data) is defined so the check is repeatable.
+                ✅ <strong>Navigation:</strong> Are breadcrumbs used to reach the Test Point safely?
               </li>
               <li>
-                ✅ <strong>Expected Result</strong> is observable, measurable, and definitive.
+                ✅ <strong>Action:</strong> Is a measurable Expected Result integrated into <em>every</em> numbered movement?
               </li>
-              <li>✅ <strong>Actor</strong> (Role) is clearly identified at the start.</li>
+              <li>
+                ✅ <strong>Master Data:</strong> Are specific inputs (URLs, PII, IDs) decoupled from the steps?
+              </li>
             </ul>
           </section>
         </CourseContent>
 
         <Callout type="tip" title="⚡ POT™ Golden Rule" compact>
-          A Check Case is the <strong>Source of Truth</strong>. Write it so
-          an automation script can be authored from it without a single
-          clarifying question.
+          A Check Case is a <strong>Functional Blueprint</strong>. Write it so an
+          Automation Engineer can author a script from it without asking a
+          single clarifying question.
         </Callout>
 
         <PrsnUttar
-          heading="Elements of a Check Case"
+          heading="Core Elements FAQ"
           id="qa-elements-of-check"
           qaPairs={[
             {
-              question: "Why Device/Browser is not covered in the Check Case name?",
+              question: "Why is 'Order' considered a Core Element?",
               answer:
-                "Device/Browser, URL, DB info are non-functional, transferable variables. Functionality remains the same across platforms. Context is handled by execution cycles, keeping the Check Case clean and durable.",
+                "Because it defines the System State. Proper sequencing allows 'Yesterday's Pass' to become 'Today's Setup,' eliminating redundant configuration time."
             },
             {
-              question: "What makes a step 'atomic'?",
+              question: "What is 'Integrated Expected Result'?",
               answer:
-                "An atomic step is a single user interaction (e.g., one click or one input). This makes the logic easy to follow and significantly easier to automate.",
+                "It is the cause-and-effect contract. We do not wait until the end of a script to check success; we verify the Truth at every atomic interaction."
             },
             {
-              question: "How does the POT™ use 'Product Truth'?",
+              question: "Why use bullet points for Navigation instead of numbers?",
               answer:
-                "Instead of verifying a requirement through assumptions, the POT documents the actual observable behavior. This serves as the definitive manual for how the product functions through its life.",
+                "Navigation is 'setup noise.' Bullet points allow for quick scanning to reach the Test Point. We reserve numbering for the critical 'Atomic Actions' that define the feature."
             },
             {
-              question: "Why avoid 'If/Else' logic in steps?",
+              question: "Does this structure support Automation?",
               answer:
-                "Checks must be deterministic. If a feature has two paths, write two separate Check Cases. This ensures 100% clarity in pass/fail results.",
-            },
-            {
-              question: "How do Action Steps support Automation Engineers?",
-              answer:
-                "By using exact UI labels and atomic movements, the POT provides a blueprint. Engineers can identify locators and write scripts without guessing the flow.",
-            },
+                "Perfectly. It separates the 'Pathing/Page Objects' (Navigation) from the 'Assertions and Truth' (Actions + Results), mirroring modern framework architecture."
+            }
           ]}
         />
       </article >
