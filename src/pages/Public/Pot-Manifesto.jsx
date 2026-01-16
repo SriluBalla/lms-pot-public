@@ -161,7 +161,7 @@ const PotManifesto = () => {
 
         <TextHero
           id="complete-product-exploration"
-          colorClass="navy"
+          colorClass="violet"
           heading={
             <>
               Complete Product Exploration, <em>Not</em>{" "}
