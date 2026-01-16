@@ -19,7 +19,7 @@ const Footer = () => {
     const fetchRole = async () => {
       try {
         const { data: { session } } = await supabase.auth.getSession();
-        
+
         if (!session?.user) {
           setUserRole("user"); // Guest/Basic User
           setLoading(false);
@@ -54,18 +54,19 @@ const Footer = () => {
     <footer className="footer">
       {/* Footer menu, toggled visible/hidden */}
       <div className={`footer-menu ${menuOpen ? "open" : ""}`}>
-        
+
         {/* --- LINKS VISIBLE TO EVERYONE (Public & Users) --- */}
-        <Link to="/approved-issues" className="footer_link">
-          Approved Issues
-        </Link>
-        <Link to="/approved-checkcases" className="footer_link">
-          Approved Check Cases
-        </Link>
 
         {/* --- LINKS VISIBLE TO MEMBERS+ ONLY --- */}
         {!loading && hasAccessToPractice && (
           <>
+            <Link to="/approved-issues" className="footer_link">
+              Approved Issues
+            </Link>
+            <Link to="/approved-checkcases" className="footer_link">
+              Approved Check Cases
+            </Link>
+
             <Link to="/submit-issues" className="footer_link">
               Issue Practice
             </Link>
@@ -84,7 +85,7 @@ const Footer = () => {
           &copy; {new Date().getFullYear()} Product Owner in Test™. All rights
           reserved.
         </p>
-        
+
         {/* Optional: Mobile toggle button if you need it (you had toggleMenu logic but no button in your snippet) */}
         {/* <button onClick={toggleMenu} className="footer-toggle">Menu</button> */}
       </div>

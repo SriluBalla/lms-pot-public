@@ -224,8 +224,8 @@ const Header = () => {
           </div>
         ) : (
           <>
-            <ButtonNav id="signIn" label="Sign In" to="/signin" />
-            <ButtonNav id="signUp" label="Sign Up" to="/register" />
+            {/* <ButtonNav id="signIn" label="Sign In" to="/signin" /> */}
+            {/* <ButtonNav id="signUp" label="Sign Up" to="/register" /> */}
           </>
         )}
       </nav>
