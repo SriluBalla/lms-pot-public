@@ -4,18 +4,30 @@ import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
 import ButtonNav from "../Button/ButtonNav";
 
+/**
+ * @component Header
+ * @description The main navigation header for the application.
+ * Handles user authentication state, profile image display, and role-based navigation menus.
+ */
 const Header = () => {
+  // State for UI toggles (mobile menu, profile dropdown)
   const [menuOpen, setMenuOpen] = useState(false);
   const [dropdownOpen, setDropdownOpen] = useState(false);
+
+  // State for User Data
   const [user, setUser] = useState(null);
   const [profileImgUrl, setProfileImgUrl] = useState(null);
-  const [userRole, setUserRole] = useState("user");
+  const [userRole, setUserRole] = useState("user"); // Default role is 'user'
 
+  // Refs for click-outside detection
   const menuRef = useRef();
   const profileRef = useRef();
   const navigate = useNavigate();
 
-  // Fetch user and listen for auth state changes
+  /**
+   * Effect: Auth Listener
+   * Fetches the current session on mount and subscribes to auth state changes (login/logout).
+   */
   useEffect(() => {
     const fetchSession = async () => {
       const {
@@ -37,7 +49,10 @@ const Header = () => {
     };
   }, []);
 
-  // Fetch profile image and user role
+  /**
+   * Effect: Fetch Profile & Role
+   * When a user is logged in, fetches their profile image and assigned role from Supabase.
+   */
   useEffect(() => {
     if (!user) {
       setProfileImgUrl(null);
@@ -45,6 +60,7 @@ const Header = () => {
     }
 
     const fetchProfileData = async () => {
+      // 1. Get Profile Image
       const { data: profileData, error: profileError } = await supabase
         .from("profiles")
         .select("profile_img_url")
@@ -53,6 +69,7 @@ const Header = () => {
 
       if (!profileError) setProfileImgUrl(profileData?.profile_img_url || null);
 
+      // 2. Get User Role
       const { data: roleData, error: roleError } = await supabase
         .from("user_role_assignments")
         .select("role", { head: false, count: undefined })
@@ -67,7 +84,10 @@ const Header = () => {
     fetchProfileData();
   }, [user]);
 
-  // Close dropdown on outside click
+  /**
+   * Effect: Click Outside Handler
+   * Closes the mobile menu or profile dropdown if the user clicks outside of them.
+   */
   useEffect(() => {
     const handleOutsideClick = (e) => {
       if (
@@ -83,17 +103,21 @@ const Header = () => {
     return () => document.removeEventListener("mousedown", handleOutsideClick);
   }, []);
 
+  // --- Navigation Links Configuration ---
   const userLinks = [
     { label: "Profile", to: "/profile" },
     { label: "Member Profiles", to: "/member-profiles" },
-    { label: "Approved Issues", to: "/approved-issues" },
-    { label: "Approved Check Cases", to: "/approved-checkcases" },
+    
   ];
   const courseLinks = [
     { label: "POT RoadMap", to: "/pot-roadmap" },
     { label: "Knowledge Paths", to: "/knowledge-paths" },
   ];
   const memberLinks = [
+    // Links for Users. Kept here for prod release Jan 16 2026
+    { label: "Approved Issues", to: "/approved-issues" },
+    { label: "Approved Check Cases", to: "/approved-checkcases" },
+    // Links for members and above
     { label: "Submit Issues", to: "/submit-issues" },
     { label: "Submit Check Cases", to: "/submit-checkcases" },
     { label: "My Issues", to: "/my-issues" },
@@ -103,26 +127,28 @@ const Header = () => {
     { label: "My Exam Results", to: "/my-exams-results" },
     { label: "My Certificates", to: "/my-certificates" },
   ];
-  
-  // These links will show for everyone EXCEPT "user"
+
+  // Exam links: visible to everyone EXCEPT basic "user"
   const examLinks = [
     { label: "Final Exam", to: "/admin-final-exam" },
   ];
 
+  // Define which links are visible for each role
   const roleHierarchy = {
-    user: [...userLinks, ...courseLinks],
+    user: [...userLinks],
     // Added examLinks to all these roles
-    member: [...userLinks, ...memberLinks, ...examLinks],
+    member: [...userLinks,  ...memberLinks, ...examLinks],
     leader: [...userLinks, ...memberLinks, ...examLinks],
     admin: [...userLinks, ...memberLinks, ...examLinks],
     superadmin: [...userLinks, ...memberLinks, ...examLinks],
   };
 
+  // Determine active links based on current role (Note: currently unused in render, as sections are hardcoded)
   const navLinks = roleHierarchy[userRole] || userLinks;
 
-  const placeholderImg = `${
-    import.meta.env.BASE_URL
-  }images/global/Profile-placeholder.png`;
+  // Asset paths
+  const placeholderImg = `${import.meta.env.BASE_URL
+    }images/global/Profile-placeholder.png`;
   const logoImg = `${import.meta.env.BASE_URL}images/global/Logo.png`;
 
   return (
@@ -132,12 +158,14 @@ const Header = () => {
           <img src={logoImg} alt="Logo" />
         </Link>
         <Link to="/" className="logo-text" id="logoText">
-          Product Owner in Test™
+          Product Owner in Test™.com
         </Link>
       </div>
 
+      {/* Navigation Menu */}
       <nav ref={menuRef} className={`nav-menu ${menuOpen ? "active" : ""}`}>
         {user ? (
+          /* --- Logged In View: Profile Dropdown --- */
           <div ref={profileRef} className="profile-dropdown">
             <img
               src={
@@ -159,21 +187,27 @@ const Header = () => {
 
             {dropdownOpen && (
               <div className="profile-menu">
+                {/* Role Badge */}
                 <p className="role-tag">{userRole.toUpperCase()}</p>
                 <ButtonNav id="signOut" label="Sign Out" action="signOut" />
 
-                <div className="role-section role-course">
-                  {courseLinks.map((link) => (
-                    <NavLink
-                      key={link.to}
-                      className="nav__link"
-                      to={link.to}
-                      onClick={() => setDropdownOpen(false)}
-                    >
-                      {link.label}
-                    </NavLink>
-                  ))}
-                </div>
+                {/* Course Links */}
+                {/* These links will eventually belong to the users */}
+                {["admin", "superadmin"].includes(userRole) && (
+                  <div className="role-section role-course">
+                    {courseLinks.map((link) => (
+                      <NavLink
+                        key={link.to}
+                        className="nav__link"
+                        to={link.to}
+                        onClick={() => setDropdownOpen(false)}
+                      >
+                        {link.label}
+                      </NavLink>
+                    ))}
+                  </div>
+                )}
+                {/* User Links */}
                 <div className="role-section role-user">
                   {userLinks.map((link) => (
                     <NavLink
@@ -187,45 +221,47 @@ const Header = () => {
                   ))}
                 </div>
 
+                {/* Member+ Links (Member, Leader, Admin, SuperAdmin) */}
                 {["member", "leader", "admin", "superadmin"].includes(
                   userRole
                 ) && (
-                  <>
-                    <div className="role-section role-member">
-                      {memberLinks.map((link) => (
-                        <NavLink
-                          key={link.to}
-                          className="nav__link"
-                          to={link.to}
-                          onClick={() => setDropdownOpen(false)}
-                        >
-                          {link.label}
-                        </NavLink>
-                      ))}
-                    </div>
+                    <>
+                      {/* Member Specific Links */}
+                      <div className="role-section role-member">
+                        {memberLinks.map((link) => (
+                          <NavLink
+                            key={link.to}
+                            className="nav__link"
+                            to={link.to}
+                            onClick={() => setDropdownOpen(false)}
+                          >
+                            {link.label}
+                          </NavLink>
+                        ))}
+                      </div>
 
-                    {/* NEW SECTION: Only shows for member+ */}
-                    <div className="role-section role-exam">
-                      {examLinks.map((link) => (
-                        <NavLink
-                          key={link.to}
-                          className="nav__link"
-                          to={link.to}
-                          onClick={() => setDropdownOpen(false)}
-                        >
-                          {link.label}
-                        </NavLink>
-                      ))}
-                    </div>
-                  </>
-                )}
+                      {/* Exam Links: Only shows for member+ */}
+                      <div className="role-section role-exam">
+                        {examLinks.map((link) => (
+                          <NavLink
+                            key={link.to}
+                            className="nav__link"
+                            to={link.to}
+                            onClick={() => setDropdownOpen(false)}
+                          >
+                            {link.label}
+                          </NavLink>
+                        ))}
+                      </div>
+                    </>
+                  )}
               </div>
             )}
           </div>
         ) : (
+          /* --- Guest View: Sign In Button --- */
           <>
-            {/* <ButtonNav id="signIn" label="Sign In" to="/signin" /> */}
-            {/* <ButtonNav id="signUp" label="Sign Up" to="/register" /> */}
+            <ButtonNav id="signIn" label="Sign In / Sign Up" to="/signup-signin" />
           </>
         )}
       </nav>
