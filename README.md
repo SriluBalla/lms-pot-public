@@ -6,6 +6,19 @@ This project is an **ongoing development of a Learning Management System (LMS)**
 
 The current phase focuses on establishing a **robust, modern development environment** and setting up core configurations.
 
+# 1. Ensure you are on develop and have pushed all changes
+git checkout develop
+git pull origin develop
+
+# 2. Switch to the test branch
+git checkout test
+
+# 3. Pull develop into test (The "Promotion")
+git merge develop
+
+# 4. Push to GitHub to trigger the Netlify "test" build
+git push origin test
+
 ### 🧩 Current Status
 
 ✅ **Framework:** React is configured and ready for component development.  

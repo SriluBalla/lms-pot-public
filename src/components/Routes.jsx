@@ -78,9 +78,18 @@ import MyExamsResults from "@pages/Member/MyExamsResults.jsx";
 import MyFinalExam from "@pages/Member/MyFinalExam.jsx";
 import MyFinalExamResults from "@pages/Member/MyFinalExamResults.jsx";
 
+const wrapProtected = (routes, roles) => 
+  routes.map(({ path, element }) => ({
+    path,
+    element: <ProtectedRoute allowedRoles={roles}>{element}</ProtectedRoute>
+  }));
 
-const routes = [
-  // 🌐 Public (only Home and Auth pages remain public)
+// 2. DEFINE GROUPS
+const ALL_AUTHENTICATED = ["superadmin", "admin", "lead", "member", "user"];
+const MEMBERS_ONLY = ["superadmin", "admin", "lead", "member"];
+
+const publicRoutes = [
+  // Core Public
   { path: "/", element: <Home /> },
   { path: "/signup-signin", element: <SignUpIn /> },
   { path: "/register", element: <Register /> },
@@ -88,7 +97,13 @@ const routes = [
   { path: "/why/*", element: <Why /> },
   { path: "/pot-manifesto", element: <PotManifesto /> },
   
-  // Moved to Public: Technical Issue Reporting
+  // Helpers / SQL (Now Public)
+  { path: "/kb-helpers", element: <HelperKB /> },
+  { path: "/course-sql-queries", element: <SqlQueries /> },
+  { path: "/course-browser-console", element: <BrowserJS /> },
+  { path: "/course-api-curl", element: <APIcurl /> },
+
+  // Technical Issue Reporting (Public)
   { path: "/kb-technical-issue", element: <TechnicalIssueKB /> },
   { path: "/issue-test-search", element: <TestSearch /> },
   { path: "/issue-technical-report", element: <ElementsOfIssue /> },
@@ -101,7 +116,38 @@ const routes = [
   { path: "/issue-life-cycle", element: <IssueLifeCycle /> },
   { path: "/issue-prioritization-guide", element: <IPMatrix /> },
 
-  // Moved to Public: Product based Check Case Design and Documentation
+  
+];
+
+const authenticatedRoutes = wrapProtected([
+  { path: "/practice-chapter-quiz", element: <ChapterQuizPractice /> },
+  { path: "/knowledge-paths", element: <POTCourses /> },
+  { path: "/pot-roadmap", element: <PotRoadMapPage /> },
+  { path: "/sample-course", element: <SampleCourse /> },
+  { path: "/other-topics-sdlc", element: <SDLC /> },
+  { path: "/other-topics-sdlc-agile", element: <AgileSdlc /> },
+  { path: "/other-topics-agile-disaster-stories", element: <AgileStories /> },
+  { path: "/auth-authentication", element: <Authentication /> },
+  { path: "/defining-pot", element: <DefiningPot /> },
+  { path: "/core-responsibilities", element: <CoreResponsibilities /> },
+  { path: "/scope-skills-scaling", element: <ScopeSkillsScaling /> },
+  { path: "/profile", element: <Profile /> },
+  { path: "/member-profiles", element: <MemberProfiles /> },
+  { path: "/approved-issues", element: <ApprovedIssues /> },
+  { path: "/approved-checkcases", element: <ApprovedCheckCases /> },
+], ALL_AUTHENTICATED);
+
+const memberRoutes = wrapProtected([
+  { path: "/submit-issues", element: <SubmitIssues /> },
+  { path: "/submit-checkcases", element: <SubmitCheckCase /> },
+  { path: "/my-issues", element: <MyIssues /> },
+  { path: "/my-checkcases", element: <MyCheckCases /> },
+  { path: "/my-exam-links", element: <MyExamsLinks /> },
+  { path: "/my-exams-results", element: <MyExamsResults /> },
+  { path: "/my-final-exam/:uuid", element: <MyFinalExam /> },
+  { path: "/my-final-exam-results/:uuid", element: <MyFinalExamResults /> },
+
+  // Product based Check Case Design (Public)
   { path: "/kb-check-case", element: <CheckCaseKB /> },
   { path: "/check-case-product-life-cycle", element: <ProductLifeCycle /> },
   { path: "/check-case-qc-history", element: <QCHistory /> },
@@ -109,86 +155,15 @@ const routes = [
   { path: "/check-case-elements", element: <ElementsCheckCase /> },
   { path: "/check-case-steps", element: <CCSteps /> },
   { path: "/check-case-prereq", element: <CCDataPreReq /> },
-
-  { path: "/kb-helpers", element: <HelperKB /> },
   { path: "/kb-identity-access", element: <IdentityAccessKB /> },
-  
-  // 🔐 Auth
+], MEMBERS_ONLY);
 
-  // All other Public pages require a logged-in user (wrap with ProtectedRoute)
-  ...[
-    ["/practice-chapter-quiz", <ChapterQuizPractice />],
-    ["/*", <NotFound />],
-
-    // Knowledge Blocks
-    ["/knowledge-paths", <POTCourses />],
-    ["/pot-roadmap", <PotRoadMapPage />],
-    ["/sample-course", <SampleCourse />],
-
-    // Other Topics
-    ["/other-topics-sdlc", <SDLC />],
-    ["/other-topics-sdlc-agile", <AgileSdlc />],
-    ["/other-topics-agile-disaster-stories", <AgileStories />],
-
-    // Helpers / SQL
-    ["/course-sql-queries", <SqlQueries />],
-    ["/course-browser-console", <BrowserJS />],
-    ["/course-api-curl", <APIcurl />],
-
-    // Identity Access Management
-    ["/auth-authentication", <Authentication />],
-
-    // Product Owner in Test
-    ["/defining-pot", <DefiningPot />],
-    ["/core-responsibilities", <CoreResponsibilities />],
-    ["/scope-skills-scaling", <ScopeSkillsScaling />],
-  ].map(([path, element]) => ({
-    path,
-    element: (
-      <ProtectedRoute
-        allowedRoles={["superadmin", "admin", "lead", "member", "user"]}
-      >
-        {element}
-      </ProtectedRoute>
-    ),
-  })),
-
-  // 👤 User (existing)
-  ...[
-    ["/profile", <Profile />],
-    ["/member-profiles", <MemberProfiles />],
-    ["/approved-issues", <ApprovedIssues />],
-    ["/approved-checkcases", <ApprovedCheckCases />],
-  ].map(([path, element]) => ({
-    path,
-    element: (
-      <ProtectedRoute
-        allowedRoles={["superadmin", "admin", "lead", "member", "user"]}
-      >
-        {element}
-      </ProtectedRoute>
-    ),
-  })),
-
-  // 👤 Member (existing)
-  ...[
-    ["/submit-issues", <SubmitIssues />],
-    ["/submit-checkcases", <SubmitCheckCase />],
-    ["/my-issues", <MyIssues />],
-    ["/my-checkcases", <MyCheckCases />],
-    ["/my-exam-links", <MyExamsLinks />],
-    ["/my-exams-results", <MyExamsResults />],
-    ["/my-final-exam/:uuid", <MyFinalExam />],
-    ["/my-final-exam-results/:uuid", <MyFinalExamResults />],
-  ].map(([path, element]) => ({
-    path,
-    element: (
-      <ProtectedRoute allowedRoles={["superadmin", "admin", "lead", "member"]}>
-        {element}
-      </ProtectedRoute>
-    ),
-  })),
-
+// 3. COMBINE ALL
+const routes = [
+  ...publicRoutes,
+  ...authenticatedRoutes,
+  ...memberRoutes,
+  { path: "/*", element: <NotFound /> }, // Catch-all at the very end
 ];
 
 export default routes;
