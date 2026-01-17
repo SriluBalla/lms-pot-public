@@ -1,148 +1,168 @@
-// Auth/SignUpIn.jsx
 import TextInput from "@components/Input/Input_TextField";
 import Layout from "@components/Layout/Layout";
 import ConfirmMessage from "@components/Message/Msg_in_Body";
 import { supabase } from "@db/supabaseClient";
 import "@styles/main.css";
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 
-// NOTE: Update this list with your designated test emails for the Dev Bypass logic.
 const DEV_TEST_EMAILS = ["test1@example.com", "test2@example.com"];
 const DEV_LOGIN_FUNCTION_NAME = "dev-login";
-const REDIRECT_PATH = "/"; // Path where the user is sent after successful login link click
 
 const SignUpIn = () => {
   const navigate = useNavigate();
-  const [message, setMessage] = useState({ type: "", text: "" });
-  const [loading, setLoading] = useState(false);
+  const codeInputRef = useRef(null); // For Auto-focus
+
   const [email, setEmail] = useState("");
-  const [linkSent, setLinkSent] = useState(false); // New state to manage UI after link is sent
+  const [otpCode, setOtpCode] = useState("");
+  const [showOtpInput, setShowOtpInput] = useState(false);
+
+  const [loading, setLoading] = useState(false);
+  const [message, setMessage] = useState({ type: "", text: "" });
+
+  // Resend Timer Logic
+  const [timer, setTimer] = useState(0);
+
+  useEffect(() => {
+    let interval;
+    if (timer > 0) {
+      interval = setInterval(() => setTimer((prev) => prev - 1), 1000);
+    }
+    return () => clearInterval(interval);
+  }, [timer]);
+
+  // Auto-focus the OTP input when it appears
+  useEffect(() => {
+    if (showOtpInput && codeInputRef.current) {
+      codeInputRef.current.focus();
+    }
+  }, [showOtpInput]);
 
   const isValidEmail = (email) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/i.test(email);
 
-  // --- Handle Email Submission (Magic Link Request) ---
-  const handleSubmit = async (e) => {
+  // --- Step 1: Request OTP ---
+  const handleRequestOtp = async (e) => {
     e.preventDefault();
     setMessage({ type: "", text: "" });
     const trimmedEmail = email.trim().toLowerCase();
 
     if (!isValidEmail(trimmedEmail)) {
-      setMessage({
-        type: "error",
-        text: "Please enter a valid email address.",
-      });
+      setMessage({ type: "error", text: "Please enter a valid email." });
       return;
     }
 
     setLoading(true);
 
-    // 🔑 Dev Bypass Check: Only perform this check in your lower environments!
-    if (
-      DEV_TEST_EMAILS.includes(trimmedEmail) &&
-      import.meta.env.VITE_ENV !== "production"
-    ) {
-      try {
-        // Call the Edge Function for a test user login
-        const { data, error } = await supabase.functions.invoke(
-          DEV_LOGIN_FUNCTION_NAME,
-          {
-            body: { email: trimmedEmail },
-          }
-        );
-
-        if (error) {
-          console.error("Dev Bypass Error:", error);
-          // Fall through to standard Magic Link flow if the bypass fails
-        } else if (data && data.loginUrl) {
-          // Redirect the client instantly if the bypass returns a URL
-          setMessage({
-            type: "success",
-            text: "🔑 Test User Login successful! Redirecting...",
-          });
-          // The logic below ensures the client-side session is set via the link URL
-          window.location.href = data.loginUrl;
-          return;
-        }
-      } catch (e) {
-        console.error("Unexpected Dev Bypass failure:", e);
-        // Fall through to standard Magic Link flow if Dev Bypass fails
-      }
-    }
-
-    // 🌍 Standard Magic Link Flow: Send the link
     try {
       const { error } = await supabase.auth.signInWithOtp({
         email: trimmedEmail,
-        options: {
-          // CRITICAL: Use window.location.origin to create a full, absolute URL
-          // This tells Supabase where to redirect the user after they click the link.
-          emailRedirectTo: window.location.origin + REDIRECT_PATH,
-        },
+        options: { shouldCreateUser: true }
       });
 
-      if (error) {
-        setMessage({ type: "error", text: error.message });
-        return;
-      }
+      if (error) throw error;
 
+      setShowOtpInput(true);
+      setTimer(600); 
       setMessage({
         type: "success",
-        text: "📧 Check your inbox! We've sent a sign-in link to your email. Click the link to instantly log in.",
+        text: "🔢 Code sent! Look for an email from 'noreply@supabase.co' with the subject 'Product Owner in Test'.",
+        persist: true
       });
-      setLinkSent(true); // Update UI to reflect that the link has been sent
     } catch (err) {
-      setMessage({
-        type: "error",
-        text: "Unexpected error during authentication request.",
+      setMessage({ type: "error", text: err.message });
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  // --- Step 2: Verify OTP ---
+  const handleVerifyOtp = async (e) => {
+    e.preventDefault();
+    setLoading(true);
+    setMessage({ type: "", text: "" });
+
+    try {
+      const { data, error } = await supabase.auth.verifyOtp({
+        email: email.trim().toLowerCase(),
+        token: otpCode.trim(),
+        type: 'email', // or 'signup' depending on your Supabase settings
       });
+
+      if (error) throw error;
+
+      if (data.session) {
+        setMessage({ type: "success", text: "Success! Logging you in..." });
+        navigate("/profile");
+      }
+    } catch (err) {
+      setMessage({ type: "error", text: "Invalid or expired code. Please try again." });
     } finally {
       setLoading(false);
     }
   };
 
   return (
-    <Layout title="Sign Up/In" description="Access your account via email">
+    <Layout title="Sign Up/In" description="Access POT via secure code">
       <section className="body__outline">
         <div className="main-body">
           <div className="login green">
-            <h2 className="center">Sign Up or Sign In</h2>
+            <h2 className="center">Product Owner in Test</h2>
 
-            {/* Only show the form if the link hasn't been successfully sent */}
-            {!linkSent ? (
-              <form onSubmit={handleSubmit} aria-label="Auth Form">
-                {" "}
+            {!showOtpInput ? (
+              // EMAIL INPUT FORM
+              <form onSubmit={handleRequestOtp}>
                 <TextInput
                   id="email"
-                  name="email"
-                  label="Email"
+                  label="Email Address"
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
+                  placeholder="Enter your email"
                   required
-                  placeholder="you@mail.com"
-                  maxLength={100}
-                  autoComplete="email"
                   disabled={loading}
                 />
                 <div className="center">
-                  <button
-                    type="submit"
-                    className="button"
-                    id="btn-submit"
-                    disabled={loading}
-                  >
-                    {loading ? "Sending Link..." : "Send Login Link"}
+                  <button type="submit" className="button" disabled={loading}>
+                    {loading ? "Sending..." : "Send Access Code"}
                   </button>
                 </div>
               </form>
             ) : (
-              <p className="center success-text">
-                **Please check your email to complete the login process.**
-                <br />
-                If you don't receive it, try checking your spam folder or
-                re-entering your email above.
-              </p>
+              // OTP CODE INPUT FORM
+              <form onSubmit={handleVerifyOtp}>
+                <p className="center">Enter the 6-digit code sent to <strong>{email}</strong></p>
+                <TextInput
+                  id="otp"
+                  label="Verification Code"
+                  type="text"
+                  value={otpCode}
+                  onChange={(e) => setOtpCode(e.target.value)}
+                  placeholder="123456"
+                  required
+                  ref={codeInputRef} // Attach ref for auto-focus
+                  disabled={loading}
+                />
+                <div className="center">
+                  <button type="submit" className="button" disabled={loading}>
+                    {loading ? "Verifying..." : "Verify & Log In"}
+                  </button>
+                </div>
+
+                <div className="center" style={{ marginTop: "1rem" }}>
+                  {timer > 0 ? (
+                    <p className="small-text">Resend code in {timer}s</p>
+                  ) : (
+                    <button
+                      type="button"
+                      className="link-button"
+                      onClick={handleRequestOtp}
+                      style={{ background: 'none', border: 'none', color: 'blue', cursor: 'pointer' }}
+                    >
+                      Didn't get a code? Resend
+                    </button>
+                  )}
+                </div>
+              </form>
             )}
 
             <ConfirmMessage type={message.type} text={message.text} />
