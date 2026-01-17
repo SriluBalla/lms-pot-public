@@ -10,7 +10,7 @@ import { useNavigate } from "react-router-dom";
 // NOTE: Update this list with your designated test emails for the Dev Bypass logic.
 const DEV_TEST_EMAILS = ["test1@example.com", "test2@example.com"];
 const DEV_LOGIN_FUNCTION_NAME = "dev-login";
-const REDIRECT_PATH = "/profile"; // Path where the user is sent after successful login link click
+const REDIRECT_PATH = "/"; // Path where the user is sent after successful login link click
 
 const SignUpIn = () => {
   const navigate = useNavigate();
