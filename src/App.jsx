@@ -1,3 +1,4 @@
+// //App.jsx
 import routes from "@components/Routes";
 import { supabase } from "@db/supabaseClient";
 import { useEffect, useState } from "react";
@@ -7,22 +8,26 @@ import { Toaster } from "sonner";
 
 function App() {
   const [user, setUser] = useState(null);
+  const [initializing, setInitializing] = useState(true); // Gate state
 
   useEffect(() => {
-    supabase.auth.getSession().then(({ data: { session } }) => {
-      if (session) {
-        setUser(session.user);
-      }
-    });
+    const initAuth = async () => {
+      const { data: { session } } = await supabase.auth.getSession();
+      setUser(session?.user ?? null);
+      setInitializing(false); // Handshake finished
+    };
 
-    const { data: listener } = supabase.auth.onAuthStateChange(
-      (_event, session) => {
-        setUser(session?.user ?? null);
-      }
-    );
+    initAuth();
+
+    const { data: listener } = supabase.auth.onAuthStateChange((_event, session) => {
+      setUser(session?.user ?? null);
+      setInitializing(false);
+    });
 
     return () => listener.subscription.unsubscribe();
   }, []);
+
+  if (initializing) return <div className="loading-screen">Verifying Session...</div>;
 
   return (
     <>
