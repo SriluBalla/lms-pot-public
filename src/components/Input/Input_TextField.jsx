@@ -13,7 +13,7 @@ const TextInput = ({
   maxLength,
   title,
   message = "",
-  type = "error", // ✅ used for ConfirmMessage
+  type = "error", 
 }) => (
   <div className="text-field">
     <label htmlFor={name}>

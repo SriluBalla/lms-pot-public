@@ -1,85 +1,57 @@
 // src/codeChecks/unitHelper/supabase-mocks.jsx
 import { vi } from "vitest";
 
+const mockCleanup = vi.fn();
+
 // --- Database Mock Chain ---
 const mockDbQuery = {
-  // 1. Mock the .select() part
-  select: vi.fn(() => mockDbQuery),
-  // 2. Mock the .eq() part
-  eq: vi.fn().mockResolvedValue({
-    data: [{ profile_img_url: "mock_url" }], 
-    error: null,
-  }),
-  // 3. Mock single()
-  single: vi.fn().mockResolvedValue({ data: { profile_img_url: "mock_url" }, error: null }),
-  // Add other DB methods (insert, update, etc.) here if needed
+  select: vi.fn().mockReturnThis(),
+  eq: vi.fn().mockReturnThis(),
+  single: vi.fn().mockImplementation(() => Promise.resolve({ data: null, error: null })),
+  maybeSingle: vi.fn().mockImplementation(() => Promise.resolve({ data: null, error: null })),
+  upsert: vi.fn().mockImplementation(() => Promise.resolve({ data: null, error: null })),
+  insert: vi.fn().mockImplementation(() => Promise.resolve({ data: null, error: null })),
 };
-const mockFrom = vi.fn(() => mockDbQuery); // Base .from() mock
+
+const mockFrom = vi.fn(() => mockDbQuery);
 
 // --- Supabase Mock Object ---
-export const mockCleanup = vi.fn();
-
 export const mockSupabase = {
   auth: {
+    getUser: vi.fn().mockResolvedValue({ data: { user: null }, error: null }),
     signInWithOtp: vi.fn(),
-    
-    // 🚨 FIX 3: Correctly structure the onAuthStateChange mock to include 'data' and 'subscription'
+    verifyOtp: vi.fn(),
     onAuthStateChange: vi.fn(() => ({
-      data: {
-        subscription: {
-          unsubscribe: mockCleanup,
-        },
-      },
+      data: { subscription: { unsubscribe: mockCleanup } },
     })),
-    
-    // getSession mock (required by Header)
-    getSession: vi.fn().mockResolvedValue({
-      data: {
-        session: null, // Default to no session for generic tests
-      },
-      error: null,
-    }),
+    getSession: vi.fn().mockResolvedValue({ data: { session: null }, error: null }),
   },
-  functions: {
-    invoke: vi.fn(),
+  storage: {
+    from: vi.fn(() => ({
+      upload: vi.fn().mockResolvedValue({ data: { path: "mock-path" }, error: null }),
+      getPublicUrl: vi.fn().mockReturnValue({ data: { publicUrl: "http://mock-url.com" } }),
+    })),
   },
-  // Add the DB mock
+  functions: { invoke: vi.fn() },
   from: mockFrom,
 };
 
-// --- Module Mocking ---
 vi.mock("@db/supabaseClient", () => ({
   supabase: mockSupabase,
 }));
 
-// Mocking useNavigate and Link (The Link mock requires this file to be .jsx)
 export const mockNavigate = vi.fn();
 vi.mock("react-router-dom", async (importOriginal) => {
   const actual = await importOriginal();
   return {
     ...actual,
     useNavigate: () => mockNavigate,
-    // Keep a simple Link for Header/Footer rendering
     Link: (props) => <a {...props} href={props.to} />,
   };
 });
 
-// --- Helper Functions ---
-
-// Helper to easily reset all mocks before each test
 export const resetAllMocks = () => {
-  mockSupabase.auth.signInWithOtp.mockClear();
-  mockSupabase.functions.invoke.mockClear();
-  mockSupabase.auth.getSession.mockClear();
-  mockSupabase.auth.onAuthStateChange.mockClear();
-  mockFrom.mockClear(); // Clear the DB mock base
-  mockNavigate.mockClear();
-};
-
-// Global setup for JSDOM issues
-export const setupJSDOM = () => {
-  // Mock the unimplemented requestSubmit() function in JSDOM
-  if (typeof window.HTMLFormElement.prototype.requestSubmit === "undefined") {
-    window.HTMLFormElement.prototype.requestSubmit = function () {};
-  }
+  vi.clearAllMocks();
+  mockSupabase.auth.getUser.mockReset();
+  mockSupabase.from.mockClear();
 };

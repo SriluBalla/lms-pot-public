@@ -1,3 +1,4 @@
+// src/unitHelper/test-utils.jsx
 import ProtectedRoute from '@components/BackendCalc/SQL_Role_Assignment';
 import { render } from '@testing-library/react';
 import { HelmetProvider } from 'react-helmet-async';
@@ -7,6 +8,7 @@ import { MemoryRouter, Route, Routes } from 'react-router-dom';
  * A specialized render fixture for Protected Routes.
  * It sets up the Router, the Routes, and the ProtectedRoute wrapper automatically.
  */
+
 export const renderProtected = (ui, { 
   route = '/protected', 
   allowedRoles, 
@@ -16,7 +18,8 @@ export const renderProtected = (ui, {
     <HelmetProvider>
       <MemoryRouter initialEntries={initialEntries}>
         <Routes>
-          <Route path="/signin" element={<div data-testid="signin-page">signin</div>} />
+          {/* 👈 CHANGED: Match the path in SQL_Role_Assignment.jsx */}
+          <Route path="/signup-signin" element={<div data-testid="signin-page">signin</div>} />
           <Route
             path={route}
             element={<ProtectedRoute allowedRoles={allowedRoles}>{ui}</ProtectedRoute>}

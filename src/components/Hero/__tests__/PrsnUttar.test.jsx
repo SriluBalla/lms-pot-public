@@ -1,32 +1,22 @@
-import { render } from '@testing-library/react';
-import { beforeEach, describe, it, vi } from 'vitest';
-import PrsnUttar from '../PrsnUttar.jsx';
+// src/components/Hero/__tests__/PrsnUttar.test.jsx
+import { render, screen } from '@testing-library/react';
+import PrsnUttar from '../PrsnUttar';
 
-describe('PrsnUttar DOM safety', () => {
-  beforeEach(() => {
-    // suppress expected console warnings in tests if any
-    vi.spyOn(console, 'error').mockImplementation(() => {});
+describe('PrsnUttar Component', () => {
+  const mockData = [
+    { question: "What is POT?", answer: "Product Owner in Test" }
+  ];
+
+  it('renders the heading and Q&A pairs correctly', () => {
+    render(<PrsnUttar heading="Testing" qaPairs={mockData} />);
+    
+    expect(screen.getByText(/Prsn Uttar — Testing/i)).toBeInTheDocument();
+    expect(screen.getByText(/Product Owner in Test/i)).toBeInTheDocument();
   });
 
-  it('renders answers containing lists without DOM nesting errors', () => {
-    const qaPairs = [
-      {
-        question: 'List question',
-        answer: (
-          <div>
-            <p>Intro</p>
-            <ul>
-              <li>one</li>
-              <li>two</li>
-            </ul>
-          </div>
-        ),
-      },
-    ];
-
-    const { container } = render(<PrsnUttar qaPairs={qaPairs} dataTestId="qa-test" />);
-
-    // should render the list items
-    expect(container.querySelectorAll('li').length).toBe(2);
+  it('uses the correct heading level', () => {
+    render(<PrsnUttar heading="Title" headingLevel="1" qaPairs={mockData} />);
+    const heading = screen.getByRole('heading', { level: 1 });
+    expect(heading).toBeInTheDocument();
   });
 });

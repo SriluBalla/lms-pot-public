@@ -1,4 +1,4 @@
-// Reusable user states
+// src/unitHelper/auth-data.js
 export const TEST_USERS = {
   ADMIN: { id: 'u_admin', email: 'admin@lms.com', role: 'admin' },
   GUEST: { id: 'u_guest', email: 'guest@lms.com', role: 'guest' },
