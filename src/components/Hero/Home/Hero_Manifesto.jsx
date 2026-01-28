@@ -1,15 +1,18 @@
 import HeroSimple from "@hero/HeroSimple";
-import ScrollingRibbon from "@components/Hero/HeroRibbon";
+import HeroRibbon from "@components/Hero/HeroRibbon";
 import { memo } from "react";
 
 function HeroManifesto() {
   return (
     <>
-      <ScrollingRibbon
-        staticText="🔥 POT exists because: "
-        scrollText="Software is not manufactured in batches - It is created once • 
-            Testing an idea is not possible — Testing the whole product is needed • 
-            Checking a feature not testing - Testing the whole Product is the only way to know it •"
+      <HeroRibbon
+        staticText="🔥 POT exists because:"
+        messages={[
+          "Software is not manufactured in batches",
+          "Software is created once",
+          "Testing an idea is not possible",
+          "Testing the whole product is needed"
+        ]}
       />
       <HeroSimple
         imageSrc={`images/hero/happypots.gif`}

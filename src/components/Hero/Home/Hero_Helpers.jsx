@@ -1,15 +1,18 @@
 import HeroSimple from "@hero/HeroSimple";
-import ScrollingRibbon from "@components/Hero/HeroRibbon";
+import HeroRibbon from "@components/Hero/HeroRibbon";
 import { memo } from "react";
 
 function HeroHelpers() {
   return (
     <>
-      <ScrollingRibbon
-        staticText=" Copy Paste Helpers: "
-        scrollText="SQL - Select, Update, Insert, Delete • 
-        Browser Console & JavaScript • 
-        cURL & API / Log Analysis & Debugging • "
+      <HeroRibbon
+        staticText="📋 Copy Paste Helpers:"
+        messages={[
+          "SQL - Select, Update, Insert, Delete",
+          "Browser Console & JavaScript",
+          "cURL & API Debugging",
+          "Log Analysis & Debugging"
+        ]}
       />
       <HeroSimple
         imageSrc={`images/hero/Helpers.png`}

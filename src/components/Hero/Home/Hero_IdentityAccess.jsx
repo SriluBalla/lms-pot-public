@@ -1,20 +1,21 @@
 import HeroSimple from "@hero/HeroSimple";
-import ScrollingRibbon from "@components/Hero/HeroRibbon";
+import HeroRibbon from "@components/Hero/HeroRibbon";
 import { memo } from "react";
 
 function HeroIdentityAccess() {
   return (
     <>
-      <ScrollingRibbon
-        staticText="🔒 Testing - Identity Access: "
-        scrollText="Authentication (AuthN) • 
-        Authorization & RBAC (AuthZ) • 
-        Session Management • 
-        Credential Management • 
-        Audit & Compliance • 
-        Multi-Tenancy / Data Isolation •
-         API Security (Headless Auth) •
-          "
+      <HeroRibbon
+        staticText="🔒 Testing - Identity Access:"
+        messages={[
+          "Authentication (AuthN)",
+          "Authorization & RBAC (AuthZ)",
+          "Session Management",
+          "Credential Management",
+          "Audit & Compliance",
+          "Multi-Tenancy / Data Isolation",
+          "API Security (Headless Auth)"
+        ]}
       />
       <HeroSimple
         imageSrc={`images/hero/IdentityAccess.png
