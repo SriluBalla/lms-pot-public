@@ -1,17 +1,20 @@
 import HeroSimple from "@hero/HeroSimple";
-import ScrollingRibbon from "@components/Hero/HeroRibbon";
+import HeroRibbon from "@components/Hero/HeroRibbon";
 import { memo } from "react";
 
 function HeroHappyPots() {
   return (
     <>
-      <ScrollingRibbon
-                staticText="🔥 Product Owner in Test: "
-                scrollText="POT is not traditional QA • 
-            POT is not test automation • 
-            POT is exploratory product ownership—where human insight, functional curiosity, 
-            and system-level thinking come together to make sure what was built actually works for users. •"
-              />
+     <HeroRibbon
+  staticText="🔥 Product Owner in Test:"
+  messages={[
+    "POT is not traditional QA",
+    "POT is not test automation",
+    "Exploratory product ownership",
+    "Human insight & functional curiosity",
+    "Ensuring it actually works for users"
+  ]}
+/>
       <HeroSimple
         imageSrc={`images/hero/QAvsPOT.png`}
         imageHref="#/qa-to-pot/"

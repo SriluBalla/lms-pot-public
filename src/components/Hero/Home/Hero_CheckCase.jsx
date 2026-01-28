@@ -1,18 +1,20 @@
 import HeroSimple from "@hero/HeroSimple";
-import ScrollingRibbon from "@components/Hero/HeroRibbon";
+import HeroRibbon from "@components/Hero/HeroRibbon";
 import { memo } from "react";
 
 function HeroCheckCase() {
   return (
     <>
-      <ScrollingRibbon
-        staticText="Check Case: "
-        scrollText=" • 
-         • 
-         • 
-         • 
-         • 
-          "
+      <HeroRibbon
+        staticText="🔍 Check Case:"
+        messages={[
+          "Intent: What are we exploring?",
+          "Pre-conditions: Data & Environment",
+          "Heuristics: The 'How' of Discovery",
+          "Observations: Beyond Pass/Fail",
+          "Evidence: Logs, Videos, & Screenshots",
+          "Impact: Business & User Value"
+        ]}
       />
       <HeroSimple
         imageSrc={`images/hero/CheckCase.png

@@ -6,60 +6,69 @@
   padding: 10px;
   overflow: hidden;
   position: relative;
-  /* `width: auto` works, but using 100% can be more explicit for responsiveness. */
   width: 100%;
-  white-space: nowrap;
 }
 
 .ribbon-static {
   flex-shrink: 0;
   color: white;
-  padding-right: 15px;
+  padding-right: 20px;
   font-weight: bold;
-  margin-right: 15px;
+  margin-right: 20px;
+  z-index: 2;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-.ribbon-scroll {
-  /* Removed the fixed `width: 1200px` to allow it to be fluid. */
-  /* `flex-grow: 1` handles the width responsively now. */
-  flex-grow: 1;
-  overflow: hidden;
+.ribbon-slides {
   position: relative;
-  height: 1.2em;
+  flex-grow: 1;
+  height: 1.4em;
+  display: flex;
+  align-items: center;
 }
 
-.scroll-text {
-  display: inline-block;
+.slide {
+  position: absolute;
   color: white;
-  padding-left: 100%;
-  animation: scroll-left 20s linear infinite;
-  will-change: transform;
+  opacity: 0;
+  white-space: nowrap;
+  /* Uses the dynamic duration from the JSX */
+  animation: fade-sequence var(--duration) infinite linear;
+  will-change: transform, opacity;
 }
 
-@keyframes scroll-left {
-  0% {
-    transform: translateX(0%);
-  }
-  100% {
-    transform: translateX(-100%);
-  }
-}
-
-/* Pause animation on hover if desired */
-.scroll-text:hover {
-  text-align: center;
+.ribbon-container:hover .slide {
   animation-play-state: paused;
 }
 
-/* Media query for smaller screens, like mobile devices */
-@media (max-width: 600px) {
-  .ribbon-container {
-    padding: 8px; /* Slightly less padding on mobile */
-    font-size: 0.9em; /* Smaller font size to fit content */
+@keyframes fade-sequence {
+  /* 0% to 2% - Fast Slide Up Entrance */
+  0% { 
+    opacity: 0; 
+    transform: translateY(15px); 
   }
+  2% { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+  /* 2% to 18% - Static Holding (Reading Time) */
+  18% { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+  /* 18% to 20% - Fast Slide Up Exit */
+  20% { 
+    opacity: 0; 
+    transform: translateY(-15px); 
+  }
+  /* 20% to 100% - Stay Hidden while others take their turn */
+  100% { 
+    opacity: 0; 
+    transform: translateY(-15px); 
+  }
+}
 
-  .ribbon-static {
-    margin-right: 10px;
-    padding-right: 10px;
-  }
+@media (max-width: 600px) {
+  .ribbon-container { padding: 8px; font-size: 0.85em; }
+  .ribbon-static { margin-right: 10px; padding-right: 10px; border-right: none; }
 }

@@ -28,7 +28,7 @@ const Home = () => {
 
           <HeroHelpers />
 
-          {/* <Hero_CheckCase /> */}
+          <Hero_CheckCase />
           {/* <HeroIdentityAccess /> */}
         </div>
       </div>
