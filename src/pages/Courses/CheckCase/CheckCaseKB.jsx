@@ -14,8 +14,9 @@ const CheckCaseKB = () => {
 
   return (
     <Layout
-      heading="Courses"
-      description="Browse available courses"
+      title="Check Case Knowledge Block"
+      heading="Check Case Knowledge Block"
+      description="Browse available courses for Check Case Design and Documentation."
       keywords={["courses", "learning", "online"]}
     >
       <div
@@ -88,34 +89,6 @@ const CheckCaseKB = () => {
           >
             <p> A Check case has 3 Required elements and 3 Optional elements. Find out what they are
             </p>
-          </HeroSimple>
-
-
-          <HeroSimple
-            heading="Quality Assurance vs Quality Control History"
-            imageHref="#/check-case-qc-history"
-            dataTestId="course-check-case-tc-vs-cc"
-            imageSrc={`images/lms/checkcase/kb/QCvsQA.png`}
-            imgAlt="Test Case vs Check Case"
-            colorClass="check-course"
-          >
-            <p>
-              Software quality practices have long been a "hand-me-down" from the manufacturing era.
-              In manufacturing, a stable design is locked in before production, and a checklist is used to validate that the output matches the original blueprint.
-              However, software is unique; it is developed only once and is constantly evolving.
-            </p>
-
-          </HeroSimple>
-
-          <HeroSimple
-            heading="Product Lifecycle"
-            imageHref="#/check-case-product-life-cycle"
-            dataTestId="check-case-product-life-cycle"
-            imageSrc={`images/lms/checkcase/productlife/SPLC.png`}
-            imgAlt="Software Product Life Cycle"
-            colorClass="check-course"
-          >
-            <p> The Software Product Life Cycle (SPLC) represents the developmental journey of a product from its initial conceptualization through to its eventual retirement or migration. Regardless of the entry point, a Product Owner in Test (POT) must prioritize the acquisition of high-fidelity inputs—such as logic models, technical contracts, or production telemetry—to ensure they can proactively protect the system's "Golden Path" and maintain a shared understanding of success across the team. </p>
           </HeroSimple>
 
         </div>

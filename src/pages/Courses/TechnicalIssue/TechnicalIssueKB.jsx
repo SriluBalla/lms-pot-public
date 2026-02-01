@@ -17,8 +17,9 @@ const TechnicalIssueKB = () => {
 
   return (
     <Layout
-      heading="Courses"
-      description="Browse available courses"
+          title="Technical Issue Knowledge Block"
+      heading="Technical Issue Knowledge Block"
+      description="Browse available courses for Technical Issues"
       keywords={["courses", "learning", "online"]}
       image={`${import.meta.env.BASE_URL}images/auth/register-banner.png`}
     >
