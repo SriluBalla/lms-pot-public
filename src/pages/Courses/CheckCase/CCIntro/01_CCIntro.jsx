@@ -3,11 +3,11 @@ import TableOfContents from "@components/LMS/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
 import "@styles/main.css";
-import { TCvsCCAllFiles } from "./01_TCvsCCAllFiles";
+import { CCIntroAllFiles } from "./01_CCIntroAllFiles";
 
 const STICKY_OFFSET = 88;
 
-const TCvsCC = () => {
+const CCIntro = () => {
   useScrollRestore(window.location.pathname);
 
   return (
@@ -26,7 +26,7 @@ const TCvsCC = () => {
       <div style={{ display: "flex", alignItems: "flex-start" }}>
         <div className="body__outline">
           <div className="main-body">
-            <HeroHeading colorClass="" heading="📘 Test Case vs Check Case" />
+            <HeroHeading colorClass="" heading="📘 Introducing the Check Case" />
 
             <div className="course-content-toc">
               <div style={{ width: "250px", marginLeft: "1rem" }}>
@@ -39,7 +39,7 @@ const TCvsCC = () => {
               </div>
 
               <main className="course-content">
-                {TCvsCCAllFiles.map((Group, i) => (
+                {CCIntroAllFiles.map((Group, i) => (
                   <Group key={i} />
                 ))}
               </main>
@@ -51,4 +51,4 @@ const TCvsCC = () => {
   );
 };
 
-export default TCvsCC;
+export default CCIntro;

@@ -11,9 +11,8 @@ const wrap = (
   );
 };
 
-const IntroHistory = lazy(() => import("../TCvsCC/IntroHistory"));
-const Manufacturing = lazy(() => import("../TCvsCC/Manufacturing"));
-const Extra = lazy(() => import("./Extra"));
+const IntroHistory = lazy(() => import("./IntroHistory"));
+const Manufacturing = lazy(() => import("./Manufacturing"));
 
 export const AllFilesHistory = [
   

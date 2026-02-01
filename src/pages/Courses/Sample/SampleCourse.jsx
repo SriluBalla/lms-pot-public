@@ -165,14 +165,19 @@ function SampleCourse() {
         id="cheatsheet-qacontent"
         qaPairs={[
           {
-            question: "question",
+            question: <>question</>,
             answer:
-              "answer",
+              <>answer</>,
           },
           {
-            question: "quesion",
+            question: <>question</>,
             answer:
-              "answer",
+              <>answer</>,
+          },
+          {
+            question: <>question</>,
+            answer:
+              <>answer</>,
           },
 
         ]}

@@ -108,34 +108,34 @@
   border-right: 4px solid black;
 }
 
-.auth-course{
-  background:  rgb(247, 185, 134);
-  border-left: 4px solid  rgb(190, 14, 43);
+.auth-course {
+  background: rgb(247, 185, 134);
+  border-left: 4px solid rgb(190, 14, 43);
   border-bottom: 4px solid rgb(52, 3, 11);
   padding: 1rem;
   margin: 0.5rem;
 }
 
-.check-course{
-  background:  rgb(240, 246, 215);
+.check-course {
+  background: rgb(240, 246, 215);
   border-left: 4px solid rgb(206, 240, 133);
-  border-bottom: 4px solid  rgb(141, 232, 88);
+  border-bottom: 4px solid rgb(141, 232, 88);
   padding: 1rem;
   margin: 0.5rem;
 }
 
-.issue-course{
-  background:  rgb(247, 216, 216);
+.issue-course {
+  background: rgb(247, 216, 216);
   border-left: 4px solid red;
-  border-bottom: 4px solid  rgb(31, 3, 3);
+  border-bottom: 4px solid rgb(31, 3, 3);
   padding: 1rem;
   margin: 0.5rem;
 }
 
-.helper-course{
-  background:  rgb(216, 247, 227);
+.helper-course {
+  background: rgb(216, 247, 227);
   border-left: 4px solid rgb(20, 150, 44);
-  border-bottom: 4px solid  rgb(5, 31, 3);
+  border-bottom: 4px solid rgb(5, 31, 3);
   padding: 1rem;
   margin: 0.5rem;
 }
@@ -214,4 +214,60 @@
 .wrap-anywhere {
   overflow-wrap: anywhere;
   word-break: break-word;
+}
+
+hl-yellow {
+  background: yellow; 
+  padding: 0.1em 0.4em;
+  border-radius: 0.3em;
+  font-style: italic;
+  color: #000000;
+  font-weight: 500;
+  
+  border: 1px solid rgb(176, 176, 23); 
+  display: inline-block; 
+  line-height: 1.4;
+  box-shadow: 1px 1px 0px rgba(0, 0, 0, 0.05); 
+}
+
+hl-blue {
+  background: #7eebe0; 
+  padding: 0.1em 0.4em;
+  border-radius: 0.3em;
+  font-style: italic;
+  color: #000000;
+  font-weight: 500;
+  
+  border: 1px solid #0986bc; 
+  display: inline-block; 
+  line-height: 1.4;
+  box-shadow: 1px 1px 0px rgba(0, 0, 0, 0.05); 
+}
+
+hl-orange {
+  background: #f1d867; 
+  padding: 0.1em 0.4em;
+  border-radius: 0.3em;
+  font-style: italic;
+  color: #000000;
+  font-weight: 500;
+  
+  border: 1px solid #580404; 
+  display: inline-block; 
+  line-height: 1.4;
+  box-shadow: 1px 1px 0px rgba(0, 0, 0, 0.05); 
+}
+
+hl-green {
+  background: rgba(72, 255, 26, 0.25); 
+  padding: 0.1em 0.4em;
+  border-radius: 0.3em;
+  font-style: italic;
+  color: #000000;
+  font-weight: 500;
+  
+  border: 1px solid rgba(45, 180, 15, 0.6); 
+  display: inline-block; 
+  line-height: 1.4;
+  box-shadow: 1px 1px 0px rgba(0, 0, 0, 0.05); 
 }

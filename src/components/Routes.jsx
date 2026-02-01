@@ -39,12 +39,13 @@ import IssueVideos from "@courses/TechnicalIssue/Video/01_IssueVideos.jsx";
 import CheckCaseKB from "@courses/CheckCase/CheckCaseKB.jsx";
 import ProductLifeCycle from "@courses/CheckCase/ProductLifeCycle/01_ProductLife.jsx";
 import QCHistory from "@courses/CheckCase/QaQcHistory/01_QC-History.jsx";
-import TCvsCC from "@courses/CheckCase/TCvsCC/01_TCvsCC.jsx";
+import CCIntro from "@courses/CheckCase/CCIntro/01_CCIntro.jsx";
 import ElementsCheckCase from "@courses/CheckCase/Elements/01_ElementsCheckCase.jsx";
 import CCSteps from "@courses/CheckCase/CCSteps/01_CCSteps.jsx";
 import CCDataPreReq from "@courses/CheckCase/DataPreReq/01_CCDataPreReq.jsx";
 
-
+//Knwoledge Block How to Test (Hidden via URL access only)
+import HowToTest from "@courses/HowToTest/01_HowToTest.jsx";
 // 🏫 Knowledge Blocks > Testing - Authentication 
 import IdentityAccessKB from "@courses/Test_IdentityAccess/IdentityAccessKB.jsx";
 import Authentication from "@courses/Test_IdentityAccess/Authentication/01_Authentication.jsx";
@@ -78,7 +79,7 @@ import MyExamsResults from "@pages/Member/MyExamsResults.jsx";
 import MyFinalExam from "@pages/Member/MyFinalExam.jsx";
 import MyFinalExamResults from "@pages/Member/MyFinalExamResults.jsx";
 
-const wrapProtected = (routes, roles) => 
+const wrapProtected = (routes, roles) =>
   routes.map(({ path, element }) => ({
     path,
     element: <ProtectedRoute allowedRoles={roles}>{element}</ProtectedRoute>
@@ -96,7 +97,7 @@ const publicRoutes = [
   { path: "/qa-to-pot", element: <QAtoPot /> },
   { path: "/why/*", element: <Why /> },
   { path: "/pot-manifesto", element: <PotManifesto /> },
-  
+
   // Helpers / SQL (Now Public)
   { path: "/kb-helpers", element: <HelperKB /> },
   { path: "/course-sql-queries", element: <SqlQueries /> },
@@ -116,7 +117,19 @@ const publicRoutes = [
   { path: "/issue-life-cycle", element: <IssueLifeCycle /> },
   { path: "/issue-prioritization-guide", element: <IPMatrix /> },
 
-  
+  // Product based Check Case Design (Public)
+  { path: "/kb-check-case", element: <CheckCaseKB /> },
+  { path: "/check-case-product-life-cycle", element: <ProductLifeCycle /> },
+  { path: "/check-case-qc-history", element: <QCHistory /> },
+  { path: "/check-case-intro", element: <CCIntro /> },
+  { path: "/check-case-elements", element: <ElementsCheckCase /> },
+  { path: "/check-case-steps", element: <CCSteps /> },
+  { path: "/check-case-prereq", element: <CCDataPreReq /> },
+  { path: "/kb-identity-access", element: <IdentityAccessKB /> },
+
+
+  //How to Test (Hidden via URL access only)
+  { path: "/how-to-test", element: <HowToTest /> },
 ];
 
 const authenticatedRoutes = wrapProtected([
@@ -146,16 +159,6 @@ const memberRoutes = wrapProtected([
   { path: "/my-exams-results", element: <MyExamsResults /> },
   { path: "/my-final-exam/:uuid", element: <MyFinalExam /> },
   { path: "/my-final-exam-results/:uuid", element: <MyFinalExamResults /> },
-
-  // Product based Check Case Design (Public)
-  { path: "/kb-check-case", element: <CheckCaseKB /> },
-  { path: "/check-case-product-life-cycle", element: <ProductLifeCycle /> },
-  { path: "/check-case-qc-history", element: <QCHistory /> },
-  { path: "/check-case-tc-vs-cc", element: <TCvsCC /> },
-  { path: "/check-case-elements", element: <ElementsCheckCase /> },
-  { path: "/check-case-steps", element: <CCSteps /> },
-  { path: "/check-case-prereq", element: <CCDataPreReq /> },
-  { path: "/kb-identity-access", element: <IdentityAccessKB /> },
 ], MEMBERS_ONLY);
 
 // 3. COMBINE ALL
