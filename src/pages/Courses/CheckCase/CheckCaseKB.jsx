@@ -72,22 +72,36 @@ const CheckCaseKB = () => {
             heading="Check Case Steps"
             imageHref="#/check-case-steps"
             dataTestId="check-case-steps"
-            imageSrc={`images/lms/checkcase/kb/CCCCStepsPrereq.png`}
+            imageSrc={`images/lms/checkcase/kb/CCSteps.png`}
             imgAlt="Check Case action steps and navigation steps"
             colorClass="check-course"
           >
             <p>
+              In the POT™ framework, we transform standard test cases into a Functional Blueprint by strictly separating "Navigation" (the setup noise) from "Actions" (the atomic heart of the test). Every step follows a "Type-First" nomenclature and must end with an integrated result (=&gt;) to establish a definitive cause-and-effect relationship. This technical hierarchy ensures that every check acts as a durable source of truth that verifies the 360° Product Truth across the UI, API, and Database layers.
             </p>
           </HeroSimple>
           <HeroSimple
-            heading="Check Case Prerequisites and Data"
-            imageHref="#/check-case-prereq"
-            dataTestId="check-case-prereq"
-            imageSrc={`images/lms/checkcase/kb/CCPrereq.png`}
-            imgAlt="Check Case Pre-Requisites and Data"
+            heading="Data in Check Cases"
+            imageHref="#/check-case-data"
+            dataTestId="check-case-data"
+            imageSrc={`images/lms/checkcase/kb/CCData.png`}
+            imgAlt="Data in Check Case"
             colorClass="check-course"
           >
-            <p> A Check case has 3 Required elements and 3 Optional elements. Find out what they are
+            <p> Check Cases define the What by documenting functional logic and atomic actions, while Product Data Sheets define the How by centralizing complex operational setups. This modular approach protects checks from documentation rot and ensures every scenario is executable without tribal knowledge. Traditional prerequisites are a lazy "dead end" that waste hours on assumptions; high-quality checks replace them with active state construction.
+            </p>
+          </HeroSimple>
+
+          <HeroSimple
+            heading="Visual Evidence in Check Cases"
+            imageHref="#/check-case-visual-evidence"
+            dataTestId="check-case-visual-evidence"
+            imageSrc={`images/lms/checkcase/kb/CCVisualEvidence.png`}
+            imgAlt="Visual Evidence in Check Case"
+            colorClass="check-course"
+          >
+            <p> 
+              Visual Evidence is the POT™ framework's method for embedding proof directly into the Check Case. By integrating screenshots, API responses, and database snapshots, we create a multi-dimensional verification system that transcends traditional pass/fail metrics. This approach not only enhances clarity but also ensures that every functional claim is backed by tangible evidence, making the Check Case a robust and reliable source of truth for product behavior.
             </p>
           </HeroSimple>
 

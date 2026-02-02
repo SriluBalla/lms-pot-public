@@ -13,14 +13,19 @@ function NavigationSteps() {
                 colorClass="head-color"
                 id="nav-steps-head"
             >
+
+            </CourseContent>
+
+            <CourseContent
+                imageSrc={`images/lms/checkcase/steps/NavSteps.png`}
+                imageAlt="Why navigation is written differently in check cases"
+                heading="Why Navigation is Written Differently" 
+                id="nav-philosophy">
                 <p className="lead-text">
                     Navigation is the bridge to the <strong>Product Truth</strong>. In the POT™ architecture,
                     we separate the <em>movement</em> (the path) from the <em>action</em> (the contract)
                     to ensure speed, clarity, and precise failure reporting.
                 </p>
-            </CourseContent>
-
-            <CourseContent heading="Why Navigation is Written Differently" id="nav-philosophy">
                 <p>
                     Traditional testing often creates "Step Bloat" by treating every click as a critical test point.
                     The POT™ approach treats navigation as <strong>setup noise</strong>—essential movement that

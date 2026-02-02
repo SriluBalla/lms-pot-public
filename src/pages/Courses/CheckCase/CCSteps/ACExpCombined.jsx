@@ -19,32 +19,33 @@ function ACExpCombined() {
             rather than <strong>Execution</strong> (how the product actually moves).
             Vague steps lead to "flaky" manual execution and automated failures.
           </p>
-          <HeroTable
-            heading="Examples of Poor vs. Integrated Steps"
-            id="bad-vs-good-comparison"
-            headers={["Poor Step (Intent)", "POT™ Integrated Step (The Truth)"]}
-            accessors={["bad", "good"]}
-            rows={[
-              {
-                bad: "Check if the login works.",
-                good: <>Click <em>button</em> <strong>Login</strong> =&gt; Lands on <em>URL Path</em> = /product-onfo; <em>Heading</em> = 'Product Info'.",</>
-              },
-              {
-                bad: "Test the search bar.",
-                good: <>Type in <em>field</em> <strong>Search</strong> = 'Invoice' =&gt; Result list contains 5 records.</>,
-              },
-              {
-                bad: "Verify the icon rendering.",
-                good: <>Navigate to Dashboard =&gt; Icon 'Alert' displays in RED (HEX: #FF0000).</>,
-              },
-              {
-                bad: "Make sure the user can save.",
-                good: <>Click <em>button</em> <strong>Save</strong> =&gt; <em>Confirmation banner</em> <strong>'Success'</strong> appears; <em>DB record</em> updated.</>,
-              },
-            ]}
-          />
         </section>
       </CourseContent>
+      <HeroTable
+        heading="Examples of Poor vs. Integrated Steps"
+        id="bad-vs-good-comparison"
+        colorClass="course-color"
+        headers={["Poor Step (Intent)", "POT™ Integrated Step (The Truth)"]}
+        accessors={["bad", "good"]}
+        rows={[
+          {
+            bad: "Check if the login works.",
+            good: <>Click <em>button</em> <strong>Login</strong> =&gt; Lands on <em>URL Path</em> = /product-onfo; <em>Heading</em> = 'Product Info'.",</>
+          },
+          {
+            bad: "Test the search bar.",
+            good: <>Type in <em>field</em> <strong>Search</strong> = 'Invoice' =&gt; Result list contains 5 records.</>,
+          },
+          {
+            bad: "Verify the icon rendering.",
+            good: <>Navigate to Dashboard =&gt; Icon 'Alert' displays in RED (HEX: #FF0000).</>,
+          },
+          {
+            bad: "Make sure the user can save.",
+            good: <>Click <em>button</em> <strong>Save</strong> =&gt; <em>Confirmation banner</em> <strong>'Success'</strong> appears; <em>DB record</em> updated.</>,
+          },
+        ]}
+      />
       <CourseContent
         heading="✅ The Blueprint: Action & Result Mapping"
         id="recommended-check-steps"

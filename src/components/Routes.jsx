@@ -42,7 +42,7 @@ import QCHistory from "@courses/CheckCase/QaQcHistory/01_QC-History.jsx";
 import CCIntro from "@courses/CheckCase/CCIntro/01_CCIntro.jsx";
 import ElementsCheckCase from "@courses/CheckCase/Elements/01_ElementsCheckCase.jsx";
 import CCSteps from "@courses/CheckCase/CCSteps/01_CCSteps.jsx";
-import CCDataPreReq from "@courses/CheckCase/DataPreReq/01_CCDataPreReq.jsx";
+import CCData from "@courses/CheckCase/CCData/01_CCData.jsx";
 
 //Knwoledge Block How to Test (Hidden via URL access only)
 import HowToTest from "@courses/HowToTest/01_HowToTest.jsx";
@@ -124,7 +124,7 @@ const publicRoutes = [
   { path: "/check-case-intro", element: <CCIntro /> },
   { path: "/check-case-elements", element: <ElementsCheckCase /> },
   { path: "/check-case-steps", element: <CCSteps /> },
-  { path: "/check-case-prereq", element: <CCDataPreReq /> },
+  { path: "/check-case-data", element: <CCData /> },
   { path: "/kb-identity-access", element: <IdentityAccessKB /> },
 
 

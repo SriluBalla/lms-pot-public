@@ -3,16 +3,16 @@ import TableOfContents from "@components/LMS/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
 import "@styles/main.css";
-import { CCLogFilesAllFiles } from "./01_CCDataPreReqAllFiles";
+import { CCDataAllFiles } from "./01_CCDataAllFiles";
 
 const STICKY_OFFSET = 88;
 
-const CCDataPreReq = () => {
+const CCData = () => {
   useScrollRestore(window.location.pathname);
 
   return (
     <Layout
-      title="Prerequisites and Data for Check Case"
+      title="Data in Check Case"
       description="Learn how to create detailed, high-quality Check Case that clearly communicates product truth, helps teams to execute them to understand the features."
       keywords={[
         "Quality Assurance",
@@ -28,7 +28,7 @@ const CCDataPreReq = () => {
           <div className="main-body">
             <HeroHeading
               colorClass=""
-              heading="📘 Prerequisites and Data for Check Cases"
+              heading="📘 Data in Check Cases"
             />
 
             <div className="course-content-toc">
@@ -41,7 +41,7 @@ const CCDataPreReq = () => {
               </div>
 
               <main className="course-content">
-                {CCLogFilesAllFiles.map((Group, i) => (
+                {CCDataAllFiles.map((Group, i) => (
                   <Group key={i} />
                 ))}
               </main>
@@ -53,4 +53,4 @@ const CCDataPreReq = () => {
   );
 };
 
-export default CCDataPreReq;
+export default CCData;

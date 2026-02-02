@@ -25,7 +25,7 @@ const CCSteps = () => {
       <div style={{ display: "flex", alignItems: "flex-start" }}>
         <div className="body__outline">
           <div className="main-body">
-            <HeroHeading colorClass="" heading="📘 Action Steps & Navigation Steps of a Check Case" />
+            <HeroHeading colorClass="" heading="📘 Check Case Steps & Expected Results" />
 
             <div className="course-content-toc">
               <div style={{ width: "250px", marginLeft: "1rem" }}>
