@@ -10,44 +10,31 @@ function ElementsOfCheckCase() {
   return (
     <>
       <HeroColumn
-        heading="Check Case Elements"
+        heading="Check Case Architecture: The Elements"
         id="cc-elements-hero"
+        notes="A professional Check Case is not a set of instructions; it is a Functional Contract."
         columns={[
           {
-            colorClass: "blue-c",
             title: "Core Elements (Required)",
+            colorClass: "green-c", // Triggers the 'Elevated Standard' look
             itemsAs: "ul",
             marker: "check",
             items: [
-              <>
-                <strong>Name</strong> – The "Address" of the check; strictly functional and environment-agnostic.
-              </>,
-              <>
-                <strong>Order of Execution</strong> – Logical sequencing to ensure repeatability and clarity.
-              </>,
-              <>
-                <strong>Navigation Steps + Expected Result</strong> – The bulleted path used to reach the test point safely.
-              </>,
-              <>
-                <strong>Action Steps + Expected Result</strong> – The numbered, atomic movements that define the Product Truth.
-              </>,
+              <><strong>Name</strong> – The "Address" of the check; strictly functional and environment-agnostic.</>,
+              <><strong>Order of Execution</strong> – Logical sequencing to ensure repeatability and clarity.</>,
+              <><strong>Navigation Steps + Expected Result</strong> – The bulleted path used to reach the test point safely.</>,
+              <><strong>Action Steps + Expected Result</strong> – The numbered, atomic movements that define the Product Truth.</>,
             ],
           },
           {
-            colorClass: "purple-c",
-            title: "Supporting Elements (Optional but Valuable)",
+            title: "Supporting Elements (Optional)",
+            colorClass: "lite-blue", // Triggers a cleaner, secondary look
             itemsAs: "ul",
             marker: "dash",
             items: [
-              <>
-                <strong>Screenshots / UI References</strong> – Visual "Target State" reference for the executor.
-              </>,
-              <>
-                <strong>Master Data Document</strong> – Decoupled inputs (URLs, Users, IDs) linked for execution.
-              </>,
-              <>
-                <strong>Setup / SQL Setup / Preset Data</strong> – The logic required to establish the structural state.
-              </>,
+              <><strong>Screenshots / UI References</strong> – Visual "Target State" reference for the executor.</>,
+              <><strong>Master Data Document</strong> – Decoupled inputs (URLs, Users, IDs) linked for execution.</>,
+              <><strong>Setup / SQL Setup / Preset Data</strong> – The logic required to establish the structural state.</>,
             ],
           },
         ]}
@@ -60,11 +47,11 @@ function ElementsOfCheckCase() {
         id="core-pillars-head"
         colorClass="head-color"
       >
-        </CourseContent>
+      </CourseContent>
 
-        <CourseContent
-          id="core-pillars-body"
-        >
+      <CourseContent
+        id="core-pillars-body"
+      >
         <p>
           In the <strong>Product Owner in Test™</strong> architecture, we move away from
           traditional "test cases" and toward <strong>Functional Contracts</strong>.

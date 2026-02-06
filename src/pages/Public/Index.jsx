@@ -11,9 +11,9 @@ import Hero_CheckCase from "@/components/Hero/Home/Hero_CheckCase";
 const Home = () => {
   return (
     <Layout
-      title="Home"
+      title="Product Owner in Test | Learning Portal"
       description="Welcome to your personalized learning portal."
-      keywords={["lms", "courses", "dashboard"]}
+      keywords={["lms", "courses", "product owner in test", "testing", "qa"]}
     >
       <div className="body__outline">
         <div className="main-body">

@@ -31,8 +31,8 @@ function CheckCaseName() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`images/lms/check-case/elements/BadCheckName.png`}
-        imageAlt="Examples of poorly written check case titles shown on a screen"
+        imageSrc={`images/lms/checkcase/elements/BadCheckName.png`}
+        imageAlt="Impact of poorly written check case titles"
         heading="🚫 Examples of Poor Check Case Names"
         colorClass="red"
         id="bad-check-names"
@@ -130,8 +130,9 @@ function CheckCaseName() {
       </CourseContent>
 
       <CourseContent
-        imageSrc={`images/lms/check-case/elements/CheckCaseParts.png`}
-        imageAlt="Diagram labeling the parts that form a precise Check Case title"
+      colorClass="best-practices"
+        imageSrc={`images/lms/checkcase/elements/CheckCaseParts.png`}
+        imageAlt="Parts that form a precise Check Case title"
         heading="Recommended Check Case Names with Parts"
         id="parts-of-a-check-name"
         data-testid="parts-of-a-check-name"
