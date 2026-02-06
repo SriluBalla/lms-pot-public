@@ -16,6 +16,8 @@ import SampleCourse from "@courses/Sample/01_Sample.jsx";
 import CoreResponsibilities from "@courses/ProductOwnerInTest/CoreResponsibilities/01_CoreResponsibilities.jsx";
 import DefiningPot from "@courses/ProductOwnerInTest/DefiningPOT/01_DefiningPOT.jsx";
 import ScopeSkillsScaling from "@courses/ProductOwnerInTest/ScopeSkillsScaling/01_ScopeSkillsScaling.jsx";
+import ProductLifeCycle from "@courses/ProductOwnerInTest/ProductLifeCycle/01_ProductLife.jsx";
+import QCHistory from "@courses/ProductOwnerInTest/QaQcHistory/01_QC-History.jsx";
 
 // 🏫 Knowledge Blocks > Other Topics
 import AgileSdlc from "@courses/OtherTopics/AgileSdlc/01_AgileSdlc.jsx";
@@ -37,12 +39,11 @@ import IssueVideos from "@courses/TechnicalIssue/Video/01_IssueVideos.jsx";
 
 // 🏫 Knowledge Blocks > Product Based Check Cases
 import CheckCaseKB from "@courses/CheckCase/CheckCaseKB.jsx";
-import ProductLifeCycle from "@courses/CheckCase/ProductLifeCycle/01_ProductLife.jsx";
-import QCHistory from "@courses/CheckCase/QaQcHistory/01_QC-History.jsx";
 import CCIntro from "@courses/CheckCase/CCIntro/01_CCIntro.jsx";
 import ElementsCheckCase from "@courses/CheckCase/Elements/01_ElementsCheckCase.jsx";
 import CCSteps from "@courses/CheckCase/CCSteps/01_CCSteps.jsx";
 import CCData from "@courses/CheckCase/CCData/01_CCData.jsx";
+import CCVisualEvidence from "@courses/CheckCase/CCVisualEvidence/01_CCVisualEvidence.jsx";
 
 //Knwoledge Block How to Test (Hidden via URL access only)
 import HowToTest from "@courses/HowToTest/01_HowToTest.jsx";
@@ -125,6 +126,7 @@ const publicRoutes = [
   { path: "/check-case-elements", element: <ElementsCheckCase /> },
   { path: "/check-case-steps", element: <CCSteps /> },
   { path: "/check-case-data", element: <CCData /> },
+  { path: "/check-case-visual-evidence", element: <CCVisualEvidence /> },
   { path: "/kb-identity-access", element: <IdentityAccessKB /> },
 
 
