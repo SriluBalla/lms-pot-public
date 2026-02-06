@@ -37,7 +37,6 @@ const CheckCaseKB = () => {
           />
 
 
-
           <HeroSimple
             heading="Introducing the Check Case"
             imageHref="#/check-case-intro"
