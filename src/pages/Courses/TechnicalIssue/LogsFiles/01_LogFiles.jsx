@@ -12,7 +12,7 @@ const LogFiles = () => {
 
   return (
     <Layout
-      title="Logs and Files"
+      title="Bug - Issue | Logs and Files"
       description="Learn how to create detailed, high-quality issue reports (also called bug reports or defect reports) that clearly communicate problems, help teams reproduce them, and support faster resolutions."
       keywords={[
         "Quality Assurance",

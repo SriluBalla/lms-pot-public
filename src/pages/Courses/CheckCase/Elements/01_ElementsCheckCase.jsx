@@ -11,7 +11,7 @@ const ElementsCheckCase = () => {
 
   return (
     <Layout
-      title="Elements of a Check Case"
+      title="Check Case | Elements of a Check Case"
       description="Learn how to create detailed, high-quality check cases that clearly communicate test scenarios, help teams reproduce them, and support faster resolutions."
       keywords={[
         "Quality Assurance",

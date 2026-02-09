@@ -12,7 +12,7 @@ const ProductLifeCycle = () => {
 
   return (
     <Layout
-      title="Check Case | Product Life Cycle"
+      title="Product Life Cycle"
       description="Learn how to create detailed, high-quality issue reports (also called bug reports or defect reports) that clearly communicate problems, help teams reproduce them, and support faster resolutions."
       keywords={[
         "Quality Assurance",
