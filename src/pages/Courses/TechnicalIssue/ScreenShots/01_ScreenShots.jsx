@@ -12,7 +12,7 @@ const ScreenShots = () => {
 
   return (
     <Layout
-      title="Screenshot"
+      title="Bug - Issue | Screenshot"
       description="Learn how to create detailed, high-quality issue reports (also called bug reports or defect reports) that clearly communicate problems, help teams reproduce them, and support faster resolutions."
       keywords={[
         "Quality Assurance",
