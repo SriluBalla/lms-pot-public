@@ -158,7 +158,7 @@ const Header = () => {
           <img src={logoImg} alt="Logo" />
         </Link>
         <Link to="/" className="logo-text" id="logoText">
-          Product Owner in Test™.com
+          Product Owner in Test™ Academy
         </Link>
       </div>
 

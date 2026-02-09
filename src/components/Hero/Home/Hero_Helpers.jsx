@@ -5,15 +5,6 @@ import { memo } from "react";
 function HeroHelpers() {
   return (
     <>
-      <HeroRibbon
-        staticText="📋 Copy Paste Helpers:"
-        messages={[
-          "SQL - Select, Update, Insert, Delete",
-          "Browser Console & JavaScript",
-          "cURL & API Debugging",
-          "Log Analysis & Debugging"
-        ]}
-      />
       <HeroSimple
         imageSrc={`images/hero/Helpers.png`}
         imageAlt="Helpers"
