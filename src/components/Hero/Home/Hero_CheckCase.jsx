@@ -5,33 +5,21 @@ import { memo } from "react";
 function HeroCheckCase() {
   return (
     <>
-      <HeroRibbon
-        staticText="🔍 Check Case:"
-        messages={[
-          "Intent: What are we exploring?",
-          "Pre-conditions: Data & Environment",
-          "Heuristics: The 'How' of Discovery",
-          "Observations: Beyond Pass/Fail",
-          "Evidence: Logs, Videos, & Screenshots",
-          "Impact: Business & User Value"
-        ]}
-      />
       <HeroSimple
         imageSrc={`images/hero/CheckCase.png
           `}
         imageHref="#/kb-check-case/"
-        imagePosition="left"
-        colorClass="blue-r"
+        imagePosition="right"
+        colorClass="blue"
         imageAlt="Check Case"
         heading="Check Case Design & Documentation"
         headingLevel="h1"
       >
-
-        <p>If a user can log in with the right password and gets blocked with the wrong one, is the job done?</p>
-
-        <p>No. Authentication is merely the front door.</p>
-        <p><strong>Identity is not just a Login Form.</strong></p>
-
+        <p>
+          <strong>Check Cases</strong> are the functional synonyms of test cases within the Product Owner in Test (POT) methodology.
+          They provide the definitive <strong>blueprint of the product MAP</strong>, acting as living documents that allow any stakeholder to understand exactly how a feature functions.
+          By shifting from traditional "test cases" to Check Cases, you create a transparent standard for how well the product is covered and how its identity is verified.
+        </p>
       </HeroSimple>
     </>
   );

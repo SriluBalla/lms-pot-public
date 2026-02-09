@@ -1,11 +1,11 @@
 import Layout from "@components/Layout/Layout";
-import HomeRotator from "@hero/HomeRotator"; 
+import HomeRotator from "@hero/HomeRotator";
 import HeroTechnicalIssue from "@hero/Home/Hero_TechnicalIssue";
+import HeroRibbon from "@/components/Hero/HeroRibbon";
 import Hero_CheckCase from "@hero/Home/Hero_CheckCase";
-import HeroHelpers from "@hero/Home/Hero_Helpers";
+import HeroText from "@hero/HeroText";
 import "@styles/main.css";
 
-// Define slides outside the component to prevent re-renders
 const potHeroSlides = [
   {
     id: "hero-pot-foundation",
@@ -16,19 +16,35 @@ const potHeroSlides = [
   },
   {
     id: "hero-manifesto",
-    title: "The POT Manifesto",
-    subtitle: "Product over Process. Opportunities to Improve over Bugs to Squash. How does it work? over Pass or Fail.",
-    imageSrc: "images/hero/happypots.gif",
+    imageSrc: "images/hero/POT_Demo.png",
     imageAlt: "POT Manifesto",
     ctaLink: "#/pot-manifesto/",
     ctaText: "Read the Manifesto"
   },
   {
     id: "hero-rethinking-qa",
-    imageSrc: "images/hero/QC-QA.gif",
+    imageSrc: "images/hero/POT_CheckCases.png",
     imageAlt: "Rethinking QA",
     ctaLink: "#/why/",
     ctaText: "Why POT Matters"
+  }
+];
+
+const quickHelpers = [
+  {
+    text: "SQL Queries",
+    href: "#/course-sql-queries",
+    tooltip: "Ready to copy and use SQL Queries."
+  },
+  {
+    text: "Browser Console & Javascript",
+    href: "#/course-browser-console",
+    tooltip: "Learn to use browser console and javascript debugging."
+  },
+  {
+    text: "cURL & API Snippets & Log Analysis & Debugging",
+    href: "#/course-api-curl",
+    tooltip: "cURL and API snippets for debugging."
   }
 ];
 
@@ -44,14 +60,34 @@ const Home = () => {
           {/* The new Rotator replaces the individual Hero imports. 
               It uses the HeroFull component internally to show full-width images.
           */}
-          <HomeRotator slides={potHeroSlides} interval={3000} />
+          <HomeRotator slides={potHeroSlides} interval={5000} />
 
-          {/* Detailed Concept Sections below the fold */}
+
+          <HeroText
+            id="pot-definition"
+            heading="What is a Product Owner in Test™?"
+            headingLevel="h2"
+            colorClass="lite-blue-r" // Use your existing lite-blue background
+            listAs="p"
+            listItems={[
+              "The industry has plenty of bug hunters, but it’s missing Product Responsibility.",
+              "A Product Owner in Test (POT) doesn't just verify that code follows a script. We master the 'Check Case' to explore the product's identity, ensuring every feature delivers actual user value.",
+            ]}
+            poemLines={[
+              "Move beyond catching bugs.",
+              "Start driving strategic quality."
+            ]}
+          />
           <HeroTechnicalIssue />
-          <HeroHelpers />
           <Hero_CheckCase />
-          
-          {/* <HeroIdentityAccess /> */}
+
+
+          <HeroRibbon
+            staticText="Quick Helpers:"
+            helpers={quickHelpers}
+            colorClass="muted-pastel-theme"
+          />
+
         </div>
       </div>
     </Layout>

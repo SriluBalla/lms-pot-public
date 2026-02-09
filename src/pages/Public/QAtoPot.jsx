@@ -18,19 +18,16 @@ const QAtoPOT = () => {
       <div className="body__outline">
         <div className="main-body">
           <HeroHeading
-            colorClass=""
             heading="Quality Assurance vs. Product Owner in Test™: What’s the Difference?"
-            description={
-              <>
-                While traditional QA roles have played a critical part in
-                software development, the introduction of the{" "}
-                <strong>Product Owner in Test™ (POT)</strong> represents a
-                paradigm shift. This section explores how POT differs
-                fundamentally from QA, not just in responsibilities but in
-                mindset, structure, and product ownership.
-              </>
-            }
           />
+          <div>
+            While traditional QA roles have played a critical part in
+            software development, the introduction of the{" "}
+            <strong>Product Owner in Test™ (POT)</strong> represents a
+            paradigm shift. This section explores how POT differs
+            fundamentally from QA, not just in responsibilities but in
+            mindset, structure, and product ownership.
+          </div>
 
           <HeroTable
             heading="Key Differences Between POT and QA"
@@ -44,53 +41,53 @@ const QAtoPOT = () => {
             rows={[
               {
                 aspect: "Focus",
-                qa: "Testing stories and validating requirements",
-                pot: "Understanding and illuminating the product as a whole",
+                qa: "Validating user stories and confirming requirements.",
+                pot: "Testing to illuminate the product’s integrity, scalability, and holistic health.",
               },
               {
                 aspect: "Scope",
-                qa: "Defined sprint tickets and tasks",
-                pot: "Entire product, including integrations and user experience",
+                qa: "Granular; defined by specific sprint tickets and tasks.",
+                pot: "System-wide; encompassing integrations, modularity, and user experience.",
               },
               {
                 aspect: "Method",
-                qa: "Test cases and bug reports",
-                pot: "Exploratory testing and check cases",
+                qa: "Writing test cases or test notes for user stories to find bugs.",
+                pot: "Discovery through exploratory testing, resulting in the design of Check Cases.",
               },
               {
                 aspect: "Position in Team",
-                qa: "Within the engineering or scrum team",
-                pot: "Independent from engineering; aligned to the product",
+                qa: "Embedded within the tactical engineering or scrum team.",
+                pot: "Independent from engineering; strategically aligned with the product.",
               },
               {
                 aspect: "Primary Output",
-                qa: "Pass/fail results, logged bugs",
-                pot: "Product insights, documentation, demos",
+                qa: "Binary pass/fail results and logged bugs.",
+                pot: "Product insights, technical documentation, and readiness demos.",
               },
               {
                 aspect: "Engagement Timing",
-                qa: "Post-development, during sprint testing",
-                pot: "Throughout the lifecycle — design, build, test, demo",
+                qa: "Reactive; occurring post-development during sprint testing.",
+                pot: "Proactive throughout the lifecycle—design, build, test, and demo.",
               },
               {
                 aspect: "Terminology",
-                qa: "Bugs, test cases",
-                pot: "Issues (as opportunities), check cases",
+                qa: "Bugs and Test Cases.",
+                pot: "Issues (viewed as opportunities) and Check Cases.",
               },
               {
                 aspect: "Purpose",
-                qa: "Assure requirement validation",
-                pot: "Provide holistic product understanding",
+                qa: "To ensure requirement validation.",
+                pot: "To provide a holistic understanding of product harmony.",
               },
               {
                 aspect: "Team Role",
-                qa: "Quality Assistant — tactical execution",
-                pot: "Strategic Product Interpreter — systems thinking",
+                qa: "Quality Assistant — focused on tactical execution.",
+                pot: "Strategic Product Interpreter — focused on systems thinking.",
               },
               {
                 aspect: "Release Role",
-                qa: "Verify if tickets pass, report blockers",
-                pot: "Assist in product demos, highlight readiness, but not a gatekeeper",
+                qa: "Verifying if tickets pass and reporting blockers.",
+                pot: "Assisting in demos and highlighting readiness without being a gatekeeper.",
               },
             ]}
           />
@@ -414,10 +411,6 @@ const QAtoPOT = () => {
                         One POT per product, owning the quality view across all
                         features
                       </li>
-                      <li>
-                        Scaled POTs coordinate across products/teams for
-                        alignment
-                      </li>
                     </ul>
                   </>
                 ),
@@ -504,8 +497,7 @@ const QAtoPOT = () => {
                       <li>A systems thinker</li>
                       <li>A documentarian of truth</li>
                       <li>
-                        A collaborative tester with the user's experience in
-                        mind
+                        A collaborative tester with software integrity as top priority
                       </li>
                     </ul>
                   </>
