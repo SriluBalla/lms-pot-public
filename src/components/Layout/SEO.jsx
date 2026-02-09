@@ -2,7 +2,14 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 
 const SEO = ({ title, description, keywords, image }) => {
-  const pageTitle = title || 'Product Owner in Test™';
+  // Define the global suffix
+  const titleSuffix = ' | Product Owner in Test™';
+  
+  // If title exists, append the suffix. If not, use the fallback brand name.
+  const pageTitle = title 
+    ? `${title}${titleSuffix}` 
+    : 'Product Owner in Test™';
+
   const pageDescription = description || 'Explore the powerful POT framework for strategic quality.';
   const pageKeywords = keywords?.join(', ') || 'POT, Product Owner in Test, QA, quality, agile';
   const pageImage = image || `${import.meta.env.BASE_URL}images/global/Seo_pot.png`;

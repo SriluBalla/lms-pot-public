@@ -10,13 +10,17 @@ import { memo } from "react";
 function SampleCourse() {
   return (
     <>
-      <CourseContent
-        imageSrc={`images/lms/qc/Manufacturing_QC.png`}
-        imagePosition="right"
-        imageAlt="Manufacturing Quality Control"
-        colorClass="lite-blue-r"
+    <CourseContent
+        colorClass="head-color"
         heading="Quality Control (QC) in Manufacturing"
         headingLevel="h1"
+        id="manufacturing-qc"
+      >      </CourseContent>
+      {/* Default heading - h2, colorClass = color-course, image side = right*/}
+      <CourseContent
+        imageSrc={`images/lms/qc/Manufacturing_QC.png`}
+        imageAlt="Manufacturing Quality Control"
+        heading="Quality Control (QC) in Manufacturing"
         id="manufacturing-qc"
       >
         <p>Something</p>
@@ -165,14 +169,19 @@ function SampleCourse() {
         id="cheatsheet-qacontent"
         qaPairs={[
           {
-            question: "question",
+            question: <>question</>,
             answer:
-              "answer",
+              <>answer</>,
           },
           {
-            question: "quesion",
+            question: <>question</>,
             answer:
-              "answer",
+              <>answer</>,
+          },
+          {
+            question: <>question</>,
+            answer:
+              <>answer</>,
           },
 
         ]}

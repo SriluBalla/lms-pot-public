@@ -5,16 +5,6 @@ import { memo } from "react";
 function HeroTechnicalIssue() {
   return (
     <>
-      <HeroRibbon
-        staticText="🐞 Standardized Technical Issue:"
-        messages={[
-          "Test, Search, Report,  Elements of an Issue",
-          "Screenshots (Basic & Advanced),   Videos",
-          "Files and Logs,   Data and Prerequisites",
-          "Re-Test and Report,  Issue Life Cycle",
-          "Software Issue Prioritization Guide"
-        ]}
-      />
       <HeroSimple
         imageSrc={`images/lms/issue/kb/IssueLifeCycle.png`}
         imageHref="#/kb-technical-issue/"

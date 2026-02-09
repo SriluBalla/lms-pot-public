@@ -50,7 +50,7 @@ function ActionSteps() {
 
       <CourseContent
         heading="Action Steps"
-        imageSrc={`images/lms/check-case/elements/ActionSteps.png`}
+        imageSrc={`images/lms/checkcase/steps/ActionSteps.png`}
         imageAlt="Steps involved in executing a check case"
         id="check-steps"
       >

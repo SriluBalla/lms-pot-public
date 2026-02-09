@@ -12,15 +12,15 @@ const wrap = (
 const ElementsOfCheckCase = lazy(() => import("./ElementsOfCheckCase"));
 const CheckCaseName = lazy(() => import("./CheckCaseName"));
 const OrderOfExecution = lazy(() => import("./OrderOfExecution"));
+const CCNamingWorkshop = lazy(() => import("./CCNamingWorkshop"));
 const ElementsCheatSheet = lazy(() => import("./ElementsCheatSheet"));
-// const EmailNotification = lazy(() => import("./Template"));
-
 
 
 export const ElementsAllFiles = [
-  wrap(ElementsOfCheckCase), 
-  wrap(CheckCaseName), 
+  wrap(ElementsOfCheckCase),
+  wrap(CheckCaseName),
   wrap(OrderOfExecution),
-  wrap(ElementsCheatSheet), 
-  // wrap(EmailNotification),
+  wrap(CCNamingWorkshop),
+  wrap(ElementsCheatSheet),
+
 ];

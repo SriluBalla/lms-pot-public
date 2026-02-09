@@ -17,6 +17,8 @@ function ACExpectedResult() {
       ></CourseContent>
 
       <CourseContent 
+      imageSrc={`images/lms/checkcase/steps/ExpectedResults.png`}
+        imageAlt="Advantages of documenting expected results in check cases"
       id="expected-results">
         <p>
           Documenting the <strong>Expected Result</strong> is the core of the POT™ mission.

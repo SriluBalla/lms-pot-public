@@ -14,8 +14,9 @@ const HelperKB = () => {
 
   return (
     <Layout
-      heading="Courses"
-      description="Browse available courses"
+          title="Helpers for Testing"
+      heading="Testing Helpers"
+      description="Browse available blocks for Testing Helpers"
       keywords={["courses", "learning", "online"]}
       image={`${import.meta.env.BASE_URL}images/auth/register-banner.png`}
     >
