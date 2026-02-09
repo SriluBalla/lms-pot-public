@@ -47,11 +47,11 @@ const quickHelpers = [
     tooltip: "cURL and API snippets for debugging."
   }
 ];
-
+  
 const Home = () => {
   return (
     <Layout
-      title="Product Owner in Test Academy | Learning Portal"
+      title="Home"
       description="Welcome to your personalized learning portal."
       keywords={["lms", "courses", "product owner in test", "testing", "qa"]}
     >

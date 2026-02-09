@@ -12,7 +12,7 @@ const CCData = () => {
 
   return (
     <Layout
-      title="Data in Check Case"
+      title="Check Case | Data in Check Case"
       description="Learn how to create detailed, high-quality Check Case that clearly communicates product truth, helps teams to execute them to understand the features."
       keywords={[
         "Quality Assurance",

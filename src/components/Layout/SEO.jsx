@@ -3,7 +3,7 @@ import { Helmet } from 'react-helmet-async';
 
 const SEO = ({ title, description, keywords, image }) => {
   // Define the global suffix
-  const titleSuffix = ' | Product Owner in Test™';
+  const titleSuffix = ' | Product Owner in Test™ Academy';
   
   // If title exists, append the suffix. If not, use the fallback brand name.
   const pageTitle = title 

@@ -12,7 +12,7 @@ const PIMatrix = () => {
 
   return (
     <Layout
-      title="Software Issue Prioritization Guide"
+      title="Bug - Issue | Software Issue Prioritization Guide"
       description="Learn how to create detailed, high-quality issue reports (also called bug reports or defect reports) that clearly communicate problems, help teams reproduce them, and support faster resolutions."
       keywords={[
         "Quality Assurance",

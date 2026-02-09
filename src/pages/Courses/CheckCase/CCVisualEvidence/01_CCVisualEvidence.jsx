@@ -12,7 +12,7 @@ const CCVisualEvidence = () => {
 
   return (
     <Layout
-      title="Visual Evidence in Check Case"
+      title="Check Case | Visual Evidence"
       description="Learn how to create detailed, high-quality Check Case that clearly communicates product truth, helps teams to execute them to understand the features."
       keywords={[
         "Quality Assurance",

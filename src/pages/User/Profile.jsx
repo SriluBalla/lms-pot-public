@@ -253,7 +253,7 @@ const Profile = () => {
   };
 
   return (
-    <Layout title="Profile" description="Manage your profile">
+    <Layout title="Your Profile" description="Manage your profile">
       <div className="body__outline">
         <div className="main-body">
         <HeroHeading
