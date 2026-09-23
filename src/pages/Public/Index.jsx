@@ -1,3 +1,4 @@
+// src/pages/Public/Index.jsx
 import Layout from "@components/Layout/Layout";
 import HomeRotator from "@hero/HomeRotator";
 import HeroTechnicalIssue from "@hero/Home/Hero_TechnicalIssue";
@@ -57,9 +58,6 @@ const Home = () => {
     >
       <div className="body__outline">
         <div className="main-body">
-          {/* The new Rotator replaces the individual Hero imports. 
-              It uses the HeroFull component internally to show full-width images.
-          */}
           <HomeRotator slides={potHeroSlides} interval={5000} />
 
 

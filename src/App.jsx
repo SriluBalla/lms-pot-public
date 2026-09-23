@@ -1,6 +1,5 @@
 import routes from "@components/Routes";
-import { supabase } from "@db/supabaseClient";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import { Route, HashRouter as Router, Routes, useLocation, useNavigate } from "react-router-dom";
 import { Toaster } from "sonner";
@@ -12,50 +11,22 @@ function UrlCleanup() {
 
   useEffect(() => {
     const params = new URLSearchParams(location.search);
-    if (params.has('section')) {
-      params.delete('section');
-      
+    if (params.has("section")) {
+      params.delete("section");
+
       // With HashRouter, window.location.pathname is usually just "/"
-      // The actual "path" is inside the hash. 
-      const newPath = location.pathname + (params.toString() ? `?${params.toString()}` : '');
-      
+      // The actual "path" is inside the hash.
+      const newPath =
+        location.pathname + (params.toString() ? `?${params.toString()}` : "");
+
       navigate(newPath, { replace: true });
     }
   }, [location, navigate]);
 
-  return null; 
+  return null;
 }
 
 function App() {
-  const [user, setUser] = useState(null);
-  const [initializing, setInitializing] = useState(true);
-
-  useEffect(() => {
-    // 1. Check current session
-    const getInitialSession = async () => {
-      const { data: { session } } = await supabase.auth.getSession();
-      setUser(session?.user ?? null);
-      setInitializing(false);
-    };
-
-    getInitialSession();
-
-    // 2. Listen for auth changes (Login/Logout)
-    const { data: authListener } = supabase.auth.onAuthStateChange((_event, session) => {
-      setUser(session?.user ?? null);
-      setInitializing(false);
-    });
-
-    // Cleanup listener on unmount
-    return () => {
-      authListener.subscription.unsubscribe();
-    };
-  }, []);
-
-  if (initializing) {
-    return <div className="loading-screen">Verifying Session...</div>;
-  }
-
   return (
     <>
       <Helmet>
@@ -72,7 +43,7 @@ function App() {
           v7_relativeSplatPath: true,
         }}
       >
-        <UrlCleanup /> {/* Must be inside <Router> to use useLocation/useNavigate */}
+        <UrlCleanup />
         <Toaster />
         <Routes>
           {routes.map(({ path, element }, index) => (

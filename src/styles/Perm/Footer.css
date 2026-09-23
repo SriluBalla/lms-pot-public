@@ -25,15 +25,21 @@ footer {
 }
 
 .footer-menu {
-  align-items: center;
   display: flex;
-  justify-content: space-between;
-  /* `height` is now fluid */
-  height: auto;
-  /* Using `width: 100%` to fill the available space */
-  width: 100%;
-  /* Removed redundant max-width */
-  padding: 0;
+  flex-wrap: nowrap; /* Prevents awkward wrapping */
+  overflow-x: auto;  /* Allows horizontal scrolling on smaller screens */
+  white-space: nowrap;
+  gap: 1.5rem;
+  padding: 0.5rem 1rem;
+  scrollbar-width: thin; /* Clean scrollbar for Firefox */
+}
+
+.footer-menu::-webkit-scrollbar {
+  height: 4px;
+}
+.footer-menu::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
 }
 
 .footer_link,
