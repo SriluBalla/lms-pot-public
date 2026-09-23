@@ -1,19 +1,14 @@
-import { supabase } from "@db/supabaseClient";
 import PropTypes from "prop-types";
 import { useNavigate } from "react-router-dom";
 
-const ButtonNav = ({ id, label, to, action }) => {
+const ButtonNav = ({ id, label, to, onClick }) => {
   const navigate = useNavigate();
 
-  const handleClick = async () => {
-    if (action === "signOut") {
-      const { error } = await supabase.auth.signOut();
-      if (!error) {
-        console.log("✅ Signed out");
-        navigate("/", { replace: true }); // ⬅️ navigate instead of window.location
-      }
+  const handleClick = (e) => {
+    if (onClick) {
+      onClick(e);
     } else if (to) {
-      navigate(to); // ✅ This now works if you're inside <BrowserRouter>
+      navigate(to);
     }
   };
 
@@ -28,7 +23,7 @@ ButtonNav.propTypes = {
   id: PropTypes.string.isRequired,
   label: PropTypes.string.isRequired,
   to: PropTypes.string,
-  action: PropTypes.string,
+  onClick: PropTypes.func,
 };
 
 export default ButtonNav;
