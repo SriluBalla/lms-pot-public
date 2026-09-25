@@ -170,6 +170,24 @@
   margin-bottom: 1.5rem;
 }
 
+.home-visual-link {
+  display: inline-block;
+  cursor: pointer;
+  text-decoration: none;
+  border-radius: 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.home-visual-link:hover .home-visual-img {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(10, 139, 183, 0.2);
+  border-color: #0a8bb7;
+}
+
+.home-visual-link:active .home-visual-img {
+  transform: translateY(-1px);
+}
+
 .card-points {
   color: #334155;
   display: flex;

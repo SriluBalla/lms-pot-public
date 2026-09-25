@@ -16,11 +16,13 @@ const Index = () => {
         <section className="home-top-visual-section" aria-label="Visual Paradigm Contrast">
           <span className="home-hero-tag">A Paradigm Shift in Software Quality</span>
           <div className="home-visual-anchor">
-            <img
-              src={`${import.meta.env.BASE_URL}images/hero/QAvsPOT.png`}
-              alt="Comparison showing Outdated QA Catching Bugs versus Product Owner in Test Driving Strategic Quality"
-              className="home-visual-img"
-            />
+            <Link to="/why" className="home-visual-link" title="Explore Why: Product Owner in Test">
+              <img
+                src={`${import.meta.env.BASE_URL}images/hero/QAvsPOT.png`}
+                alt="Comparison showing Outdated QA Catching Bugs versus Product Owner in Test Driving Strategic Quality"
+                className="home-visual-img"
+              />
+            </Link>
           </div>
         </section>
 
@@ -53,7 +55,7 @@ const Index = () => {
           </div>
 
           <div className="home-curriculum-grid">
-            
+
             {/* Track 1: SPLC & The POT Role */}
             <article className="home-pillar-card">
               <Link to="/qa-to-pot" className="home-pillar-title-link">
