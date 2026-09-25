@@ -21,7 +21,7 @@ function ACExpectedResult() {
         imageAlt="Advantages of documenting expected results in check cases"
       id="expected-results">
         <p>
-          Documenting the <strong>Expected Result</strong> is the core of the POT™ mission.
+          Documenting the <strong>Expected Result</strong> is the core of the POT mission.
           While an Issue report uses expected results to highlight a failure, a Check Case
           uses them to define the <strong>Product Truth</strong>. It provides the definitive
           standard that anyone—from a new developer to a stakeholder—can use to understand
@@ -31,7 +31,7 @@ function ACExpectedResult() {
         <p>
           Clear expectations act as the application's manual. They remove assumptions and
           provide a precise checkpoint for functionality. When the product behavior is
-          undocumented or unclear, the POT™ uses the Expected Result to establish a
+          undocumented or unclear, the POT uses the Expected Result to establish a
           baseline, allowing subject-matter experts to refine and confirm the "Source of Truth."
         </p>
 
@@ -99,7 +99,7 @@ function ACExpectedResult() {
         <section aria-labelledby="drawbacks-expected-results">
           <p>
             Avoid vague or subjective language. If the result isn't observable,
-            it isn't a "Truth." Here are weak statements versus POT™ standards.
+            it isn't a "Truth." Here are weak statements versus POT standards.
           </p>
 
           <ul>
@@ -254,7 +254,7 @@ function ACExpectedResult() {
         id="expected-result-conclusion"
       >
         <p>
-          In the POT™ framework, the Expected Result is not a guess — it is the documented reality of the product. By providing specific, measurable, and observable outcomes, you create a durable "Source of Truth" that stabilizes the product's functionality for the entire team.
+          In the POT framework, the Expected Result is not a guess — it is the documented reality of the product. By providing specific, measurable, and observable outcomes, you create a durable "Source of Truth" that stabilizes the product's functionality for the entire team.
         </p>
       </CourseContent>
 

@@ -18,12 +18,12 @@ const QAtoPOT = () => {
       <div className="body__outline">
         <div className="main-body">
           <HeroHeading
-            heading="Quality Assurance vs. Product Owner in Test™: What’s the Difference?"
+            heading="Quality Assurance vs. Product Owner in Test: What’s the Difference?"
           />
           <div>
             While traditional QA roles have played a critical part in
             software development, the introduction of the{" "}
-            <strong>Product Owner in Test™ (POT)</strong> represents a
+            <strong>Product Owner in Test (POT)</strong> represents a
             paradigm shift. This section explores how POT differs
             fundamentally from QA, not just in responsibilities but in
             mindset, structure, and product ownership.
@@ -35,7 +35,7 @@ const QAtoPOT = () => {
             headers={[
               "Aspect",
               "Quality Assurance (QA)",
-              "Product Owner in Test™ (POT)",
+              "Product Owner in Test (POT)",
             ]}
             accessors={["aspect", "qa", "pot"]}
             rows={[
@@ -94,10 +94,10 @@ const QAtoPOT = () => {
 
           <HeroHeading
             colorClass=""
-            heading="Quality Assurance vs.Product Owner in Test™"
+            heading="Quality Assurance vs.Product Owner in Test"
             description={
               <>
-                A side-by-side comparison of how the Product Owner in Test™
+                A side-by-side comparison of how the Product Owner in Test
                 (POT) role fundamentally differs from traditional Quality
                 Assurance (QA) across 10 key dimensions.
               </>

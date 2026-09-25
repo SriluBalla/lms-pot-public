@@ -76,7 +76,7 @@ const CheckCaseKB = () => {
             colorClass="check-course"
           >
             <p>
-              In the POT™ framework, we transform standard test cases into a Functional Blueprint by strictly separating "Navigation" (the setup noise) from "Actions" (the atomic heart of the test). Every step follows a "Type-First" nomenclature and must end with an integrated result (=&gt;) to establish a definitive cause-and-effect relationship. This technical hierarchy ensures that every check acts as a durable source of truth that verifies the 360° Product Truth across the UI, API, and Database layers.
+              In the POT framework, we transform standard test cases into a Functional Blueprint by strictly separating "Navigation" (the setup noise) from "Actions" (the atomic heart of the test). Every step follows a "Type-First" nomenclature and must end with an integrated result (=&gt;) to establish a definitive cause-and-effect relationship. This technical hierarchy ensures that every check acts as a durable source of truth that verifies the 360° Product Truth across the UI, API, and Database layers.
             </p>
           </HeroSimple>
           <HeroSimple
@@ -100,7 +100,7 @@ const CheckCaseKB = () => {
             colorClass="check-course"
           >
             <p> 
-              Visual Evidence is the POT™ framework's method for embedding proof directly into the Check Case. By integrating screenshots, API responses, and database snapshots, we create a multi-dimensional verification system that transcends traditional pass/fail metrics. This approach not only enhances clarity but also ensures that every functional claim is backed by tangible evidence, making the Check Case a robust and reliable source of truth for product behavior.
+              Visual Evidence is the POT framework's method for embedding proof directly into the Check Case. By integrating screenshots, API responses, and database snapshots, we create a multi-dimensional verification system that transcends traditional pass/fail metrics. This approach not only enhances clarity but also ensures that every functional claim is backed by tangible evidence, making the Check Case a robust and reliable source of truth for product behavior.
             </p>
           </HeroSimple>
 

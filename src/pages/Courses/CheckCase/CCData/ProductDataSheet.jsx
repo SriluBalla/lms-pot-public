@@ -99,7 +99,7 @@ function ProductDataSheet() {
 
                     <div id="setup-third-party" style={{ marginTop: "2rem" }}>
                         <h3>🔌 Third-Party / Restricted Systems</h3>
-                        <p>For systems where the POT™ is not the master of the data.</p>
+                        <p>For systems where the POT is not the master of the data.</p>
                         <HeroTable
                             heading="Restricted Access Protocols"
                             id="restricted-poc"

@@ -25,7 +25,7 @@ function CCNamingWorkshop() {
                     to <strong>Hierarchical Addresses</strong>. A Check Case name must be machine-readable,
                     sortable, and environment-agnostic.
                 </p>
-                <Callout type="tip" title="The POT™ Formula" compact>
+                <Callout type="tip" title="The POT Formula" compact>
                     <code>Product : Component / Feature : Scenario : Verification</code>
                 </Callout>
 
@@ -115,7 +115,7 @@ function CCNamingWorkshop() {
             />
 
             <CourseContent heading="Practice: Identify the Address" id="naming-practice">
-                <Callout type="info" title="The POT™ Gem" compact>
+                <Callout type="info" title="The POT Gem" compact>
                     Exclude all non-functional variables. Keep the name strictly focused on the
                     <strong> Functionality</strong> so it remains an immortal record.
                 </Callout>

@@ -26,7 +26,7 @@ function CCDataSheets() {
                     revolving data setups.
                 </p>
                 <p>
-                    By moving complex setup steps to this document, the POT™ protects the Check Case from 
+                    By moving complex setup steps to this document, the POT protects the Check Case from 
                     <strong>functional debt</strong>—where a single change in a database schema or a 
                     third-party system would otherwise require editing dozens of individual checks.
                 </p>
@@ -80,12 +80,12 @@ function CCDataSheets() {
             >
                 <p>
                     A Data Sheet is only valuable if it is <strong>current</strong>. It is the absolute 
-                    duty of the POT™ to refresh this document immediately whenever the system's "Truth" shifts 
+                    duty of the POT to refresh this document immediately whenever the system's "Truth" shifts 
                     or the data architecture changes.
                 </p>
                 <blockquote>
                     If an executor discovers that a setup step or a POC is stale, it is not a failure of the executor; 
-                    it is a failure of the documentation that must be rectified by the POT™.
+                    it is a failure of the documentation that must be rectified by the POT.
                 </blockquote>
 
                 <Callout type="tip" title="The 10-Step Rule" compact>

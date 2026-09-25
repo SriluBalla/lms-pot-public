@@ -53,7 +53,7 @@ function ElementsOfCheckCase() {
         id="core-pillars-body"
       >
         <p>
-          In the <strong>Product Owner in Test™</strong> architecture, we move away from
+          In the <strong>Product Owner in Test</strong> architecture, we move away from
           traditional "test cases" and toward <strong>Functional Contracts</strong>.
           A Check Case is built on these four pillars, ensuring that the
           <strong>Product Truth</strong> is documented with zero ambiguity.
@@ -74,7 +74,7 @@ function ElementsOfCheckCase() {
             <strong>The Pattern:</strong> <code>Product: Part / Feature: Scenario: Verification</code>
           </li>
           <li>
-            <strong>The POT™ Gem:</strong> Exclude all non-functional variables
+            <strong>The POT Gem:</strong> Exclude all non-functional variables
             (Browsers/Devices). Keep the name strictly focused on the
             <strong>Functionality</strong> so it remains an immortal record.
           </li>
@@ -158,7 +158,7 @@ function ElementsOfCheckCase() {
         heading="The Core Elements Summary"
         id="core-elements-summary"
         colorClass="course-color"
-        headers={["Element", "Purpose", "POT™ Gem"]}
+        headers={["Element", "Purpose", "POT Gem"]}
         accessors={["element", "purpose", "gem"]}
         rows={[
           {
@@ -197,7 +197,7 @@ function ElementsOfCheckCase() {
           heading="The Required Core Elements"
           id="core-elements-table"
           colorClass="blue-c"
-          headers={["Pillar", "The Product Owner in Test™ Purpose"]}
+          headers={["Pillar", "The Product Owner in Test Purpose"]}
           accessors={["pillar", "purpose"]}
           rows={[
             {
@@ -221,7 +221,7 @@ function ElementsOfCheckCase() {
 
         <Callout type="warning" title="The Integration Rule" compact>
           <strong>Expected Results</strong> are no longer a separate section at the end.
-          In the POT™ framework, they are integrated into <strong>every</strong> Navigation and Action step.
+          In the POT framework, they are integrated into <strong>every</strong> Navigation and Action step.
           If a step doesn't have a result, it’s a guess—not a check.
         </Callout>
 
@@ -262,7 +262,7 @@ function ElementsOfCheckCase() {
             </li>
             <li>
               <strong>Build Deep Product Knowledge:</strong> The act of creating
-              a Check Case forces the POT™ to understand the <strong>full stack</strong>.
+              a Check Case forces the POT to understand the <strong>full stack</strong>.
               Execution is an opportunity to learn the data flows, API
               responses, and DB triggers—not just the UI buttons.
             </li>
@@ -282,7 +282,7 @@ function ElementsOfCheckCase() {
 
 
 
-          <Callout type="info" title="The POT™ Mindset" compact>
+          <Callout type="info" title="The POT Mindset" compact>
             Stop relying blindly on requirements. Explore the feature, find
             how it <strong>actually</strong> works, and document that truth
             as the standard for everyone else to follow.

@@ -44,7 +44,7 @@ function CCVisualEvidenceCheatSheet() {
             heading="1️⃣ Verification Layers: Choosing the Right Lens"
             id="visual-categories"
             colorClass="lite-blue-r"
-            headers={["Layer Type", "Strategic Purpose", "The POT™ Standard Elements"]}
+            headers={["Layer Type", "Strategic Purpose", "The POT Standard Elements"]}
             accessors={["col1", "col2", "col3"]}
             rows={[
               {
@@ -133,7 +133,7 @@ function CCVisualEvidenceCheatSheet() {
             heading="3️⃣ The Functional Address: Naming Standards"
             id="naming-pattern"
             colorClass="lite-blue-r"
-            headers={["Standard Pattern", "Strategic Value", "The POT™ Gold Standard"]}
+            headers={["Standard Pattern", "Strategic Value", "The POT Gold Standard"]}
             accessors={["col1", "col2", "col3"]}
             rows={[
               {
@@ -173,9 +173,9 @@ function CCVisualEvidenceCheatSheet() {
           </section>
         </CourseContent>
 
-        <Callout type="tip" title="⚡ POT™ Golden Rule" compact>
+        <Callout type="tip" title="⚡ POT Golden Rule" compact>
           A Check Case is a <strong>Functional Blueprint</strong>. If a person with zero product knowledge 
-          can execute the test and verify the truth using ONLY your visuals, it is POT™ Ready.
+          can execute the test and verify the truth using ONLY your visuals, it is POT Ready.
         </Callout>
 
         <PrsnUttar

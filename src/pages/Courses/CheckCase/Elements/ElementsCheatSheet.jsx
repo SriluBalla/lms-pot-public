@@ -35,7 +35,7 @@ function ElementsCheatSheet() {
             heading="1️⃣ The Core Four Pillars"
             id="check-overview"
             colorClass="lite-blue-r"
-            headers={["Pillar", "Definition", "POT™ Strategic Value"]}
+            headers={["Pillar", "Definition", "POT Strategic Value"]}
             accessors={["col1", "col2", "col3"]}
             rows={[
               {
@@ -67,7 +67,7 @@ function ElementsCheatSheet() {
             heading="2️⃣ Naming Patterns — The 'Functional Address'"
             id="check-name"
             colorClass="lite-blue-r"
-            headers={["Pattern Type", "POT™ Gold Standard Example", "Vague (Avoid)"]}
+            headers={["Pattern Type", "POT Gold Standard Example", "Vague (Avoid)"]}
             accessors={["col1", "col2", "col3"]}
             rows={[
               {
@@ -98,7 +98,7 @@ function ElementsCheatSheet() {
               },
               {
                 col1: (
-                  <><strong>POT™ Naming Tip</strong></>
+                  <><strong>POT Naming Tip</strong></>
                 ),
                 col2: (
                   <>
@@ -166,7 +166,7 @@ function ElementsCheatSheet() {
           </section>
         </CourseContent>
 
-        <Callout type="tip" title="⚡ POT™ Golden Rule" compact>
+        <Callout type="tip" title="⚡ POT Golden Rule" compact>
           A Check Case is a <strong>Functional Blueprint</strong>. Write it so an
           Automation Engineer can author a script from it without asking a
           single clarifying question.

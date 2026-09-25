@@ -63,7 +63,7 @@ function CCVisualEvidenceIntro() {
 
 
 
-          <Callout type="tip" title="The POT™ Principle of Truth" compact>
+          <Callout type="tip" title="The POT Principle of Truth" compact>
             If the UI does not match the "Golden State" visual, the contract is breached and the state is invalid—regardless of whether an error message is displayed.
           </Callout>
         </section>
@@ -73,7 +73,7 @@ function CCVisualEvidenceIntro() {
         heading="Strategic Placement: Where Visuals Add the Most Value"
         id="visual-instances-table"
         colorClass="lite-blue-r"
-        headers={["Placement Instance", "Strategic Purpose", "The POT™ Capture Standard"]}
+        headers={["Placement Instance", "Strategic Purpose", "The POT Capture Standard"]}
         accessors={["instance", "purpose", "capture"]}
         rows={[
           {

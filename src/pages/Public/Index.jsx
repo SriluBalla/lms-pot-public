@@ -2,131 +2,94 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import Layout from "@components/Layout/Layout";
-import HeroColumn from "@hero/HeroColumn";
-import PrsnUttar from "@hero/PrsnUttar";
 import HeroRibbon from "@hero/HeroRibbon";
 import "@styles/main.css";
 
 const Index = () => {
-  // 1. Paradigm Shift Data: Legacy QA vs. POT
-  const qaMindset = {
-    title: "Outdated QA Mindset",
-    items: [
-      "Ticket-level execution trapped in isolated sprint boundaries.",
-      "Reactive bug hunting focused solely on passing or failing criteria.",
-      "Vague 'step bloat' test cases that become documentation debt.",
-      "Excluded from architectural decisions and treated as a final gatekeeper."
-    ]
-  };
-
-  const potMindset = {
-    title: "Product Owner in Test (POT)",
-    items: [
-      "Holistic product ownership assessing UX, API, and database layers.",
-      "Living product truth documented through atomic, structured Check Cases.",
-      "Decoupled data criteria, Type-First syntax, and disciplined navigation.",
-      "Strategic system partner identifying failure modes and architectural gaps."
-    ]
-  };
-
-  // 2. POT Lexicon Q&A Data
-  const lexiconItems = [
-    {
-      question: "What is the difference between a Check Case and a Test Case?",
-      answer:
-        "Traditional test cases are often bloated, narrative-driven steps that couple transient test data with basic UI clicks. A Check Case is an atomic, durable blueprint of product truth. It strictly separates navigation from execution, defines state explicitly, and serves as living product documentation rather than sprint scrap."
-    },
-    {
-      question: "Why do we distinguish Testing from Checking?",
-      answer:
-        "Testing is an open-ended, human exploration to discover how a product behaves, scales, and handles edge conditions. Checking is the binary confirmation of known criteria (pass/fail). POT elevates human engineers to explore the software ecosystem while automating deterministic checks."
-    },
-    {
-      question: "Why is test data decoupled from execution steps?",
-      answer:
-        "Embedding hardcoded data directly into steps makes documentation brittle and introduces maintenance debt. In the POT methodology, data criteria and system prerequisites are isolated, ensuring cases remain repeatable across environments without rewriting step logic."
-    }
-  ];
-
-  // 3. Technical Quick Helpers Data
   const quickHelpers = [
     {
       text: "SQL Queries",
-      href: "#/course-sql-queries",
+      href: "/course-sql-queries",
       tooltip: "Copy-paste queries for database state validation and verification."
     },
     {
       text: "Browser Console & DevTools",
-      href: "#/course-browser-console",
+      href: "/course-browser-console",
       tooltip: "Snippets and techniques for network inspection and client errors."
     },
     {
       text: "cURL & API Snippets",
-      href: "#/course-api-curl",
+      href: "/course-api-curl",
       tooltip: "Standardized payloads and cURL templates for backend validation."
     }
   ];
 
   return (
     <Layout
-      title="Product Owner in Test™ | Academy"
+      title="Product Owner in Test | Academy"
       description="Stop just catching bugs. Learn living product truth, master Check Cases, and drive systemic quality."
       keywords={["Product Owner in Test", "POT", "Check Cases", "QA Architecture", "SPLC"]}
     >
       <div className="body__outline">
         <main className="main-body homepage-container">
 
-          {/* SECTION 1: THE HERO HOOK */}
+          {/* 2. CORE PHILOSOPHY & VISUAL PARADIGM SHIFT */}
+          <section className="manifesto-statement-section" aria-labelledby="manifesto-heading">
+            <h2 id="manifesto-heading">Our Core Philosophy</h2>
+            <p>
+              The Product Owner in Test (POT) framework establishes a durable contract between 
+              system architecture and product behavior. We author atomic Check Cases and forensic issue 
+              reports that anchor engineering around demonstrable truth.
+            </p>
+
+            {/* QAvsPOT Visual Anchor */}
+            <div className="paradigm-banner-container">
+              <img
+                src={`${import.meta.env.BASE_URL}images/hero/QAvsPOT.png`}
+                alt="Catching Bugs Outdated QA vs Product Owner in Test Driving Strategic Quality"
+                className="paradigm-banner-img"
+              />
+            </div>
+          </section>
+
+          {/* 1. WHITESPACE HERO SECTION */}
           <section className="hero-hook-section" aria-labelledby="hero-headline">
-            <div className="hero-hook-content">
-              <span className="hero-hook-tag">A Paradigm Shift in Software Quality</span>
-              <h1 id="hero-headline" className="hero-hook-title">
-                QA is broken. <br />
-                It's time for Product Ownership in Testing.
-              </h1>
-              <p className="hero-hook-subtitle">
-                Stop just catching bugs. Learn to document living product truth,
-                master Check Cases, and drive strategic quality across UI, API,
-                and Database layers.
-              </p>
-              <div className="hero-hook-actions">
-                <a href="#curriculum-pillars" className="button button--primary">
-                  Explore Curriculum
-                </a>
-                <Link to="/pot-manifesto" className="button button--secondary">
-                  Read the Manifesto
-                </Link>
-              </div>
+            <span className="hero-hook-tag">A Paradigm Shift in Software Quality</span>
+            <h1 id="hero-headline" className="hero-hook-title">
+              QA is broken. <br />
+              It's time for Product Ownership in Testing.
+            </h1>
+            <p className="hero-hook-subtitle">
+              Stop just catching bugs. Learn to document living product truth,
+              master Check Cases, and drive strategic quality across UI, API,
+              and Database layers.
+            </p>
+            <div className="hero-hook-actions">
+              <Link to="/qa-to-pot" className="button button--primary">
+                QA vs POT
+              </Link>
+              <Link to="/pot-manifesto" className="button button--secondary">
+                Read the Manifesto
+              </Link>
             </div>
           </section>
 
-          {/* SECTION 2: THE PARADIGM SHIFT */}
-          <section className="paradigm-shift-section" aria-labelledby="paradigm-heading">
-            <div className="section-header">
-              <h2 id="paradigm-heading">The Paradigm Shift</h2>
-              <p>Reclaiming the strategic identity of testing in modern engineering teams.</p>
-            </div>
-            <HeroColumn
-              leftColumn={qaMindset}
-              rightColumn={potMindset}
-              colorClass="lite-blue-r"
-            />
-          </section>
-
-          {/* SECTION 3: THE ACADEMY CURRICULUM (3 PILLARS) */}
+          {/* 3. THE ACADEMY CURRICULUM (3 Elevated Pillar Cards) */}
           <section id="curriculum-pillars" className="curriculum-section" aria-labelledby="curriculum-heading">
             <div className="section-header">
               <h2 id="curriculum-heading">The Academy Curriculum</h2>
-              <p>Three foundational tracks designed for systemic product quality.</p>
+              <p>Foundational tracks designed for systemic product quality.</p>
             </div>
 
             <div className="curriculum-grid">
-              {/* Pillar 1 */}
+
+              {/* Card 1: SPLC & The POT Role */}
               <article className="curriculum-card">
-                <div className="card-badge">Pillar 01</div>
-                <h3>The POT Role Across the Lifecycle (SPLC)</h3>
+                <Link to="/qa-to-pot" className="curriculum-card-title-link">
+                  <h3>The POT Role Across the Lifecycle (SPLC)</h3>
+                </Link>
                 <p>
-                  Transitioning from the manufacturing-era QA model to proactive product
+                  Transition from the manufacturing-era QA model to proactive product
                   stewardship from Genesis through Legacy stages.
                 </p>
                 <ul className="card-points">
@@ -136,14 +99,16 @@ const Index = () => {
                 </ul>
                 <div className="card-links">
                   <Link to="/defining-pot" className="link-button">Role Foundations</Link>
+                  <Link to="/check-case-product-life-cycle" className="link-button">SPLC Stages</Link>
                   <Link to="/scope-skills-scaling" className="link-button">SPLC Scaling</Link>
                 </div>
               </article>
 
-              {/* Pillar 2 */}
+              {/* Card 2: Check Case Architecture */}
               <article className="curriculum-card">
-                <div className="card-badge">Pillar 02</div>
-                <h3>Check Case Architecture</h3>
+                <Link to="/kb-check-case" className="curriculum-card-title-link">
+                  <h3>Check Case Architecture</h3>
+                </Link>
                 <p>
                   Engineered precision over prose. Author structured, atomic Check Cases
                   that serve as indestructible product truth.
@@ -157,13 +122,16 @@ const Index = () => {
                   <Link to="/check-case-intro" className="link-button">Introduction</Link>
                   <Link to="/check-case-elements" className="link-button">The Core Four</Link>
                   <Link to="/check-case-steps" className="link-button">Steps Design</Link>
+                  <Link to="/check-case-data" className="link-button">Data Setup</Link>
+                  <Link to="/check-case-visual-evidence" className="link-button">Visual Evidence</Link>
                 </div>
               </article>
 
-              {/* Pillar 3 */}
+              {/* Card 3: Standardized Technical Reporting */}
               <article className="curriculum-card">
-                <div className="card-badge">Pillar 03</div>
-                <h3>Standardized Technical Reporting</h3>
+                <Link to="/kb-technical-issue" className="curriculum-card-title-link">
+                  <h3>Standardized Technical Reporting</h3>
+                </Link>
                 <p>
                   Eliminate vague defect tickets. Produce reproducible, forensic
                   issue reports backed by DevTools logs and state queries.
@@ -174,24 +142,18 @@ const Index = () => {
                   <li>Data & Prerequisite Isolation</li>
                 </ul>
                 <div className="card-links">
+                  <Link to="/issue-test-search" className="link-button">Search Backlog</Link>
                   <Link to="/issue-technical-report" className="link-button">Issue Structure</Link>
                   <Link to="/issue-logs-files" className="link-button">Logs & Payloads</Link>
                   <Link to="/issue-data-prereq" className="link-button">Data Prereqs</Link>
+                  <Link to="/issue-prioritization-guide" className="link-button">Triage Matrix</Link>
                 </div>
               </article>
+
             </div>
           </section>
 
-          {/* SECTION 4: THE POT LEXICON */}
-          <section className="lexicon-section" aria-labelledby="lexicon-heading">
-            <div className="section-header">
-              <h2 id="lexicon-heading">The POT Lexicon</h2>
-              <p>Clarifying the technical standards and language of modern product testing.</p>
-            </div>
-            <PrsnUttar items={lexiconItems} />
-          </section>
-
-          {/* SECTION 5: TECHNICAL QUICK HELPERS STRIP */}
+          {/* 4. TECHNICAL QUICK HELPERS STRIP */}
           <section className="quick-helpers-section" aria-label="Technical Reference Sheets">
             <HeroRibbon
               staticText="Technical Quick Helpers:"

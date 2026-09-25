@@ -22,13 +22,13 @@ function NavigationSteps() {
                 heading="Why Navigation is Written Differently" 
                 id="nav-philosophy">
                 <p className="lead-text">
-                    Navigation is the bridge to the <strong>Product Truth</strong>. In the POT™ architecture,
+                    Navigation is the bridge to the <strong>Product Truth</strong>. In the POT architecture,
                     we separate the <em>movement</em> (the path) from the <em>action</em> (the contract)
                     to ensure speed, clarity, and precise failure reporting.
                 </p>
                 <p>
                     Traditional testing often creates "Step Bloat" by treating every click as a critical test point.
-                    The POT™ approach treats navigation as <strong>setup noise</strong>—essential movement that
+                    The POT approach treats navigation as <strong>setup noise</strong>—essential movement that
                     needs validation but shouldn't distract from the core functional logic.
                 </p>
 
@@ -47,7 +47,7 @@ function NavigationSteps() {
                 heading="Navigation Dos and Don'ts"
                 id="nav-dos-donts"
                 colorClass="lite-blue-r"
-                headers={["Feature", "✅ Do (The POT™ Standard)", "❌ Don't (The Intent Trap)"]}
+                headers={["Feature", "✅ Do (The POT Standard)", "❌ Don't (The Intent Trap)"]}
                 accessors={["feature", "do", "dont"]}
                 rows={[
                     {

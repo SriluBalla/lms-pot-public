@@ -215,7 +215,7 @@ const Why = () => {
             imageSrc={`images/why/HappyPots_Blue.png`}
             imagePosition="right"
             colorClass="lite-blue-r"
-            imageAlt="The answer is Product Owner in Test™"
+            imageAlt="The answer is Product Owner in Test"
             heading="A new Testing Role — With a Singular Focus on the PRODUCT"
           >
             <p>
@@ -226,7 +226,7 @@ const Why = () => {
             </p>
             <p>
               Introducing{" "}
-              <a href="/product-owner-in-test.html">Product Owner in Test™</a> —
+              <a href="/product-owner-in-test.html">Product Owner in Test</a> —
               a role designed to illuminate the product for the entire
               organization.
             </p>

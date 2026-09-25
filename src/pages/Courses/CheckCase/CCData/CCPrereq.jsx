@@ -23,7 +23,7 @@ function CCPrereq() {
                 <p>
                     The standard requires that every condition necessary for execution be established 
                     as a <strong>functional requirement</strong> within the check itself. 
-                    A Check Case does not assume a starting state; the POT™ documents the steps to 
+                    A Check Case does not assume a starting state; the POT documents the steps to 
                     <strong> build or verify</strong> that state as part of the functional flow.
                 </p>
             </CourseContent>
@@ -105,7 +105,7 @@ function CCPrereq() {
                 id="data-sheets"
             >
                 <p>
-                    Instead of scattering setup notes across hundreds of cases, the POT™ maintains a 
+                    Instead of scattering setup notes across hundreds of cases, the POT maintains a 
                     <strong> Product Data Sheet</strong>. This centralized, living document serves as 
                     the operational manual for all data needs.
                 </p>
@@ -115,7 +115,7 @@ function CCPrereq() {
                 </p>
 
                 <Callout type="tip" title="Decoupling for Maintenance" compact>
-                    By maintaining a <strong>Living Data Sheet</strong>, the POT™ ensures that if a database 
+                    By maintaining a <strong>Living Data Sheet</strong>, the POT ensures that if a database 
                     schema changes or a CRM process is updated, they update <strong>one document</strong> 
                     instead of editing dozens of individual Check Cases.
                 </Callout>
@@ -144,18 +144,18 @@ function CCPrereq() {
             />
 
             <CourseContent
-                heading="The POT™ Duty: Investigation and Truth"
+                heading="The POT Duty: Investigation and Truth"
                 headingLevel="h3"
                 id="pot-duty"
             >
                 <p>
-                    The POT™ is responsible for documenting how the product functions. 
-                    If the data setup for a scenario is unknown, the POT™ must 
+                    The POT is responsible for documenting how the product functions. 
+                    If the data setup for a scenario is unknown, the POT must 
                     <strong> investigate the system</strong> to find the truth.
                 </p>
                 <blockquote>
                     Stating <strong>"Data setup is unknown"</strong> is a temporary point of research. 
-                    It is the duty of the POT™ to resolve this by exploring the backend or interviewing 
+                    It is the duty of the POT to resolve this by exploring the backend or interviewing 
                     stakeholders until the setup steps are fully documented.
                 </blockquote>
             </CourseContent>
@@ -170,7 +170,7 @@ function CCPrereq() {
                     },
                     {
                         question: "What happens if a Data Sheet is not maintained?",
-                        answer: "It is the POT’s™ duty to ensure it remains a living document. A stale Data Sheet represents a shift in 'Truth' that must be corrected immediately.",
+                        answer: "It is the POT’s duty to ensure it remains a living document. A stale Data Sheet represents a shift in 'Truth' that must be corrected immediately.",
                     },
                     {
                         question: "How does this approach reduce debt?",

@@ -25,7 +25,7 @@ function ACExpCombined() {
         heading="Examples of Poor vs. Integrated Steps"
         id="bad-vs-good-comparison"
         colorClass="course-color"
-        headers={["Poor Step (Intent)", "POT™ Integrated Step (The Truth)"]}
+        headers={["Poor Step (Intent)", "POT Integrated Step (The Truth)"]}
         accessors={["bad", "good"]}
         rows={[
           {
@@ -154,7 +154,7 @@ function ACExpCombined() {
           {
             question: "How do well-written steps eliminate the 'Intent Trap'?",
             answer:
-              "Traditional steps focus on what you *hope* to do (e.g., 'Test the search'). POT™ steps focus on the exact movement (e.g., 'Type in field Search = Invoice') and the immediate system response, removing all ambiguity and tribal knowledge."
+              "Traditional steps focus on what you *hope* to do (e.g., 'Test the search'). POT steps focus on the exact movement (e.g., 'Type in field Search = Invoice') and the immediate system response, removing all ambiguity and tribal knowledge."
           },
           {
             question: "Should I include 'Wait' steps for loading spinners?",
@@ -164,7 +164,7 @@ function ACExpCombined() {
           {
             question: "How do I handle frequent UI label changes in my documentation?",
             answer:
-              "As a POT™, you are the guardian of the 'Source of Truth.' When labels change, the Check Case must be updated immediately. This ensures the documentation remains an immortal record that anyone can follow, regardless of how long they’ve been on the team."
+              "As a POT, you are the guardian of the 'Source of Truth.' When labels change, the Check Case must be updated immediately. This ensures the documentation remains an immortal record that anyone can follow, regardless of how long they’ve been on the team."
           },
           {
             question: "Why lead with 'Type-First' nomenclature (e.g., 'button Save')?",

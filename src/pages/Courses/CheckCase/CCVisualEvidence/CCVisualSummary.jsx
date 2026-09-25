@@ -7,7 +7,7 @@ import { memo } from "react";
 /**
  * CCVisualSummary.jsx
  * The final "Readiness Gate" for Check Case Visual Evidence.
- * Transitions from learning to implementation with the POT™ quality standards.
+ * Transitions from learning to implementation with the POT quality standards.
  */
 function CCVisualSummary() {
   return (
@@ -22,7 +22,7 @@ function CCVisualSummary() {
       <CourseContent
         imageSrc={`images/lms/checkcase/visual/CC-Summary.png`}
         imageAlt="Final checklist for Check Case visual evidence"
-        heading="From Artifact to Asset: The POT™ Final Review"
+        heading="From Artifact to Asset: The POT Final Review"
         id="summary-intro"
       >
         <section aria-labelledby="summary-intro">
@@ -39,7 +39,7 @@ function CCVisualSummary() {
             reproduce this 'Golden State' based solely on these visuals?"</em>.
           </p>
 
-          <Callout type="tip" title="The POT™ Standard of Excellence" compact>
+          <Callout type="tip" title="The POT Standard of Excellence" compact>
             A Product Owner in Test ensures that visuals are not just "proof" of a pass—they are 
             the definitive source of truth that preserves the product's integrity across its entire 
             lifecycle.
@@ -53,7 +53,7 @@ function CCVisualSummary() {
         colorClass="course-color"
         heading="Check Case Readiness Checklist — The Final Audit"
         id="readiness-checklist-table"
-        headers={["POT™ Audit Area", "The Critical Verification Point", "POT™ Status"]}
+        headers={["POT Audit Area", "The Critical Verification Point", "POT Status"]}
         accessors={["area", "point", "status"]}
         rows={[
           {

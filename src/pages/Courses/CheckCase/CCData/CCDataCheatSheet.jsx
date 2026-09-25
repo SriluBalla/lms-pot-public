@@ -61,7 +61,7 @@ function CCDataCheatSheet() {
             heading="2️⃣ Transformation: From 'Assumption' to 'Truth'"
             id="transformation-guide"
             colorClass="lite-blue-r"
-            headers={["Traditional Assumption (Blocker)", "POT™ Functional Criteria (Success)"]}
+            headers={["Traditional Assumption (Blocker)", "POT Functional Criteria (Success)"]}
             accessors={["col1", "col2"]}
             rows={[
               {
@@ -82,7 +82,7 @@ function CCDataCheatSheet() {
 
         <CourseContent
           colorClass="course-color"
-          heading="📋 POT™ Data Quality Checklist"
+          heading="📋 POT Data Quality Checklist"
           headingLevel="h3"
           id="data-final-checklist"
         >
@@ -107,7 +107,7 @@ function CCDataCheatSheet() {
           </section>
         </CourseContent>
 
-        <Callout type="tip" title="⚡ POT™ Golden Rule" compact>
+        <Callout type="tip" title="⚡ POT Golden Rule" compact>
           If an executor has to ask "How do I set this up?" or "Where is the data?", the Check Case has failed. Document the <strong>Truth</strong>, not the assumption.
         </Callout>
 
@@ -123,7 +123,7 @@ function CCDataCheatSheet() {
             {
               question: "Is it okay to mark setup as 'Unknown' on the cheat sheet?",
               answer:
-                "It is a valid starting point for investigation, but it is the POT's™ duty to replace 'Unknown' with the documented Truth as soon as it is discovered."
+                "It is a valid starting point for investigation, but it is the POT's duty to replace 'Unknown' with the documented Truth as soon as it is discovered."
             },
             {
               question: "How do I handle third-party systems like Salesforce?",

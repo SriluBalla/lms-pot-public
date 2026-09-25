@@ -54,7 +54,7 @@ function CCVisualStandards() {
         colorClass="course-color"
         heading="Mandatory Highlighting Legend: Defining the Action & The Truth"
         id="highlighting-legend-table"
-        headers={["Visual Element", "The POT™ Meaning", "Strategic Usage in Check Cases"]}
+        headers={["Visual Element", "The POT Meaning", "Strategic Usage in Check Cases"]}
         accessors={["element", "meaning", "usage"]}
         rows={[
           {

@@ -303,7 +303,7 @@ function CheckCaseName() {
           <p>
             The Check Case name is the <strong>Anchor</strong> of the functional requirement.
             It is not a sentence; it is a <strong>Path to the Truth</strong>. In the
-            POT™ framework, we name for scale, for searchability, and for
+            POT framework, we name for scale, for searchability, and for
             professional clarity.
           </p>
         </section>
@@ -327,7 +327,7 @@ function CheckCaseName() {
           },
           {
             question:
-              "How does this naming support the Product Owner in Test™ role?",
+              "How does this naming support the Product Owner in Test role?",
             answer:
               "It turns the test repository into a searchable functional specification. The POT uses these names to communicate coverage and progress to business stakeholders using their language.",
           },

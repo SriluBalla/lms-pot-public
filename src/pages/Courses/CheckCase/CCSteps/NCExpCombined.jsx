@@ -21,7 +21,7 @@ function NCExpCombined() {
             >
                 <section>
                     <p>
-                        In the POT™ framework, Check Case names are strictly focused on <strong>functionality</strong>.
+                        In the POT framework, Check Case names are strictly focused on <strong>functionality</strong>.
                         Unlike Issue reports, Check Cases do not carry the device or platform in their names.
                         This is because platforms and devices are non-functional variables—they are swappable,
                         updatable, and will shift as technology evolves.
@@ -119,7 +119,7 @@ function NCExpCombined() {
 
                     <Callout
                         type="tip"
-                        title="The POT™ Validation"
+                        title="The POT Validation"
                         compact
                         listItems={[
                             "✅ Does every step have an integrated Result (=>)?",

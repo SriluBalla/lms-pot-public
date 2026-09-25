@@ -20,7 +20,7 @@ function StepsCheatSheet() {
       >
         <CourseContent
           colorClass="head-color"
-          heading="🧭 Navigation vs. Action — The POT™ Cheatsheet"
+          heading="🧭 Navigation vs. Action — The POT Cheatsheet"
           headingLevel="h1"
           id="nav-action-cheatsheet"
         >
@@ -37,7 +37,7 @@ function StepsCheatSheet() {
             heading="1️⃣ Navigation Steps (The Validated Path)"
             id="nav-section"
             colorClass="lite-blue-r"
-            headers={["Logic", "POT™ Standard Syntax", "Strategic Purpose"]}
+            headers={["Logic", "POT Standard Syntax", "Strategic Purpose"]}
             accessors={["logic", "syntax", "purpose"]}
             rows={[
               {
@@ -68,7 +68,7 @@ function StepsCheatSheet() {
             heading="2️⃣ Action Steps (The Atomic Truth)"
             id="action-section"
             colorClass="green"
-            headers={["Logic", "POT™ Standard Syntax", "Strategic Purpose"]}
+            headers={["Logic", "POT Standard Syntax", "Strategic Purpose"]}
             accessors={["logic", "syntax", "purpose"]}
             rows={[
               {

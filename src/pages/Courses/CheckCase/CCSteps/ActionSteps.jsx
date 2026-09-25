@@ -8,7 +8,7 @@ function ActionSteps() {
   return (
     <>
       <CourseContent
-        heading="The POT™ Hierarchy of Steps"
+        heading="The POT Hierarchy of Steps"
         id="steps-hierarchy"
       >
         <section>
@@ -41,7 +41,7 @@ function ActionSteps() {
         id="integrated-steps-head"
       >
         <p>
-          In the POT™ framework, we move away from "to-do lists" and toward
+          In the POT framework, we move away from "to-do lists" and toward
           <strong> Functional Contracts</strong>. Action Steps and Expected Results
           are the heartbeat of a Check Case—they are inseparable. Every action must
           trigger an observable system response. If an action has no result, it is noise.
@@ -147,7 +147,7 @@ function ActionSteps() {
         id="foundation-action-steps"
       >
         <p>
-          As a <strong>Product Owner in Test™</strong>, your action steps are
+          As a <strong>Product Owner in Test</strong>, your action steps are
           the foundation of product mastery. While writing detailed steps may
           seem redundant during active development, they are critical for
           long-term maintenance.

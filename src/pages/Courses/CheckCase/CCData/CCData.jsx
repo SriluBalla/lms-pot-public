@@ -25,9 +25,9 @@ function CCData() {
                     environment is refreshed or a record is modified.
                 </p>
                 <p>
-                    The POT™ establishes <strong>Data Criteria</strong> to explain <em>why</em> a specific data type
+                    The POT establishes <strong>Data Criteria</strong> to explain <em>why</em> a specific data type
                     is suitable for the functional path. By using a SQL query to identify a "Registered User,"
-                    the POT™ proves that the system is successfully connecting to the expected database tables.
+                    the POT proves that the system is successfully connecting to the expected database tables.
                 </p>
             </CourseContent>
 
@@ -110,11 +110,11 @@ function CCData() {
                     },
                     {
                         question: "What is the procedure if the data in a Data Sheet is expired?",
-                        answer: "The Data Sheet is a living document. If the truth has shifted, it is the POT’s™ duty to refresh the document immediately so the functional steps of the Check Case remain valid and executable."
+                        answer: "The Data Sheet is a living document. If the truth has shifted, it is the POT’s duty to refresh the document immediately so the functional steps of the Check Case remain valid and executable."
                     },
                     {
                         question: "Is it a failure to mark a data setup as 'Unknown'?",
-                        answer: "Marking it as 'Unknown' is an honest starting point for research. It becomes a failure only if it stays unknown. The POT™ must investigate the backend and interview stakeholders until that setup is fully documented."
+                        answer: "Marking it as 'Unknown' is an honest starting point for research. It becomes a failure only if it stays unknown. The POT must investigate the backend and interview stakeholders until that setup is fully documented."
                     }
                 ]}
             />

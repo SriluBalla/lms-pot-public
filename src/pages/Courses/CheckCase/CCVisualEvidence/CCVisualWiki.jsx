@@ -82,7 +82,7 @@ function CCVisualWiki() {
 
       
 
-      <CourseContent id="wiki-best-practices" heading="POT™ Wiki Maintenance Standards" headingLevel="h2">
+      <CourseContent id="wiki-best-practices" heading="POT Wiki Maintenance Standards" headingLevel="h2">
         <section aria-labelledby="wiki-best-practices">
           <p>
             A Visual Wiki is only as good as its last update. To maintain high-fidelity evidence, follow these 
@@ -95,7 +95,7 @@ function CCVisualWiki() {
             <li><strong>Element Mapping:</strong> Use screenshots to map elements across versions. If a button is on the top-right in English, it should be top-left in Arabic; the Wiki makes this parity undeniable.</li>
           </ul>
 
-          <Callout type="tip" title="The POT™ 'Aha!' Moment" compact>
+          <Callout type="tip" title="The POT 'Aha!' Moment" compact>
             If a tester logs a bug saying "The text is too long for the button in German," and the Wiki shows that same truncation, it is a <strong>known limitation</strong>, not a bug. This saves hours of triage time.
           </Callout>
         </section>
