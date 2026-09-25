@@ -5,6 +5,11 @@ import PotManifesto from "@pages/Public/Pot-Manifesto.jsx";
 import QAtoPot from "@pages/Public/QAtoPot.jsx";
 import Why from "@pages/Public/Why.jsx";
 
+// Public Pages > Footer
+import PrivacyPolicy from "@pages/Public/Footer/PrivacyPolicy.jsx";
+import TermsConditions from "@pages/Public/Footer/TermsConditions.jsx";
+import FAQ from "@pages/Public/Footer/FAQ.jsx";
+
 // 🏫 Knowledge Blocks
 import POTCourses from "@courses/POTCourses.jsx";
 import SampleCourse from "@courses/Sample/01_Sample.jsx";
@@ -56,11 +61,15 @@ import Authentication from "@courses/Test_IdentityAccess/Authentication/01_Authe
 import PotRoadMapPage from "@pages/User/POT-RoadMap.jsx";
 
 const routes = [
-  // 🌐 Core Public Pages
+  // 🌐 Public Pages
   { path: "/", element: <Home /> },
   { path: "/qa-to-pot", element: <QAtoPot /> },
   { path: "/why/*", element: <Why /> },
   { path: "/pot-manifesto", element: <PotManifesto /> },
+
+  { path: "/privacy-policy", element: <PrivacyPolicy /> },
+  { path: "/terms-conditions", element: <TermsConditions /> },
+  { path: "/faq", element: <FAQ /> },
 
   // 🏫 Helpers / Reference
   { path: "/kb-helpers", element: <HelperKB /> },
