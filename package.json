@@ -57,7 +57,7 @@
     "jsdom": "^27.1.0",
     "lint-staged": "^16.2.7",
     "typescript": "^5.9.3",
-    "vite": "^6.3.5",
+    "vite": "6.3.5",
     "vite-plugin-static-copy": "^3.0.0",
     "vitest": "^4.0.10"
   },
