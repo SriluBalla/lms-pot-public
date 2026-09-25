@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import Layout from "@components/Layout/Layout";
-import "@styles/Main.css";
+import "@styles/main.css";
 
 const Index = () => {
   return (
