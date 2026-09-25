@@ -6,20 +6,17 @@
 
 /* ===== FOOTER CONTAINER ===== */
 footer.footer {
-  align-items: center;
   background: #36cfe7;
   border-top: 2px solid #0a8bb7;
-  border-radius: 5px;
+  border-radius: 0;                /* Full-width flush edges */
   bottom: 0;
+  box-sizing: border-box;
   display: flex;
-  height: auto;
-  justify-content: space-between;
-  margin: 2rem auto 0 auto;
-  max-width: 1200px;
-  min-height: 70px;
+  justify-content: center;         /* Centers the inner row */
+  margin: 2rem 0 0 0;              /* Removes gutter margin */
   padding: 0.75rem 1.5rem;
   position: relative;
-  width: 100%;
+  width: 100%;                     /* Stretches edge-to-edge */
   z-index: 100;
 }
 
@@ -43,8 +40,12 @@ footer.footer {
 
 .footer-menu {
   align-items: center;
+  box-sizing: border-box;
   display: flex;
-  justify-content: space-between;
+  justify-content: space-between;  /* Copyright on left, links on right */
+  margin: 0 auto;                  /* Locks content in center */
+  max-width: 1200px;               /* Matches page and header inner width */
+  min-height: 70px;
   width: 100%;
 }
 

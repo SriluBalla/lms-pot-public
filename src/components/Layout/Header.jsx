@@ -35,12 +35,13 @@ const Header = () => {
 
   return (
     <header className="header">
+      <div className="header-inner">
       <div className="navbar__container">
         <Link to="/" className="logo" onClick={closeAllMenus}>
           <img src={logoImg} alt="Logo" />
         </Link>
         <Link to="/" className="logo-text" id="logoText" onClick={closeAllMenus}>
-          Product Owner in Test™ Academy
+          Product Owner in Test Academy
         </Link>
       </div>
 
@@ -139,6 +140,7 @@ const Header = () => {
           </div>
         </div>
       </nav>
+      </div>
     </header>
   );
 };

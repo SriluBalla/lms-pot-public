@@ -88,23 +88,37 @@
 
 /* ===== HEADER CONTAINER ===== */
 header.header {
-  align-items: center;
   background: #5fdcef;
   border-bottom: 2px solid #0a8bb7;
-  border-radius: 5px;
+  border-radius: 0;                /* Full-width flush edges */
+  box-sizing: border-box;
   display: flex;
-  height: auto;
-  justify-content: space-between;
-  margin: 0 auto;
-  max-width: 1200px;
-  min-height: 80px;
+  justify-content: center;         /* Centers the inner container */
+  margin: 0;
   padding: 0 1.5rem;
   position: relative;
   top: 0;
-  width: 100%;
+  width: 100%;                     /* Stretches edge-to-edge */
   z-index: 1000;
 }
 
+.header-inner {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  height: auto;
+  justify-content: space-between;  /* Logo on left, menus on right */
+  margin: 0 auto;                  /* Locks content in center */
+  max-width: 1200px;               /* Keeps items neatly aligned to page width */
+  min-height: 80px;
+  width: 100%;
+}
+
+.navbar__container {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+}
 /* ===== LOGO & BRANDING ===== */
 .logo {
   align-items: center;
