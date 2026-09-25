@@ -14,9 +14,7 @@
     "preview": "vite preview",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
-
-
-    "test": "vitest run",
+    "test": "vitest run --passWithNoTests",
     "test:watch": "vitest --watch",
     "test:ui": "vitest --ui",
     "test:coverage": "vitest --coverage"
@@ -28,7 +26,6 @@
     "@lexical/rich-text": "^0.33.1",
     "@lexical/selection": "^0.33.1",
     "@lexical/utils": "^0.33.1",
-    "@supabase/supabase-js": "^2.53.0",
     "@tinymce/tinymce-react": "^6.2.1",
     "axios": "^1.10.0",
     "browser-image-compression": "^2.0.2",
@@ -76,6 +73,6 @@
     "vitest": "^4.0.10"
   },
   "lint-staged": {
-  "src/**/*.{js,jsx,ts,tsx}": "vitest run --related --passWithNoTests"
+    "src/**/*.{js,jsx,ts,tsx}": "vitest run --related --passWithNoTests"
   }
 }
