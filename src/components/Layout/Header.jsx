@@ -59,6 +59,30 @@ const Header = () => {
 
       {/* Dropdown Navigation Menus */}
       <nav ref={navRef} className={`nav-menu ${mobileMenuOpen ? "active" : ""}`}>
+        {/* Menu: Consulting */}
+        <div
+          className={`nav-item dropdown ${activeDropdown === "consulting" ? "open" : ""}`}
+          onMouseEnter={() => window.innerWidth > 768 && setActiveDropdown("consulting")}
+          onMouseLeave={() => window.innerWidth > 768 && setActiveDropdown(null)}
+        >
+          <button
+            type="button"
+            className="dropdown-trigger"
+            onClick={() => toggleDropdown("consulting")}
+            aria-expanded={activeDropdown === "consulting"}
+          >
+            Consulting <span className="dropdown-caret">▾</span>
+          </button>
+          <div className="dropdown-menu">
+            <NavLink
+              to="/consulting/standard-audit"
+              className="dropdown-link"
+              onClick={closeAllMenus}
+            >
+              Standard Audit (Startups)
+            </NavLink>
+          </div>
+        </div>
         {/* Menu: About */}
         <div
           className={`nav-item dropdown ${activeDropdown === "about" ? "open" : ""}`}

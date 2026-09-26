@@ -1,14 +1,14 @@
 // 🌐 Public Pages
-import Home from "@pages/Public/Index.jsx";
-import NotFound from "@pages/Public/NotFound.jsx";
-import PotManifesto from "@pages/Public/Pot-Manifesto.jsx";
-import QAtoPot from "@pages/Public/QAtoPot.jsx";
-import Why from "@pages/Public/Why.jsx";
+import Home from "@pages/Home/Index.jsx";
+import NotFound from "@pages/Home/NotFound.jsx";
+import PotManifesto from "@pages/Home/Pot-Manifesto.jsx";
+import QAtoPot from "@pages/Home/QAtoPot.jsx";
+import Why from "@pages/Home/Why.jsx";
 
 // Public Pages > Footer
-import PrivacyPolicy from "@pages/Public/Footer/PrivacyPolicy.jsx";
-import TermsConditions from "@pages/Public/Footer/TermsConditions.jsx";
-import FAQ from "@pages/Public/Footer/FAQ.jsx";
+import PrivacyPolicy from "@pages/Home/Footer/PrivacyPolicy.jsx";
+import TermsConditions from "@pages/Home/Footer/TermsConditions.jsx";
+import FAQ from "@pages/Home/Footer/FAQ.jsx";
 
 // 🏫 Knowledge Blocks
 import POTCourses from "@courses/POTCourses.jsx";
@@ -57,8 +57,9 @@ import SqlQueries from "@courses/Helpers/SqlQueries/01_SqlQueries.jsx";
 import IdentityAccessKB from "@courses/Test_IdentityAccess/IdentityAccessKB.jsx";
 import Authentication from "@courses/Test_IdentityAccess/Authentication/01_Authentication.jsx";
 
-// 👤 Public Reference Pages
-import PotRoadMapPage from "@pages/User/POT-RoadMap.jsx";
+// 💼 Consulting Pages
+import StandardAudit from "@pages/Consulting/StandardAudit.jsx";
+import AuditChecklist from "@pages/Consulting/AuditChecklist.jsx";
 
 const routes = [
   // 🌐 Public Pages
@@ -102,7 +103,6 @@ const routes = [
 
   // 🏫 Product Owner in Test & Other Topics
   { path: "/knowledge-paths", element: <POTCourses /> },
-  { path: "/pot-roadmap", element: <PotRoadMapPage /> },
   { path: "/sample-course", element: <SampleCourse /> },
   { path: "/other-topics-sdlc", element: <SDLC /> },
   { path: "/other-topics-sdlc-agile", element: <AgileSdlc /> },
@@ -114,6 +114,10 @@ const routes = [
   // 🏫 Testing - Authentication
   { path: "/kb-identity-access", element: <IdentityAccessKB /> },
   { path: "/auth-authentication", element: <Authentication /> },
+
+  // 💼 Consulting Pages
+  { path: "/consulting/standard-audit", element: <StandardAudit /> },
+  { path: "/consulting/audit-checklist", element: <AuditChecklist /> },
 
   // 404 Catch-All
   { path: "/*", element: <NotFound /> },
