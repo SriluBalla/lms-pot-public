@@ -1,5 +1,5 @@
 import CourseContent from "@hero/CourseContent";
-import "@styles/Print.css";
+import "@styles/Perm/Print.css";
 import { memo } from "react";
 
 const BASE = import.meta.env.BASE_URL;

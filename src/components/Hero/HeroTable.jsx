@@ -1,4 +1,4 @@
-import "@styles/Hero/Tables.css";
+import "@styles/Course/Tables.css";
 
 /**
  * HeroTable

@@ -1,6 +1,6 @@
 // components/Hero/HeroColumn.jsx
-import "@styles/Body/Colors.css";
-import "@styles/Hero/Column.css";
+import "@styles/Base/Colors.css";
+import "@styles/Course/Column.css";
 import React from "react";
 
 export default function HeroColumn({

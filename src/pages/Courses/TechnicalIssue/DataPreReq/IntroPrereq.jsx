@@ -2,7 +2,7 @@ import CourseContent from "@hero/CourseContent";
 import HeroTable from "@hero/HeroTable";
 import IssueExample from "@hero/IssueExample";
 import PrsnUttar from "@hero/PrsnUttar";
-import "@styles/Print.css";
+import "@styles/Perm/Print.css";
 import { memo } from "react";
 
 const BASE = import.meta.env.BASE_URL;

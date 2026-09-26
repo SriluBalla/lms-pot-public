@@ -1,5 +1,5 @@
 import Layout from '@components/Layout/Layout';
-import '@styles/Perm/NotFound.css';
+import '@styles/Public/NotFound.css';
 
 const NotFound = () => {
   const images = [

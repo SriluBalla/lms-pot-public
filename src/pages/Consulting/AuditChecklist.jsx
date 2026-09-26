@@ -4,7 +4,7 @@ import CourseContent from "@hero/CourseContent";
 import Callout from "@hero/Callout";
 import PrintButton from "@components/LMS/PrintButton";
 import "@styles/main.css";
-import "@styles/Print.css";
+import "@styles/Perm/Print.css";
 
 const DETAILED_QUESTIONS = [
   {

@@ -1,7 +1,7 @@
 import PrintButton from "@components/LMS/PrintButton";
 import Callout from "@hero/Callout";
 import CourseContent from "@hero/CourseContent";
-import "@styles/Print.css";
+import "@styles/Perm/Print.css";
 import { memo } from "react";
 
 function VideoCheatsheet() {

@@ -1,4 +1,4 @@
-import "@styles/Print.css";
+import "@styles/Perm/Print.css";
 
 export default function printOnlySection(sectionOrSelector, options = {}) {
   const {

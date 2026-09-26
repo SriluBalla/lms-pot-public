@@ -3,7 +3,7 @@ import Callout from "@hero/Callout";
 import CourseContent from "@hero/CourseContent";
 import HeroTable from "@hero/HeroTable";
 import PrsnUttar from "@hero/PrsnUttar";
-import "@styles/Print.css";
+import "@styles/Perm/Print.css";
 import { memo } from "react";
 
 function ScreenshotsCheatSheetAdvanced() {

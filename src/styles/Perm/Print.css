@@ -1,4 +1,4 @@
-/* styles/Print.css
+/* styles/Perm/Print.css
    Global rule: when printing via the helper, hide the app and show only the print host. */
 @media print {
   /* Only show the shadow host injected by the helper */

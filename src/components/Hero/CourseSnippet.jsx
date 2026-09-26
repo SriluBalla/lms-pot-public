@@ -1,4 +1,4 @@
-import "@styles/Hero/Hero_Cool.css";
+import "@styles/Course/Hero_Cool.css";
 import React, { useState } from 'react';
 
 // A simple utility to copy text to the clipboard

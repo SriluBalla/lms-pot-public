@@ -1,21 +1,36 @@
+/* =========================================================
+   PRODUCT OWNER IN TEST™ - GLOBAL STYLESHEET MANIFEST
+   ========================================================= */
 
-@import './Body/Body.css';
-@import './Body/Button.css';
-@import './Body/Colors.css';
-@import './Body/Image.css';
-@import './Body/List.css';
-@import './Body/Message.css';
-@import './Body/Tab.css';
+/* 1. Global Base Tokens & Primitives */
+/* @import "./Base/Variables.css"; */
+@import "./Base/Colors.css";
+@import "./Base/Body.css";
+@import "./Base/Button.css";
+@import "./Base/Cursor.css";
+@import "./Base/Image.css";
+@import "./Base/List.css";
+@import "./Base/Message.css";
+@import "./Base/Tab.css";
 
-@import './Course/Toc.css';
-@import './Course/Issues.css';
+/* 2. Permanent Shell (Header, Footer, Print) */
+@import "./Perm/Header.css";
+@import "./Perm/Footer.css";
+@import "./Perm/Print.css";
 
-@import './Hero/Callout.css';
-@import './Hero/Card.css';
-@import './Hero/Column.css';
-@import './Hero/Hero_Cool.css';
-@import './Hero/Tables.css';
-@import './Hero/Ribbon.css';
+/* 3. Non-Course / Public Pages (Home, Consulting, Legal) */
+@import "./Public/Home.css";
+/* @import "./Public/Consulting.css"; */
+/* @import "./Public/Legal.css"; */
+@import "./Public/NotFound.css";
 
-@import './Body/Cursor.css';
-@import './Perm/Home.css';
+/* 4. Course / LMS Curriculum Components */
+@import "./Course/Callout.css";
+@import "./Course/Card.css";
+@import "./Course/Column.css";
+@import "./Course/Hero_Cool.css";
+@import "./Course/Hero_Simple.css";
+@import "./Course/Ribbon.css";
+@import "./Course/Tables.css";
+@import "./Course/Issues.css";
+@import "./Course/Toc.css";
