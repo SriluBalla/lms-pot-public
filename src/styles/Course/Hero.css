@@ -24,8 +24,6 @@
 
 .hero-container {
   align-items: center;
-  background-color: var(--surface-bg, #ffffff);
-  border: 1px solid var(--slate-200, #e2e8f0);
   border-radius: var(--radius-lg, 12px); /* Matches HeroTable rounded shell */
   box-sizing: border-box;
   display: flex;
@@ -41,28 +39,11 @@
   width: 100%;
 }
 
-/* Retain course accent borders while keeping outer rounded corners */
-.hero-container.course-color {
-  background-color: var(--brand-blue-surface, #e6f7fa);
-  border-left: 4px solid var(--brand-blue, #0a8bb7);
-}
-
-.hero-container.green,
-.hero-container.sql-color {
-  background-color: #f0fdf4;
-  border-left: 4px solid #16a34a;
-}
-
-.hero-container.lite-blue-r {
-  background-color: #dbedfa;
-  border-right: 4px solid #0986bc;
-}
-
 .hero-container.reverse {
   flex-direction: row-reverse;
 }
 
-/* Centered Course Title */
+/* Centered Course Title 
 .hero-container .title {
   clear: both;
   color: var(--slate-900);
@@ -75,7 +56,7 @@
   margin: 0 0 1.5rem 0;
   text-align: center;
   width: 100%;
-}
+} */
 
 .hero-copy-text {
   background-color: #f0fdf4;
@@ -116,16 +97,56 @@
 
 /* Ensure heading block claims 100% of parent width */
 .hero-heading-block {
+  align-items: center;
+  background-color: var(--surface-bg, #ffffff);
+  border: 1px solid var(--slate-200, #e2e8f0);
+  border-radius: var(--radius-lg, 12px);
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  margin: 2.25rem auto 1.5rem auto; 
+  max-width: 1200px;
+  padding: 2rem 2rem;            
   width: 100%;
 }
 
+/* Alignment Modifiers */
 .hero-heading--align-center {
   align-items: center;
-  justify-content: center;
   text-align: center;
+}
+
+.hero-heading--align-left {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.hero-heading--align-right {
+  align-items: flex-end;
+  text-align: right;
+}
+
+/* Title Text */
+.hero-heading-title {
+  clear: both;
+  font-family: var(--font-sans, "Inter", sans-serif);
+  font-size: clamp(1.6rem, 2.5vw, 2.1rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.3;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/* Mobile responsive padding */
+@media (max-width: 768px) {
+  .hero-heading-block {
+    border-radius: var(--radius-md, 8px);
+    margin: 1.5rem auto 1rem auto;
+    padding: 1.5rem 1.25rem;
+  }
 }
 
 .hero-heading-title {
@@ -415,10 +436,6 @@
     padding: 1.5rem 1rem;
   }
 
-  .hero-container {
-    border-radius: var(--radius-md, 8px);
-  }
-
   .hero-container.reverse {
     flex-direction: column;
   }
@@ -445,12 +462,6 @@
     font-size: 1rem;
     min-width: 0;
     width: 100%;
-  }
-
-  .hero-text h1,
-  .hero-text p,
-  .hero-container .title {
-    text-align: center;
   }
 }
 

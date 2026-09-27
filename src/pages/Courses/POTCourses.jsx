@@ -30,7 +30,7 @@ const POTCourses = () => {
           role="main"
           aria-labelledby="knowledge-paths"
         >
-          <HeroHeading
+          <Heading
             heading="📘 Knowledge Paths"
             id="knowledge-paths"
             dataTestId="heading-knowledge-paths"

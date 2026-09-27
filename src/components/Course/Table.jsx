@@ -53,8 +53,8 @@ export default function HeroTable({
   const captionId = caption ? `${baseId}-caption` : undefined;
 
   const containerClasses = [
-    "hero-container",
-    "hero-table-section",
+    "course-container",
+    "course-table-section",
     colorClass,
     className,
   ].filter(Boolean).join(" ");

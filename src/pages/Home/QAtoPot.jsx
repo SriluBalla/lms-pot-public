@@ -1,5 +1,5 @@
 import HeroColumn from "@components/Course/Columns";
-import HeroHeading from "@components/Course/Heading";
+import Heading from "@components/Course/Heading";
 import Layout from "@components/Layout/Layout";
 import HeroTable from "@/components/Course/Table";
 import "@styles/main.css";
@@ -17,7 +17,7 @@ const QAtoPOT = () => {
     >
       <div className="body__outline">
         <div className="main-body">
-          <HeroHeading
+          <Heading
             heading="Quality Assurance vs. Product Owner in Test: What’s the Difference?"
           />
           <div>
@@ -28,6 +28,8 @@ const QAtoPOT = () => {
             fundamentally from QA, not just in responsibilities but in
             mindset, structure, and product ownership.
           </div>
+
+          
 
           <HeroTable
             heading="Key Differences Between POT and QA"
@@ -92,8 +94,7 @@ const QAtoPOT = () => {
             ]}
           />
 
-          <HeroHeading
-            colorClass=""
+          <Heading
             heading="Quality Assurance vs.Product Owner in Test"
             description={
               <>

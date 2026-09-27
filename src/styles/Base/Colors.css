@@ -48,8 +48,8 @@
 }
 
 .course-color {
-  background-color: var(--brand-blue-surface, #e6f7fa);
-  border-left: 4px solid var(--brand-blue, #0a8bb7);
+  background-color: var(--brand-blue-surface, #add7de);
+  border-left: 4px solid var(--brand-blue, #4fc4eb);
 }
 
 .dont,
