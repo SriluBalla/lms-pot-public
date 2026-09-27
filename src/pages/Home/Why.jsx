@@ -1,5 +1,5 @@
 import Layout from "@components/Layout/Layout";
-import HeroSimple from "@/components/Course/HeroSimple";
+import HeroSimple from "@components/Course/HeroSimple";
 import "@styles/main.css";
 
 const Why = () => {
@@ -114,7 +114,7 @@ const Why = () => {
             aria-labelledby="final-step"
             imageSrc={`images/why/finalStep.png`}
             imagePosition="right"
-            colorClass="lite-blue"
+            colorClass="lite-blue-r"
             imageAlt="QA is seen as bug catchers and a final step"
             heading="“Bug Finders” and “Final Step”"
           >
@@ -147,7 +147,7 @@ const Why = () => {
             aria-labelledby="marginalized"
             imageSrc={`images/why/testBefore.png`}
             imagePosition="right"
-            colorClass="lite-blue"
+            colorClass="lite-blue-r"
             imageAlt="We are still expected to document test cases to something that is not yet built"
             heading="QA Role Is Marginalized"
           >
@@ -181,7 +181,7 @@ const Why = () => {
             aria-labelledby="org-understanding"
             imageSrc={`images/why/bomb.png`}
             imagePosition="right"
-            colorClass="lite-blue"
+            colorClass="lite-blue-r"
             imageAlt="No one listens to the Tester"
             heading="Lack of Organizational Understanding about Testing"
           >

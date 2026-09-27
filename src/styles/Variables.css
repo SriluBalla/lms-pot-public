@@ -1,7 +1,12 @@
 /* src/styles/Base/Variables.css (or Colors.css) */
 :root {
   /* Brand Blue Palette */
-  --brand-blue: #0a8bb7;
+  --brand-blue: #0284c7;          /* Vivid sky/azure — sharp & pops immediately */
+  --brand-blue-lite: #38bdf8;     /* Clean secondary border accent */
+
+  /* Distinct Surfaces */
+  --blue-surface: #e0f2fe;        /* Crisp, distinct ice-tint for .blue */
+  --blue-surface-lite: #f0f9ff;
   --brand-blue-hover: #075b77;
   --brand-blue-active: #053c4e;
   --brand-blue-surface: #e6f7fa;

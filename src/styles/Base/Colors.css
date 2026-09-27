@@ -107,16 +107,26 @@
 }
 
 /* 3. Directional Status Accent Bars (Left & Right) */
-.blue,
-.lite-blue {
-  background-color: var(--brand-blue-surface, #e6f7fa);
-  border-left: 4px solid var(--brand-blue, #0a8bb7);
+/* Left Border Accents */
+.blue {
+  background-color: var(--blue-surface, #e0f2fe);
+  border-left: 4px solid var(--brand-blue, #0284c7);
 }
 
-.blue-r,
+.lite-blue {
+  background-color: var(--blue-surface-lite, #f0f9ff);
+  border-left: 4px solid var(--brand-blue-lite, #38bdf8);
+}
+
+/* Right Border Accents */
+.blue-r {
+  background-color: var(--blue-surface, #e0f2fe);
+  border-right: 4px solid var(--brand-blue, #0284c7);
+}
+
 .lite-blue-r {
-  background-color: var(--brand-blue-surface, #e6f7fa);
-  border-right: 4px solid var(--brand-blue, #0a8bb7);
+  background-color: var(--blue-surface-lite, #f0f9ff);
+  border-right: 4px solid var(--brand-blue-lite, #38bdf8);
 }
 
 .green {
@@ -173,3 +183,4 @@
 .column.yellow-c {
   border-color: #f59e0b;
 }
+
