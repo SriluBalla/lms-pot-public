@@ -1,5 +1,5 @@
 // src/pages/LMS/IssueEvidence/ScreenshotsCheatSheet.jsx
-import PrintButton from "@components/LMS/PrintButton";
+import PrintButton from "@components/Button/PrintButton";
 import Callout from "@hero/Callout";
 import CourseContent from "@hero/CourseContent";
 import HeroTable from "@hero/HeroTable";

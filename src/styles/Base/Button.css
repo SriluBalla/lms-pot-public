@@ -1,47 +1,139 @@
-.button {
+/* =========================================================
+   src/styles/Base/Button.css
+   Universal Button & Action Chip Primitives
+   ========================================================= */
+
+/* 1. Base / Primary Button Primitive */
+.button,
+button.button,
+a.button {
   align-items: center;
-  background: linear-gradient(to top, #3091db, #2eeccd);
-  border: 2px solid #2eeccd;
-  border-radius: 5px;
+  appearance: none;
+  background-color: var(--brand-blue, #0a8bb7);
+  border: 1px solid var(--brand-blue, #0a8bb7);
+  border-radius: 6px;
+  box-sizing: border-box;
+  color: var(--surface-bg, #ffffff);
   cursor: pointer;
   display: inline-flex;
-  font-size: 1.2rem;
-  gap: 1rem;
-  height: auto;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  gap: 0.5rem;
   justify-content: center;
-  margin: 0.5rem;
-  padding: 8px 16px;
+  line-height: 1.25;
+  padding: 0.65rem 1.25rem;
+  text-align: center;
   text-decoration: none;
-  transition: background 0.3s ease-in-out;
-  width: auto;
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+  user-select: none;
+  vertical-align: middle;
   white-space: nowrap;
 }
 
 .button:hover {
-  background: #0a8bb7;
-  color: white;
+  background-color: var(--brand-blue-hover, #075b77);
+  border-color: var(--brand-blue-hover, #075b77);
+  color: var(--surface-bg, #ffffff);
+  transform: translateY(-1px);
 }
 
-.sql-buttons-wrap {
-  display: flex;
-  justify-content: flex-start;
+.button:active {
+  background-color: var(--brand-blue-active, #053c4e);
+  border-color: var(--brand-blue-active, #053c4e);
+  color: var(--surface-bg, #ffffff);
+  transform: translateY(0);
+}
+
+.button:focus-visible {
+  box-shadow: 0 0 0 3px var(--brand-blue-focus, rgba(10, 139, 183, 0.35));
+  outline: none;
+}
+
+.button:disabled,
+.button[aria-disabled="true"] {
+  cursor: not-allowed;
+  opacity: 0.55;
+  pointer-events: none;
+  transform: none;
+}
+
+/* 2. Secondary / Outline Variant */
+.button--secondary {
+  background-color: transparent;
+  border-color: var(--slate-300, #cbd5e1);
+  color: var(--slate-700, #334155);
+}
+
+.button--secondary:hover {
+  background-color: var(--slate-100, #f1f5f9);
+  border-color: var(--slate-400, #94a3b8);
+  color: var(--slate-900, #0f172a);
+}
+
+.button--secondary:active {
+  background-color: var(--slate-200, #e2e8f0);
+}
+
+/* 3. Ghost / Subtle Variant */
+.button--ghost {
+  background-color: transparent;
+  border-color: transparent;
+  color: var(--brand-blue, #0a8bb7);
+}
+
+.button--ghost:hover {
+  background-color: var(--brand-blue-surface, rgba(10, 139, 183, 0.08));
+  border-color: transparent;
+  color: var(--brand-blue-hover, #075b77);
+}
+
+/* 4. Action Chip / Pill Shortcut (.link-button) */
+.link-button {
   align-items: center;
-  gap: 10px;
-  /* Space between buttons */
-  margin-top: 1rem;
-  flex-wrap: wrap;
-  /* Allows buttons to wrap by default */
+  background-color: var(--slate-50, #f8fafc);
+  border: 1px solid var(--slate-200, #e2e8f0);
+  border-radius: 9999px;
+  box-sizing: border-box;
+  color: var(--slate-700, #334155);
+  cursor: pointer;
+  display: inline-flex;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 500;
+  gap: 0.35rem;
+  line-height: 1.2;
+  padding: 0.35rem 0.75rem;
+  text-decoration: none;
+  transition: all 0.15s ease;
+  user-select: none;
+  white-space: nowrap;
 }
 
-@media (max-width: 600px) {
-  .sql-buttons-wrap {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 8px;
-  }
+.link-button:hover {
+  background-color: var(--brand-blue-surface, #e6f7fa);
+  border-color: var(--brand-blue-border, #cbe7f0);
+  color: var(--brand-blue, #0a8bb7);
+  transform: translateY(-1px);
+}
 
-  .sql-buttons-wrap .button {
-    width: 100%;
-    margin: 0;
-  }
+.link-button:active {
+  background-color: var(--brand-blue-border, #cbe7f0);
+  transform: translateY(0);
+}
+
+.link-button:focus-visible {
+  box-shadow: 0 0 0 2px var(--brand-blue-focus, rgba(10, 139, 183, 0.35));
+  outline: none;
+}
+
+/* 5. Scale Modifiers */
+.button--sm {
+  font-size: 0.825rem;
+  padding: 0.4rem 0.8rem;
+}
+
+.button--lg {
+  font-size: 1.05rem;
+  padding: 0.85rem 1.65rem;
 }

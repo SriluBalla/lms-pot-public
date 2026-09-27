@@ -1,5 +1,5 @@
 // HeroText.jsx (UPDATED & FIXED)
-import "@styles/Course/Hero_Cool.css";
+import "@styles/Course/Hero.css";
 import { useId } from "react";
 
 function toSlug(s) {

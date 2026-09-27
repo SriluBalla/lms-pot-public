@@ -1,5 +1,5 @@
 // src/components/Hero/PrsnUttar.jsx
-import "@styles/Course/Hero_Cool.css"; // reuse same base styles
+import "@styles/Course/Hero.css"; // reuse same base styles
 
 export default function PrsnUttar({
   id = "",

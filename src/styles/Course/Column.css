@@ -1,35 +1,64 @@
-/* Base: mobile-first (stacked) */
+/* =========================================================
+   src/styles/Course/Column.css (or Course.css)
+   Comparison Columns & Diagnostic Box Primitives
+   ========================================================= */
+
+/* 1. Base Container (Mobile-First Stacked) */
 .comparison-columns {
-  display: grid;
-  grid-template-columns: 1fr; /* Stacked by default on mobile */
-  gap: 1rem;
-}
-
-.column {
-  width: 100%;
-  background: #f9f9f9;
-  padding: 1rem;
-  border-left: 5px solid #ccc;
-  border-radius: 4px;
   box-sizing: border-box;
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+  width: 100%;
 }
 
-/* Titles and content */
+/* 2. Column Surface Card */
+.column {
+  background-color: var(--surface-bg, #f9f9f9);
+  border: 1px solid var(--slate-200, #e2e8f0);
+  border-left: 5px solid var(--co-border, #cbd5e1);
+  border-radius: var(--radius-md, 6px);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 1.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+}
+
+.column:hover {
+  transform: translateY(-2px);
+}
+
+/* 3. Titles and Content */
 .column-title {
-  margin: 0 0 0.5rem 0;
-  font-weight: 600;
-  line-height: 1.2;
+  color: var(--slate-900, #0f172a);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 0.75rem 0;
 }
 
+.column-content {
+  color: var(--slate-700, #334155);
+  flex: 1;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
 
-/*
-  Desktop View: Always use two columns of equal size.
-  The repeat(2, 1fr) rule ensures exactly two columns
-  that each take up 50% of the available space.
-*/
-@media (min-width: 768px) {
+.column-content > :first-child {
+  margin-top: 0;
+}
+
+.column-content > :last-child {
+  margin-bottom: 0;
+}
+
+/* 4. Desktop View (Side-by-Side Equal Columns) */
+@media screen and (min-width: 768px) {
   .comparison-columns {
-    grid-template-columns: repeat(2, 1fr);
     gap: 2rem;
+    grid-template-columns: repeat(2, 1fr);
   }
 }

@@ -1,4 +1,4 @@
-import "@styles/Course/Hero_Cool.css";
+import "@styles/Course/Hero.css";
 import React, { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 

@@ -1,4 +1,4 @@
-import "@styles/Course/Hero_Simple.css";
+import "@styles/Course/Hero.css";
 import { useId } from "react";
 
 function toValidHeading(level) {

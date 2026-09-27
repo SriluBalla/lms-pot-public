@@ -7,11 +7,8 @@
 @import "./Base/Colors.css";
 @import "./Base/Body.css";
 @import "./Base/Button.css";
-@import "./Base/Cursor.css";
 @import "./Base/Image.css";
 @import "./Base/List.css";
-@import "./Base/Message.css";
-@import "./Base/Tab.css";
 
 /* 2. Permanent Shell (Header, Footer, Print) */
 @import "./Perm/Header.css";
@@ -28,9 +25,7 @@
 @import "./Course/Callout.css";
 @import "./Course/Card.css";
 @import "./Course/Column.css";
-@import "./Course/Hero_Cool.css";
-@import "./Course/Hero_Simple.css";
-@import "./Course/Ribbon.css";
+@import "./Course/Hero.css";
 @import "./Course/Tables.css";
 @import "./Course/Issues.css";
 @import "./Course/Toc.css";

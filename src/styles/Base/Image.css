@@ -1,52 +1,65 @@
-img {
-  width: 100%;
+/* =========================================================
+   src/styles/Base/Media.css (or Image.css)
+   Universal Image, Figure, Caption & Media Primitives
+   ========================================================= */
+
+/* 1. Global Responsive Image Reset */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
   height: auto;
-  border-radius: 8px;
-  position: sticky;
+  max-width: 100%;
 }
 
+/* 2. Standard Surface Image Helper */
+.img-rounded {
+  border-radius: var(--radius-md, 8px);
+}
+
+.img-cover {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.img-contain {
+  height: 100%;
+  object-fit: contain;
+  width: 100%;
+}
+
+/* 3. Semantic Figures & Captions */
+figure {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0;
+  width: 100%;
+}
+
+figcaption,
+.image-caption,
 .hero-caption {
-  color: #555;
+  color: var(--text-muted, var(--slate-500, #64748b));
   display: block;
-  font-size: 1rem;
+  font-family: inherit;
+  font-size: 0.875rem;
   font-style: italic;
+  line-height: 1.4;
+  margin-top: 0.5rem;
   text-align: center;
 }
 
-.drop-zone {
-  border-color: #045542;
-  border-radius: 8px;
-  border-width: 5px;
-}
-
-.hero-image {
-  width: 500px;
-  height: auto;
+/* 4. Responsive Media Frame / Wrapper */
+.media-frame {
+  background-color: var(--slate-100, #f1f5f9);
+  border: 1px solid var(--slate-200, #e2e8f0);
+  border-radius: var(--radius-lg, 12px);
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
   overflow: hidden;
-}
-
-/* =======MOBILE ========== */
-
-@media (max-width: 768px) {
-  .hero-image {
-    flex: 1;
-    padding-left: 2rem;
-  }
-}
-
-.paradigm-visual-wrapper {
+  position: relative;
   width: 100%;
-  max-width: 960px;
-  margin: 0 auto 2.5rem auto;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.12), 0 8px 10px -6px rgba(0, 0, 0, 0.08);
-  border: 1px solid #e2e8f0;
-}
-
-.paradigm-visual-img {
-  width: 100%;
-  height: auto;
-  display: block;
-  object-fit: cover;
 }

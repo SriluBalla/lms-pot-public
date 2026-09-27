@@ -1,106 +1,116 @@
-/* ========== Callout - Base Styles ========== */
+/* =========================================================
+   Callout Component Primitives & Variants
+   ========================================================= */
+
+/* 1. Base Container */
 .callout {
-  display: flex;
-  grid-template-columns: auto 1fr; /* This is for grid layout */
-  gap: 0.75rem;
   align-items: flex-start;
-  padding: 0.875rem 1rem;
-  border: 1px solid var(--co-border);
+  background: var(--co-bg, #f8fafc);
+  border: 1px solid var(--co-border, #cbd5e1);
   border-left-width: 4px;
   border-radius: 0.75rem;
-  background: var(--co-bg);
-  color: var(--co-ink);
+  box-sizing: border-box;
+  color: var(--co-ink, var(--slate-900, #0f172a));
+  display: flex;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+  padding: 0.875rem 1rem;
+  width: 100%;
 }
 
 .callout--compact {
-  padding: 0.5rem 0.75rem;
-  gap: 0.5rem;
   border-radius: 0.5rem;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+  padding: 0.5rem 0.75rem;
 }
 
-/* ========== Callout - Children ========== */
+/* 2. Children Elements */
 .callout__icon,
 .callout__emoji {
+  color: var(--co-accent, #334155);
+  flex-shrink: 0;
   line-height: 0;
   margin-top: 2px;
-  color: var(--co-accent);
 }
+
 .callout__icon svg {
   display: block;
-  width: 20px;
-  height: 20px;
   fill: currentColor;
+  height: 20px;
+  width: 20px;
 }
+
 .callout__emoji {
   font-size: 1.25rem;
   line-height: 1.25rem;
 }
 
 .callout__body {
+  flex: 1;
   min-width: 0;
 }
+
 .callout__title {
+  color: var(--co-accent, #334155);
+  font-size: 0.95rem;
   font-weight: 600;
   margin-bottom: 0.25rem;
-  color: var(--co-accent);
 }
+
 .callout__content > :first-child {
   margin-top: 0;
 }
+
 .callout__content > :last-child {
   margin-bottom: 0;
 }
 
-/* ========== Callout - Variants ========== */
-.callout--tip {
-  --co-bg: #f0fdf4;
-  --co-border: #1a5a33;
-  --co-accent: #072211;
-}
-.callout--note {
-  --co-bg: #b6eff3;
-  --co-border: rgb(27, 63, 106);
-  --co-accent: #1e293b;
-}
-.callout--info {
-  --co-bg: #eff6ff;
-  --co-border: #123a68;
-  --co-accent: #1d4ed8;
-}
-.callout--warning {
-  --co-bg: #fffbeb;
-  --co-border: #cf8609;
-  --co-accent: #92400e;
-}
-.callout--danger {
-  --co-bg: #fef2f2;
-  --co-border: #e21f1f;
-  --co-accent: #991b1b;
-}
-
-/* Bulleted lists look tidy inside callouts without overriding your global rhythm */
 .callout .callout__content ul {
   margin: 0.5rem 0 0 1.25rem;
   padding: 0;
 }
+
 .callout .callout__content li + li {
   margin-top: 0.25rem;
 }
 
-/* ========== Print-friendly Tweaks ========== */
+/* 3. Color Variants (Design Tokens) */
+.callout--tip {
+  --co-accent: #072211;
+  --co-bg: #f0fdf4;
+  --co-border: #1a5a33;
+}
+
+.callout--note {
+  --co-accent: #1e293b;
+  --co-bg: #b6eff3;
+  --co-border: #1b3f6a;
+}
+
+.callout--info {
+  --co-accent: #1d4ed8;
+  --co-bg: #eff6ff;
+  --co-border: #123a68;
+}
+
+.callout--warning {
+  --co-accent: #92400e;
+  --co-bg: #fffbeb;
+  --co-border: #cf8609;
+}
+
+.callout--danger {
+  --co-accent: #991b1b;
+  --co-bg: #fef2f2;
+  --co-border: #e21f1f;
+}
+
+/* 4. Print Adjustments */
 @media print {
   .callout {
     -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
     page-break-inside: avoid;
+    print-color-adjust: exact;
   }
-}
-
-.callout--tip,
-.callout--note,
-.callout--info,
-.callout--warning,
-.callout--danger {
-  padding: 1rem;
-  margin: 1rem;
 }

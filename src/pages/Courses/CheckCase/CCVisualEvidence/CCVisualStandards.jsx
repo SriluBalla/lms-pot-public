@@ -2,7 +2,7 @@ import Callout from "@hero/Callout";
 import CourseContent from "@hero/CourseContent";
 import HeroTable from "@hero/HeroTable";
 import PrsnUttar from "@hero/PrsnUttar";
-import PrintButton from "@components/LMS/PrintButton";
+import PrintButton from "@components/Button/PrintButton";
 import { memo } from "react";
 
 /**

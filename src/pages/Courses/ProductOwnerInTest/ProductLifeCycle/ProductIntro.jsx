@@ -1,4 +1,4 @@
-import PrintButton from "@components/LMS/PrintButton";
+import PrintButton from "@components/Button/PrintButton";
 import Callout from "@hero/Callout";
 import CourseContent from "@hero/CourseContent";
 import HeroColumn from "@hero/HeroColumn";

@@ -1,0 +1,25 @@
+/* src/styles/Base/Variables.css (or Colors.css) */
+:root {
+  /* Brand Blue Palette */
+  --brand-blue: #0a8bb7;
+  --brand-blue-hover: #075b77;
+  --brand-blue-active: #053c4e;
+  --brand-blue-surface: #e6f7fa;
+  --brand-blue-border: #cbe7f0;
+  --brand-blue-focus: rgba(10, 139, 183, 0.35);
+
+  /* Slate Neutrals */
+  --slate-50: #f8fafc;
+  --slate-100: #f1f5f9;
+  --slate-200: #e2e8f0;
+  --slate-300: #cbd5e1;
+  --slate-400: #94a3b8;
+  --slate-500: #64748b;
+  --slate-700: #334155;
+  --slate-900: #0f172a;
+
+  /* Surfaces & Ink */
+  --surface-bg: #ffffff;
+  --text-main: var(--slate-900);
+  --text-muted: var(--slate-500);
+}

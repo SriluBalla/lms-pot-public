@@ -1,4 +1,4 @@
-import PrintButton from "@components/LMS/PrintButton";
+import PrintButton from "@components/Button/PrintButton";
 import CourseContent from "@hero/CourseContent";
 import PrsnUttar from "@hero/PrsnUttar";
 import HeroTable from "@hero/HeroTable";

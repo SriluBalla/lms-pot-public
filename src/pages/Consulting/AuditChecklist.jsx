@@ -2,7 +2,7 @@ import React, { memo, useState, useMemo } from "react";
 import Layout from "@components/Layout/Layout";
 import CourseContent from "@hero/CourseContent";
 import Callout from "@hero/Callout";
-import PrintButton from "@components/LMS/PrintButton";
+import PrintButton from "@components/Button/PrintButton";
 import "@styles/main.css";
 import "@styles/Perm/Print.css";
 

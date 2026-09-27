@@ -1,5 +1,5 @@
 // HeroPrinciple.jsx (UPDATED)
-import "@styles/Course/Hero_Cool.css";
+import "@styles/Course/Hero.css";
 
 export default function HeroPrinciple({
   id = "",
