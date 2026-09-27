@@ -1,283 +1,308 @@
-import HeroPrinciple from "@components/Course/Principle";
-import TextHero from "@components/Course/HeroText";
 import Layout from "@components/Layout/Layout";
 import "@styles/main.css";
+import "@styles/Public/Manifesto.css";
 
-const PotManifesto = () => {
-  const scrollToSection = (id) => {
+const MANIFESTO_PILLARS = [
+  {
+    id: "product-over-process",
+    title: "Product over Process",
+    badge: "lite-blue",
+    headline: (
+      <>
+        Product <em>Over</em> Process
+      </>
+    ),
+    points: [
+      "We do not serve the process — we serve the product.",
+      "Processes are tools, not goals. They guide us, but they must never blind us to reality.",
+      "We bypass rigid rituals that ignore real-world behavior and customer impact.",
+      "We prioritize working features, observable data, and user experience over procedural perfection.",
+      "We adapt the process to fit product exploration — never forcing the product into procedural molds.",
+      "What matters most is not how faithfully a checklist was completed, but the integrity of what was built for the user.",
+    ],
+    poem: [
+      "The checklist never felt the user's friction.",
+      "The template never touched the live screen.",
+      "Only the running product holds the truth.",
+      "We follow the system as it lives — not a blueprint drawn on paper.",
+    ],
+  },
+  {
+    id: "opportunities-to-improve",
+    title: "Opportunities to Improve, not Bugs to Squash",
+    badge: "orange",
+    headline: (
+      <>
+        Opportunities to Improve, <em>Not</em> Bugs to Squash
+      </>
+    ),
+    points: [
+      "Every unexpected behavior is a signal — an opportunity to refine, reimagine, and fortify the system.",
+      "We do not hunt defects merely to assign blame or mark tickets as failed.",
+      "We examine where software diverges from intended value, leveraging that insight to architect lasting solutions.",
+      "Our mission is not declaring, 'Something is broken,' but asking, 'How can this system be solved for good?'",
+    ],
+    poem: [
+      "We do not swing hammers at isolated defects.",
+      "We do not hunt bugs; we reveal possibilities.",
+      "We point to solutions, not fingers.",
+      "We listen to every crash, every silent failure, every stumble.",
+      "Every signal tells us where the software aches, and where it must mature.",
+    ],
+  },
+  {
+    id: "how-does-it-work",
+    title: "How Does It Work? not Pass or Fail",
+    badge: "green",
+    headline: (
+      <>
+        How Does It Work? <em>Not</em> Pass or Fail
+      </>
+    ),
+    points: [
+      "The product is what it is — not what it was imagined to be. We uncover how software behaves in the real world under live conditions.",
+      "Testing is human exploration and discovery — not binary, checkbox checking.",
+      "By inspecting the product holistically, we illuminate inconsistencies across UX flows, database states, API boundaries, security, and performance.",
+      "Asking 'How does it really work?' rather than 'Does it pass the ticket?' transforms testing from a bureaucratic chore into strategic insight.",
+    ],
+    poem: [
+      "We don't stop at, 'Did it pass?'",
+      "We ask, 'What does this do in the hands of a user?'",
+      "We trace how data persists, how screens interact, and how state ripples across the architecture.",
+      "We do not validate assumptions. We reveal behavior.",
+    ],
+  },
+  {
+    id: "complete-product-exploration",
+    title: "Complete Product Exploration, not Isolated Verification",
+    badge: "violet",
+    headline: (
+      <>
+        Complete Product Exploration, <em>Not</em> Isolated Verification
+      </>
+    ),
+    points: [
+      "Ticket verification asks, 'Does this unit meet acceptance criteria?' Product exploration asks, 'How does the entire ecosystem hold together?'",
+      "We inspect uniformity across interfaces, coding standards, integrated services, and edge-case journeys.",
+      "We observe behavior across boundaries: when services communicate, when schemas shift, and when workflows twist unexpectedly.",
+      "Deep insight does not come from confirming what we already assumed. It comes from discovering the questions no one thought to ask.",
+      "Exploration is how we learn what the software truly is, not merely what was designed in a specification.",
+    ],
+    poem: [
+      "Isolated boxes do not build confidence.",
+      "Sprint pass marks do not tell the system's story.",
+      "We walk the halls of the architecture, opening doors and testing the seams.",
+      "Requirements describe what was imagined; exploration proves what was built.",
+    ],
+  },
+  {
+    id: "check-cases-after-exploration",
+    title: "Check Cases After Exploration, not Test Cases From Assumptions",
+    badge: "purple",
+    headline: (
+      <>
+        Check Cases After Exploration, <em>Not</em> Test Cases From Assumptions
+      </>
+    ),
+    points: [
+      "We author Check Cases after exploring the running product — eliminating test cases built on speculative assumptions.",
+      "Tests authored before code is settled validate theoretical intent, but miss technical and architectural reality.",
+      "Check Cases are living, declarative blueprints capturing actual behavior: explicit navigation, atomic actions, seed queries, and integrated outcomes.",
+      "They support the product through audits, releases, refactoring, and regression cycles because they reflect grounded truth.",
+      "Exploration comes first. Codified documentation follows understanding.",
+    ],
+    poem: [
+      "You cannot draw an accurate map of a land you have never walked.",
+      "We do not invent steps; we trace living paths.",
+      "We do not guess at data; we query its state.",
+      "Check Cases are codified after the journey — not traced from wishful blueprints.",
+      "Only when we understand the product can we truly protect it.",
+    ],
+  },
+];
+
+const GUIDING_PRINCIPLES = [
+  {
+    title: "We are Quality Assistants. We are not Quality Assurance.",
+    subtitle: "Quality is everyone's responsibility.",
+    variant: "principle-item--blue",
+    content: (
+      <>
+        Quality cannot be certified by pass rates or manufactured by paperwork. It is{" "}
+        <strong>supported</strong>, <strong>observed</strong>, and <strong>refined</strong> through continuous collaboration. Our role is to{" "}
+        <strong>assist teams and engineering organizations</strong> in doing their best work — not by policing processes, but by illuminating reality.
+      </>
+    ),
+  },
+  {
+    title: "You cannot weigh the baby until it's born.",
+    subtitle: "Wait for working software.",
+    variant: "principle-item--amber",
+    content:
+      "You can't measure value from diagrams, specs, or intentions alone. Checking disconnected pieces in isolation never exposes systemic behavior. We require working, integrated software to observe, interact, and establish the true product baseline.",
+  },
+  {
+    title: "We stand at the product's edge — where development ends and reality begins.",
+    subtitle: "The running software is truth.",
+    variant: "principle-item--cyan",
+    content:
+      "Clean code and clear requirements are great — but they are not the product. The product begins where plans end and live usage begins. We test what's real, engaging with the system as a whole to discover how it actually behaves.",
+  },
+  {
+    title: "Every working feature deserves to be questioned.",
+    subtitle: "Functionality does not equal utility.",
+    variant: "principle-item--rose",
+    content:
+      "Just because an endpoint returns 200 OK or a button clicks does not mean it serves the user or preserves data integrity. We investigate:",
+    list: [
+      "Does it meet the user's need?",
+      "Does it integrate well with the rest of the product ecosystem?",
+      "Does it add value or introduce confusion and orphaned data?",
+    ],
+  },
+  {
+    title: "We do not 'break' the product — we discover where it is broken.",
+    subtitle: "Testing reveals existing seams.",
+    variant: "principle-item--emerald",
+    content:
+      "We don't cause the issue — we reveal it. We do not test to destroy. We test to discover, to understand, and to fortify the product before real users encounter the breakdown.",
+  },
+  {
+    title: "Check Cases are not renamed Test Cases.",
+    subtitle: "A Check Case is a functional blueprint.",
+    variant: "principle-item--purple",
+    content:
+      "Check Cases are written after exploration, not before development. They serve to document reality: navigation paths, atomic actions, seed queries, and integrated outcomes.",
+  },
+  {
+    title: "We seek understanding, not just validation.",
+    subtitle: "Beyond the ticket.",
+    variant: "principle-item--indigo",
+    content:
+      "Validation asks, 'Did we build it right?' Understanding asks, 'What have we really built?' We pursue the kind of knowledge that helps teams fix, improve, connect, and evolve the product.",
+  },
+];
+
+export default function PotManifesto() {
+  const scrollTo = (id) => {
     const el = document.getElementById(id);
     if (el) {
       el.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   };
 
-  const bookmarks = [
-    {
-      id: "product-over-process",
-      title: (
-        <>
-          <b>Product</b> over <em>Process</em>
-        </>
-      ),
-      colorClass: "lite-blue",
-    },
-    {
-      id: "opportunities-to-improve",
-      title: (
-        <>
-          <b>Opportunities to Improve</b> not <em>Bugs to Squash</em>
-        </>
-      ),
-      colorClass: "orange",
-    },
-    {
-      id: "how-does-it-work",
-      title: (
-        <>
-          <b>How does It Work?</b> not <em>Pass or Fail</em>
-        </>
-      ),
-      colorClass: "green",
-    },
-    {
-      id: "complete-product-exploration",
-      title: (
-        <>
-          <b>Complete Product Exploration</b> not <em>Isolated Verification</em>
-        </>
-      ),
-      colorClass: "violet",
-    },
-    {
-      id: "check-cases-after-exploration",
-      title: (
-        <>
-          <b>Check Cases After Exploration</b> not{" "}
-          <em>Test Cases From Assumptions</em>
-        </>
-      ),
-      colorClass: "purple",
-    },
-    {
-      id: "guiding-principles",
-      title: <>Guiding Principles</>,
-      colorClass: "guiding-principle",
-    },
-  ];
-
   return (
     <Layout
-      title="Manifesto"
-      description="Welcome to your personalized learning portal."
-      keywords={["lms", "courses", "dashboard"]}
+      title="The Product Owner in Test™ Manifesto"
+      description="The foundational principles, values, and mindset of the Product Owner in Test (POT) framework."
+      keywords={["manifesto", "pot", "check cases", "software integrity", "exploratory testing"]}
     >
-      <div className="body__outline">
-        
-        <section className="hero-container">
-          <div>
-            <h1 className="center">Manifesto</h1>
-            <ul className="bullet-no bookmark">
-              {bookmarks.map(({ id, title, colorClass }) => (
-                <li
-                  key={id}
-                  onClick={() => scrollToSection(id)}
-                  className={`${colorClass} pad`}
-                >
-                  {title}
-                </li>
-              ))}
-            </ul>
-          </div>
+      <div className="body__outline" id="top">
+        {/* Top Summary & Bookmark Grid */}
+        <section className="hero-container manifesto-header">
+          <h1 className="manifesto-title">The POT Manifesto</h1>
+          <p className="manifesto-subtitle">
+            The core tenets of Product Owner in Test™. Select any principle below to explore its rationale.
+          </p>
+
+          <nav className="manifesto-bookmark-grid" aria-label="Manifesto quick links">
+            {MANIFESTO_PILLARS.map((pillar, idx) => (
+              <button
+                key={pillar.id}
+                onClick={() => scrollTo(pillar.id)}
+                className={`pad ${pillar.badge} manifesto-bookmark-btn`}
+              >
+                <span className="manifesto-bookmark-idx">0{idx + 1}</span>
+                <span>{pillar.title}</span>
+              </button>
+            ))}
+
+            <button
+              onClick={() => scrollTo("guiding-principles")}
+              className="pad manifesto-bookmark-btn manifesto-bookmark-full"
+            >
+              🧭 Jump to Guiding Principles
+            </button>
+          </nav>
         </section>
 
-        <TextHero
-          id="product-over-process"
-          colorClass="lite-blue"
-          heading={
-            <>
-              Product <em>Over</em> <em>Process</em>
-            </>
-          }
-          listItems={[
-            "We do not serve the process—we serve the product.",
-            "Processes are tools, not goals. They can guide us, but they must never blind us.",
-            "We bypass rituals that ignore reality.",
-            "We prioritize working features, actual behavior, and user experience over procedural perfection.",
-            "We adapt the process to fit the product exploration, NOT the other way around.",
-            "Because what matters most is not how well we followed the process — but what we actually built for the people who use it.",
-          ]}
-          poemLines={[
-            "The checklist never felt the pain.",
-            "The template never tapped the screen.",
-            "Only the product holds the truth.",
-            "So we follow the product, Not the path someone else drew on a paper.",
-          ]}
-        />
+        {/* 5 Core Pillars */}
+        {MANIFESTO_PILLARS.map((pillar) => (
+          <section
+            key={pillar.id}
+            id={pillar.id}
+            className={`pad ${pillar.badge} manifesto-card`}
+          >
+            <div className="hero-text">
+              <header className="manifesto-card-header">
+                <h2 className="title">{pillar.headline}</h2>
+                <button
+                  onClick={() => scrollTo("top")}
+                  className="manifesto-back-top"
+                  aria-label="Back to top"
+                >
+                  ↑ Top
+                </button>
+              </header>
 
-        <TextHero
-          id="opportunities-to-improve"
-          colorClass="orange"
-          heading={
-            <>
-              Opportunities to Improve, <em>Not</em> <em>Bugs to Squash</em>
-            </>
-          }
-          listItems={[
-            "Every issue we encounter is a signal—an opportunity to refine, reimagine, or reinforce the product.",
-            "We do not hunt for flaws to assign blame or simply hand them off for fixing.",
-            "Instead, we observe where the product diverges from user expectations or intended value, and we use that insight to guide meaningful improvement.",
-            "Our goal is not to say, “Something is broken,” but to ask, “How can this issue be solved for good?”",
-          ]}
-          poemLines={[
-            "We don’t chase flaws with a hammer in hand.",
-            "We do not hunt defects. We uncover possibilities.",
-            "We’re not here to point fingers. We’re here to make things better.",
-            "We listen—to every crash, every silence, every stumble.",
-            "Each whisper from the product, telling us where it aches, where it longs to grow.",
-          ]}
-        />
+              <div className="manifesto-points">
+                {pillar.points.map((pt, i) => (
+                  <p key={i} className="manifesto-point">
+                    {pt}
+                  </p>
+                ))}
+              </div>
 
-        <TextHero
-          id="how-does-it-work"
-          colorClass="green"
-          heading={
-            <>
-              How Does It Work? <em>Not</em> <em>Pass or Fail</em>
-            </>
-          }
-          listItems={[
-            "The product is what it is—not what it was meant to be. Our goal is not to declare whether a feature “passes” or “fails,” but to uncover how it behaves in the real world, under real conditions.",
-            "Testing is not a checkbox exercise—it is an act of discovery. By examining the product as a whole, we surface inconsistencies in user experience, data handling, storage practices, accessibility, integration behavior, performance boundaries, and more.",
-            "We ask, “How does it really work?”—not just “Does it meet the requirement?” That simple shift turns testing into insight, and insight into progress.",
-            "Not every truth lives in a checklist. A product is more than what it was supposed to be— it is what it has become.",
-          ]}
-          poemLines={[
-            "We don’t just ask, “Did it pass?”",
-            "We ask, “What does this do in the hands of the user?”",
-            "We trace how data flows, how screens connect, how a single feature ripples across the system.",
-            "We don’t validate intentions. We reveal behavior.",
-          ]}
-        />
+              {pillar.poem && (
+                <div className="manifesto-poem bgPoem">
+                  {pillar.poem.map((line, i) => (
+                    <div key={i} className="manifesto-poem-line">
+                      {line}
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          </section>
+        ))}
 
-        <TextHero
-          id="complete-product-exploration"
-          colorClass="violet"
-          heading={
-            <>
-              Complete Product Exploration, <em>Not</em>{" "}
-              <em>Isolated Verification</em>
-            </>
-          }
-          listItems={[
-            "Requirement verification asks, “Does this unit meet expectations?”",
-            "Product exploration goes deeper and asks, “How does the whole product behave?”",
-            "We observe for consistancy among the product in pages, in features, in codding standards, in motion—in integration, in user flow, in real-world edge cases.",
-            "We examine how it behaves when systems talk to each other, when data flows across boundaries, when user paths twist in unexpected ways.",
-            "True insight does not come from confirming what we already believe. It comes from discovering what we didn’t think to ask.",
-            "Exploration is how we learn what the product truly is, not just what it was supposed to be.",
-          ]}
-          poemLines={[
-            "Boxes don’t build confidence.",
-            "Pass marks don’t tell stories.",
-            "We don’t peek at parts in isolation— We walk the halls of the product, opening doors, turning corners, asking, “What happens when…?”",
-            "Requirements tell us what was imagined. Exploration reveals what was made.",
-          ]}
-        />
-
-        <TextHero
-          id="check-cases-after-exploration"
-          colorClass="purple"
-          heading={
-            <>
-              Check Cases After Exploration,<em> Not </em>{" "}
-              <em>Test Cases From Assumptions</em>
-            </>
-          }
-          listItems={[
-            "We write check cases after we’ve explored the product— not test cases built from assumptions in the requirements.",
-            "Test cases written too early—based on incomplete specs or imagined behavior—often validate intention but miss reality.",
-            "Check cases are grounded in truth. They capture how the product actually behaves: with action steps, data from databases, annotated screenshots, and contextual knowledge.",
-            "We support the product through releases, updates, audits, and user support, because they reflect what is real.",
-            "We pay attention to visual inconsistencies, data insights, system interactions, or UX friction points that only surface through use.",
-            "Exploration comes first. Documentation follows from the understanding, not the other way around.",
-          ]}
-          poemLines={[
-            "You can’t write a map for a land you haven’t walked.",
-            "We do not invent steps, we trace them.",
-            "We do not assume data, we observe it.",
-            "We do not guess what should happen, we test what does.",
-            "Check cases are crafted after the journey, not drawn from wishful blueprints.",
-            "Because only after we know the product can we truly support it.",
-          ]}
-        />
-
-        <HeroPrinciple
+        {/* Guiding Principles */}
+        <section
           id="guiding-principles"
-          colorClass="guiding-principle"
-          heading="🧭 Guiding Principles"
-          principles={[
-            {
-              title: "We are Quality Assistants. We are not Quality Assurance.",
-              subtitle: "Quality is everyone’s responsibility.",
-              content: (
-                <>
-                  Quality cannot be measured by pass rates or assured by
-                  documents. But it can be <strong>supported</strong>,{" "}
-                  <strong>observed</strong>, and <strong>refined</strong>{" "}
-                  through collaborative effort. Our role is to{" "}
-                  <strong>assist teams, products, and organizations</strong> in
-                  doing their best work— not by policing the process, but by
-                  exploring the product and sharing what we find.
-                </>
-              ),
-            },
-            {
-              title: "You cannot weigh the baby until it’s born.",
-              content:
-                "You can’t measure value from diagrams, specs, or intentions alone.\nChecking small, disconnected pieces of a product—even over and over—doesn’t reveal its true nature. You need something working. Something whole. Only then can we observe, interact, and understand what has truly been built.",
-            },
-            {
-              title:
-                "We stand at the product’s edge—where development ends and reality begins.",
-              content:
-                "Clean code and clear requirements are great—but they are not the product.\nThe product begins where plans end and usage begins. We test what’s real, not what’s expected.\nOnly by engaging with the product as a whole can we discover how it actually behaves in the hands of a user.",
-            },
-            {
-              title: "Every working feature deserves to be questioned.",
-              content:
-                "Just because it functions doesn’t mean it helps. We ask:",
-              list: [
-                "Does it meet the user’s need?",
-                "Does it integrate well with the rest of the product?",
-                "Does it add value or introduce confusion?",
-              ],
-            },
-            {
-              title:
-                "We do not “break” the product—we discover where it is broken.",
-              content:
-                "We don’t cause the issue—we reveal it.\nWe do not test to destroy. We test to discover, to understand, and to support the team in making the product stronger.",
-            },
-            {
-              title: "Check Cases are not renamed Test Cases.",
-              content:
-                "We don’t just verify what’s expected—we uncover what is.\nCheck cases are written after exploration, not before development.\nThey serve to document reality:",
-              list: [
-                "What does this product do?",
-                "How does it behave under different conditions?",
-                "What data flows through it, and where are the seams?",
-              ],
-            },
-            {
-              title: "We seek understanding, not just validation.",
-              content:
-                "Validation asks, “Did we build it right?”\nUnderstanding asks, “What have we really built?”\nWe pursue the kind of knowledge that helps people fix, improve, connect, and evolve the product—not just ship it.",
-            },
-          ]}
-        />
+          className="hero-container guiding-principle pad principles-container"
+        >
+          <header className="manifesto-card-header">
+            <h2 className="title">🧭 Guiding Principles</h2>
+            <button
+              onClick={() => scrollTo("top")}
+              className="manifesto-back-top"
+              aria-label="Back to top"
+            >
+              ↑ Top
+            </button>
+          </header>
+
+          <div className="principles-list">
+            {GUIDING_PRINCIPLES.map((item, idx) => (
+              <article
+                key={idx}
+                className={`principle-item ${item.variant || ""}`}
+              >
+                <h3 className="principle-title">{item.title}</h3>
+                {item.subtitle && <h4 className="principle-subtitle">{item.subtitle}</h4>}
+                {item.content && <p className="principle-content">{item.content}</p>}
+                {item.list && (
+                  <ul className="principle-sublist">
+                    {item.list.map((pt, i) => (
+                      <li key={i}>{pt}</li>
+                    ))}
+                  </ul>
+                )}
+              </article>
+            ))}
+          </div>
+        </section>
       </div>
     </Layout>
   );
-};
-
-export default PotManifesto;
+}

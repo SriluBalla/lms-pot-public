@@ -1,0 +1,256 @@
+/* =========================================================
+   POT MANIFESTO STYLESHEET
+   Single-column sequential list style for top bookmarks.
+   ========================================================= */
+
+/* --- Top Header & Bookmark Index --- */
+.manifesto-header {
+  text-align: center;
+  margin: 2rem auto 2.5rem;
+  padding: 1.5rem 1rem;
+}
+
+.manifesto-title {
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.5rem;
+  color: var(--slate-900, #0f172a);
+}
+
+.manifesto-subtitle {
+  max-width: 680px;
+  margin: 0.5rem auto 2rem;
+  line-height: 1.6;
+  font-size: 1.05rem;
+  color: var(--text-muted, var(--slate-600, #475569));
+}
+
+/* Sequential Stack (One after the other in a list) */
+.manifesto-bookmark-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.manifesto-bookmark-btn {
+  text-align: left;
+  cursor: pointer;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.9rem 1.25rem;
+  width: 100%;
+  box-sizing: border-box;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+}
+
+.manifesto-bookmark-btn:hover {
+  transform: translateX(4px);
+  filter: brightness(0.98);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+.manifesto-bookmark-idx {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.85rem;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  opacity: 0.85;
+  flex-shrink: 0;
+}
+
+.manifesto-bookmark-text {
+  flex-grow: 1;
+}
+
+.manifesto-bookmark-arrow {
+  opacity: 0.4;
+  font-size: 1rem;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.manifesto-bookmark-btn:hover .manifesto-bookmark-arrow {
+  opacity: 1;
+  transform: translateX(3px);
+}
+
+/* Principles Anchor (Full-width distinct list item at the bottom) */
+.manifesto-bookmark-principles {
+  justify-content: center;
+  font-weight: 700;
+  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  border: 1px solid #fde68a;
+  color: #92400e;
+  margin-top: 0.5rem;
+}
+
+.manifesto-bookmark-principles:hover {
+  background: #fde68a;
+  transform: translateY(-2px);
+}
+
+/* --- Section Pillar Cards --- */
+.manifesto-card {
+  margin: 2.5rem 0;
+  border-radius: var(--radius-lg, 12px);
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.03);
+}
+
+.manifesto-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  padding-bottom: 0.75rem;
+}
+
+.manifesto-back-top {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: inherit;
+  transition: all 0.15s ease;
+}
+
+.manifesto-back-top:hover {
+  background: rgba(255, 255, 255, 0.95);
+  transform: translateY(-1px);
+}
+
+.manifesto-point {
+  margin-bottom: 0.85rem;
+  line-height: 1.65;
+  font-size: 1rem;
+}
+
+.manifesto-poem {
+  margin-top: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--radius-sm, 8px);
+  background: rgba(255, 255, 255, 0.55);
+  border-left: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.manifesto-poem-line {
+  font-style: italic;
+  margin-bottom: 0.35rem;
+  line-height: 1.6;
+}
+
+.manifesto-poem-line:last-child {
+  margin-bottom: 0;
+}
+
+/* --- Guiding Principles List (Color Infused) --- */
+.principles-container {
+  margin: 3.5rem 0 2rem;
+  border-radius: var(--radius-lg, 14px);
+  padding: 2rem 2.25rem;
+}
+
+.principles-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+}
+
+.principle-item {
+  background: #ffffff;
+  padding: 1.35rem 1.6rem;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-left: 5px solid transparent;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.principle-item:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+
+/* Color Accents */
+.principle-item--blue {
+  border-left-color: #3b82f6;
+  background: linear-gradient(90deg, #f0f7ff 0%, #ffffff 65%);
+}
+
+.principle-item--amber {
+  border-left-color: #f59e0b;
+  background: linear-gradient(90deg, #fffbeb 0%, #ffffff 65%);
+}
+
+.principle-item--emerald {
+  border-left-color: #10b981;
+  background: linear-gradient(90deg, #ecfdf5 0%, #ffffff 65%);
+}
+
+.principle-item--purple {
+  border-left-color: #8b5cf6;
+  background: linear-gradient(90deg, #f5f3ff 0%, #ffffff 65%);
+}
+
+.principle-item--rose {
+  border-left-color: #f43f5e;
+  background: linear-gradient(90deg, #fff1f2 0%, #ffffff 65%);
+}
+
+.principle-item--cyan {
+  border-left-color: #06b6d4;
+  background: linear-gradient(90deg, #ecfeff 0%, #ffffff 65%);
+}
+
+.principle-item--indigo {
+  border-left-color: #6366f1;
+  background: linear-gradient(90deg, #eef2ff 0%, #ffffff 65%);
+}
+
+.principle-title {
+  margin: 0 0 0.25rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--slate-900, #0f172a);
+}
+
+.principle-subtitle {
+  margin: 0 0 0.75rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--slate-500, #64748b);
+  letter-spacing: 0.01em;
+}
+
+.principle-content {
+  margin: 0;
+  line-height: 1.65;
+  color: var(--slate-700, #334155);
+}
+
+.principle-sublist {
+  margin: 0.65rem 0 0 1.25rem;
+  line-height: 1.6;
+  color: var(--slate-700, #334155);
+}
+
+.principle-sublist li {
+  margin-bottom: 0.35rem;
+}
