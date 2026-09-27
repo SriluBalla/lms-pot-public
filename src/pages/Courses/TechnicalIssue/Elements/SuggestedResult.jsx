@@ -9,7 +9,7 @@ const BASE = import.meta.env.BASE_URL;
 function SuggestedResult() {
   return (
     <>
-      <heading
+      <Heading
         heading="Suggested Result & Questions"
         headingLevel="h1"
         id="alternative-expected-results"

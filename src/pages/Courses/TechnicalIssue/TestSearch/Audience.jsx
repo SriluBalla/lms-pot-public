@@ -1,5 +1,6 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import "@styles/Perm/Print.css";

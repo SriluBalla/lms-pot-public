@@ -62,7 +62,7 @@ export default function HeroSimple({
   return (
     <section
       id={sectionId}
-      className={`sf ${colorClass} ${className}`.trim()}
+      className={`herosimple ${colorClass} ${className}`.trim()}
       role={ariaLabel ? "region" : undefined}
       aria-label={ariaLabel}
       aria-labelledby={!ariaLabel && heading ? headingId : undefined}

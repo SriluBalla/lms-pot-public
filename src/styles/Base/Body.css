@@ -1,9 +1,8 @@
 /* =========================================================
-   src/styles/Base/Body.css
-   Global HTML, Body & Foundational Layout Primitives
+   styles/Base/Body.css
+   Global HTML, Document Baseline & Scaffolding Shell
    ========================================================= */
 
-/* 1. Global Box Model & Resets */
 *,
 *::before,
 *::after {
@@ -12,14 +11,6 @@
   padding: 0;
 }
 
-/* 2. Global Document Root */
-html {
-  -webkit-text-size-adjust: 100%;
-  scroll-behavior: smooth;
-  text-rendering: optimizeLegibility;
-}
-
-/* 3. Base Body Canvas */
 body {
   background-color: var(--surface-bg, #ffffff);
   color: var(--text-main, var(--slate-900, #0f172a));
@@ -30,7 +21,6 @@ body {
   overflow-x: hidden;
 }
 
-/* 4. Universal Media Baseline */
 canvas,
 img,
 picture,
@@ -41,7 +31,12 @@ video {
   max-width: 100%;
 }
 
-/* 5. Core Layout Shell (Standard Centered Page Boundary) */
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  text-rendering: optimizeLegibility;
+}
+
 .body__outline,
 .page-container {
   box-sizing: border-box;
@@ -52,7 +47,6 @@ video {
   width: 100%;
 }
 
-/* 6. Responsive Viewport Gutters */
 @media screen and (max-width: 768px) {
   .body__outline,
   .page-container {

@@ -40,10 +40,6 @@ const TechnicalIssueKB = () => {
             dataTestId="heading-technical-issue"
           />
 
-
-          <hr aria-hidden="true" />
-
-
           <HeroSimple
             imageSrc={`images/lms/issue/kb/SearchIssue.png`}
             imgAlt="Test search Report"
@@ -149,8 +145,6 @@ const TechnicalIssueKB = () => {
           >
             <p>The most underserved part of the issue process is Prioritization. Learn how to prioritize issues effectively.</p>
           </HeroSimple>
-
-          <hr aria-hidden="true" />
 
         </div>
       </div>

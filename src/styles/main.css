@@ -1,31 +1,33 @@
 /* =========================================================
-   PRODUCT OWNER IN TEST™ - GLOBAL STYLESHEET MANIFEST
+   styles/main.css
+   Universal Stylesheet Entry Point
    ========================================================= */
 
-/* 1. Global Base Tokens & Primitives */
-/* @import "./Base/Variables.css"; */
+/* 1. Base Design Tokens & Elements */
+@import "./Base/Variables.css";
 @import "./Base/Colors.css";
+@import "./Base/Typography.css";
 @import "./Base/Body.css";
 @import "./Base/Button.css";
 @import "./Base/Image.css";
 @import "./Base/List.css";
 
-/* 2. Permanent Shell (Header, Footer, Print) */
+/* 2. Permanent Frame */
 @import "./Perm/Header.css";
 @import "./Perm/Footer.css";
 @import "./Perm/Print.css";
 
-/* 3. Non-Course / Public Pages (Home, Consulting, Legal) */
+/* 3. Public Pages */
 @import "./Public/Home.css";
-/* @import "./Public/Consulting.css"; */
-/* @import "./Public/Legal.css"; */
+@import "./Public/Manifesto.css";
 @import "./Public/NotFound.css";
 
-/* 4. Course / LMS Curriculum Components */
+/* 4. Course Modules */
 @import "./Course/Callout.css";
-@import "./Course/Card.css";
 @import "./Course/Column.css";
+@import "./Course/DoDont.css";
 @import "./Course/Hero.css";
-@import "./Course/Tables.css";
 @import "./Course/Issues.css";
+@import "./Course/PrsnUttar.css";
+@import "./Course/Tables.css";
 @import "./Course/Toc.css";

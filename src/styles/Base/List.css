@@ -1,100 +1,23 @@
 /* =========================================================
-   src/styles/Base/List.css
-   Universal List Primitives & Technical Spec Lists
+   styles/Base/List.css
+   Document Lists & Enumeration Formats
    ========================================================= */
 
-/* 1. Base Semantic Unordered & Ordered Lists */
-ol,
-ul {
-  box-sizing: border-box;
-  margin: 0 0 1.25rem 0;
-  padding-left: 1.5rem;
-}
 
-ul {
-  list-style-type: disc;
-}
-
-ol {
-  list-style-type: decimal;
-}
-
-/* Nested List Flow */
-li > ul,
-li > ol {
-  margin-bottom: 0;
-  margin-top: 0.35rem;
-}
-
-/* Standard List Item Spacing */
-li {
-  color: var(--text-main, var(--slate-900, #0f172a));
-  line-height: 1.6;
-  margin-bottom: 0.4rem;
-}
-
-li:last-child {
-  margin-bottom: 0;
-}
-
-/* 2. Utility List Variants */
-.list-circle,
-.list {
-  list-style-type: circle;
-}
-
-.list-unstyled,
-.bullet-no {
-  list-style: none;
-  margin: 0;
-  padding-left: 0;
-}
-
-.list-unstyled li,
-.bullet-no li {
-  margin-bottom: 0.5rem;
-}
-
-/* 3. POT Breadcrumbs & Navigation Pathing List */
-.list-breadcrumbs {
-  align-items: center;
+ol.spec-list,
+ul.spec-list {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
+  flex-direction: column;
+  gap: 0.75rem;
   list-style: none;
-  margin: 0.5rem 0 1rem 0;
+  margin: 1rem 0;
   padding: 0;
 }
 
-.list-breadcrumbs li {
-  align-items: center;
-  color: var(--text-muted, var(--slate-500, #64748b));
-  display: inline-flex;
-  font-size: 0.9rem;
-  margin-bottom: 0;
-}
-
-.list-breadcrumbs li:not(:last-child)::after {
-  color: var(--slate-400, #94a3b8);
-  content: "›";
-  margin-left: 0.5rem;
-}
-
-/* 4. Bookmark Jump Anchor Primitive */
-.bookmark {
-  align-items: center;
-  color: var(--brand-blue, #0a8bb7);
-  cursor: pointer;
-  display: inline-flex;
-  font-size: 1rem;
-  font-weight: 600;
-  gap: 0.5rem;
-  padding: 0.25rem 0;
-  text-decoration: none;
-  transition: color 0.15s ease;
-}
-
-.bookmark:hover {
-  color: var(--brand-blue-hover, #075b77);
-  text-decoration: underline;
+.spec-list li {
+  align-items: flex-start;
+  color: var(--slate-700, #334155);
+  display: flex;
+  gap: 0.65rem;
+  line-height: 1.6;
 }
