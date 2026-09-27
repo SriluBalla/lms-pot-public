@@ -2,8 +2,7 @@ import Layout from "@components/Layout/Layout";
 import HeroSimple from "@components/Course/HeroSimple";
 import Heading from "@components/Course/Heading";
 import { Link } from "react-router-dom";
-// import "@styles/main.css";
-import "@styles/Base/Card.css";
+import "@styles/main.css";
 
 const Why = () => {
   return (
