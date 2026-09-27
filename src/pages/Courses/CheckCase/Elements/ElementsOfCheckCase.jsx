@@ -1,6 +1,7 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import Heading from "@/components/Course/Heading";
+import HeroTable from "@/components/Course/Table";
 import HeroColumn from "@/components/Course/Columns";
 import { memo } from "react";
 
@@ -41,13 +42,11 @@ function ElementsOfCheckCase() {
       />
 
 
-      <CourseContent
+      <Heading
         heading="The Core Pillars of a Check Case"
         headingLevel="h1"
         id="core-pillars-head"
-        colorClass="head-color"
-      >
-      </CourseContent>
+     / >
 
       <CourseContent
         id="core-pillars-body"

@@ -1,5 +1,6 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import IssueExample from "@/components/Course/IssueExample";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
@@ -8,13 +9,12 @@ const BASE = import.meta.env.BASE_URL;
 function SetTicketStatus() {
   return (
     <>
-      <hr />
-      <CourseContent
+      
+      <Heading
         heading="Set Ticket Status"
-        colorClass="head-color"
         headingLevel="h1"
         id="set-ticket-head"
-      ></CourseContent>
+      />
       <CourseContent
         imageSrc={`images/lms/issue/retest/FixStatus.png`}
         imageAlt="Fix Status for Retested Tickets"
@@ -33,7 +33,7 @@ function SetTicketStatus() {
           </p>
         </section>
       </CourseContent>
-      <hr />
+      
       <CourseContent
         heading="Closed in a Lower Environment"
         id="final-closure-lower-env"
@@ -185,7 +185,7 @@ function SetTicketStatus() {
         ]}
       />
 
-      <hr />
+      
       <CourseContent
         imageSrc={`images/lms/issue/retest/NoFix.png`}
         imageAlt="Issue reproducing as originally described"
@@ -294,7 +294,7 @@ function SetTicketStatus() {
         ]}
       />
 
-      <hr />
+      
       <CourseContent
         imageSrc={`images/lms/issue/retest/FixChanged.png`}
         imageAlt="Feature works but behavior is different than before"
@@ -386,7 +386,7 @@ function SetTicketStatus() {
         ]}
       />
 
-      <hr />
+      
 
       <CourseContent
         imageSrc={`images/lms/issue/retest/IssueFixed.png`}
@@ -484,7 +484,7 @@ function SetTicketStatus() {
         ]}
       />
 
-      <hr />
+      
     </>
   );
 }

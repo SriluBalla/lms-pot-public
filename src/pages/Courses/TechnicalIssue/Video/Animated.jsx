@@ -9,7 +9,7 @@ function Animated() {
   return (
     <>
       {/* Intro (h1, course-color, image mandatory) */}
-      <hr />
+      
       <CourseContent
         imageSrc={`images/lms/issue/screenshot/SS-Trans.png`}
         imageAlt="Animated sequence recording example"

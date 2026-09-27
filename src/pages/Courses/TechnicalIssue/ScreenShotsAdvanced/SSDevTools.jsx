@@ -9,7 +9,7 @@ function SSDevTools() {
   return (
     <>
       {/* Intro + Why it matters */}
-      <hr />
+      
       <CourseContent
         heading="Side-by-Side Browser DevTools"
         headingLevel="h1"

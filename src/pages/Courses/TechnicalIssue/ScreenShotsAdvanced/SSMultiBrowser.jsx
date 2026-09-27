@@ -8,7 +8,7 @@ const BASE = import.meta.env.BASE_URL;
 function SSMultiBrowser() {
   return (
     <>
-      <hr />
+      
 
       {/* Intro (h1, default color, image mandatory) */}
       <CourseContent

@@ -1,5 +1,5 @@
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 
 import { memo } from "react";
 const BASE = import.meta.env.BASE_URL;
@@ -82,7 +82,7 @@ function IPGuide() {
           triage the backlog and focus resources on problems that pose the
           greatest risk to <strong> users or the business.</strong>
         </p>
-        <hr />
+        
         <p>
           This guide defines the categories used in the Software Issue
           Prioritization guide to ensure consistent decision-making across

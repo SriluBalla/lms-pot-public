@@ -1,5 +1,6 @@
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import Heading from "@/components/Course/Heading";
+import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
@@ -8,13 +9,13 @@ const BASE = import.meta.env.BASE_URL;
 function SafeVsNexus() {
   return (
     <>
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="🆚 Governance vs. Integration: Comparing SAFe and Nexus"
         headingLevel="h1"
         id="safe-vs-nexus-heading"
         dataTestId="safe-vs-nexus-heading"
       />
+
       <CourseContent
         imageSrc={`images/lms/other-topics/agile/SafeVsNexus.png`}
         imageAlt="Safe vs Nexus"

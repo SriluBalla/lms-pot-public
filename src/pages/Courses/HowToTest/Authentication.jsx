@@ -1,13 +1,14 @@
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 
 export default function Authentication() {
   return (
     <>
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="Authentication or Authorization Failures"
         headingLevel="h1"
-      ></CourseContent>
+      / >
+        
       <CourseContent
         imageSrc={`images/lms/defect-report/SS-Auth1.png`}
         imageAlt="Illustration representing authentication and authorization failure"

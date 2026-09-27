@@ -7,7 +7,7 @@ import { memo } from "react";
 function OtherArtifacts() {
   return (
     <>
-      <hr />
+      
 
       <CourseContent
         imageSrc={`images/lms/issue/fileslogs/Other_Artifacts.png`}

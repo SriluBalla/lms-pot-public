@@ -1,5 +1,5 @@
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import "@styles/Perm/Print.css";
 import { memo } from "react";
 
@@ -10,7 +10,7 @@ function AgileStories() {
     <>
 
       <CourseContent
-        colorClass="head-color"
+        colorClass="white"
         heading="The Tragedy of Apex Solutions: Tales of Agile Betrayal"
         headingLevel="h1"
         id="access-heading"

@@ -1,6 +1,6 @@
 import PrintButton from "@components/Button/PrintButton";
 import Callout from "@/components/Course/Callout";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import { memo } from "react";
 
 const BASE = import.meta.env.BASE_URL;
@@ -8,7 +8,7 @@ const BASE = import.meta.env.BASE_URL;
 function RetestCheatSheet() {
   return (
     <>
-      <hr />
+      
 
       <PrintButton
         target="#logs-files-cheatsheet"

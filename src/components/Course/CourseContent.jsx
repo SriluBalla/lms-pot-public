@@ -1,10 +1,10 @@
 import "@styles/Course/Hero.css";
-import React, { useEffect, useState } from "react";
+import React, { useCallback, useEffect, useId, useState } from "react";
 import { createPortal } from "react-dom";
 
 export default function CourseContent({
   id = "",
-  dataTestId, 
+  dataTestId,
   ariaLabel,
   className = "",
   imageSrc = "",
@@ -13,70 +13,104 @@ export default function CourseContent({
   colorClass = "course-color",
   heading = "",
   headingLevel = "h2",
-  
   children,
+  ...rest
 }) {
-    const fullImageSrc = `${import.meta.env.BASE_URL}${imageSrc}`;
-  const isLeft = imagePosition === "left";
+  const generatedId = useId();
   const [isOpen, setIsOpen] = useState(false);
 
-  useEffect(() => {
-    if (isOpen) document.body.style.overflow = "hidden";
-    return () => { document.body.style.overflow = ""; };
-  }, [isOpen]);
+  const isLeft = imagePosition === "left";
+  const fullImageSrc = imageSrc
+    ? (imageSrc.startsWith("http://") || imageSrc.startsWith("https://")
+        ? imageSrc
+        : `${import.meta.env.BASE_URL}${imageSrc.replace(/^\/+/, "")}`)
+    : "";
+
+  const handleClose = useCallback(() => setIsOpen(false), []);
 
   useEffect(() => {
     if (!isOpen) return;
-    const onKey = (e) => e.key === "Escape" && setIsOpen(false);
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [isOpen]);
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
 
-  const HeadingTag = (() => {
-    const s = String(headingLevel).toLowerCase().replace(/[^1-6]/g, "");
-    return `h${s || 2}`;
-  })();
+    const onKey = (e) => e.key === "Escape" && handleClose();
+    window.addEventListener("keydown", onKey);
+
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [isOpen, handleClose]);
+
+  const headingLevelNum = String(headingLevel).replace(/[^1-6]/g, "") || "2";
+  const HeadingTag = `h${headingLevelNum}`;
 
   const sectionId = id || undefined;
-  const headingId = heading ? `${sectionId || "course"}-heading` : undefined;
+  const headingId = heading ? `${sectionId || generatedId}-heading` : undefined;
+
+  const containerClasses = [
+    "hero-container",
+    colorClass,
+    className,
+  ].filter(Boolean).join(" ");
+
+  const imageFloatClasses = [
+    "hero-image-float",
+    isLeft ? "float-left" : "float-right",
+  ].filter(Boolean).join(" ");
 
   return (
     <section
       id={sectionId}
-      className={`hero-container ${colorClass} ${className}`.trim()}
+      className={containerClasses}
       aria-label={ariaLabel}
-      aria-labelledby={!ariaLabel && heading ? headingId : undefined}
-      data-testid={dataTestId} 
+      aria-labelledby={!ariaLabel && headingId ? headingId : undefined}
+      data-testid={dataTestId}
+      {...rest}
     >
-      {heading && React.createElement(HeadingTag, { id: headingId, className: "title" }, heading)}
+      {heading && (
+        <HeadingTag id={headingId} className="title">
+          {heading}
+        </HeadingTag>
+      )}
 
       <div className="hero-wrap-content-container">
         {fullImageSrc && (
-          <div className={`hero-image-float ${isLeft ? "float-left" : "float-right"}`}>
+          <div className={imageFloatClasses}>
             <figure>
-                <img
-                  className="hero-floated-img rounded-lg w-full"
-                  src={fullImageSrc}
-                  alt={imageAlt}
-                  onClick={() => setIsOpen(true)}
-                />
-              
+              <img
+                className="hero-floated-img"
+                src={fullImageSrc}
+                alt={imageAlt}
+                onClick={() => setIsOpen(true)}
+              />
               {imageAlt && <figcaption className="hero-caption">{imageAlt}</figcaption>}
             </figure>
           </div>
         )}
 
-        {isOpen && createPortal(
-          <div className="img-zoom-overlay" onClick={() => setIsOpen(false)}>
+        <div className="hero-course-content">{children}</div>
+
+        {isOpen && typeof document !== "undefined" && createPortal(
+          <div
+            className="img-zoom-overlay"
+            role="dialog"
+            aria-modal="true"
+            aria-label={imageAlt || "Enlarged preview"}
+            onClick={handleClose}
+          >
             <div className="img-zoom-inner">
-              <img className="img-zoom-content" src={fullImageSrc} alt={imageAlt} onClick={(e) => e.stopPropagation()} />
-              <div className="img-zoom-tooltip">Click outside to close the image</div>
+              <img
+                className="img-zoom-content"
+                src={fullImageSrc}
+                alt={imageAlt}
+                onClick={(e) => e.stopPropagation()}
+              />
+              <div className="img-zoom-tooltip">Click outside or press Esc to close</div>
             </div>
           </div>,
           document.body
         )}
-
-        <div className="hero-course-content">{children}</div>
       </div>
     </section>
   );

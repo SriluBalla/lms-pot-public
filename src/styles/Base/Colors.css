@@ -11,7 +11,7 @@
 }
 
 .bg-white,
-.head-color {
+.white {
   background-color: var(--surface-bg, #ffffff);
   color: var(--text-main, #0f172a);
 }

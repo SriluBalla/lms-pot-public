@@ -2,7 +2,7 @@ import PrintButton from "@components/Button/PrintButton";
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
 import HeroColumn from "@/components/Course/Columns";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
@@ -25,7 +25,7 @@ function CCVisualEvidenceCheatSheet() {
         aria-labelledby="visual-evidence-cheat-sheet"
       >
         <CourseContent
-          colorClass="head-color"
+          colorClass="white"
           heading="🧭 Visual Evidence in Check Cases — Cheat Sheet"
           headingLevel="h1"
           id="visual-evidence-cheat-sheet"

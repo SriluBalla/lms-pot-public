@@ -1,7 +1,8 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import HeroColumn from "@/components/Course/Columns";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
@@ -13,8 +14,7 @@ import { memo } from "react";
 function CCVisualTypes() {
   return (
     <>
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="The Verification Layers: Choosing the Right Lens"
         headingLevel="h1"
         id="cc-visual-types-header"

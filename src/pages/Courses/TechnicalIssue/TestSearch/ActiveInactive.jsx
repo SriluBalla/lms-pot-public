@@ -9,12 +9,11 @@ function ActiveInactive() {
   return (
     <>
       {/* Inactive Tickets */}
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="Inactive (Closed) Tickets"
         headingLevel="h2"
         id="inactive-tickets-head"
-        data-testid="course-content--inactive-tickets-head"
+        data-testid="heading--inactive-tickets-head"
       />
 
       <CourseContent
@@ -120,8 +119,7 @@ function ActiveInactive() {
       </CourseContent>
 
       {/* Active Tickets */}
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="Active Tickets"
         headingLevel="h1"
         id="active-issue-tickets-head"

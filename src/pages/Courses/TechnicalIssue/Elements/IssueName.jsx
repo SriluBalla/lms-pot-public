@@ -8,7 +8,7 @@ const BASE = import.meta.env.BASE_URL;
 function IssueName() {
   return (
     <>
-      <hr />
+      
 
       <CourseContent
         colorClass="head-color"

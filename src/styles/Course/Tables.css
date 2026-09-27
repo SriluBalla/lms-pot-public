@@ -1,244 +1,197 @@
 /* =========================================================
-   src/styles/Course/Table.css (or HeroTable.css)
-   Responsive, Stacked & Data Matrix Table Primitives
+   src/styles/Course/Tables.css (HeroTable & Matrix Display)
+   Matches CourseContent Shell, LMS Colors, & Grid Layout
    ========================================================= */
 
-/* 1. Base Container & Root Table Element */
-.table {
+/* 1. LMS Background & Border Inherited Shell */
+.hero-table-section {
+  border-radius: var(--radius-lg, 12px);
   box-sizing: border-box;
-  font-size: 1rem;
-  margin: 1.5rem 0;
-  padding: 0;
+  display: block;
+  margin: 1.75rem 0;
+  padding: 2rem 2.5rem;
   width: 100%;
 }
 
-.table__el {
-  border-collapse: collapse;
-  box-sizing: border-box;
-  font-size: 0.95rem;
-  line-height: 1.55;
-  text-align: left;
+/* Ensure the colorClass backgrounds and borders take precedence */
+.hero-table-section.course-color {
+  background-color: var(--brand-blue-surface, #e6f2ff);
+  border-left: 4px solid var(--brand-blue, #0a8bb7);
+}
+
+.hero-table-section.lite-blue-r {
+  background-color: #dbedfa;
+  border-right: 4px solid #0986bc;
+}
+
+.hero-table-section.green,
+.hero-table-section.sql-color {
+  background-color: #f0fdf4;
+  border-left: 4px solid #16a34a;
+}
+
+.hero-table-inner {
+  display: flex;
+  flex-direction: column;
   width: 100%;
 }
 
-.table__el th,
-.table__el td {
-  border: 1px solid var(--slate-200, #e2e8f0);
-  box-sizing: border-box;
-  color: var(--slate-700, #334155);
-  padding: 0.75rem 1rem;
-  vertical-align: top;
-}
-
-.table__el th {
-  background-color: var(--slate-100, #f1f5f9);
-  border-bottom: 2px solid var(--slate-300, #cbd5e1);
+/* 2. Centered Section Heading (Matches CourseContent .title) */
+.hero-table-section .title {
   color: var(--slate-900, #0f172a);
-  font-size: 0.85rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  white-space: nowrap;
+  display: block;
+  font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  margin: 0 0 1.5rem 0;
+  text-align: center;
+  width: 100%;
 }
 
-.table--scroll .table-responsive {
+/* 3. The Grid / Table Card Container */
+.hero-table-section .table-responsive {
   -webkit-overflow-scrolling: touch;
-  border: 1px solid var(--slate-200, #e2e8f0);
+  background-color: #ffffff; /* Table matrix stays clean white over the colored wrapper */
+  border: 1px solid var(--slate-200, #cbd5e1);
   border-radius: var(--radius-md, 8px);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
   box-sizing: border-box;
   overflow-x: auto;
   width: 100%;
 }
 
-/* 2. Captions & Titles */
-.table__el caption {
-  caption-side: top;
-  color: var(--slate-900, #0f172a);
-  font-size: 1.15rem;
-  font-weight: 700;
-  padding-bottom: 0.75rem;
+.hero-table-section .table__el {
+  border-collapse: collapse;
+  box-sizing: border-box;
+  font-size: 0.935rem;
+  line-height: 1.55;
   text-align: left;
+  width: 100%;
 }
 
-/* 3. Variants: Zebra, Dense, Sticky & Cheatsheet */
-.table--zebra tbody tr:nth-child(even) {
+/* 4. Cell Geometry & Borders */
+.hero-table-section .table__el th,
+.hero-table-section .table__el td {
+  border: 1px solid var(--slate-200, #e2e8f0);
+  box-sizing: border-box;
+  color: var(--slate-700, #334155);
+  padding: 1rem 1.25rem;
+  vertical-align: top;
+}
+
+/* Column Header Row */
+.hero-table-section .table__el thead th {
+  background-color: var(--slate-50, #f8fafc);
+  border-bottom: 2px solid var(--slate-300, #cbd5e1);
+  color: var(--slate-900, #0f172a);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: normal;
+}
+
+/* Column Width Proportions */
+.hero-table-section .table__el thead th:first-child,
+.hero-table-section .table__el tbody td:first-child {
+  color: var(--slate-900, #0f172a);
+  font-weight: 700;
+  width: 22%;
+  min-width: 150px;
+}
+
+.hero-table-section .table__el thead th:nth-child(2),
+.hero-table-section .table__el tbody td:nth-child(2) {
+  width: 28%;
+  min-width: 200px;
+}
+
+.hero-table-section .table__el thead th:nth-child(3),
+.hero-table-section .table__el tbody td:nth-child(3) {
+  width: 50%;
+  min-width: 260px;
+}
+
+/* 5. Bullet Lists Inside Table Cells */
+.hero-table-section .table__el ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  list-style-type: disc;
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.hero-table-section .table__el li {
+  line-height: 1.45;
+  margin: 0;
+}
+
+.hero-table-section .table__el li strong {
+  color: var(--slate-900, #0f172a);
+}
+
+/* Hover Accent */
+.hero-table-section .table__el tbody tr:hover td {
   background-color: var(--slate-50, #f8fafc);
 }
 
-.table--zebra tbody tr:nth-child(odd) {
-  background-color: var(--surface-bg, #ffffff);
-}
-
-.table__el tbody tr:hover td {
-  background-color: var(--brand-blue-surface, #e6f7fa);
-}
-
-.table--dense .table__el th,
-.table--dense .table__el td {
-  line-height: 1.35;
-  padding: 0.4rem 0.65rem;
-}
-
-.table--sticky .table__el thead th {
-  background-color: var(--surface-bg, #ffffff);
-  box-shadow: 0 1px 0 0 var(--slate-300, #cbd5e1) inset;
-  position: sticky;
-  top: 0;
-  z-index: 2;
-}
-
-.table--variant-cheatsheet .table__el {
-  font-size: 0.925rem;
-}
-
-.table--variant-cheatsheet .table__el th,
-.table--variant-cheatsheet .table__el td {
-  padding: 0.5rem 0.75rem;
-}
-
-.table--variant-cheatsheet .table__el thead th {
-  background-color: var(--slate-100, #f1f5f9);
-  border-bottom: 2px solid var(--slate-300, #cbd5e1);
-  color: var(--slate-900, #0f172a);
-  font-weight: 700;
-}
-
-.table--variant-cheatsheet .table__el tbody td:first-child,
-.table--variant-cheatsheet .table__el tbody th[scope="row"] {
-  color: var(--slate-900, #0f172a);
-  font-weight: 600;
-}
-
-/* 4. Toolbar, Sort Button & Utilities */
-.exam-links__toolbar {
-  align-items: center;
-  box-sizing: border-box;
-  display: flex;
-  gap: 0.75rem;
-  justify-content: center;
-  margin: 0.5rem 0 1.25rem;
-  width: 100%;
-}
-
-.exam-links__search {
-  border: 1px solid var(--slate-300, #cbd5e1);
-  border-radius: var(--radius-sm, 6px);
-  box-sizing: border-box;
-  font-family: inherit;
-  font-size: 0.95rem;
-  max-width: 24rem;
-  padding: 0.5rem 0.85rem;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
-  width: 100%;
-}
-
-.exam-links__search:focus {
-  border-color: var(--brand-blue, #0a8bb7);
-  box-shadow: 0 0 0 3px var(--brand-blue-focus, rgba(10, 139, 183, 0.25));
-  outline: none;
-}
-
-.th-btn {
-  align-items: center;
-  background: none;
-  border: none;
-  color: inherit;
-  cursor: pointer;
-  display: inline-flex;
-  font: inherit;
-  font-weight: 700;
-  gap: 0.35rem;
-  padding: 0;
-  text-transform: inherit;
-}
-
-.th-btn:focus-visible {
-  border-radius: var(--radius-sm, 4px);
-  outline: 2px solid var(--brand-blue, #0a8bb7);
-  outline-offset: 2px;
-}
-
-.th-btn__arrow {
-  opacity: 0.75;
-}
-
-.is-nowrap {
-  white-space: nowrap;
-}
-
-.table .total {
-  background-color: var(--brand-blue-surface, #e6f7fa);
-  color: var(--brand-blue-hover, #075b77);
-  font-weight: 700;
-}
-
-.table .results {
-  color: var(--slate-700, #334155);
-  font-size: 0.95rem;
-}
-
-/* 5. Responsive Stacked Layout (Mobile-First Card Paradigm) */
+/* 6. Mobile Layout */
 @media screen and (max-width: 768px) {
-  .table--stack .table__el thead {
+  .hero-table-section {
+    padding: 1.25rem 1rem;
+  }
+
+  .hero-table-section .table-responsive {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+  }
+
+  .hero-table-section .table__el thead {
     display: none;
   }
 
-  .table--stack .table__el tr {
-    background-color: var(--surface-bg, #ffffff);
+  .hero-table-section .table__el,
+  .hero-table-section .table__el tbody {
+    display: block;
+    width: 100%;
+  }
+
+  .hero-table-section .table__el tr {
+    background-color: #ffffff;
     border: 1px solid var(--slate-200, #e2e8f0);
     border-radius: var(--radius-md, 8px);
-    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
     box-sizing: border-box;
     display: block;
-    margin: 0 0 1rem 0;
+    margin-bottom: 1.25rem;
     overflow: hidden;
     width: 100%;
   }
 
-  .table--stack .table__el td {
+  .hero-table-section .table__el td {
     border: none;
     border-top: 1px solid var(--slate-100, #f1f5f9);
-    box-sizing: border-box;
-    display: grid;
-    gap: 0.75rem;
-    grid-template-columns: minmax(110px, 38%) 1fr;
-    padding: 0.75rem 1rem;
-    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 0.85rem 1rem;
+    width: 100%;
   }
 
-  .table--stack .table__el td:first-child {
+  .hero-table-section .table__el td:first-child {
+    background-color: var(--slate-50, #f8fafc);
     border-top: none;
-    color: var(--slate-900, #0f172a);
-    font-weight: 700;
+    font-size: 1rem;
   }
 
-  .table--stack .table__el td::before {
+  .hero-table-section .table__el td::before {
     color: var(--brand-blue-hover, #075b77);
     content: attr(data-label);
-    font-size: 0.85rem;
+    font-size: 0.75rem;
     font-weight: 700;
-    letter-spacing: 0.02em;
+    letter-spacing: 0.05em;
     text-transform: uppercase;
-  }
-
-  .table--scroll .table__el {
-    min-width: 640px;
-  }
-}
-
-/* 6. Print Optimization */
-@media print {
-  .table,
-  .table__el,
-  .table__el tr {
-    break-inside: avoid;
-    page-break-inside: avoid;
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
-  }
-
-  .table--sticky .table__el thead th {
-    position: static;
-    box-shadow: none;
   }
 }

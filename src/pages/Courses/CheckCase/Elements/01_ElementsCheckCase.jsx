@@ -3,9 +3,12 @@ import TableOfContents from "@components/LMS/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
 import "@styles/main.css";
+import "@styles/Course/Hero.css";
+import "@styles/Course/TOC.css";
 import { ElementsAllFiles } from "./01_ElementsAllFiles";
 
 const STICKY_OFFSET = 88;
+
 const ElementsCheckCase = () => {
   useScrollRestore(window.location.pathname);
 
@@ -22,28 +25,32 @@ const ElementsCheckCase = () => {
         "Software Testing",
       ]}
     >
-      <div style={{ display: "flex", alignItems: "flex-start" }}>
-        <div className="body__outline">
-          <div className="main-body">
-            <HeroHeading colorClass="" heading="📘 Elements of a Check Case" />
+      <div className="body__outline">
+        {/* Full-width centered Lesson Banner */}
+        <div className="lesson-top-heading" style={{ width: "100%", margin: "1.5rem auto" }}>
+          <HeroHeading
+            align="center"
+            heading="📘 Elements of a Check Case"
+            headingLevel="h1"
+          />
+        </div>
 
-            <div className="course-content-toc">
-              <div style={{ width: "250px", marginLeft: "1rem" }}>
-                <TableOfContents
-                  title="📘 Elements of a Check Case"
-                  containerSelector=".body__outline"
-                  className="toc"
-                  stickyOffset={STICKY_OFFSET}
-                />
-              </div>
+        {/* 2-Column Sidebar + Reading Content */}
+        <div className="course-content-toc">
+          <aside className="toc-sidebar" style={{ flex: "0 0 260px" }}>
+            <TableOfContents
+              title="Elements of a Check Case"
+              containerSelector=".course-content"
+              className="toc"
+              stickyOffset={STICKY_OFFSET}
+            />
+          </aside>
 
-              <main className="course-content">
-                {ElementsAllFiles.map((Group, i) => (
-                  <Group key={i} />
-                ))}
-              </main>
-            </div>
-          </div>
+          <main className="course-content" style={{ flex: "1 1 0%", minWidth: 0 }}>
+            {ElementsAllFiles.map((Group, i) => (
+              <Group key={i} />
+            ))}
+          </main>
         </div>
       </div>
     </Layout>

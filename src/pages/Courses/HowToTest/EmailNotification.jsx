@@ -1,15 +1,16 @@
 import TicketTemplate from "@components/LMS/TicketTemplate";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 
 export default function EmailNotification() {
   return (
     <>
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="Email or Notification Issue"
         headingLevel="h1"
         id="email-notification-issue"
-      ></CourseContent>
+      />
+
       <CourseContent colorClass="lite-blue-r">
         <section aria-labelledby="email-notification-issue">
           <p>

@@ -1,6 +1,6 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import IssueExample from "@/components/Course/IssueExample";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
@@ -10,7 +10,7 @@ const BASE = import.meta.env.BASE_URL;
 function CrashDumps() {
   return (
     <>
-      <hr />
+      
       <CourseContent
         imageSrc={`images/lms/issue/fileslogs/Crash-Dump.png`}
         imagePosition="right"

@@ -1,21 +1,22 @@
 import PrintButton from "@components/Button/PrintButton";
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import IssueExample from "@/components/Course/IssueExample";
 import HeroColumn from "@/components/Course/Columns";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
 function SampleCourse() {
   return (
     <>
-    <CourseContent
-        colorClass="head-color"
+    <Heading
         heading="Quality Control (QC) in Manufacturing"
         headingLevel="h1"
         id="manufacturing-qc"
-      >      </CourseContent>
+      />      
+
       {/* Default heading - h2, colorClass = color-course, image side = right*/}
       <CourseContent
         imageSrc={`images/lms/qc/Manufacturing_QC.png`}

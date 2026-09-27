@@ -3,7 +3,7 @@ import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
 import IssueExample from "@/components/Course/IssueExample";
 import HeroColumn from "@/components/Course/Columns";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 

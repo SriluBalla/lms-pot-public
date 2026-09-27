@@ -8,7 +8,7 @@ const BASE = import.meta.env.BASE_URL;
 function VideoEditing() {
   return (
     <>
-      <hr />
+      
 
       {/* Intro (h1, default course color, image mandatory) */}
       <CourseContent

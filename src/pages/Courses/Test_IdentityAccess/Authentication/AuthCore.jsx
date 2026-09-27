@@ -1,9 +1,10 @@
 import PrintButton from "@components/Button/PrintButton";
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import IssueExample from "@/components/Course/IssueExample";
 import HeroColumn from "@/components/Course/Columns";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
@@ -14,13 +15,12 @@ function AuthCore() {
   return (
     <>
 
-      <CourseContent
+      <Heading
         heading="Core Access Verification (The Accept Logic)"
         headingLevel="h1"
         id="auth-core-heading"
-        colorClass="head-color"
-      >
-        </CourseContent>
+     / >
+        
         
           {/* --- Section 1: Intro & Theory --- */}
           <CourseContent

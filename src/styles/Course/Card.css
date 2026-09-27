@@ -118,3 +118,131 @@
     padding: 1.25rem;
   }
 }
+
+.curriculum-grid {
+  box-sizing: border-box;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  width: 100%;
+}
+
+.curriculum-card {
+  background: #ffffff;
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  padding: 2.25rem 1.75rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.curriculum-card:hover {
+  border-color: var(--slate-300);
+  box-shadow: 0 12px 30px -4px rgba(15, 23, 42, 0.08);
+  transform: translateY(-3px);
+}
+
+.card-pillar-icon {
+  align-items: center;
+  background-color: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-md);
+  box-sizing: border-box;
+  display: flex;
+  height: 48px;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  width: 48px;
+}
+
+.card-pillar-icon img,
+.card-pillar-icon svg {
+  color: var(--slate-600);
+  display: block;
+  height: 24px;
+  width: 24px;
+}
+
+.card-badge {
+  background-color: var(--brand-blue-surface);
+  border-radius: var(--radius-sm);
+  color: var(--brand-blue);
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+  padding: 0.25rem 0.6rem;
+  text-transform: uppercase;
+  width: fit-content;
+}
+
+.curriculum-card h3 {
+  color: var(--slate-900);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 0.85rem 0;
+  transition: color 0.15s ease;
+}
+
+.curriculum-card-title-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.curriculum-card-title-link:hover h3 {
+  color: var(--brand-blue);
+}
+
+.curriculum-card p {
+  color: var(--slate-500);
+  font-size: 0.925rem;
+  line-height: 1.6;
+  margin: 0 0 1.5rem 0;
+}
+
+.card-points {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  list-style: none;
+  margin: 0 0 2rem 0;
+  padding: 0;
+}
+
+.card-points li {
+  align-items: flex-start;
+  color: var(--slate-700);
+  display: flex;
+  font-size: 0.875rem;
+  gap: 0.6rem;
+  line-height: 1.5;
+}
+
+.card-points li::before {
+  background-color: var(--brand-blue);
+  border-radius: 50%;
+  content: "";
+  display: inline-block;
+  flex-shrink: 0;
+  height: 6px;
+  margin-top: 0.45rem;
+  width: 6px;
+}
+
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+@media (max-width: 900px) {
+  .curriculum-grid {
+    grid-template-columns: 1fr;
+  }
+}

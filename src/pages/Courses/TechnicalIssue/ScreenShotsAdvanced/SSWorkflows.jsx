@@ -9,7 +9,7 @@ function SSWorkflowCollage() {
   return (
     <>
       {/* Intro + Why it matters */}
-      <hr />
+      
       <CourseContent
         heading="Workflow Collage"
         headingLevel="h1"

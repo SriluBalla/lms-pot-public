@@ -8,14 +8,13 @@ const BASE = import.meta.env.BASE_URL;
 function SearchBacklog() {
   return (
     <>
-      <hr />
+      
       {/* Page title */}
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="🔎 Search the Backlog Before Logging a New Issue"
         headingLevel="h1"
         id="search-existing-tickets"
-        data-testid="course-content--search-existing-tickets"
+        data-testid="heading--search-existing-tickets"
       />
 
       {/* Intro */}

@@ -6,7 +6,7 @@ import { memo } from "react";
 function Localization() {
   return (
     <>
-      <hr />
+      
 
       {/* Intro (h1, course-color default, image mandatory) */}
       <CourseContent

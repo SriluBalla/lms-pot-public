@@ -7,7 +7,7 @@ const BASE = import.meta.env.BASE_URL;
 function RevisitTicket() {
   return (
     <>
-      <hr />
+      
       <CourseContent
         imageSrc={`images/lms/issue/retest/RevisitTicket.png`}
         imageAlt="Reviewing ticket details and history"

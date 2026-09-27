@@ -8,13 +8,12 @@ const BASE = import.meta.env.BASE_URL;
 function ActualResult() {
   return (
     <>
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="Expected Result, Actual Result"
         headingLevel="h1"
         id="actual-vs-expected-head"
         data-testid="actual-vs-expected-head"
-      ></CourseContent>
+      / >
 
       <CourseContent id="actual-vs-expected" data-testid="actual-vs-expected">
         <p>
@@ -33,13 +32,12 @@ function ActualResult() {
         </p>
       </CourseContent>
 
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="Actual Results"
         headingLevel="h1"
         id="actual-results-head"
         data-testid="actual-results-head"
-      ></CourseContent>
+      / >
 
       <CourseContent id="actual-result" data-testid="actual-result">
         <section aria-labelledby="actual-results-head">

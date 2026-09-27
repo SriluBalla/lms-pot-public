@@ -1,5 +1,5 @@
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import Callout from "@/components/Course/Callout";
 import TableOfContents from "@components/LMS/TableOfContents";
 import { memo } from "react";
@@ -10,11 +10,8 @@ function ProductDataSheet() {
             <CourseContent
                 heading="Product Data Sheet: [Product Name]"
                 headingLevel="h1"
-                colorClass="head-color"
+                colorClass="white"
                 id="datasheet-top"
-            ></CourseContent>
-            <CourseContent
-                id="datasheet-top-content"
             >
                 <p>
                     This is the <strong>Living Operational Manual</strong> for [Product Name].

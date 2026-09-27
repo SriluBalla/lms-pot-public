@@ -1,5 +1,6 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
@@ -8,12 +9,11 @@ const BASE = import.meta.env.BASE_URL;
 function ExpectedResult() {
   return (
     <>
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="Expected Results"
         headingLevel="h1"
         id="expected-results-head"
-      ></CourseContent>
+      />
 
       <CourseContent  id="expected-results">
         <p>

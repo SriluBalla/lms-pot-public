@@ -1,4 +1,5 @@
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import "@styles/Perm/Print.css";
 import { memo } from "react";
 
@@ -8,13 +9,12 @@ function WaterSpiral() {
   return (
     <>
 
-      <CourseContent
-        
-        colorClass="head-color"
+      <Heading
         heading="SDLC Models: Waterfall, Spiral, and DevOps"
         id="sdlc-heading"
         dataTestId="sdlc-heading"
-      ></CourseContent>
+      / >
+
       <CourseContent
         imageSrc={`images/lms/other-topics/sdlc/CC-Waterfall.png`}
         imageAlt="The River of No Return - Waterfall Misread"

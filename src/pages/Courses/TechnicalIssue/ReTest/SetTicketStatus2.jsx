@@ -1,6 +1,6 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import IssueExample from "@/components/Course/IssueExample";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
@@ -9,7 +9,7 @@ const BASE = import.meta.env.BASE_URL;
 function SetTicketStatus() {
   return (
     <>
-      <hr />
+      
       <CourseContent
         imageSrc={`images/lms/issue/retest/RegIssue.png`}
         imageAlt="Regression found after issue fix"
@@ -80,7 +80,7 @@ function SetTicketStatus() {
           },
         ]}
       />
-      <hr />
+      
 
       <CourseContent
         imageSrc={`images/lms/issue/retest/EnvFail.png`}
@@ -258,7 +258,7 @@ function SetTicketStatus() {
         ]}
       />
 
-      <hr />
+      
       <CourseContent
         imageSrc={`images/lms/issue/retest/PerfImpact.png`}
         imageAlt="Functional fix works but usability or performance suffers"

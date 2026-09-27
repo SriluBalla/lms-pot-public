@@ -28,12 +28,11 @@ function IssueIntro() {
       </CourseContent>
 
       {/* Page title (single H1 on the page) */}
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="An Issue is Found – Now What?"
         headingLevel="h1"
         id="found-an-issue-head"
-        data-testid="course-content--found-an-issue-head"
+        data-testid="heading--found-an-issue-head"
       />
 
       {/* Capture Screenshots */}
@@ -211,8 +210,7 @@ function IssueIntro() {
       />
 
       {/* Reproduce the Issue (section header; demote to H2) */}
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="Reproduce the Issue"
         headingLevel="h1"
         id="reproduce-the-issue"

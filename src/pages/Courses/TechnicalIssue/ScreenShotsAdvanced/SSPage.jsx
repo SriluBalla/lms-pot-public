@@ -9,7 +9,7 @@ function SSPage() {
   return (
     <>
       {/* SINGLE PAGE */}
-      <hr />
+      
       <CourseContent
         imageSrc={`images/lms/issue/screenshot/SS-Page.png`}
         imageAlt="Single Page Screenshot"
@@ -146,7 +146,7 @@ function SSPage() {
         />
       </CourseContent>
 
-      <hr />
+      
       {/* MULTIPLE PAGES */}
       <CourseContent
         imageSrc={`images/lms/issue/screenshot/SS-Pages.png`}

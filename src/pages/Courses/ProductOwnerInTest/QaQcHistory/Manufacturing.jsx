@@ -1,5 +1,5 @@
 import HeroColumn from "@/components/Course/Columns";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 const BASE = import.meta.env.BASE_URL;
 
 export default function Manufacture() {

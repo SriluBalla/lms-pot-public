@@ -1,7 +1,7 @@
 import PrintButton from "@components/Button/PrintButton";
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import "@styles/Perm/Print.css";
 import { memo } from "react";
@@ -11,7 +11,7 @@ const BASE = import.meta.env.BASE_URL;
 function AgileCheatsheet() {
   return (
     <>
-      <hr />
+      
 
       <PrintButton
         target="#cheat-agile-final"

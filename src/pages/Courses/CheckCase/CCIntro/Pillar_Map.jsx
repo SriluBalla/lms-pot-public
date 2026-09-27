@@ -1,20 +1,19 @@
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import PrsnUttar from "@/components/Course/PrsnUttar";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import Callout from "@/components/Course/Callout";
 import { memo } from "react";
 
 function PillarMap() {
     return (
         <>
-            <CourseContent
-                colorClass="head-color"
+            <Heading
                 heading="Pillar 3: The Pillar of The Map (The Coverage & Efficiency)"
                 headingLevel="h1"
                 id="pillar-three-map-heading"
-            >
+            /    >
 
-            </CourseContent>
 
             <CourseContent
                 imageSrc={`images/lms/checkcase/intro/Pillar3.png`}

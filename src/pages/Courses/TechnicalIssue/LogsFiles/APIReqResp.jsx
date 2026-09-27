@@ -7,7 +7,7 @@ import { memo } from "react";
 function APIReqResp() {
   return (
     <>
-      <hr />
+      
       <CourseContent
         imageSrc={`images/lms/issue/fileslogs/API-Payload.png`}
         imageAlt="API request and response payloads"

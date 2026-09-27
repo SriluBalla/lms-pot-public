@@ -1,7 +1,7 @@
 import HeroColumn from "@components/Course/Columns";
 import HeroHeading from "@components/Course/Heading";
 import Layout from "@components/Layout/Layout";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import "@styles/main.css";
 
 const QAtoPOT = () => {

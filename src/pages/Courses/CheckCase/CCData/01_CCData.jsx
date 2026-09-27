@@ -3,6 +3,8 @@ import TableOfContents from "@components/LMS/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
 import "@styles/main.css";
+import "@styles/Course/Hero.css";
+import "@styles/Course/TOC.css";
 import { CCDataAllFiles } from "./01_CCDataAllFiles";
 
 const STICKY_OFFSET = 88;
@@ -23,30 +25,32 @@ const CCData = () => {
         "Software Testing",
       ]}
     >
-      <div style={{ display: "flex", alignItems: "flex-start" }}>
-        <div className="body__outline">
-          <div className="main-body">
-            <HeroHeading
-              colorClass=""
-              heading="📘 Data in Check Cases"
+      <div className="body__outline">
+        {/* Full-width centered Lesson Banner */}
+        <div className="lesson-top-heading" style={{ width: "100%", margin: "1.5rem auto" }}>
+          <HeroHeading
+            align="center"
+            heading="📘 Data in Check Cases"
+            headingLevel="h1"
+          />
+        </div>
+
+        {/* 2-Column Sidebar + Reading Content */}
+        <div className="course-content-toc">
+          <aside className="toc-sidebar" style={{ flex: "0 0 260px" }}>
+            <TableOfContents
+              title="Data in Check Cases"
+              containerSelector=".course-content"
+              className="toc"
+              stickyOffset={STICKY_OFFSET}
             />
+          </aside>
 
-            <div className="course-content-toc">
-              <div style={{ width: "250px", marginLeft: "1rem" }}>
-                <TableOfContents
-                  containerSelector=".body__outline"
-                  className="toc"
-                  stickyOffset={STICKY_OFFSET}
-                />
-              </div>
-
-              <main className="course-content">
-                {CCDataAllFiles.map((Group, i) => (
-                  <Group key={i} />
-                ))}
-              </main>
-            </div>
-          </div>
+          <main className="course-content" style={{ flex: "1 1 0%", minWidth: 0 }}>
+            {CCDataAllFiles.map((Group, i) => (
+              <Group key={i} />
+            ))}
+          </main>
         </div>
       </div>
     </Layout>

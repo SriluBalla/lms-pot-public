@@ -9,7 +9,7 @@ function SSDataPersistence() {
   return (
     <>
       {/* Intro + Why it matters */}
-      <hr />
+      
       <CourseContent
         heading="Data Persistence Issue Screenshots"
         headingLevel="h1"

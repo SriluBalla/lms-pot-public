@@ -7,7 +7,7 @@ import { memo } from "react";
 function ConfigEnvFiles() {
   return (
     <>
-      <hr />
+      
 
       <CourseContent
         imageSrc={`images/lms/issue/fileslogs/Config-Env.png`}

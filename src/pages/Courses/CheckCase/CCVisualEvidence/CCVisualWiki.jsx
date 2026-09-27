@@ -1,6 +1,7 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
 import HeroColumn from "@/components/Course/Columns";
+import Heading from "@/components/Course/Heading";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
@@ -12,8 +13,7 @@ import { memo } from "react";
 function CCVisualWiki() {
   return (
     <>
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="Localization & I18n Wikis: The Global Source of Truth"
         headingLevel="h1"
         id="cc-visual-wiki-header"

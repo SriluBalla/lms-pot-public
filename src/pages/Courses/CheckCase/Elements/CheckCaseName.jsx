@@ -1,4 +1,5 @@
 import Callout from "@/components/Course/Callout";
+import HeroHeading from "@/components/Course/Heading";
 import CourseContent from "@/components/Course/CourseContent";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
@@ -8,14 +9,13 @@ const BASE = import.meta.env.BASE_URL;
 function CheckCaseName() {
   return (
     <>
-      <hr />
+      
 
-      <CourseContent
+      <HeroHeading
         heading="Name, Title, Summary"
         headingLevel="h1"
         id="name-title-head"
         data-testid="name-title-head"
-        colorClass="color-head"
       />
 
       <CourseContent id="name-title-summary" data-testid="name-title-summary">

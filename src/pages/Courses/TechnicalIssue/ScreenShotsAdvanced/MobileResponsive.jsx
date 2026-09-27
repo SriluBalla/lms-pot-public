@@ -8,7 +8,7 @@ const BASE = import.meta.env.BASE_URL;
 function MobileResponsive() {
   return (
     <>
-      <hr />
+      
 
       {/* Intro (h1, course-color default, image mandatory) */}
       <CourseContent

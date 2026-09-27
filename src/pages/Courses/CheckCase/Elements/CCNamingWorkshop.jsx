@@ -1,20 +1,19 @@
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import Callout from "@/components/Course/Callout";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import HeroColumn from "@/components/Course/Columns";
 import { memo } from "react";
 
 function CCNamingWorkshop() {
     return (
         <>
-            <CourseContent
-                colorClass="head-color"
+            <Heading
                 heading="Workshop: The Naming Architecture"
                 headingLevel="h1"
                 id="naming-workshop-intro"
-            >
+           / >
 
-            </CourseContent>
 
             <CourseContent
                 heading="The Naming Pattern"

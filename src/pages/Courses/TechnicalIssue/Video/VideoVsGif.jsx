@@ -8,7 +8,7 @@ const BASE = import.meta.env.BASE_URL;
 function VideoVsGif() {
   return (
     <>
-      <hr />
+      
 
       {/* Intro (h1, image mandatory, course-color) */}
       <CourseContent

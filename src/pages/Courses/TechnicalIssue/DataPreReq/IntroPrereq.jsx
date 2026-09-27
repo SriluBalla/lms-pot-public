@@ -1,5 +1,6 @@
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import Heading from "@/components/Course/Heading";
+import HeroTable from "@/components/Course/Table";
 import IssueExample from "@/components/Course/IssueExample";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import "@styles/Perm/Print.css";
@@ -10,8 +11,7 @@ const BASE = import.meta.env.BASE_URL;
 function IntroPreReq() {
   return (
     <>
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="Prerequisites in Issues"
         headingLevel="h1"
         id="prereq-in-issues-head"

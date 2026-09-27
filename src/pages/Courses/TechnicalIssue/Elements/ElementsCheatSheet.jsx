@@ -1,8 +1,9 @@
 import PrintButton from "@components/Button/PrintButton";
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import HeroColumn from "@/components/Course/Columns";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import DOMPurify from "dompurify";
 import { memo } from "react";
@@ -20,12 +21,11 @@ function ElementsCheatSheet() {
         id="cheat-elements-core"
         aria-labelledby="elements-core-cheat-sheet"
       >
-        <CourseContent
-          colorClass="head-color"
+        <Heading
           heading="🧭 Elements of an Issue — Core (Required) Cheat Sheet"
           headingLevel="h1"
           id="elements-core-cheat-sheet"
-        ></CourseContent>
+        / >
 
         <section aria-labelledby="core-elements-overview">
           <HeroTable

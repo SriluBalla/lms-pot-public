@@ -1,7 +1,7 @@
 import PrintButton from "@components/Button/PrintButton";
 import CourseContent from "@/components/Course/CourseContent";
 import PrsnUttar from "@/components/Course/PrsnUttar";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import { memo } from "react";
 
 function PLCheatSheet() {

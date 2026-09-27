@@ -8,7 +8,7 @@ const BASE = import.meta.env.BASE_URL;
 function PrepareTestData() {
   return (
     <>
-      <hr />
+      
 
       <CourseContent
         imageSrc={`images/lms/issue/retest/PrepData.png`}

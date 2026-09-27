@@ -7,7 +7,7 @@ import { memo } from "react";
 function SSName() {
   return (
     <>
-      <hr />
+      
 
       {/* Intro */}
       <CourseContent

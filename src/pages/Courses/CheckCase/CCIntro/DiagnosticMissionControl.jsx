@@ -1,4 +1,5 @@
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import HeroColumn from "@/components/Course/Columns";
 import Callout from "@/components/Course/Callout";
 import { memo } from "react";
@@ -6,13 +7,12 @@ import { memo } from "react";
 function DiagnosticMissionControl() {
     return (
         <>
-            <CourseContent
-                colorClass="head-color"
+            <Heading
                 heading="Phase IV: Diagnostic Mission Control"
                 headingLevel="h1"
                 id="phase-4-mission-control-heading"
-            >
-            </CourseContent>
+            / >
+            
 
             <CourseContent
                 imageSrc={`images/lms/checkcase/intro/DiagnosticMap.png`}

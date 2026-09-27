@@ -1,4 +1,5 @@
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import Callout from "@/components/Course/Callout";
 import { memo } from "react";
@@ -7,14 +8,11 @@ function PillarProductBelonging() {
     return (
         <>
 
-            <CourseContent
-                colorClass="head-color"
+            <Heading
                 heading="Pillar 1: Product Belonging (The When & Where)"
                 headingLevel="h1"
                 id="pillar-one-product-belonging-heading"
-            >
-
-            </CourseContent>
+            / >
 
             {/* Pillar 1 Detail Section */}
             <CourseContent

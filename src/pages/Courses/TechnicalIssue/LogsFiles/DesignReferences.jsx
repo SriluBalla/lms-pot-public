@@ -7,7 +7,7 @@ import { memo } from "react";
 function DesignReferences() {
   return (
     <>
-      <hr />
+      
 
       <CourseContent
         imageSrc={`images/lms/issue/fileslogs/Design_Reference.png`}

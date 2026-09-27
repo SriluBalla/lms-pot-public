@@ -1,5 +1,6 @@
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import Heading from "@/components/Course/Heading";
+import HeroTable from "@/components/Course/Table";
 import Callout from "@/components/Course/Callout";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
@@ -8,12 +9,12 @@ function CCDataSheets() {
     return (
         <>
             {/* SECTION 1: THE LIVING ARCHITECTURE */}
-             <CourseContent
+             <Heading
                 heading="The Living Data Sheet"
                 headingLevel="h1"
-                colorClass="head-color"
                 id="living-data-sheet-heading"
-            ></CourseContent>
+            / >
+
             <CourseContent
                 imageSrc={`images/lms/checkcase/data/Data-Sheets.png`}
                 imageAlt="Living Document Architecture"

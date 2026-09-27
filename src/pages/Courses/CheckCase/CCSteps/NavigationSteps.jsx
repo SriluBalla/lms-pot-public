@@ -1,20 +1,19 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import Heading from "@/components/Course/Heading";
+import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
 function NavigationSteps() {
     return (
         <>
-            <CourseContent
+            <Heading
                 heading="Navigation: The Validated Path"
                 headingLevel="h1"
-                colorClass="head-color"
                 id="nav-steps-head"
-            >
+           / >
 
-            </CourseContent>
 
             <CourseContent
                 imageSrc={`images/lms/checkcase/steps/NavSteps.png`}

@@ -7,7 +7,7 @@ import { memo } from "react";
 function ExportedData() {
   return (
     <>
-      <hr />
+      
 
       <CourseContent
         imageSrc={`images/lms/issue/fileslogs/Exported-Data.png`}

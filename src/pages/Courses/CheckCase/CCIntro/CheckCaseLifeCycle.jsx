@@ -1,4 +1,5 @@
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import Callout from "@/components/Course/Callout";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
@@ -6,12 +7,11 @@ import { memo } from "react";
 function CheckCaseLifeCycle() {
     return (
         <>
-            <CourseContent
-                colorClass="head-color"
+            <Heading
                 heading="The Check Case Life Cycle"
                 id="cc-lifecycle-heading"
                 headingLevel="h1"
-            > </CourseContent>
+            / > 
 
             <CourseContent
                 imageSrc={`images/lms/checkcase/intro/CCLifeCycle.png`}

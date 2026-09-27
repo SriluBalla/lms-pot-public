@@ -1,6 +1,7 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroHeading from "@/components/Course/Heading";
+import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
@@ -9,12 +10,11 @@ const BASE = import.meta.env.BASE_URL;
 function OrderOfExecution() {
     return (
         <>
-            <hr />
-            <CourseContent
+            
+            <HeroHeading
                 heading="The Order of Execution"
                 headingLevel="h1"
                 id="order-of-execution-head"
-                colorClass="color-head"
             />
 
             <CourseContent

@@ -8,7 +8,7 @@ const BASE = import.meta.env.BASE_URL;
 function VideoNaming() {
   return (
     <>
-      <hr />
+      
 
       {/* Intro (h1, course-color, image mandatory) */}
       <CourseContent

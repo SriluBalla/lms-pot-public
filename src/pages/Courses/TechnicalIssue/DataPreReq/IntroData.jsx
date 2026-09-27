@@ -1,5 +1,5 @@
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
@@ -8,8 +8,7 @@ const BASE = import.meta.env.BASE_URL;
 function IntroData() {
   return (
     <>
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="Data in Issues"
         headingLevel="h1"
         id="data-in-issues-head"

@@ -34,12 +34,9 @@ function ActionSteps() {
       <CourseContent
         heading="👣 Action Steps & Expected Results"
         headingLevel="h1"
-        colorClass="head-color"
+        colorClass="white"
         id="integrated-steps-head"
-      > </CourseContent>
-      <CourseContent
-        id="integrated-steps-head"
-      >
+      > 
         <p>
           In the POT framework, we move away from "to-do lists" and toward
           <strong> Functional Contracts</strong>. Action Steps and Expected Results

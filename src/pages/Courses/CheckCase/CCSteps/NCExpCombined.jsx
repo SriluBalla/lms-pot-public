@@ -1,6 +1,7 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import Heading from "@/components/Course/Heading";
+import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
@@ -8,12 +9,12 @@ function NCExpCombined() {
     return (
         <>
 
-            <CourseContent
-                colorClass="head-color"
+            <Heading
                 heading="The Separation of Product Truth and Execution Context"
                 headingLevel="h1"
                 id="product-vs-platform-logic-heading"
-            >   </CourseContent>
+            / >   
+
             <CourseContent
                 imageSrc={`images/lms/checkcase/steps/ExecutionContext.png`}
                 imageAlt="Why navigation is written differently in check cases"

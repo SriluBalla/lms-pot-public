@@ -1,6 +1,6 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
@@ -9,11 +9,8 @@ const BASE = import.meta.env.BASE_URL;
 function DataInIssue() {
   return (
     <>
-      <hr />
-      <CourseContent
-        imageSrc={`images/lms/issue/prereq/Bad-Tdata.png`}
-        imageAlt="Test Data in Tickets"
-        headingLevel="h1"
+      
+      <HeroHeading
         heading="📊 Data in Issue Tickets"
         id="test-data-in-tickets"
       >
@@ -150,7 +147,7 @@ function DataInIssue() {
         </Callout>
       </CourseContent>
 
-      <hr />
+      
 
       <CourseContent
         imageSrc={`images/lms/issue/prereq/Data-InSteps.png`}

@@ -8,7 +8,7 @@ const BASE = import.meta.env.BASE_URL;
 function SetUpEnv() {
   return (
     <>
-      <hr />
+      
 
       <CourseContent
   imageSrc={`images/lms/issue/retest/RightEnv.png`}

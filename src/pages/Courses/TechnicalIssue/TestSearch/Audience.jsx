@@ -1,6 +1,6 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import "@styles/Perm/Print.css";
 import { memo } from "react";
@@ -11,12 +11,11 @@ function Audience() {
   return (
     <>
       {/* Audience */}
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="Audience for the Issue Ticket"
         headingLevel="h2"
         id="audience-for-issue"
-        data-testid="course-content--audience-for-issue"
+        data-testid="heading--audience-for-issue"
       />
 
       <CourseContent

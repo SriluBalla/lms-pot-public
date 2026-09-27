@@ -1,6 +1,6 @@
 import CourseContent from "@/components/Course/CourseContent";
 import PrsnUttar from "@/components/Course/PrsnUttar";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import Callout from "@/components/Course/Callout";
 import { memo } from "react";
 
@@ -8,7 +8,7 @@ function PillarAutonomous() {
     return (
         <>
             <CourseContent
-                colorClass="head-color"
+                colorClass="white"
                 heading="Pillar 2: The Pillar of Autonomy (The How)"
                 headingLevel="h1"
                 id="pillar-two-autonomy-heading"

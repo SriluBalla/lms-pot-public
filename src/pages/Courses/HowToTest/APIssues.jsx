@@ -1,13 +1,14 @@
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 
 export default function APIssues() {
   return (
     <>
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="API Issues"
         id="api-overview"
-      ></CourseContent>
+      / >
+
       <CourseContent
         imageSrc={`images/lms/defect-report/SS-Api-Steps.png`}
         imageAlt="API request/response overview"

@@ -1,5 +1,6 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
@@ -8,13 +9,12 @@ const BASE = import.meta.env.BASE_URL;
 function IssueSteps() {
   return (
     <>
-      <hr />
-      <CourseContent
-        colorClass="head-color"
+      
+      <Heading
         heading="👣 Issue Steps"
         headingLevel="h1"
         id="issue-steps-head"
-      ></CourseContent>
+      />
 
       <CourseContent
         imageSrc={`images/lms/issue/elements/IssueSteps.png`}

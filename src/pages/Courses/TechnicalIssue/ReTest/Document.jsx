@@ -8,7 +8,7 @@ const BASE = import.meta.env.BASE_URL;
 function DocumentMeticulously() {
   return (
     <>
-      <hr />
+      
       <CourseContent
         imageSrc={`images/lms/issue/retest/TDocument.png`}
         imageAlt="Documenting retest results meticulously"
@@ -173,7 +173,7 @@ function DocumentMeticulously() {
         </p>
       </CourseContent>
 
-      <hr />
+      
 
       <CourseContent
         imageSrc={`images/lms/issue/retest/DecideStatus.png`}
@@ -259,7 +259,7 @@ function DocumentMeticulously() {
         </section>
       </CourseContent>
 
-      <hr />
+      
 
       <CourseContent
         imageSrc={`images/lms/issue/retest/ShareProgress.png`}

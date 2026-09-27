@@ -1,46 +1,60 @@
 import "@styles/Course/Hero.css";
+import React, { useId } from "react";
 
-export default function HeroHeading({
+export default function Heading({
   id = "",
   heading = "",
   headingLevel = "h1",
+  icon,
+  tag,
   description,
   align = "center", // "left" | "center" | "right"
   colorClass = "",
   className = "",
+  dataTestId,
+  ariaLabel,
+  ...rest
 }) {
-  // normalize to h1..h6 (same as CourseContent)
-  const tagNum =
-    String(headingLevel).toLowerCase().replace(/[^1-6]/g, "") || "1";
+  const generatedId = useId();
+  
+  // Normalize to valid semantic tags h1..h6
+  const tagNum = String(headingLevel).toLowerCase().replace(/[^1-6]/g, "") || "1";
   const HeadingTag = `h${tagNum}`;
 
-  const textAlign = ["left", "center", "right"].includes(align)
-    ? align
-    : "center";
+  const sectionId = id || undefined;
+  const headingId = heading ? `${sectionId || generatedId}-heading` : undefined;
 
-  // Flex-centering ensures blocks like <ul> look centered too.
-  const descStyle =
-    textAlign === "center"
-      ? {
-          display: "flex",
-          flexDirection: "column",
-          alignItems: "center",
-          textAlign: "center",
-          width: "100%",
-        }
-      : { textAlign: textAlign, width: "100%" };
+  const validAlignments = ["left", "center", "right"];
+  const safeAlign = validAlignments.includes(align) ? align : "center";
+
+  const containerClasses = [
+    "hero-heading-block",
+    `hero-heading--align-${safeAlign}`,
+    colorClass,
+    className,
+  ].filter(Boolean).join(" ");
 
   return (
-    <section id={id} className={`hero-container ${colorClass} ${className}`}>
+    <section
+      id={sectionId}
+      className={containerClasses}
+      aria-label={ariaLabel}
+      aria-labelledby={!ariaLabel && heading ? headingId : undefined}
+      data-testid={dataTestId}
+      {...rest}
+    >
+      {tag && <span className="hero-heading-tag">{tag}</span>}
+
       {heading && (
-        <HeadingTag className="title" style={{ textAlign: textAlign }}>
+        <HeadingTag id={headingId} className="hero-heading-title">
+          {icon && <span className="hero-heading-icon" aria-hidden="true">{icon} </span>}
           {heading}
         </HeadingTag>
       )}
 
       {description && (
-        <div className="hero-heading-desc" style={descStyle}>
-          {description}
+        <div className="hero-heading-desc">
+          {typeof description === "string" ? <p>{description}</p> : description}
         </div>
       )}
     </section>

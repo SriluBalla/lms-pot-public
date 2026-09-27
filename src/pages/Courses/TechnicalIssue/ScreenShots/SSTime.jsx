@@ -7,7 +7,7 @@ import { memo } from "react";
 function SSTime() {
   return (
     <>
-      <hr />
+      
 
       {/* Intro — What & Why */}
       <CourseContent

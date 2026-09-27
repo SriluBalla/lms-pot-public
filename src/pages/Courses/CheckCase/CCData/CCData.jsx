@@ -1,5 +1,6 @@
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import Heading from "@/components/Course/Heading";
+import HeroTable from "@/components/Course/Table";
 import Callout from "@/components/Course/Callout";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
@@ -8,12 +9,12 @@ function CCData() {
     return (
         <>
             {/* SECTION 1: CRITERIA OVER VALUES */}
-            <CourseContent
+            <Heading
                 heading="Data Criteria: Avoiding Hard-Coded Debt"
                 headingLevel="h1"
-                colorClass="head-color"
                 id="data-criteria"
-            ></CourseContent>
+            >
+
             <CourseContent
                 imageSrc={`images/lms/checkcase/data/Data-Criteria.png`}
                 imageAlt="Data Criteria Architecture"

@@ -1,7 +1,7 @@
 // src/pages/LMS/IssueEvidence/SSHighlight.jsx
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import { memo } from "react";
 
 function SSHighlight() {

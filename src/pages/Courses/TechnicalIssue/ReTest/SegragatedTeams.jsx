@@ -8,15 +8,14 @@ const BASE = import.meta.env.BASE_URL;
 function SegragatedTeams() {
   return (
     <>
-      <hr />
+      
 
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="Segregated Teams — Mindset Matters"
         headingLevel="h1"
         id="why-mindset-head"
         data-testid="segregated-head"
-      ></CourseContent>
+      />
 
       <CourseContent
         imageSrc={`images/lms/issue/retest/SegragatedTeams.png`}

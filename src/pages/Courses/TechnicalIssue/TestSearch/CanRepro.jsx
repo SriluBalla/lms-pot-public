@@ -1,6 +1,6 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/HeroTable";
+import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
@@ -10,12 +10,11 @@ function CanRepro() {
   return (
     <>
       {/* Page title */}
-      <CourseContent
-        colorClass="head-color"
+      <Heading
         heading="Can Reproduce the Issue"
         headingLevel="h1"
         id="can-repro"
-        data-testid="course-content--can-repro"
+        data-testid="heading--can-repro"
       />
 
       {/* Variations (defaults: h2 + course-color) */}
