@@ -1,18 +1,11 @@
 /* =========================================================
-   styles/Course/Hero.css
-   Course Reading Canvas & Split-Row Blocks
+   src/styles/Course/Hero.css
+   CourseContent & Hero Container Primitives
    ========================================================= */
 
-.clickable-area,
-.clickable-text {
-  cursor: pointer;
-  transition: opacity 0.2s ease;
-}
-
-.clickable-area:hover,
-.clickable-text:hover {
-  opacity: 0.85;
-}
+/* =========================================================
+   1. CONTAINERS & LAYOUT
+   ========================================================= */
 
 .hero-container {
   align-items: center;
@@ -20,7 +13,7 @@
   box-sizing: border-box;
   display: flex;
   flex-wrap: wrap;
-  font-family: var(--font-sans, inherit);
+  font-family: var(--font-sans);
   gap: 2rem;
   justify-content: space-between;
   margin: 1.75rem 0;
@@ -31,16 +24,112 @@
   width: 100%;
 }
 
-.hero-container.reverse {
-  flex-direction: row-reverse;
+.hero-wrap-content-container {
+  width: 100%;
 }
+
+.hero-wrap-content-container::after {
+  clear: both;
+  content: "";
+  display: table;
+}
+
+/* =========================================================
+   2. SQL
+   ========================================================= */
+
+.hero-sql-container {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin: 0 auto;
+  max-width: 1000px;
+  padding: 1.5rem;
+  width: 100%;
+}
+
+/* =========================================================
+   3. IMAGES
+   ========================================================= */
+
+.hero-caption {
+  color: var(--slate-500, #64748b);
+  font-size: 0.85rem;
+  font-style: italic;
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+/* =========================================================
+   4. MEDIA & SPLIT-FEATURE (.sf)
+   ========================================================= */
+
+.sf {
+  border-radius: var(--radius-md, 10px);
+  box-sizing: border-box;
+  margin: 1.5rem auto;
+  max-width: 1200px;
+  padding: 1.5rem;
+  width: 100%;
+}
+
+.sf-copy {
+  box-sizing: border-box;
+  min-width: 0;
+  width: 100%;
+}
+
+.sf-grid {
+  align-items: center;
+  box-sizing: border-box;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1.1fr 0.9fr;
+  width: 100%;
+}
+
+
+.sf-heading-link {
+  color: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.15s ease, opacity 0.2s ease;
+}
+
+.sf-heading-link:hover {
+  color: var(--brand-blue, #0a8bb7);
+  opacity: 0.9;
+  text-decoration: none;
+}
+
+.sf-left .sf-copy {
+  order: 1;
+}
+
+.sf-left .sf-media {
+  order: 0;
+}
+
+
+.sf-right .sf-copy {
+  order: 0;
+}
+
+.sf-right .sf-media {
+  order: 1;
+}
+
+/* =========================================================
+   5. TEXT & TYPOGRAPHY
+   ========================================================= */
 
 .hero-copy-text {
   background-color: #f0fdf4;
   border-left: 4px solid #16a34a;
-  border-radius: var(--radius-sm, 6px);
+  border-radius: var(--radius-sm);
   box-sizing: border-box;
-  color: var(--slate-800, #1e293b);
+  color: var(--slate-800);
   font-size: 1.15rem;
   line-height: 1.6;
   margin: 1rem 0;
@@ -69,14 +158,14 @@
   justify-content: center;
   margin: 2.25rem auto 1.5rem auto;
   max-width: 1200px;
-  padding: 2rem;
+  padding: 2rem 2rem;
   width: 100%;
 }
 
 .hero-heading-title {
   clear: both;
   display: block;
-  font-family: var(--font-heading, inherit);
+  font-family: var(--font-sans, "Inter", sans-serif);
   font-size: clamp(1.6rem, 2.5vw, 2.1rem);
   font-weight: 800;
   letter-spacing: -0.025em;
@@ -84,17 +173,6 @@
   margin: 0;
   padding: 0;
   text-align: center;
-  width: 100%;
-}
-
-.hero-sql-container {
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-  margin: 0 auto;
-  max-width: 1000px;
-  padding: 1.5rem;
   width: 100%;
 }
 
@@ -107,85 +185,39 @@
   z-index: 1;
 }
 
-.hero-wrap-content-container {
-  width: 100%;
+.hero-text h1 {
+  color: var(--slate-900);
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin: 0 0 1rem 0;
 }
 
-.hero-wrap-content-container::after {
-  clear: both;
-  content: "";
-  display: table;
+.hero-text .manifesto-points {
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
 }
 
-.sf-copy {
-  box-sizing: border-box;
-  min-width: 0;
-  width: 100%;
+.hero-text .manifesto-points li,
+.hero-text .manifesto-points p {
+  color: var(--slate-700);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0.5rem 0;
 }
 
-.sf-grid {
-  align-items: center;
-  box-sizing: border-box;
-  display: grid;
-  gap: 1.5rem;
-  grid-template-columns: 1fr;
-  width: 100%;
-}
-
-.sf-heading-link {
-  color: inherit;
-  cursor: pointer;
-  text-decoration: none;
-  transition: color 0.15s ease, opacity 0.2s ease;
-}
-
-.sf-heading-link:hover {
-  color: var(--brand-blue, #0a8bb7);
-  opacity: 0.9;
-}
-
-.sf-img {
-  border-radius: var(--radius-md, 8px);
-  display: block;
-  height: auto;
-  object-fit: cover;
-  transition: transform 0.25s ease;
-  width: 100%;
-}
-
-.sf-img:hover {
-  transform: scale(1.02);
-}
-
-.sf-left .sf-copy {
-  order: 1;
-}
-
-.sf-left .sf-media {
-  order: 0;
-}
-
-.sf-media {
-  box-sizing: border-box;
-  width: 100%;
-}
-
-.sf-media-link {
-  border-radius: var(--radius-md, 8px);
-  display: block;
-  overflow: hidden;
-}
-
-.sf-right .sf-copy {
-  order: 0;
-}
-
-.sf-right .sf-media {
-  order: 1;
+.hero-text p {
+  color: var(--slate-600);
+  font-size: 1.125rem;
+  line-height: 1.65;
+  margin: 0 0 1.5rem 0;
+  max-width: 600px;
 }
 
 .sf-text {
-  color: var(--slate-700, #334155);
+  color: var(--slate-700, #082230);
   font-size: 1rem;
   line-height: 1.6;
   margin: 0;
@@ -201,7 +233,7 @@
 }
 
 .sf-title {
-  color: var(--slate-900, #0f172a);
+  color: var(--slate-900, #0b2a3c);
   font-size: clamp(1.35rem, 2vw + 0.5rem, 2rem);
   font-weight: 800;
   letter-spacing: -0.02em;
@@ -210,14 +242,18 @@
   text-align: left;
 }
 
-.sql-buttons-wrap {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  justify-content: flex-start;
-  margin-top: 1rem;
+/* =========================================================
+   6. UTILITIES
+   ========================================================= */
+
+.wrap-anywhere {
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
+
+/* =========================================================
+   7. MEDIA QUERIES (@media)
+   ========================================================= */
 
 @media (max-width: 768px) {
   .hero-container,
@@ -233,6 +269,12 @@
     padding: 1.5rem 1.25rem;
   }
 
+  .hero-image-float {
+    float: none;
+    margin: 0 auto 1.25rem auto;
+    width: 100%;
+  }
+
   .hero-text,
   .hero-copy-text {
     flex: 1 1 100%;
@@ -246,17 +288,5 @@
   .sf-grid {
     gap: 2.5rem;
     grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 600px) {
-  .sql-buttons-wrap {
-    align-items: stretch;
-    flex-direction: column;
-    gap: 0.5rem;
-  }
-
-  .sql-buttons-wrap .button {
-    width: 100%;
   }
 }

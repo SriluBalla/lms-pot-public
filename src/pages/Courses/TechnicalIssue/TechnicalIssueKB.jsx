@@ -1,10 +1,7 @@
 import HeroSimple from "@/components/Course/HeroSimple";
 import Layout from "@components/Layout/Layout";
-import HeroHeading from "@/components/Course/Heading";
+import Heading from "@/components/Course/Heading";
 import { useNavigate } from "react-router-dom";
-
-// import "@styles/Course/Course.css"; 
-
 
 const TechnicalIssueKB = () => {
   const navigate = useNavigate();
@@ -34,7 +31,7 @@ const TechnicalIssueKB = () => {
           role="main"
           aria-labelledby="knowledge-paths"
         >
-          <HeroHeading
+          <Heading
             heading="Technical Issue - Knowledge Paths"
             id="technical-issue-heading"
             dataTestId="heading-technical-issue"

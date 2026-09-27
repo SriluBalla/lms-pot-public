@@ -1,0 +1,67 @@
+/* Card shell */
+.sf {
+  background-color: var(--surface-bg, #ffffff);
+  border: 1px solid var(--slate-200, #e2e8f0);
+  border-radius: 10px;
+  box-sizing: border-box;
+  margin: 1.5rem auto;
+  max-width: 1200px;
+  padding: 1.5rem 2rem;
+  width: 100%;
+}
+
+/* Accent borders to match your alternating pattern */
+.sf.lite-blue-r {
+  border-right: 4px solid #0a8bb7;
+}
+
+.sf.blue {
+  border-left: 4px solid #0a8bb7;
+}
+
+/* Two-column split */
+.sf-grid {
+  align-items: center;
+  box-sizing: border-box;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .sf-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Alternating ordering */
+.sf-left .sf-media { order: 1; }
+.sf-left .sf-copy  { order: 2; }
+.sf-right .sf-copy { order: 1; }
+.sf-right .sf-media{ order: 2; }
+
+/* Image bounding */
+.sf-media {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  max-width: 480px;
+  width: 100%;
+}
+
+.sf-img {
+  border-radius: 8px;
+  display: block;
+  height: auto;
+  max-height: 320px;
+  max-width: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.sf-copy {
+  box-sizing: border-box;
+  min-width: 0;
+  width: 100%;
+}

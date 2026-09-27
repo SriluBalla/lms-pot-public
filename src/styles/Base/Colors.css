@@ -1,13 +1,33 @@
 /* =========================================================
-   styles/Base/Colors.css
-   Standalone Diagnostic Accents & Modular Tints
+   src/styles/Base/Colors.css
+   Semantic Color Utility Tokens & LMS Surface Accents
    ========================================================= */
 
+/* 1. Universal Monochromatic Surfaces */
+.bg-black,
+.black {
+  background-color: var(--slate-900, #0f172a);
+  color: var(--surface-bg, #ffffff);
+}
+
+.bg-white,
+.white {
+  background-color: var(--surface-bg, #ffffff);
+  color: var(--text-main, #0f172a);
+}
+
+.bg-poem,
+.bgPoem {
+  background-color: var(--surface-bg, #ffffff);
+  border-right: 4px solid var(--slate-900, #0f172a);
+}
+
+/* 2. LMS Curriculum Surface Tints */
 .auth-course {
   background-color: #fef3c7;
   border-bottom: 3px solid #b45309;
   border-left: 4px solid #d97706;
-  border-radius: var(--radius-sm, 6px);
+  border-radius: 6px;
   margin: 0.5rem 0;
   padding: 1rem;
 }
@@ -17,61 +37,19 @@
   border-left: 4px solid #059669;
 }
 
-.bg-black,
-.black {
-  background-color: var(--slate-900, #0f172a);
-  color: var(--surface-bg, #ffffff);
-}
-
-.bg-poem,
-.bgPoem {
-  background-color: var(--surface-bg, #ffffff);
-  border-right: 4px solid var(--slate-900, #0f172a);
-}
-
-.bg-white,
-.head-color {
-  background-color: var(--surface-bg, #ffffff);
-  color: var(--text-main, #0f172a);
-}
-
-.blue,
-.lite-blue {
-  --card-accent: var(--brand-blue, #0a8bb7);
-  background-color: var(--blue-surface, #e0f2fe);
-  border-left: 4px solid var(--brand-blue, #0a8bb7);
-}
-
-.blue-c {
-  --card-accent: var(--brand-blue, #0a8bb7);
-  border-color: var(--brand-blue, #0a8bb7);
-}
-
-.blue-r,
-.lite-blue-r {
-  --card-accent: var(--brand-blue, #0a8bb7);
-  background-color: var(--blue-surface-lite, #f0f9ff);
-  border-right: 4px solid var(--brand-blue, #0a8bb7);
-}
-
-.brown-c {
-  --card-accent: #78350f;
-  border-color: #78350f;
-}
-
 .check-course,
 .check-list {
   background-color: #fefce8;
   border-bottom: 3px solid #ca8a04;
   border-left: 4px solid #eab308;
-  border-radius: var(--radius-sm, 6px);
+  border-radius: 6px;
   margin: 0.5rem 0;
   padding: 1rem;
 }
 
 .course-color {
-  background-color: var(--brand-blue-surface, #e6f7fa);
-  border-left: 4px solid var(--brand-blue, #0a8bb7);
+  background-color: var(--brand-blue-surface, #add7de);
+  border-left: 4px solid var(--brand-blue, #4fc4eb);
 }
 
 .dont,
@@ -85,17 +63,6 @@
   border-left: 4px solid #7c3aed;
 }
 
-.green {
-  --card-accent: #10b981;
-  background-color: #ecfdf5;
-  border-left: 4px solid #10b981;
-}
-
-.green-c {
-  --card-accent: #10b981;
-  border-color: #10b981;
-}
-
 .guiding-principle {
   background-color: #f0fdf4;
   border-left: 4px solid #16a34a;
@@ -105,7 +72,7 @@
   background-color: #f0fdf4;
   border-bottom: 3px solid #15803d;
   border-left: 4px solid #16a34a;
-  border-radius: var(--radius-sm, 6px);
+  border-radius: 6px;
   margin: 0.5rem 0;
   padding: 1rem;
 }
@@ -115,55 +82,22 @@
   background-color: #fef2f2;
   border-bottom: 3px solid #991b1b;
   border-left: 4px solid #dc2626;
-  border-radius: var(--radius-sm, 6px);
+  border-radius: 6px;
   margin: 0.5rem 0;
   padding: 1rem;
 }
 
-.orange {
-  --card-accent: #f97316;
-  background-color: #fff7ed;
-  border-left: 4px solid #f97316;
-}
-
 .pro-tip {
-  background-color: var(--slate-50, #f8fafc);
+  background-color: #f8fafc;
   border-left: 4px solid var(--brand-blue, #0a8bb7);
-  border-radius: var(--radius-sm, 6px);
+  border-radius: 6px;
   margin: 0.5rem 0;
   padding: 1rem;
 }
 
 .prsn {
   background-color: #f0fdf4;
-  border-left: 4px solid #16a34a;
-}
-
-.purple,
-.violet {
-  --card-accent: #8b5cf6;
-  background-color: #f5f3ff;
-  border-left: 4px solid #8b5cf6;
-}
-
-.purple-c {
-  --card-accent: #8b5cf6;
-  border-color: #8b5cf6;
-}
-
-.red {
-  --card-accent: #ef4444;
-  background-color: #fef2f2;
-  border-left: 4px solid #ef4444;
-}
-
-.red-c {
-  --card-accent: #ef4444;
-  border-color: #ef4444;
-}
-
-.side-lite-blue-r {
-  border-right: 4px solid var(--brand-blue, #0a8bb7);
+  border-right: 4px solid #16a34a;
 }
 
 .sql-color {
@@ -172,13 +106,92 @@
   border-left: 4px solid #16a34a;
 }
 
+/* 3. Directional Status Accent Bars (Left & Right) */
+/* Left Border Accents */
+.blue {
+  background-color: #e0f2fe;
+  border-left: 4px solid #0284c7;
+  border-radius: var(--radius-lg, 12px);
+  margin: 0.5rem 0;
+  padding: 1rem;
+}
+
+.lite-blue {
+  background-color: #f0f9ff;
+  border-left: 4px solid #38bdf8;
+  border-radius: var(--radius-lg, 12px);
+  margin: 0.5rem 0;
+  padding: 1rem;
+}
+
+/* Right Border Accents */
+.blue-r {
+  background-color: #e0f2fe;
+  border-right: 4px solid #0284c7;
+  border-radius: var(--radius-lg, 12px);
+  margin: 0.5rem 0;
+  padding: 1rem;
+}
+
+.lite-blue-r {
+  background-color: #f0f9ff;
+  border-right: 4px solid #38bdf8;
+  border-radius: var(--radius-lg, 12px);
+  margin: 0.5rem 0;
+  padding: 1rem;
+}
+
+.green {
+  background-color: #ecfdf5;
+  border-left: 4px solid #10b981;
+}
+
+.orange {
+  background-color: #fff7ed;
+  border-left: 4px solid #f97316;
+}
+
+.purple,
+.violet {
+  background-color: #f5f3ff;
+  border-left: 4px solid #8b5cf6;
+}
+
+.red {
+  background-color: #fef2f2;
+  border-left: 4px solid #ef4444;
+}
+
+.side-lite-blue-r {
+  border-right: 4px solid var(--brand-blue, #0a8bb7);
+}
+
 .yellow {
-  --card-accent: #f59e0b;
   background-color: #fefce8;
   border-left: 4px solid #f59e0b;
 }
 
+/* 4. Column Diagnostic Border Accents (HeroColumn Hooks) */
+.blue-c {
+  border-color: var(--brand-blue, #0a8bb7);
+}
+
+.brown-c {
+  border-color: #78350f;
+}
+
+.green-c {
+  border-color: #10b981;
+}
+
+.purple-c {
+  border-color: #8b5cf6;
+}
+
+.red-c {
+  border-color: #ef4444;
+}
+
 .yellow-c {
-  --card-accent: #f59e0b;
   border-color: #f59e0b;
 }

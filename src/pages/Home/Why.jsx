@@ -1,24 +1,44 @@
 import Layout from "@components/Layout/Layout";
 import HeroSimple from "@components/Course/HeroSimple";
-import "@styles/main.css";
+import Heading from "@components/Course/Heading";
+import { Link } from "react-router-dom";
+// import "@styles/main.css";
+import "@styles/Base/Card.css";
 
 const Why = () => {
   return (
     <Layout
       title="Why do we need a POT"
-      description="Why do we need a Product Owner in Test, while we have a role of Quality Assurance anaylst or Tester already available"
+      heading="Why do we need a POT"
+      description="Why do we need a Product Owner in Test, while we have a role of Quality Assurance analyst or Tester already available"
       keywords={[
         "Quality Assurance",
         "Product Owner in Test",
         "Quality Control",
       ]}
     >
-      <div className="body__outline">
-        <div className="main-body">
+      <div
+        className="body__outline"
+        id="why-pot-page"
+        data-testid="why-pot"
+        aria-label="Why Product Owner in Test"
+      >
+        <div
+          className="main-body"
+          role="main"
+          aria-labelledby="why-pot-heading"
+        >
+          <Heading
+            heading="QA Challenges and the Need for a Product Owner in Test"
+            id="why-pot-heading"
+            dataTestId="heading-why-pot"
+          />
+
           <HeroSimple
             id="rethink-role"
-            aria-labelledby="rethink-role"
-            imageSrc={`images/why/qcBefore.png`}
+            dataTestId="rethink-role"
+            imageSrc="images/why/qcBefore.png"
+            imagePosition="right"
             colorClass="lite-blue-r"
             imageAlt="Quality Control in manufacturing and other sectors"
             heading="Rethinking the Testing Role in Software Development"
@@ -34,8 +54,8 @@ const Why = () => {
               specific needs and requirements. Following research and
               development, prototypes are tested by beta customers. Once the
               product enters the manufacturing phase, the Quality Assurance (QA)
-              team steps in with a checklist to evaluate the product based on a
-              resources provided, time line and expected product quality.
+              team steps in with a checklist to evaluate the product based on
+              resources provided, timelines, and expected product quality.
             </p>
             <p>
               In manufacturing, the primary focus is on the product. An entire
@@ -49,7 +69,7 @@ const Why = () => {
               every feature, element, integration, and schema. Unlike
               manufacturing, where products are mass-produced in batches with
               proven requirements, software is developed one time only, often
-              without extensive R&D or prototyping. Consequently, traditional
+              without extensive R&amp;D or prototyping. Consequently, traditional
               manufacturing processes have been inadequate for software
               development for decades.
             </p>
@@ -57,8 +77,8 @@ const Why = () => {
 
           <HeroSimple
             id="automation"
-            aria-labelledby="automation"
-            imageSrc={`images/why/automation.png`}
+            dataTestId="automation"
+            imageSrc="images/why/automation.png"
             imagePosition="left"
             colorClass="blue"
             imageAlt="Automation is a tool that does what you tell it to do"
@@ -76,8 +96,8 @@ const Why = () => {
 
           <HeroSimple
             id="standardization"
-            aria-labelledby="standardization"
-            imageSrc={`images/why/tc_confusion.png`}
+            dataTestId="standardization"
+            imageSrc="images/why/tc_confusion.png"
             imagePosition="right"
             colorClass="lite-blue-r"
             imageAlt="It is hard to understand someone else's test cases or bug reports"
@@ -94,8 +114,8 @@ const Why = () => {
 
           <HeroSimple
             id="process-confusion"
-            aria-labelledby="process-confusion"
-            imageSrc={`images/why/redGreen.png`}
+            dataTestId="process-confusion"
+            imageSrc="images/why/redGreen.png"
             imagePosition="left"
             colorClass="blue"
             imageAlt="Can't understand test cases"
@@ -111,8 +131,8 @@ const Why = () => {
 
           <HeroSimple
             id="final-step"
-            aria-labelledby="final-step"
-            imageSrc={`images/why/finalStep.png`}
+            dataTestId="final-step"
+            imageSrc="images/why/finalStep.png"
             imagePosition="right"
             colorClass="lite-blue-r"
             imageAlt="QA is seen as bug catchers and a final step"
@@ -128,8 +148,8 @@ const Why = () => {
 
           <HeroSimple
             id="tickets"
-            aria-labelledby="tickets"
-            imageSrc={`images/why/chimera.png`}
+            dataTestId="tickets"
+            imageSrc="images/why/chimera.png"
             imagePosition="left"
             colorClass="blue"
             imageAlt="Living in the tickets and stories"
@@ -144,8 +164,8 @@ const Why = () => {
 
           <HeroSimple
             id="marginalized"
-            aria-labelledby="marginalized"
-            imageSrc={`images/why/testBefore.png`}
+            dataTestId="marginalized"
+            imageSrc="images/why/testBefore.png"
             imagePosition="right"
             colorClass="lite-blue-r"
             imageAlt="We are still expected to document test cases to something that is not yet built"
@@ -162,8 +182,8 @@ const Why = () => {
 
           <HeroSimple
             id="scapegoat"
-            aria-labelledby="scapegoat"
-            imageSrc={`images/why/scapegoat.png`}
+            dataTestId="scapegoat"
+            imageSrc="images/why/scapegoat.png"
             imagePosition="left"
             colorClass="blue"
             imageAlt="QA is scapegoat"
@@ -178,8 +198,8 @@ const Why = () => {
 
           <HeroSimple
             id="org-understanding"
-            aria-labelledby="org-understanding"
-            imageSrc={`images/why/bomb.png`}
+            dataTestId="org-understanding"
+            imageSrc="images/why/bomb.png"
             imagePosition="right"
             colorClass="lite-blue-r"
             imageAlt="No one listens to the Tester"
@@ -194,8 +214,8 @@ const Why = () => {
 
           <HeroSimple
             id="impact"
-            aria-labelledby="impact"
-            imageSrc={`images/why/blameQA.png`}
+            dataTestId="impact"
+            imageSrc="images/why/blameQA.png"
             imagePosition="left"
             colorClass="blue"
             imageAlt="The blame game"
@@ -211,8 +231,8 @@ const Why = () => {
 
           <HeroSimple
             id="new-role"
-            aria-labelledby="new-role"
-            imageSrc={`images/why/HappyPots_Blue.png`}
+            dataTestId="new-role"
+            imageSrc="images/why/HappyPots_Blue.png"
             imagePosition="right"
             colorClass="lite-blue-r"
             imageAlt="The answer is Product Owner in Test"
@@ -226,9 +246,8 @@ const Why = () => {
             </p>
             <p>
               Introducing{" "}
-              <a href="/product-owner-in-test.html">Product Owner in Test</a> —
-              a role designed to illuminate the product for the entire
-              organization.
+              <Link to="/qa-to-pot">Product Owner in Test</Link> — a role
+              designed to illuminate the product for the entire organization.
             </p>
           </HeroSimple>
         </div>
