@@ -13,7 +13,7 @@ function CCData() {
                 heading="Data Criteria: Avoiding Hard-Coded Debt"
                 headingLevel="h1"
                 id="data-criteria"
-            >
+            />
 
             <CourseContent
                 imageSrc={`images/lms/checkcase/data/Data-Criteria.png`}

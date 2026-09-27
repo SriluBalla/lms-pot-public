@@ -10,7 +10,7 @@ function DataInIssue() {
   return (
     <>
       
-      <HeroHeading
+      <CourseContent
         heading="📊 Data in Issue Tickets"
         id="test-data-in-tickets"
       >

@@ -10,8 +10,7 @@ function IssueName() {
     <>
       
 
-      <CourseContent
-        colorClass="head-color"
+      <heading
         heading="Name, Title, Summary"
         headingLevel="h1"
         id="name-title-head"

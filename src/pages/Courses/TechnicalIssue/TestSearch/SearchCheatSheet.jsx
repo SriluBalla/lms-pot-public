@@ -25,7 +25,6 @@ function SearchCheatSheet() {
         data-testid="article--cheat-final-checklist"
       >
         <Heading
-          
           heading="📝 Issue Ticket Documentation Cheat Sheet"
           headingLevel="h2"
           id="issue-ticket-cheat-sheet"

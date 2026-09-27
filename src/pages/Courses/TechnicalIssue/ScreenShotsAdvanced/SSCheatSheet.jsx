@@ -16,9 +16,10 @@ function ScreenshotsCheatSheetAdvanced() {
 
       <article className="pcs-content" id="cheat-screenshots-advanced">
         {/* Title */}
-        <Heading
+        <CourseContent
           heading="📸 Advanced Screenshots Cheat Sheet"
           headingLevel="h1"
+          colorClass="white"
           id="ss-adv-title"
         >
           <p>

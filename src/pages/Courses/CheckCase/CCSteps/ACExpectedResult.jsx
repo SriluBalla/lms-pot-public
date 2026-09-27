@@ -14,7 +14,7 @@ function ACExpectedResult() {
         heading="Expected Results: Action Steps"
         headingLevel="h1"
         id="expected-results-head"
-      >
+      / >
 
       <CourseContent 
       imageSrc={`images/lms/checkcase/steps/ExpectedResults.png`}
