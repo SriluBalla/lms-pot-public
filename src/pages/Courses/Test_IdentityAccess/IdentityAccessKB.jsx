@@ -1,6 +1,6 @@
-import HeroSimple from "@hero/HeroSimple";
+import HeroSimple from "@/components/Course/HeroSimple";
 import Layout from "@components/Layout/Layout";
-import HeroHeading from "@hero/HeroHeading";
+import HeroHeading from "@/components/Course/Heading";
 import { useNavigate } from "react-router-dom";
 import "@styles/Course/Hero.css";
 

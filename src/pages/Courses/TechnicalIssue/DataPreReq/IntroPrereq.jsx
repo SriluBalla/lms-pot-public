@@ -1,7 +1,7 @@
-import CourseContent from "@hero/CourseContent";
-import HeroTable from "@hero/HeroTable";
-import IssueExample from "@hero/IssueExample";
-import PrsnUttar from "@hero/PrsnUttar";
+import CourseContent from "@/components/Course/CourseContent";
+import HeroTable from "@/components/Course/HeroTable";
+import IssueExample from "@/components/Course/IssueExample";
+import PrsnUttar from "@/components/Course/PrsnUttar";
 import "@styles/Perm/Print.css";
 import { memo } from "react";
 

@@ -19,7 +19,7 @@
 
    "paths": {
       "@/*": ["src/*"], 
-      "@hero/*": ["src/components/Hero/*"]
+      "@hero/*": ["src/components/Course/*"]
     },
     // --- END: Path Mapping for Custom Aliases ---
     

@@ -1,5 +1,5 @@
-import HeroPrinciple from "@components/Hero/HeroPrinciple";
-import TextHero from "@components/Hero/HeroText";
+import HeroPrinciple from "@components/Course/Principle";
+import TextHero from "@components/Course/HeroText";
 import Layout from "@components/Layout/Layout";
 import "@styles/main.css";
 

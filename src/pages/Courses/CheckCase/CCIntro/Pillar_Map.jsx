@@ -1,7 +1,7 @@
-import CourseContent from "@hero/CourseContent";
-import PrsnUttar from "@hero/PrsnUttar";
-import HeroTable from "@hero/HeroTable";
-import Callout from "@hero/Callout";
+import CourseContent from "@/components/Course/CourseContent";
+import PrsnUttar from "@/components/Course/PrsnUttar";
+import HeroTable from "@/components/Course/HeroTable";
+import Callout from "@/components/Course/Callout";
 import { memo } from "react";
 
 function PillarMap() {

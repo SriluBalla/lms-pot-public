@@ -1,5 +1,5 @@
-import CourseContent from "@hero/CourseContent";
-import PrsnUttar from "@hero/PrsnUttar";
+import CourseContent from "@/components/Course/CourseContent";
+import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
 const BASE = import.meta.env.BASE_URL;

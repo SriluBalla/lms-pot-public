@@ -1,5 +1,5 @@
-import CourseContent from "@hero/CourseContent";
-import HeroTable from "@hero/HeroTable";
+import CourseContent from "@/components/Course/CourseContent";
+import HeroTable from "@/components/Course/HeroTable";
 import "@styles/Perm/Print.css";
 import { memo } from "react";
 

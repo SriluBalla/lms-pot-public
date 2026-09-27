@@ -1,6 +1,6 @@
-import Callout from "@hero/Callout";
-import CourseContent from "@hero/CourseContent";
-import HeroTable from "@hero/HeroTable";
+import Callout from "@/components/Course/Callout";
+import CourseContent from "@/components/Course/CourseContent";
+import HeroTable from "@/components/Course/HeroTable";
 import { memo } from "react";
 const BASE = import.meta.env.BASE_URL;
 

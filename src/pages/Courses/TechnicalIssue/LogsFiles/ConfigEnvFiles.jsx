@@ -1,7 +1,7 @@
-import Callout from "@hero/Callout";
-import CourseContent from "@hero/CourseContent";
-import IssueExample from "@hero/IssueExample";
-import PrsnUttar from "@hero/PrsnUttar";
+import Callout from "@/components/Course/Callout";
+import CourseContent from "@/components/Course/CourseContent";
+import IssueExample from "@/components/Course/IssueExample";
+import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
 function ConfigEnvFiles() {

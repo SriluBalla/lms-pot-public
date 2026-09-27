@@ -1,7 +1,7 @@
-import CourseContent from "@hero/CourseContent";
-import Callout from "@hero/Callout";
-import HeroTable from "@hero/HeroTable";
-import PrsnUttar from "@hero/PrsnUttar";
+import CourseContent from "@/components/Course/CourseContent";
+import Callout from "@/components/Course/Callout";
+import HeroTable from "@/components/Course/HeroTable";
+import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
 function CheckCaseIntro() {

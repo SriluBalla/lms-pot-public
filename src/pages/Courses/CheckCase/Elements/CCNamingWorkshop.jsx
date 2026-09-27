@@ -1,7 +1,7 @@
-import CourseContent from "@hero/CourseContent";
-import Callout from "@hero/Callout";
-import HeroTable from "@hero/HeroTable";
-import HeroColumn from "@hero/HeroColumn";
+import CourseContent from "@/components/Course/CourseContent";
+import Callout from "@/components/Course/Callout";
+import HeroTable from "@/components/Course/HeroTable";
+import HeroColumn from "@/components/Course/Columns";
 import { memo } from "react";
 
 function CCNamingWorkshop() {

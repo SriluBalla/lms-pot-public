@@ -1,6 +1,6 @@
-import CourseContent from "@hero/CourseContent";
-import HeroColumn from "@hero/HeroColumn";
-import HeroTable from "@hero/HeroTable";
+import CourseContent from "@/components/Course/CourseContent";
+import HeroColumn from "@/components/Course/Columns";
+import HeroTable from "@/components/Course/HeroTable";
 const BASE = import.meta.env.BASE_URL;
 
 export default function Extra() {

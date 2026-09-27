@@ -1,6 +1,6 @@
-import CourseContent from "@hero/CourseContent";
-import HeroColumn from "@hero/HeroColumn";
-import Callout from "@hero/Callout";
+import CourseContent from "@/components/Course/CourseContent";
+import HeroColumn from "@/components/Course/Columns";
+import Callout from "@/components/Course/Callout";
 import { memo } from "react";
 
 function DiagnosticMissionControl() {

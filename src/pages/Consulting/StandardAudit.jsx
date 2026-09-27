@@ -1,11 +1,11 @@
 import React, { memo } from "react";
 import { Link } from "react-router-dom";
 import Layout from "@components/Layout/Layout";
-import CourseContent from "@hero/CourseContent";
-import HeroColumn from "@hero/HeroColumn";
-import HeroTable from "@hero/HeroTable";
-import PrsnUttar from "@hero/PrsnUttar";
-import Callout from "@hero/Callout";
+import CourseContent from "@/components/Course/CourseContent";
+import HeroColumn from "@/components/Course/Columns";
+import HeroTable from "@/components/Course/HeroTable";
+import PrsnUttar from "@/components/Course/PrsnUttar";
+import Callout from "@/components/Course/Callout";
 import "@styles/main.css";
 
 function StandardAudit() {

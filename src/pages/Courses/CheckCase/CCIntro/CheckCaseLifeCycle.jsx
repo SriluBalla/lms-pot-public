@@ -1,6 +1,6 @@
-import CourseContent from "@hero/CourseContent";
-import Callout from "@hero/Callout";
-import PrsnUttar from "@hero/PrsnUttar";
+import CourseContent from "@/components/Course/CourseContent";
+import Callout from "@/components/Course/Callout";
+import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
 function CheckCaseLifeCycle() {

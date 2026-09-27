@@ -1,4 +1,4 @@
-// src/components/Hero/PrsnUttar.jsx
+// src/components/Course/PrsnUttar.jsx
 import "@styles/Course/Hero.css"; // reuse same base styles
 
 export default function PrsnUttar({

@@ -1,5 +1,5 @@
 import { memo } from "react";
-import CourseContent from "@hero/CourseContent";
+import CourseContent from "@/components/Course/CourseContent";
 
 function StoryLoginSSO() {
   return (

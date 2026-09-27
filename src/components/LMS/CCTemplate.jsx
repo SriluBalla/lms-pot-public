@@ -1,5 +1,5 @@
 // src/pages/CheckCase/sections/Template.jsx
-import HeroTable from "@hero/HeroTable";
+import HeroTable from "@/components/Course/HeroTable";
 
 export default function CCTemplate() {
   return (

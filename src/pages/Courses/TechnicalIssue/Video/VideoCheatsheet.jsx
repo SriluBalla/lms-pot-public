@@ -1,6 +1,6 @@
 import PrintButton from "@components/Button/PrintButton";
-import Callout from "@hero/Callout";
-import CourseContent from "@hero/CourseContent";
+import Callout from "@/components/Course/Callout";
+import CourseContent from "@/components/Course/CourseContent";
 import "@styles/Perm/Print.css";
 import { memo } from "react";
 

@@ -1,4 +1,4 @@
-import HeroHeading from "@components/Hero/HeroHeading";
+import HeroHeading from "@components/Course/Heading";
 import TableOfContents from "@components/LMS/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";

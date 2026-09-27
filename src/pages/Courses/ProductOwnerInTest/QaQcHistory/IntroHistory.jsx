@@ -1,5 +1,5 @@
-import CourseContent from "@hero/CourseContent";
-import HeroTable from "@hero/HeroTable";
+import CourseContent from "@/components/Course/CourseContent";
+import HeroTable from "@/components/Course/HeroTable";
 const BASE = import.meta.env.BASE_URL;
 
 export default function Introduction() {

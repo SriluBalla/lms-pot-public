@@ -1,6 +1,6 @@
 import PrintButton from "@components/Button/PrintButton";
-import Callout from "@hero/Callout";
-import HeroTable from "@hero/HeroTable";
+import Callout from "@/components/Course/Callout";
+import HeroTable from "@/components/Course/HeroTable";
 import { memo } from "react";
 
 const BASE = import.meta.env.BASE_URL;

@@ -1,10 +1,10 @@
 import PrintButton from "@components/Button/PrintButton";
-import Callout from "@hero/Callout";
-import CourseContent from "@hero/CourseContent";
-import IssueExample from "@hero/IssueExample";
-import HeroColumn from "@hero/HeroColumn";
-import HeroTable from "@hero/HeroTable";
-import PrsnUttar from "@hero/PrsnUttar";
+import Callout from "@/components/Course/Callout";
+import CourseContent from "@/components/Course/CourseContent";
+import IssueExample from "@/components/Course/IssueExample";
+import HeroColumn from "@/components/Course/Columns";
+import HeroTable from "@/components/Course/HeroTable";
+import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
 function SampleCourse() {

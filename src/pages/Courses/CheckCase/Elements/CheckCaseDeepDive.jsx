@@ -1,8 +1,8 @@
-import CourseContent from "@hero/CourseContent";
-import HeroColumn from "@hero/HeroColumn";
-import HeroTable from "@hero/HeroTable";
-import Callout from "@hero/Callout";
-import IssueExample from "@hero/IssueExample";
+import CourseContent from "@/components/Course/CourseContent";
+import HeroColumn from "@/components/Course/Columns";
+import HeroTable from "@/components/Course/HeroTable";
+import Callout from "@/components/Course/Callout";
+import IssueExample from "@/components/Course/IssueExample";
 import { memo } from "react";
 
 function CheckCaseDeepDive() {

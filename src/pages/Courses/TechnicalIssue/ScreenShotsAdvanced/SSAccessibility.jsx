@@ -1,6 +1,6 @@
-import Callout from "@hero/Callout";
-import CourseContent from "@hero/CourseContent";
-import PrsnUttar from "@hero/PrsnUttar";
+import Callout from "@/components/Course/Callout";
+import CourseContent from "@/components/Course/CourseContent";
+import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
 function SSAccessibility() {

@@ -1,4 +1,4 @@
-// components/Hero/HeroColumn.jsx
+// components/Course/Columns.jsx
 import "@styles/Base/Colors.css";
 import "@styles/Course/Column.css";
 import React from "react";

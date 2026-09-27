@@ -1,6 +1,6 @@
 import TableOfContents from "@components/LMS/TableOfContents";
 import Layout from "@components/Layout/Layout";
-import HeroHeading from "@hero/HeroHeading";
+import HeroHeading from "@/components/Course/Heading";
 import { useScrollRestore } from "@hook/useScrollRestore";
 import "@styles/main.css";
 import { ScreenShotsAllFiles } from "./01_ScreenShotsAllFiles";

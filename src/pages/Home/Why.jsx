@@ -1,5 +1,5 @@
 import Layout from "@components/Layout/Layout";
-import HeroSimple from "@hero/HeroSimple";
+import HeroSimple from "@/components/Course/HeroSimple";
 import "@styles/main.css";
 
 const Why = () => {

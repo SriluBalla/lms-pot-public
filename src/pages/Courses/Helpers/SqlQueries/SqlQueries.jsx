@@ -1,5 +1,5 @@
-import HeroHeading from "@components/Hero/HeroHeading";
-import CourseSnippet from "@hero/CourseSnippet";
+import HeroHeading from "@components/Course/Heading";
+import CourseSnippet from "@/components/Course/CourseSnippet";
 import { memo } from "react";
 const BASE = import.meta.env.BASE_URL;
 

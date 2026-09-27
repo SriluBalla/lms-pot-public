@@ -1,4 +1,4 @@
-import CourseContent from "@hero/CourseContent";
+import CourseContent from "@/components/Course/CourseContent";
 import "@styles/Perm/Print.css";
 import { memo } from "react";
 

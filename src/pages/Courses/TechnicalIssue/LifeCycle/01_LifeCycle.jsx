@@ -1,7 +1,7 @@
 
 import TableOfContents from "@components/LMS/TableOfContents";
 import Layout from "@components/Layout/Layout";
-import HeroHeading from "@hero/HeroHeading";
+import HeroHeading from "@/components/Course/Heading";
 import { useScrollRestore } from "@hook/useScrollRestore";
 import "@styles/main.css";
 import { LifeCycleFiles } from "./01_LifeCycleAllFiles";

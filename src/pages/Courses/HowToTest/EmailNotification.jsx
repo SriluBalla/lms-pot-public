@@ -1,5 +1,5 @@
 import TicketTemplate from "@components/LMS/TicketTemplate";
-import CourseContent from "@hero/CourseContent";
+import CourseContent from "@/components/Course/CourseContent";
 
 export default function EmailNotification() {
   return (

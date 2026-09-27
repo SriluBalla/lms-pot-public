@@ -1,6 +1,6 @@
-import CourseContent from "@hero/CourseContent";
-import HeroTable from "@hero/HeroTable";
-import Callout from "@hero/Callout";
+import CourseContent from "@/components/Course/CourseContent";
+import HeroTable from "@/components/Course/HeroTable";
+import Callout from "@/components/Course/Callout";
 import TableOfContents from "@components/LMS/TableOfContents";
 import { memo } from "react";
 
