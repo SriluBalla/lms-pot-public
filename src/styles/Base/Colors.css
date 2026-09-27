@@ -1,113 +1,40 @@
 /* =========================================================
    src/styles/Base/Colors.css
-   Semantic Color Utility Tokens & LMS Surface Accents
+   Standalone Color & Tint Utilities (No Element Selectors)
    ========================================================= */
 
-/* 1. Universal Monochromatic Surfaces */
-.bg-black,
-.black {
-  background-color: var(--slate-900, #0f172a);
-  color: var(--surface-bg, #ffffff);
+/* --- 1. Accent Border Utilities --- */
+.red-c {
+  --card-accent: #ef4444;
+  border-color: #ef4444;
 }
 
-.bg-white,
-.white {
-  background-color: var(--surface-bg, #ffffff);
-  color: var(--text-main, #0f172a);
+.green-c {
+  --card-accent: #10b981;
+  border-color: #10b981;
 }
 
-.bg-poem,
-.bgPoem {
-  background-color: var(--surface-bg, #ffffff);
-  border-right: 4px solid var(--slate-900, #0f172a);
+.blue-c {
+  --card-accent: var(--brand-blue, #0284c7);
+  border-color: var(--brand-blue, #0284c7);
 }
 
-/* 2. LMS Curriculum Surface Tints */
-.auth-course {
-  background-color: #fef3c7;
-  border-bottom: 3px solid #b45309;
-  border-left: 4px solid #d97706;
-  border-radius: 6px;
-  margin: 0.5rem 0;
-  padding: 1rem;
+.yellow-c {
+  --card-accent: #f59e0b;
+  border-color: #f59e0b;
 }
 
-.best-practices {
-  background-color: #ecfdf5;
-  border-left: 4px solid #059669;
+.purple-c {
+  --card-accent: #8b5cf6;
+  border-color: #8b5cf6;
 }
 
-.check-course,
-.check-list {
-  background-color: #fefce8;
-  border-bottom: 3px solid #ca8a04;
-  border-left: 4px solid #eab308;
-  border-radius: 6px;
-  margin: 0.5rem 0;
-  padding: 1rem;
+.brown-c {
+  --card-accent: #78350f;
+  border-color: #78350f;
 }
 
-.course-color {
-  background-color: var(--brand-blue-surface, #add7de);
-  border-left: 4px solid var(--brand-blue, #4fc4eb);
-}
-
-.dont,
-.drawback {
-  background-color: #fff1f2;
-  border-left: 4px solid #e11d48;
-}
-
-.examples {
-  background-color: #f5f3ff;
-  border-left: 4px solid #7c3aed;
-}
-
-.guiding-principle {
-  background-color: #f0fdf4;
-  border-left: 4px solid #16a34a;
-}
-
-.helper-course {
-  background-color: #f0fdf4;
-  border-bottom: 3px solid #15803d;
-  border-left: 4px solid #16a34a;
-  border-radius: 6px;
-  margin: 0.5rem 0;
-  padding: 1rem;
-}
-
-.issue-course,
-.issue-example {
-  background-color: #fef2f2;
-  border-bottom: 3px solid #991b1b;
-  border-left: 4px solid #dc2626;
-  border-radius: 6px;
-  margin: 0.5rem 0;
-  padding: 1rem;
-}
-
-.pro-tip {
-  background-color: #f8fafc;
-  border-left: 4px solid var(--brand-blue, #0a8bb7);
-  border-radius: 6px;
-  margin: 0.5rem 0;
-  padding: 1rem;
-}
-
-.prsn {
-  background-color: #f0fdf4;
-  border-right: 4px solid #16a34a;
-}
-
-.sql-color {
-  background-color: #f0fdf4;
-  border: 1px solid #86efac;
-  border-left: 4px solid #16a34a;
-}
-
-/* 3. Directional Status Accent Bars (Left & Right) */
-/* Left Border Accents */
+/* --- 2. Directional Container Surfaces --- */
 .blue {
   background-color: var(--blue-surface, #e0f2fe);
   border-left: 4px solid var(--brand-blue, #0284c7);
@@ -118,7 +45,6 @@
   border-left: 4px solid var(--brand-blue-lite, #38bdf8);
 }
 
-/* Right Border Accents */
 .blue-r {
   background-color: var(--blue-surface, #e0f2fe);
   border-right: 4px solid var(--brand-blue, #0284c7);
@@ -134,6 +60,16 @@
   border-left: 4px solid #10b981;
 }
 
+.red {
+  background-color: #fef2f2;
+  border-left: 4px solid #ef4444;
+}
+
+.yellow {
+  background-color: #fefce8;
+  border-left: 4px solid #f59e0b;
+}
+
 .orange {
   background-color: #fff7ed;
   border-left: 4px solid #f97316;
@@ -145,42 +81,15 @@
   border-left: 4px solid #8b5cf6;
 }
 
-.red {
-  background-color: #fef2f2;
-  border-left: 4px solid #ef4444;
+/* --- 3. Monochromatic Surfaces --- */
+.bg-black,
+.black {
+  background-color: var(--slate-900, #0f172a);
+  color: var(--surface-bg, #ffffff);
 }
 
-.side-lite-blue-r {
-  border-right: 4px solid var(--brand-blue, #0a8bb7);
+.bg-white,
+.white {
+  background-color: var(--surface-bg, #ffffff);
+  color: var(--text-main, #0f172a);
 }
-
-.yellow {
-  background-color: #fefce8;
-  border-left: 4px solid #f59e0b;
-}
-
-/* 4. Column Diagnostic Border Accents (HeroColumn Hooks) */
-.column.blue-c {
-  border-color: var(--brand-blue, #0a8bb7);
-}
-
-.column.brown-c {
-  border-color: #78350f;
-}
-
-.column.green-c {
-  border-color: #10b981;
-}
-
-.column.purple-c {
-  border-color: #8b5cf6;
-}
-
-.column.red-c {
-  border-color: #ef4444;
-}
-
-.column.yellow-c {
-  border-color: #f59e0b;
-}
-

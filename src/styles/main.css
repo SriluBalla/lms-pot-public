@@ -23,7 +23,6 @@
 
 /* 4. Course / LMS Curriculum Components */
 @import "./Course/Callout.css";
-@import "./Course/Course.css";
 @import "./Course/Card.css";
 @import "./Course/Column.css";
 @import "./Course/Hero.css";

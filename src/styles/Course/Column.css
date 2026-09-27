@@ -1,9 +1,8 @@
 /* =========================================================
-   src/styles/Course/Column.css (or Course.css)
-   Comparison Columns & Diagnostic Box Primitives
+   src/styles/Course/Column.css
+   Layout & Geometry Only — Zero Color Coupling
    ========================================================= */
 
-/* 1. Base Container (Mobile-First Stacked) */
 .comparison-columns {
   box-sizing: border-box;
   display: grid;
@@ -12,11 +11,10 @@
   width: 100%;
 }
 
-/* 2. Column Surface Card */
 .column {
-  background-color: var(--surface-bg, #f9f9f9);
+  background-color: var(--surface-bg, #ffffff);
   border: 1px solid var(--slate-200, #e2e8f0);
-  border-left: 5px solid var(--co-border, #cbd5e1);
+  border-left: 5px solid var(--card-accent, #cbd5e1);
   border-radius: var(--radius-md, 6px);
   box-sizing: border-box;
   display: flex;
@@ -31,13 +29,12 @@
   transform: translateY(-2px);
 }
 
-/* 3. Titles and Content */
 .column-title {
   color: var(--slate-900, #0f172a);
   font-size: 1.15rem;
   font-weight: 700;
   line-height: 1.3;
-  margin: 0 0 0.75rem 0;
+  margin: 1.75rem 0;
 }
 
 .column-content {
@@ -55,7 +52,6 @@
   margin-bottom: 0;
 }
 
-/* 4. Desktop View (Side-by-Side Equal Columns) */
 @media screen and (min-width: 768px) {
   .comparison-columns {
     gap: 2rem;

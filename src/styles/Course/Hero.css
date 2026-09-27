@@ -31,7 +31,7 @@
   font-family: var(--font-sans);
   gap: 2rem;
   justify-content: space-between;
-  margin: 0 auto;
+  margin: 1.75rem 0;
   max-width: 1200px;
   overflow: hidden; /* Ensures background & image floats clip to rounded corners */
   padding: 2rem 1.5rem;

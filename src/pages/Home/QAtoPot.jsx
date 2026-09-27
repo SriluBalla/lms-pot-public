@@ -19,17 +19,17 @@ const QAtoPOT = () => {
         <div className="main-body">
           <Heading
             heading="Quality Assurance vs. Product Owner in Test: What’s the Difference?"
+            description={
+              <>
+                While traditional QA roles have played a critical part in
+                software development, the introduction of the{" "}
+                <strong>Product Owner in Test (POT)</strong> represents a
+                paradigm shift. This page explores how POT differs
+                fundamentally from QA across 10 key dimensions—not just in
+                responsibilities, but in mindset, structure, and product ownership.
+              </>
+            }
           />
-          <div>
-            While traditional QA roles have played a critical part in
-            software development, the introduction of the{" "}
-            <strong>Product Owner in Test (POT)</strong> represents a
-            paradigm shift. This section explores how POT differs
-            fundamentally from QA, not just in responsibilities but in
-            mindset, structure, and product ownership.
-          </div>
-
-          
 
           <HeroTable
             heading="Key Differences Between POT and QA"
@@ -94,51 +94,40 @@ const QAtoPOT = () => {
             ]}
           />
 
-          <Heading
-            heading="Quality Assurance vs.Product Owner in Test"
-            description={
-              <>
-                A side-by-side comparison of how the Product Owner in Test
-                (POT) role fundamentally differs from traditional Quality
-                Assurance (QA) across 10 key dimensions.
-              </>
-            }
-          />
-
-          {/* EXAMPLE — Purpose & Positioning */}
+          {/* 1. Purpose & Positioning */}
           <HeroColumn
             heading="Purpose and Positioning in the SDLC"
-            colorClass="blue"
+            colorClass="lite-blue"
             columns={[
               {
                 title: "QA",
                 colorClass: "red-c",
                 content: (
-                  <>
+                  <p>
                     QA is traditionally positioned within development teams and
                     closely follows the sprint model, where tasks are defined by
                     stories or tickets. Their role is primarily reactive —
                     verifying that a feature works as intended based on
                     acceptance criteria and reporting issues found.
-                  </>
+                  </p>
                 ),
               },
               {
                 title: "POT",
                 colorClass: "green-c",
                 content: (
-                  <>
+                  <p>
                     POT, on the other hand, operates at a higher, more strategic
                     level. The POT is embedded not in a sprint, but in the
                     product’s lifecycle. The focus is not on verifying tasks,
                     but on owning and exploring the product itself.
-                  </>
+                  </p>
                 ),
               },
             ]}
           />
 
-          {/* Scope of Work */}
+          {/* 2. Scope of Work */}
           <HeroColumn
             heading="Scope of Work"
             colorClass="lite-blue"
@@ -148,81 +137,77 @@ const QAtoPOT = () => {
                 title: "Traditional QA focuses on:",
                 colorClass: "red-c",
                 content: (
-                  <>
-                    <ul>
-                      <li>Writing and executing test cases</li>
-                      <li>Logging issues</li>
-                      <li>Performing manual and automated tests</li>
-                      <li>Validating acceptance criteria</li>
-                    </ul>
-                  </>
+                  <ul>
+                    <li>Writing and executing test cases</li>
+                    <li>Logging issues</li>
+                    <li>Performing manual and automated tests</li>
+                    <li>Validating acceptance criteria</li>
+                  </ul>
                 ),
               },
               {
                 title: "Whereas the POT:",
                 colorClass: "green-c",
                 content: (
-                  <>
-                    <ul>
-                      <li>
-                        Performs exploratory testing to understand how the
-                        product truly works
-                      </li>
-                      <li>
-                        Designs “check cases” after gaining full insight into
-                        the product
-                      </li>
-                      <li>
-                        Documents comprehensive test wikis, test data guides,
-                        and system behaviors
-                      </li>
-                      <li>
-                        Demonstrates the product to stakeholders to validate
-                        readiness
-                      </li>
-                      <li>
-                        Collaborates with architects/devs to understand
-                        architecture and data flow
-                      </li>
-                    </ul>
-                  </>
+                  <ul>
+                    <li>
+                      Performs exploratory testing to understand how the
+                      product truly works
+                    </li>
+                    <li>
+                      Designs “check cases” after gaining full insight into
+                      the product
+                    </li>
+                    <li>
+                      Documents comprehensive test wikis, test data guides,
+                      and system behaviors
+                    </li>
+                    <li>
+                      Demonstrates the product to stakeholders to validate
+                      readiness
+                    </li>
+                    <li>
+                      Collaborates with architects/devs to understand
+                      architecture and data flow
+                    </li>
+                  </ul>
                 ),
               },
             ]}
           />
 
-          {/* Ownership and Independence */}
+          {/* 3. Ownership and Independence */}
           <HeroColumn
             heading="Ownership and Independence"
-            colorClass="blue"
+            colorClass="lite-blue"
             columns={[
               {
                 title: "QA",
                 colorClass: "red-c",
                 content: (
-                  <>
+                  <p>
                     QA roles typically work within bounds defined by the
                     engineering or scrum team. They may have little influence
                     over scope, release criteria, or test architecture.
-                  </>
+                  </p>
                 ),
               },
               {
                 title: "POT",
                 colorClass: "green-c",
                 content: (
-                  <>
+                  <p>
                     The POT is independent of the engineering or product team.
                     The POT owns nothing but the product — not the team, not the
                     release gates, not the tickets — just the <em>truth</em> of
                     the product.
-                  </>
+                  </p>
                 ),
               },
             ]}
           />
 
-          {/* Mindset: Checking vs. Testing */}
+          {/* 4. Mindset: Checking vs. Testing */}
           <HeroColumn
             heading="Mindset: Checking vs. Testing"
             colorClass="lite-blue"
@@ -231,66 +216,64 @@ const QAtoPOT = () => {
                 title: "QA",
                 colorClass: "red-c",
                 content: (
-                  <>
+                  <p>
                     QA often performs <em>checking</em> — validating pass/fail
                     criteria against requirements.
-                  </>
+                  </p>
                 ),
               },
               {
                 title: "POT",
                 colorClass: "green-c",
                 content: (
-                  <>
+                  <p>
                     POT performs <em>testing</em> — an exploratory, creative,
                     human activity to discover how the product behaves beyond
                     its requirements.
-                  </>
+                  </p>
                 ),
               },
             ]}
           />
 
-          {/* Documentation and Communication */}
+          {/* 5. Documentation and Communication */}
           <HeroColumn
             heading="Documentation and Communication"
-            colorClass="blue"
+            colorClass="lite-blue"
             notes="The focus is not only on recording issues, but on making the product's behavior understandable to the team, leadership, and even marketing."
             columns={[
               {
                 title: "QA",
                 colorClass: "red-c",
                 content: (
-                  <>
+                  <p>
                     QA typically writes test cases and issue reports in test
                     tools, which can be hard for others to interpret or reuse.
-                  </>
+                  </p>
                 ),
               },
               {
                 title: "POT emphasizes creating:",
                 colorClass: "green-c",
                 content: (
-                  <>
-                    <ul>
-                      <li>
-                        Check cases readable by any English-speaking team member
-                      </li>
-                      <li>
-                        Test data instructions in wikis so others can reproduce
-                        scenarios
-                      </li>
-                      <li>
-                        Product demos that walk through real user experiences
-                      </li>
-                    </ul>
-                  </>
+                  <ul>
+                    <li>
+                      Check cases readable by any English-speaking team member
+                    </li>
+                    <li>
+                      Test data instructions in wikis so others can reproduce
+                      scenarios
+                    </li>
+                    <li>
+                      Product demos that walk through real user experiences
+                    </li>
+                  </ul>
                 ),
               },
             ]}
           />
 
-          {/* Engagement with the Team */}
+          {/* 6. Engagement with the Team */}
           <HeroColumn
             heading="Engagement with the Team"
             colorClass="lite-blue"
@@ -300,66 +283,58 @@ const QAtoPOT = () => {
                 title: "QA is most efficient when brought in first",
                 colorClass: "red-c",
                 content: (
-                  <>
-                    <ul>
-                      <li>
-                        But, QA is often brought in late — after dev, before
-                        release.
-                      </li>
-                      <li>
-                        {" "}
-                        They may or may not be present in product design or
-                        architecture discussions.{" "}
-                      </li>
-                      <li>
-                        QA's focus becomes all about acceptance criteria, not
-                        the product
-                      </li>
-                    </ul>
-                  </>
+                  <ul>
+                    <li>
+                      QA is often brought in late — after dev, before release.
+                    </li>
+                    <li>
+                      They may or may not be present in product design or
+                      architecture discussions.
+                    </li>
+                    <li>
+                      QA's focus becomes all about acceptance criteria, not
+                      the product.
+                    </li>
+                  </ul>
                 ),
               },
               {
                 title: "The POT may be engaged early or late",
                 colorClass: "green-c",
                 content: (
-                  <>
-                    <ul>
-                      <li>Participate in technical walkthroughs</li>
-                      <li>
-                        Get access to APIs, databases, environments, and
-                        codebase
-                      </li>
-                      <li>Understand architectural dependencies</li>
-                      <li>
-                        Validate and challenge assumptions about how the product
-                        works
-                      </li>
-                      <li>
-                        POT focuses on the product and not so much the process
-                        or the requirements
-                      </li>
-                    </ul>
-                  </>
+                  <ul>
+                    <li>Participates in technical walkthroughs</li>
+                    <li>
+                      Gets access to APIs, databases, environments, and codebase
+                    </li>
+                    <li>Understands architectural dependencies</li>
+                    <li>
+                      Validates and challenges assumptions about how the product works
+                    </li>
+                    <li>
+                      Focuses on the product itself rather than process or tickets
+                    </li>
+                  </ul>
                 ),
               },
             ]}
           />
 
-          {/* Release Involvement */}
+          {/* 7. Release Involvement */}
           <HeroColumn
             heading="Release Involvement"
-            colorClass="blue"
+            colorClass="lite-blue"
             notes="However, POT is not a release gatekeeper — they advise, they do not decide."
             columns={[
               {
                 title: "QA",
                 colorClass: "red-c",
                 content: (
-                  <>
+                  <p>
                     While QA often checks readiness based on test passes and
-                    issue status,
-                  </>
+                    issue status, their responsibility is focused around sprint
+                    completion and ticket sign-offs.
+                  </p>
                 ),
               },
               {
@@ -383,7 +358,7 @@ const QAtoPOT = () => {
             ]}
           />
 
-          {/* Team Structure and Scaling */}
+          {/* 8. Team Structure and Scaling */}
           <HeroColumn
             heading="Team Structure and Scaling"
             colorClass="lite-blue"
@@ -419,89 +394,80 @@ const QAtoPOT = () => {
             ]}
           />
 
-          {/* Vocabulary Shift */}
+          {/* 9. Vocabulary Shift */}
           <HeroColumn
-            heading="The POT model proposes a vocabulary shift"
-            colorClass="blue"
+            heading="The POT Model Proposes a Vocabulary Shift"
+            colorClass="lite-blue"
             columns={[
               {
-                title: "QA",
+                title: "Traditional QA Terms",
                 colorClass: "red-c",
                 content: (
                   <ul>
                     <li>
-                      <strong>“Bugs”</strong> → “Issues” or “Opportunities for
-                      improvement”
+                      <strong>“Bugs”</strong> → Tactical defects
                     </li>
                     <li>
-                      <strong>“Test Cases”</strong> → “Check Cases”
+                      <strong>“Test Cases”</strong> → Rigid execution scripts
                     </li>
                     <li>
-                      <strong>“Quality Assurance”</strong> → “Quality Assistant”
+                      <strong>“Quality Assurance”</strong> → Quality Assistant (tactical execution)
                     </li>
                   </ul>
                 ),
               },
               {
-                title: "POT",
+                title: "POT Rebranding",
                 colorClass: "green-c",
                 content: (
-                  <>
-                    <h4>This rebranding helps clarify the roles:</h4>
-                    <ul>
-                      <li>
-                        <strong>QA / Quality Assistant</strong> = tactical,
-                        detail-oriented, execution-focused
-                      </li>
-                      <li>
-                        <strong>POT</strong> = strategic, product-oriented,
-                        insight-driven
-                      </li>
-                    </ul>
-                  </>
+                  <ul>
+                    <li>
+                      <strong>“Issues”</strong> → Opportunities for improvement
+                    </li>
+                    <li>
+                      <strong>“Check Cases”</strong> → Declarative product truth
+                    </li>
+                    <li>
+                      <strong>“POT”</strong> → Strategic, product-oriented, and insight-driven
+                    </li>
+                  </ul>
                 ),
               },
             ]}
           />
 
-          {/* What POT Is / Is Not */}
+          {/* 10. Role Definition */}
           <HeroColumn
-            heading="What POT Is NOT"
+            heading="Defining the Role: What POT Is and Is NOT"
             colorClass="lite-blue"
             columns={[
               {
-                title: "QA",
+                title: "What POT is NOT",
                 colorClass: "red-c",
                 content: (
-                  <>
-                    <h4>POT is not:</h4>
-                    <ul>
-                      <li>A bug/issue finder</li>
-                      <li>A validator of acceptance criteria</li>
-                      <li>A decision-maker on release or scope</li>
-                      <li>A QA manager</li>
-                      <li>A domain expert</li>
-                      <li>A gatekeeper for quality</li>
-                    </ul>
-                  </>
+                  <ul>
+                    <li>A bug/issue finder</li>
+                    <li>A validator of acceptance criteria</li>
+                    <li>A decision-maker on release or scope</li>
+                    <li>A QA manager</li>
+                    <li>A domain expert</li>
+                    <li>A gatekeeper for quality</li>
+                  </ul>
                 ),
               },
               {
-                title: "POT",
+                title: "What POT IS",
                 colorClass: "green-c",
                 content: (
-                  <>
-                    <h4>POT is:</h4>
-                    <ul>
-                      <li>A product explorer</li>
-                      <li>A quality translator</li>
-                      <li>A systems thinker</li>
-                      <li>A documentarian of truth</li>
-                      <li>
-                        A collaborative tester with software integrity as top priority
-                      </li>
-                    </ul>
-                  </>
+                  <ul>
+                    <li>A product explorer</li>
+                    <li>A quality translator</li>
+                    <li>A systems thinker</li>
+                    <li>A documentarian of truth</li>
+                    <li>
+                      A collaborative partner with software integrity as top priority
+                    </li>
+                  </ul>
                 ),
               },
             ]}
