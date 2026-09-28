@@ -29,14 +29,14 @@ const PIMatrix = () => {
             <HeroHeading colorClass="" heading="📘 Software Issue Prioritization Guide" />
 
             <div className="course-content-toc">
-              <div style={{ width: "250px", marginLeft: "1rem" }}>
+              <aside className="toc-sidebar" style={{ flex: "0 0 260px" }}>
                 <TableOfContents
                   title="📘 Software Issue Prioritization Guide"
                   containerSelector=".body__outline"
                   className="toc"
                   stickyOffset={STICKY_OFFSET}
                 />
-              </div>
+              </aside>
 
               <main className="course-content">
                 {IPMatrixAllFiles.map((Group, i) => (

@@ -3,8 +3,6 @@ import TableOfContents from "@components/LMS/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
 import "@styles/main.css";
-import "@styles/Course/Hero.css";
-import "@styles/Course/TOC.css";
 import { CCIntroAllFiles } from "./01_CCIntroAllFiles";
 
 const STICKY_OFFSET = 88;
@@ -26,12 +24,9 @@ const CCIntro = () => {
       ]}
     >
       <div className="body__outline">
-        {/* Full-width centered Lesson Banner */}
-        <div className="lesson-top-heading" style={{ width: "100%", margin: "1.5rem auto" }}>
+        <div className="main-body">
           <HeroHeading
-            align="center"
             heading="📘 Introducing the Check Case"
-            headingLevel="h1"
           />
         </div>
 

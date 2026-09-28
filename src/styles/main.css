@@ -5,6 +5,7 @@
 
 /* 1. Base Design Tokens & Elements */
 @import "./Base/Variables.css";
+@import "./Base/Shell.css";
 @import "./Base/Colors.css";
 @import "./Base/Typography.css";
 @import "./Base/Body.css";

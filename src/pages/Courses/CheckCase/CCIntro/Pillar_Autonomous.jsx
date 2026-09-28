@@ -1,4 +1,5 @@
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import HeroTable from "@/components/Course/Table";
 import Callout from "@/components/Course/Callout";
@@ -7,25 +8,26 @@ import { memo } from "react";
 function PillarAutonomous() {
     return (
         <>
-            <CourseContent
+            <Heading
                 colorClass="white"
                 heading="Pillar 2: The Pillar of Autonomy (The How)"
                 headingLevel="h1"
                 id="pillar-two-autonomy-heading"
-            >
-                <p>
-                    In the POT methodology, documentation is treated as a <strong>Technical Manual</strong>, not a list of assumptions.
-                    If the first pillar defines <em>when</em> a Check Case is born, the Pillar of Autonomy defines
-                    <strong> how it is built</strong> to ensure it stands entirely on its own.
-                </p>
-            </CourseContent>
+            />
+
+            <Callout type="info" title="The Integrate Phase" compact>
+                In the POT methodology, documentation is treated as a <strong>Technical Manual</strong>, not a list of assumptions.
+                If the first pillar defines <em>when</em> a Check Case is born, the Pillar of Autonomy defines
+                <strong> how it is built</strong> to ensure it stands entirely on its own.
+            </Callout>
 
             <CourseContent
                 imageSrc={`images/lms/checkcase/intro/PillarOfAutonomy.png`}
                 imageAlt="The Pillar of Autonomy: Independent Technical Manuals"
                 id="pillar-of-autonomy-section"
+                heading="Justified Data Foundations (The Integrate Phase)"
             >
-                <h3>Justified Data Foundations (The "Integrate" Phase)</h3>
+
                 <p>
                     An Autonomous Check Case does not rely on vague prerequisites or "magic" data that happens to be in the environment.
                     The documentation is grounded in the environment by the case itself.

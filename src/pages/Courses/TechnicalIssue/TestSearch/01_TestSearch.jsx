@@ -29,14 +29,14 @@ const TestSearch = () => {
             <HeroHeading colorClass="" heading="📘 Test, Search, Report" />
 
             <div className="course-content-toc">
-              <div style={{ width: "250px", marginLeft: "1rem" }}>
+              <aside className="toc-sidebar" style={{ flex: "0 0 260px" }}>
                 <TableOfContents
                   title="📘 Test, Search, Report"
                   containerSelector=".body__outline"
                   className="toc"
                   stickyOffset={STICKY_OFFSET}
                 />
-              </div>
+              </aside>
 
               <main className="course-content">
                 {TestSearchAllFiles.map((Group, i) => (

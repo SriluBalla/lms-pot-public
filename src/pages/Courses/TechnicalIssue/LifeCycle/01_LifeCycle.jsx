@@ -30,13 +30,13 @@ const IssueLifeCycle = () => {
             <HeroHeading colorClass="" heading="📘 Issue Life Cycle (Defect Life Cycle)" />
 
             <div className="course-content-toc">
-              <div style={{ width: "250px", marginLeft: "1rem" }}>
+              <aside className="toc-sidebar" style={{ flex: "0 0 260px" }}>
                 <TableOfContents
                   containerSelector=".body__outline"
                   className="toc"
                   stickyOffset={STICKY_OFFSET}
                 />
-              </div>
+              </aside>
 
               <main className="course-content">
                 {LifeCycleFiles.map((Group, i) => (

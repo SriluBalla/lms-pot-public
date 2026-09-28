@@ -1,21 +1,90 @@
-.qa-question {
-  color: var(--ink, var(--slate-900));
-  font-size: 1.05rem;
+/* =========================================================
+   src/styles/Course/PrsnUttar.css
+   Card-Based Question & Answer Flow
+   ========================================================= */
+
+.prsn-uttar-section {
+  border-radius: var(--radius-lg, 12px);
+  border-color: var(--brand-green, #16a34a);
+  padding: 2rem 1.5rem;
+  box-sizing: border-box;
+  margin: 2rem auto;
+  max-width: 1000px;
+  width: 100%;
+}
+
+/* Centered Section Heading */
+.prsn-uttar-main-title {
+  color: var(--slate-900, #0f172a);
+  font-family: var(--font-heading, inherit);
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0 0 1.75rem 0;
+  text-align: center;
+}
+
+/* Stack of Cards */
+.prsn-uttar-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+/* Card with same green border all around */
+.prsn-card {
+  background-color: #f0fdf4;
+  border: 1px solid #0b5d42;
+  border-left: 4px solid #0b5d42;
+  border-radius: var(--radius-md, 10px);
+  box-shadow: 0 2px 8px -2px rgba(15, 23, 42, 0.04);
+  box-sizing: border-box;
+  padding: 1.5rem 1.75rem;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.prsn-card:hover {
+  box-shadow: 0 6px 16px -4px rgba(15, 23, 42, 0.08);
+}
+
+/* Q & A Prefixes */
+.qa-prefix {
+  color: #15803d;
+  font-weight: 800;
+  margin-right: 0.25rem;
+}
+
+/* Question Header */
+.prsn-card-question {
+  color: #14532d;
+  font-family: var(--font-heading, inherit);
+  font-size: 1.15rem;
   font-weight: 700;
   line-height: 1.4;
-  margin: 0.5rem 0 0.25rem 0;
+  margin: 0 0 0.75rem 0;
 }
 
-.qa-answer {
-  color: var(--ink, var(--slate-700));
-  line-height: 1.6;
-  margin: 0 0 1.25rem 0;
+/* Answer Space */
+.prsn-card-answer {
+  color: #166534;
+  font-size: 0.975rem;
+  line-height: 1.65;
 }
 
-.qa-answer-body {
-  display: block;
-  line-height: 1.6;
-  margin-top: 0.35rem;
+.qa-answer-text {
+  display: inline;
+}
+
+.prsn-card-answer p {
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  margin: 0 0 0.75rem 0;
+}
+
+.prsn-card-answer p:last-child {
+  margin-bottom: 0;
 }
 
 /* Custom Semantic Highlight Tags */

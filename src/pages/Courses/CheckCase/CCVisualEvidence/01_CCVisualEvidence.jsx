@@ -23,22 +23,21 @@ const CCVisualEvidence = () => {
         "Software Testing",
       ]}
     >
-      <div style={{ display: "flex", alignItems: "flex-start" }}>
+  
         <div className="body__outline">
           <div className="main-body">
             <HeroHeading
-              colorClass=""
               heading="📘 Check Case Visual Evidences"
             />
 
             <div className="course-content-toc">
-              <div style={{ width: "250px", marginLeft: "1rem" }}>
+              <aside className="toc-sidebar" style={{ flex: "0 0 260px" }}>
                 <TableOfContents
                   containerSelector=".body__outline"
                   className="toc"
                   stickyOffset={STICKY_OFFSET}
                 />
-              </div>
+              </aside>
 
               <main className="course-content">
                 {CCVisualEvidenceAllFiles.map((Group, i) => (
@@ -48,7 +47,7 @@ const CCVisualEvidence = () => {
             </div>
           </div>
         </div>
-      </div>
+    
     </Layout>
   );
 };
