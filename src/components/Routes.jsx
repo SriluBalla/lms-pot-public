@@ -11,20 +11,7 @@ import TermsConditions from "@pages/Home/Footer/TermsConditions.jsx";
 import FAQ from "@pages/Home/Footer/FAQ.jsx";
 
 // 🏫 Knowledge Blocks
-import POTCourses from "@courses/POTCourses.jsx";
 import SampleCourse from "@courses/Sample/01_Sample.jsx";
-
-// 🏫 Knowledge Blocks > Product Owner in Test
-import CoreResponsibilities from "@courses/ProductOwnerInTest/CoreResponsibilities/01_CoreResponsibilities.jsx";
-import DefiningPot from "@courses/ProductOwnerInTest/DefiningPOT/01_DefiningPOT.jsx";
-import ScopeSkillsScaling from "@courses/ProductOwnerInTest/ScopeSkillsScaling/01_ScopeSkillsScaling.jsx";
-import ProductLifeCycle from "@courses/ProductOwnerInTest/ProductLifeCycle/01_ProductLife.jsx";
-import QCHistory from "@courses/ProductOwnerInTest/QaQcHistory/01_QC-History.jsx";
-
-// 🏫 Knowledge Blocks > Other Topics
-import AgileSdlc from "@courses/OtherTopics/AgileSdlc/01_AgileSdlc.jsx";
-import AgileStories from "@courses/OtherTopics/AgileStories/01_AgileStories.jsx";
-import SDLC from "@courses/OtherTopics/SDLC/01_SDLC.jsx";
 
 // 🏫 Knowledge Blocks > Technical Issue Reporting
 import TechnicalIssueKB from "@courses/TechnicalIssue/TechnicalIssueKB.jsx";
@@ -55,10 +42,6 @@ import HelperKB from "@courses/Helpers/HelperKB.jsx";
 import APIcurl from "@courses/Helpers/APICurl/01_APIcurl.jsx";
 import BrowserJS from "@courses/Helpers/BrowserJs/01_BrowserJS.jsx";
 import SqlQueries from "@courses/Helpers/SqlQueries/01_SqlQueries.jsx";
-
-// 🏫 Knowledge Blocks > Testing - Authentication
-import IdentityAccessKB from "@courses/Test_IdentityAccess/IdentityAccessKB.jsx";
-import Authentication from "@courses/Test_IdentityAccess/Authentication/01_Authentication.jsx";
 
 // 💼 Consulting Pages
 import StandardAudit from "@pages/Consulting/StandardAudit.jsx";
@@ -100,8 +83,6 @@ const routes = [
 
   // 🏫 Product Based Check Case Design
   { path: "/kb-check-case", element: <CheckCaseKB /> },
-  { path: "/check-case-product-life-cycle", element: <ProductLifeCycle /> },
-  { path: "/check-case-qc-history", element: <QCHistory /> },
   { path: "/check-case-intro", element: <CCIntro /> },
   { path: "/check-case-elements", element: <ElementsCheckCase /> },
   { path: "/check-case-steps", element: <CCSteps /> },
@@ -111,19 +92,6 @@ const routes = [
   // 🏫 Product Owner in Test Knowledge Block
   { path: "/kb-product-owner-test", element: <ProductOwnerInTest /> },
 
-  // 🏫 Product Owner in Test & Other Topics
-  { path: "/knowledge-paths", element: <POTCourses /> },
-  { path: "/sample-course", element: <SampleCourse /> },
-  { path: "/other-topics-sdlc", element: <SDLC /> },
-  { path: "/other-topics-sdlc-agile", element: <AgileSdlc /> },
-  { path: "/other-topics-agile-disaster-stories", element: <AgileStories /> },
-  { path: "/defining-pot", element: <DefiningPot /> },
-  { path: "/core-responsibilities", element: <CoreResponsibilities /> },
-  { path: "/scope-skills-scaling", element: <ScopeSkillsScaling /> },
-
-  // 🏫 Testing - Authentication
-  { path: "/kb-identity-access", element: <IdentityAccessKB /> },
-  { path: "/auth-authentication", element: <Authentication /> },
 
   // 💼 Consulting Pages
   { path: "/consulting/standard-audit", element: <StandardAudit /> },
