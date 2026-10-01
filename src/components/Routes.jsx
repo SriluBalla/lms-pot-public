@@ -47,6 +47,9 @@ import CCSteps from "@courses/CheckCase/CCSteps/01_CCSteps.jsx";
 import CCData from "@courses/CheckCase/CCData/01_CCData.jsx";
 import CCVisualEvidence from "@courses/CheckCase/CCVisualEvidence/01_CCVisualEvidence.jsx";
 
+// 🏫 Knowledge Blocks > Product Owner in Test
+import ProductOwnerInTest from "@courses/ProductOwnerInTest/POT_KB.jsx";
+
 // 🏫 Knowledge Blocks > Helpers - Copy Paste - SQL, etc.
 import HelperKB from "@courses/Helpers/HelperKB.jsx";
 import APIcurl from "@courses/Helpers/APICurl/01_APIcurl.jsx";
@@ -60,6 +63,10 @@ import Authentication from "@courses/Test_IdentityAccess/Authentication/01_Authe
 // 💼 Consulting Pages
 import StandardAudit from "@pages/Consulting/StandardAudit.jsx";
 import AuditChecklist from "@pages/Consulting/AuditChecklist.jsx";
+import ConsultingOverview from "@pages/Consulting/ConsultingOverview.jsx";
+import TierOneSingleApp from "@pages/Consulting/TierOneSingleApp.jsx";
+import TierTwoRetainer from "@pages/Consulting/TierTwoRetainer.jsx";
+import TierThreeOrgTransition from "@pages/Consulting/TierThreeOrgTransition.jsx";
 
 const routes = [
   // 🌐 Public Pages
@@ -101,6 +108,9 @@ const routes = [
   { path: "/check-case-data", element: <CCData /> },
   { path: "/check-case-visual-evidence", element: <CCVisualEvidence /> },
 
+  // 🏫 Product Owner in Test Knowledge Block
+  { path: "/kb-product-owner-test", element: <ProductOwnerInTest /> },
+
   // 🏫 Product Owner in Test & Other Topics
   { path: "/knowledge-paths", element: <POTCourses /> },
   { path: "/sample-course", element: <SampleCourse /> },
@@ -118,7 +128,10 @@ const routes = [
   // 💼 Consulting Pages
   { path: "/consulting/standard-audit", element: <StandardAudit /> },
   { path: "/consulting/audit-checklist", element: <AuditChecklist /> },
-
+  { path: "/consulting/overview", element: <ConsultingOverview /> },
+  { path: "/consulting/tier-one-single-app", element: <TierOneSingleApp /> },
+  { path: "/consulting/tier-two-retainer", element: <TierTwoRetainer /> },
+  { path: "/consulting/tier-three-org-transition", element: <TierThreeOrgTransition /> },
   // 404 Catch-All
   { path: "/*", element: <NotFound /> },
 ];
