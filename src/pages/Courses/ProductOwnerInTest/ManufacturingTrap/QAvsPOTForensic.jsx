@@ -1,14 +1,19 @@
 import CourseContent from "@components/Course/CourseContent";
-import HeroTable from "@components/Course/Table";
+import Table from "@components/Course/Table";
+import Heading from "@components/Course/Heading";
 import PrsnUttar from "@components/Course/PrsnUttar";
 import { memo } from "react";
 
 function QAvsPOTForensic() {
   return (
     <>
+      <Heading
+        heading="Product Owner in Test (POT)"
+        headingLevel="h2"
+        />
+
       <CourseContent
         heading="The Forensic Shift: Traditional QA vs. Product Owner in Test (POT)"
-        headingLevel="h2"
         colorClass="lite-blue-r"
         id="qa-vs-pot-forensic"
         imageSrc="images/why/HappyPots_Blue.png"
@@ -26,8 +31,9 @@ function QAvsPOTForensic() {
         </p>
       </CourseContent>
 
-      <HeroTable
+      <Table
         heading="Mindset & Operational Contrast: Traditional QA vs. POT"
+        headingLevel="h3"
         colorClass="lite-blue"
         headers={[
           "Operational Dimension",

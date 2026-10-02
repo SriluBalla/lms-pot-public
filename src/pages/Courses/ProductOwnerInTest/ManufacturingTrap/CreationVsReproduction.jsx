@@ -1,14 +1,20 @@
 import CourseContent from "@components/Course/CourseContent";
-import HeroColumn from "@components/Course/Columns";
+import Heading from "@components/Course/Heading";
+import Columns from "@components/Course/Columns";
 import PrsnUttar from "@components/Course/PrsnUttar";
 import { memo } from "react";
 
 function CreationVsReproduction() {
   return (
     <>
-      <CourseContent
-        heading="Creation vs. Reproduction: Why Manufacturing Succeeded & Software Fails"
+
+      <Heading
+        heading="Reproduction vs. Creation"
         headingLevel="h2"
+      />
+      <CourseContent
+        heading="Reproduction vs. Creation: Manufacturing Succeeded & Software Fails"
+
         id="creation-vs-reproduction"
       >
         <p>
@@ -19,7 +25,7 @@ function CreationVsReproduction() {
         </p>
       </CourseContent>
 
-      <HeroColumn
+      <Columns
         heading="Contrasting the Paradigms: Physical QC vs. Software Discovery"
         colorClass="lite-blue"
         notes="Manufacturing optimizes for uniform reproduction. Software engineering requires continuous empirical exploration."

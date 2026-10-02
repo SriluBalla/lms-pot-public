@@ -1,14 +1,20 @@
 import CourseContent from "@components/Course/CourseContent";
+import Heading from "@components/Course/Heading";
 import PrsnUttar from "@components/Course/PrsnUttar";
 import { memo } from "react";
 
 function SDLCModelTraps() {
   return (
     <>
-      <CourseContent
-        heading="QA Across Every SDLC Model: The Assumptions, Traps & ROI Reality"
+      
+      <Heading
+        heading="QA Across Every SDLC Model"
         headingLevel="h2"
-        colorClass="head-color"
+        dataTestId="heading-sdlc-traps"
+        />
+      <CourseContent
+        heading="The Assumptions, Traps & ROI Reality"
+        headingLevel="h3"
         id="sdlc-breakdown-intro"
       >
         <p>

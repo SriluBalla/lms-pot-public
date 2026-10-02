@@ -1,4 +1,5 @@
 import CourseContent from "@components/Course/CourseContent";
+import Heading from "@components/Course/Heading";
 import Callout from "@components/Course/Callout";
 import HeroTable from "@components/Course/Table";
 import PrsnUttar from "@components/Course/PrsnUttar";
@@ -7,9 +8,13 @@ import { memo } from "react";
 function AcceptanceCriteriaFallacy() {
   return (
     <>
+      <Heading
+        heading="The Acceptance Criteria Fallacy"
+        headingLevel="h2"
+        dataTestId="heading-ac-fallacy"
+        />
       <CourseContent
         heading="The Acceptance Criteria Fallacy: Checking Is Not Testing"
-        headingLevel="h2"
         colorClass="blue"
         id="ac-fallacy"
         imageSrc="images/why/redGreen.png"
@@ -29,6 +34,7 @@ function AcceptanceCriteriaFallacy() {
 
       <HeroTable
         heading="Scenario Forensics: Meeting the Acceptance Criteria While Breaking the Product"
+        headingLevel="h3"
         colorClass="lite-blue"
         headers={["Scenario Case", "Jira Acceptance Criteria", "The Checking Result", "The Software Reality & Product Breakdown"]}
         accessors={["scenario", "ac", "checking", "reality"]}

@@ -44,9 +44,9 @@ export default function PrsnUttar({
       <div className="prsn-uttar-grid">
         {qaPairs.map((qa, i) => (
           <article key={qa.id || i} className={`prsn-card ${colorClass}`}>
-            <h4 className="prsn-card-question">
+            <p className="prsn-card-question">
               <span className="qa-prefix">Q:</span> {qa.question}
-            </h4>
+            </p>
             <div className="prsn-card-answer">
               <span className="qa-prefix">A:</span>{" "}
               {typeof qa.answer === "string" ? (

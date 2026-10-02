@@ -1,4 +1,5 @@
 import CourseContent from "@components/Course/CourseContent";
+import Heading from "@components/Course/Heading";
 import Callout from "@components/Course/Callout";
 import PrsnUttar from "@components/Course/PrsnUttar";
 import { memo } from "react";
@@ -6,9 +7,12 @@ import { memo } from "react";
 function RequirementMyth() {
   return (
     <>
-      <CourseContent
-        heading="The Requirement Myth: 'Hypothesis' in Theory, 'Carved in Stone' in Reality"
+      <Heading
+        heading="The Requirement Myth"
         headingLevel="h2"
+        />
+      <CourseContent
+        heading="'Hypothesis' in Theory, 'Carved in Stone' in Reality"
         colorClass="lite-blue-r"
         id="requirement-myth"
         imageSrc="images/why/testBefore.png"
@@ -34,7 +38,7 @@ function RequirementMyth() {
       </Callout>
 
       <PrsnUttar
-        heading="Probing the Requirement Myth"
+        heading="Requirement Myth"
         id="prsn-requirement-myth"
         qaPairs={[
           {

@@ -59,6 +59,11 @@ export default function HeroTable({
     className,
   ].filter(Boolean).join(" ");
 
+  const titleClasses = [
+    "hero-heading-title",
+    `hero-heading-title--${HeadingTag}`,
+  ].join(" ");
+
   return (
     <section
       id={baseId}
@@ -70,7 +75,7 @@ export default function HeroTable({
     >
       <div className="hero-table-inner">
         {heading && (
-          <HeadingTag id={headingId} className="title">
+          <HeadingTag id={headingId} className={titleClasses}>
             {heading}
           </HeadingTag>
         )}

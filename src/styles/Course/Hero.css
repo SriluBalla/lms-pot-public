@@ -156,24 +156,64 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  margin: 2.25rem auto 1.5rem auto;
+  margin: 1.5rem auto 1.25rem auto;
   max-width: 1200px;
-  padding: 2rem 2rem;
+  padding: 1.5rem 1.5rem;
   width: 100%;
 }
 
+/* Base title formatting */
 .hero-heading-title {
   clear: both;
   display: block;
   font-family: var(--font-sans, "Inter", sans-serif);
-  font-size: clamp(1.6rem, 2.5vw, 2.1rem);
-  font-weight: 800;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.02em;
   line-height: 1.3;
   margin: 0;
   padding: 0;
   text-align: center;
   width: 100%;
+}
+
+/* Visual scale per heading level */
+.hero-heading-title--h1 {
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.hero-heading-title--h2 {
+  font-size: clamp(1.6rem, 2.6vw, 2.15rem);
+  font-weight: 800;
+}
+
+.hero-heading-title--h3 {
+  font-size: clamp(1.3rem, 2vw, 1.65rem);
+  font-weight: 700;
+}
+
+.hero-heading-title--h4 {
+  font-size: clamp(1.1rem, 1.5vw, 1.3rem);
+  font-weight: 600;
+}
+
+/* Alignment modifiers */
+.hero-heading--align-left {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.hero-heading--align-left .hero-heading-title {
+  text-align: left;
+}
+
+.hero-heading--align-right {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.hero-heading--align-right .hero-heading-title {
+  text-align: right;
 }
 
 .hero-text {

@@ -16,7 +16,7 @@ export default function Heading({
   ...rest
 }) {
   const generatedId = useId();
-  
+
   // Normalize to valid semantic tags h1..h6
   const tagNum = String(headingLevel).toLowerCase().replace(/[^1-6]/g, "") || "1";
   const HeadingTag = `h${tagNum}`;
@@ -34,6 +34,11 @@ export default function Heading({
     className,
   ].filter(Boolean).join(" ");
 
+  const titleClasses = [
+    "hero-heading-title",
+    `hero-heading-title--${HeadingTag}`,
+  ].join(" ");
+
   return (
     <section
       id={sectionId}
@@ -46,7 +51,7 @@ export default function Heading({
       {tag && <span className="hero-heading-tag">{tag}</span>}
 
       {heading && (
-        <HeadingTag id={headingId} className="hero-heading-title">
+        <HeadingTag id={headingId} className={titleClasses}>
           {icon && <span className="hero-heading-icon" aria-hidden="true">{icon} </span>}
           {heading}
         </HeadingTag>

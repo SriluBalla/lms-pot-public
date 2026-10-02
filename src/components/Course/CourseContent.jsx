@@ -6,13 +6,15 @@ export default function CourseContent({
   id = "",
   dataTestId,
   ariaLabel,
+  tag,
+  icon,
   className = "",
   imageSrc = "",
   imageAlt = "",
   imagePosition = "right",
   colorClass = "course-color",
   heading = "",
-  headingLevel = "h2",
+  headingLevel = "h3",
   children,
   ...rest
 }) {
@@ -22,8 +24,8 @@ export default function CourseContent({
   const isLeft = imagePosition === "left";
   const fullImageSrc = imageSrc
     ? (imageSrc.startsWith("http://") || imageSrc.startsWith("https://")
-        ? imageSrc
-        : `${import.meta.env.BASE_URL}${imageSrc.replace(/^\/+/, "")}`)
+      ? imageSrc
+      : `${import.meta.env.BASE_URL}${imageSrc.replace(/^\/+/, "")}`)
     : "";
 
   const handleClose = useCallback(() => setIsOpen(false), []);
@@ -54,6 +56,11 @@ export default function CourseContent({
     className,
   ].filter(Boolean).join(" ");
 
+  const titleClasses = [
+    "hero-heading-title",
+    `hero-heading-title--${HeadingTag}`,
+  ].join(" ");
+
   const imageFloatClasses = [
     "hero-image-float",
     isLeft ? "float-left" : "float-right",
@@ -68,8 +75,11 @@ export default function CourseContent({
       data-testid={dataTestId}
       {...rest}
     >
+      {tag && <span className="hero-heading-tag">{tag}</span>}
+
       {heading && (
-        <HeadingTag id={headingId} className="title">
+        <HeadingTag id={headingId} className={titleClasses}>
+          {icon && <span className="hero-heading-icon" aria-hidden="true">{icon} </span>}
           {heading}
         </HeadingTag>
       )}

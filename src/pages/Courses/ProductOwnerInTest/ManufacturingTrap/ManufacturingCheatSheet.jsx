@@ -18,7 +18,7 @@ function ManufacturingCheatSheet() {
 
       <article className="pcs-content" id="cheat-manufacturing-trap">
         <CourseContent
-          heading="📑 Module 1: The Manufacturing Trap & The Broken QA Landscape"
+          heading="The Manufacturing Trap & The Broken QA Landscape"
           id="manufacturing-trap-cheatsheet"
         >
           <p>
