@@ -87,6 +87,16 @@
   padding: 1rem;
 }
 
+.pot-course {
+  background-color: #e1fff0;
+  border-bottom: 3px solid #116a26;
+  border-left: 4px solid #116a26;
+  border-radius: 6px;
+  margin: 0.5rem 0;
+  padding: 1rem;
+}
+
+
 .pro-tip {
   background-color: #f8fafc;
   border-left: 4px solid var(--brand-blue, #0a8bb7);
