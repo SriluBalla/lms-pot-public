@@ -36,6 +36,7 @@ import CCVisualEvidence from "@courses/CheckCase/CCVisualEvidence/01_CCVisualEvi
 
 // 🏫 Knowledge Blocks > Product Owner in Test
 import ProductOwnerInTest from "@courses/ProductOwnerInTest/POT_KB.jsx";
+import ManufacturingTrap from "@courses/ProductOwnerInTest/ManufacturingTrap/01_ManufacturingTrap.jsx";
 
 // 🏫 Knowledge Blocks > Helpers - Copy Paste - SQL, etc.
 import HelperKB from "@courses/Helpers/HelperKB.jsx";
@@ -91,6 +92,7 @@ const routes = [
 
   // 🏫 Product Owner in Test Knowledge Block
   { path: "/kb-product-owner-test", element: <ProductOwnerInTest /> },
+  { path: "/pot-manufacturing-trap", element: <ManufacturingTrap /> },
 
 
   // 💼 Consulting Pages
