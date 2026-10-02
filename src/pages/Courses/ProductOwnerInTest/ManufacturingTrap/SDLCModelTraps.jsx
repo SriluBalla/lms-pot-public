@@ -1,24 +1,25 @@
 import CourseContent from "@components/Course/CourseContent";
 import Heading from "@components/Course/Heading";
+import Table from "@components/Course/Table";
+import Callout from "@components/Course/Callout";
 import PrsnUttar from "@components/Course/PrsnUttar";
 import { memo } from "react";
 
 function SDLCModelTraps() {
   return (
     <>
-      
       <Heading
         heading="QA Across Every SDLC Model"
         headingLevel="h2"
-        dataTestId="heading-sdlc-traps"
+        id="sdlc-model-traps"
         />
       <CourseContent
-        heading="The Assumptions, Traps & ROI Reality"
+        heading="QA Across Every SDLC Model: The Assumptions, Traps & ROI Reality"
         headingLevel="h3"
         id="sdlc-breakdown-intro"
       >
         <p>
-          Every major software delivery methodology over the past six decades inherited the assembly-line mindset. By treating quality as a downstream gate or a ticket-checking chore, each model restricted the testing discipline and triggered a predictable collapse in return on investment.
+          Every major software delivery methodology over the past six decades inherited the assembly-line mindset. By treating quality as a downstream gate, a ticket-checking chore, or a script-running pipeline, each model restricted testing to narrow verification boundaries and triggered a predictable collapse in return on investment.
         </p>
       </CourseContent>
 
@@ -86,19 +87,77 @@ function SDLCModelTraps() {
         <p><strong>The ROI Collapse:</strong> A brittle automated suite delivering a <b>false sense of security</b>. Automated scripts verify only known, expected paths. They cannot observe layout overlapping, cognitive friction, unhandled payload mutations, or subtle system decay.</p>
       </CourseContent>
 
+      <Table
+        heading="The 4 SDLC Models at a Glance"
+        headingLevel="h3"
+        colorClass="blue"
+        headers={[
+          "SDLC Model",
+          "Core Assumption",
+          "QA Trap / Restriction",
+          "Expected Value",
+          "The ROI Collapse Reality",
+        ]}
+        accessors={["model", "assumption", "restriction", "expected", "reality"]}
+        rows={[
+          {
+            model: "Waterfall",
+            assumption: "Requirements can be frozen upfront like civil blueprints.",
+            restriction: "Downstream Phase Gate; testers isolated until code freeze.",
+            expected: "Total defect prevention prior to release.",
+            reality: "Late discovery of architectural defects; high rework costs and launch delays.",
+          },
+          {
+            model: "Agile / Scrum",
+            assumption: "2-week sprints and story points solve architectural complexity.",
+            restriction: "The Ticket Trap; QA limited to checking isolated story Acceptance Criteria.",
+            expected: "Rapid sprint burndown and verified incremental features.",
+            reality: "Locally optimized tickets produce an uncoordinated Chimera product with deep regressions.",
+          },
+          {
+            model: "Scaled Agile (SAFe)",
+            assumption: "Corporate PI planning and Release Trains coordinate enterprise quality.",
+            restriction: "Domain siloing; quality evaluated via dependency boards rather than running code.",
+            expected: "Predictable enterprise alignment and cross-team synchronicity.",
+            reality: "High ceremony overhead with minimal stability gains; systemic gaps go undetected between squads.",
+          },
+          {
+            model: "DevOps & CI/CD",
+            assumption: "Writing automated scripts to check every path replaces human testing.",
+            restriction: "Script Maintenance Tax; engineering bandwidth spent fixing flaky UI checks.",
+            expected: "Continuous, zero-touch deployment with high confidence.",
+            reality: "Green build illusion; scripts verify known paths while unexpected production edge cases fail.",
+          },
+        ]}
+      />
+
+      <Callout variant="warning">
+        <strong>The Structural Lesson:</strong> No process methodology can replace deep, human exploration of the living software. Whether the conveyor belt is 12 months long (Waterfall) or 2 weeks long (Scrum), isolating quality to checking predefined tickets produces unintegrated software.
+      </Callout>
+
       <PrsnUttar
-        heading="Probing SDLC Traps"
+        heading="SDLC Model Traps"
         id="prsn-sdlc-traps"
         qaPairs={[
           {
             question: "Why does an organization hit 100% sprint velocity and green pipelines, yet customers complain of a broken app?",
             answer:
-              "Because velocity measures tickets burned, not product value or system stability. Pipelines verify that pre-written assertions did not trigger an error. Neither metric measures whether user workflows make sense, whether data integrity is preserved across integrations, or whether edge-case race conditions exist.",
+              "Because velocity measures tickets burned, not product value or system stability. Automated pipelines verify only that pre-written assertions did not throw an error on expected paths. Neither metric evaluates whether the end-to-end user workflow holds together, whether data integrity is preserved across database tables, or whether edge cases crash the running product.",
           },
           {
-            question: "How can enterprise teams break free from 'Agile Theater' in scaled frameworks?",
+            question: "Why do modern Agile sprints replicate the factory conveyor belt rather than fixing it?",
             answer:
-              "By decoupling quality stewardship from corporate ceremonies. Rather than spending entire workweeks managing dependency sticky notes, a Scaled POT focuses on their specific module—mastering its database persistence, API contracts, and user interactions to secure real product stability.",
+              "Agile merely replaced 12-month Waterfall conveyor belts with miniature two-week conveyor belts. By reducing quality to checking Acceptance Criteria on a single story ticket, testers are bound to micro-assembly steps. The ticket passes in isolation, but the overall product fractures into an uncoordinated Chimera system because no one is examining state persistence, network latencies, or end-to-end user workflows across service boundaries.",
+          },
+          {
+            question: "How can enterprise teams break free from 'Agile Theater' in scaled frameworks like SAFe?",
+            answer:
+              "By decoupling quality stewardship from corporate ceremonies. Rather than spending workweeks managing dependency boards and sticky notes, a Product Owner in Test focuses on running software—mastering its database persistence, API contracts, and cross-service interactions to secure true product stability.",
+          },
+          {
+            question: "Why is a 100% automated end-to-end test suite described as an 'Automation Delusion'?",
+            answer:
+              "Because automated checks can only confirm known, pre-programmed questions: 'Did this button return status 200?' They cannot explore, observe unexpected layout corruption, evaluate cognitive friction, or detect subtle silent failures where an API succeeds but the data row is malformed. Teams end up paying an exorbitant 'Script Maintenance Tax' just fixing brittle tests instead of learning how their product actually behaves.",
           },
         ]}
       />

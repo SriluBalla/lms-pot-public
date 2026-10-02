@@ -1,35 +1,40 @@
 import Heading from "@components/Course/Heading";
 import CourseContent from "@components/Course/CourseContent";
 import PrsnUttar from "@components/Course/PrsnUttar";
-import Table from "@components/Course/Table";
 import Callout from "@components/Course/Callout";
 import { memo } from "react";
 
-function ManufacturingCheatSheet() {
+function ManufacturingHeritage() {
   return (
     <>
       <Heading
-        heading="SDLC Models: Assumptions, Traps & ROI Reality"
+        heading="The Manufacturing Heritage: Why Software Borrowed the Factory"
         headingLevel="h2"
-        id="cheat-sdlc-matrix"
+        id="manufacturing-heritage"
       />
 
       <CourseContent
-        heading="The 1960s Mainframe Pivot & The Borrowed Factory Blueprint"
+        heading="The Industrial Lineage: From Midvale Steel to the Mainframe Crisis"
         colorClass="lite-blue-r"
-        id="manufacturing-heritage"
+        id="industrial-lineage"
         imageSrc="images/why/qcBefore.png"
         imagePosition="right"
         imageAlt="Quality Control in physical manufacturing vs digital software"
       >
         <p>
-          Quality Assurance (QA) has long been accepted as an established phase in software engineering. Yet delivery frameworks across six decades—from early Waterfall to modern Agile, Scrum, and CI/CD pipelines—did not formulate an indigenous theory of software quality. They borrowed their operating models directly from <b>physical manufacturing assembly lines and civil engineering blueprints</b>.
+          Quality Assurance (QA) has long been accepted as a standard discipline in software engineering. Yet delivery frameworks across six decades did not formulate an indigenous theory of software quality. They borrowed their operating models directly from <b>physical manufacturing assembly lines and civil engineering blueprints</b>.
         </p>
         <p>
-          During the dawn of commercial mainframe computing in the 1960s, programming transitioned from an academic novelty to mission-critical infrastructure in defense, transportation, and banking. Hardware was physically unyielding, punch cards allowed zero margin for error, and deployment failures cost hundreds of thousands of dollars to recompile.
+          The conceptual blueprint originated in the late 19th and early 20th centuries across American industrial shop floors. In the 1880s and 1890s at Midvale Steel in Philadelphia, Pennsylvania, Frederick Winslow Taylor pioneered <i>Scientific Management</i>: separating mental planning (architects and industrial engineers) from mechanical execution (manual laborers) and decomposing production into sequential, standardized tasks.
         </p>
         <p>
-          Lacking an established paradigm for abstract logic, engineering directors reached for the only proven industrial discipline available: <b>Frederick Taylor’s scientific management and industrial division of labor</b>. The premise was simple: spend months drafting blueprints up front, freeze requirements, assign modular assembly tasks to programmers, and place <b>Quality Control (QC)</b> at the tail end of the conveyor belt to inspect identical outputs against a static checklist.
+          By 1913 at Highland Park, Michigan, Henry Ford crystallized Taylorism into the continuous moving assembly line. During the 1920s and 1930s at Western Electric’s Hawthorne Works in Cicero, Illinois, Walter A. Shewhart formalized <b>Statistical Process Control (SPC)</b> and downstream Quality Control (QC)—establishing the practice of evaluating completed widgets at the end of the line against static mathematical tolerances.
+        </p>
+        <p>
+          During the dawn of commercial mainframe computing in the 1960s, programming transitioned from an academic novelty to mission-critical infrastructure in defense, aerospace, and banking. Hardware was physically unyielding, punch cards allowed zero margin for error, and deployment failures cost hundreds of thousands of dollars in machine recompilation time.
+        </p>
+        <p>
+          Lacking an established paradigm for abstract logic, engineering directors—who were trained almost exclusively in mechanical, electrical, or civil disciplines—transplanted the only industrial framework they understood. When Winston W. Royce authored his seminal 1970 paper at the IEEE WESCON convention in Los Angeles, California, he illustrated sequential phase gates borrowed from civil and aerospace pipelines. Though Royce presented this strict linear progression specifically to warn against its risks, enterprise corporations and the U.S. Department of Defense codified the downstream inspection gate as standard contractual law.
         </p>
       </CourseContent>
 
@@ -37,75 +42,24 @@ function ManufacturingCheatSheet() {
         <strong>The Assembly Line Fallacy:</strong> In a factory, Quality Control checks reproduction fidelity on identical units. In software, reproduction is instantaneous and free. Applying assembly-line inspection checklists to a living, evolving digital product optimizes for ticket sign-offs while systematically blinding teams to architectural stability and runtime context.
       </Callout>
 
-      <Table
-        heading="The 4 SDLC Models at a Glance"
-        headingLevel="h3"
-        colorClass="blue"
-        headers={[
-          "SDLC Model",
-          "Core Assumption",
-          "QA Trap / Restriction",
-          "Expected Value",
-          "The ROI Collapse Reality",
-        ]}
-        accessors={["model", "assumption", "restriction", "expected", "reality"]}
-        rows={[
-          {
-            model: "Waterfall",
-            assumption: "Requirements can be frozen upfront like civil blueprints.",
-            restriction: "Downstream Phase Gate; testers isolated until code freeze.",
-            expected: "Total defect prevention prior to release.",
-            reality: "Late discovery of architectural defects; high rework costs and launch delays.",
-          },
-          {
-            model: "Agile / Scrum",
-            assumption: "2-week sprints and story points solve architectural complexity.",
-            restriction: "The Ticket Trap; QA limited to checking isolated story Acceptance Criteria.",
-            expected: "Rapid sprint burndown and verified incremental features.",
-            reality: "Locally optimized tickets produce an uncoordinated Chimera product with deep regressions.",
-          },
-          {
-            model: "Scaled Agile (SAFe)",
-            assumption: "Corporate PI planning and Release Trains coordinate enterprise quality.",
-            restriction: "Domain siloing; quality evaluated via dependency boards rather than running code.",
-            expected: "Predictable enterprise alignment and cross-team synchronicity.",
-            reality: "High ceremony overhead with minimal stability gains; systemic gaps go undetected between squads.",
-          },
-          {
-            model: "DevOps & CI/CD",
-            assumption: "Writing automated scripts to check every path replaces human testing.",
-            restriction: "Script Maintenance Tax; engineering bandwidth spent fixing flaky UI checks.",
-            expected: "Continuous, zero-touch deployment with high confidence.",
-            reality: "Green build illusion; scripts verify known paths while unexpected production edge cases fail.",
-          },
-        ]}
-      />
-
-      <div>
-        <Callout variant="tip">
-          <strong>Key Mental Models for Module 1:</strong>
-          <ul style={{ margin: "0.5rem 0 0", paddingLeft: "1.2rem", lineHeight: "1.6" }}>
-            <li><strong>Creation vs. Reproduction:</strong> In manufacturing, design cost is upfront and reproduction is expensive. In software, reproduction is free and every feature is pure invention.</li>
-            <li><strong>Checking vs. Testing:</strong> Checking is algorithmic confirmation of known criteria. Testing is empirical, human exploration of how the running product behaves.</li>
-            <li><strong>The Settled Threshold:</strong> You cannot weigh a baby before it is born. The POT tests working software deployed in lower environments, avoiding mid-sprint code churn.</li>
-            <li><strong>The Ticket Trap:</strong> Optimizing individual Jira tickets without looking across services creates an uncoordinated Chimera system.</li>
-          </ul>
-        </Callout>
-      </div>
-
       <PrsnUttar
-        heading="Probing the Factory Heritage"
+        heading="Manufacturing Heritage"
         id="prsn-manufacturing-heritage"
         qaPairs={[
           {
-            question: "Why did software engineering borrow from manufacturing instead of creating its own methodology?",
+            question: "Why did 1960s mainframe software leaders borrow factory management models instead of formulating an indigenous software discipline?",
             answer:
-              "In the 1960s, software had no precedent. Large enterprises were spending millions building mainframe programs with punch cards. Engineering managers came from mechanical, electrical, or civil engineering backgrounds. To justify budgets to corporate boards, they mapped software to civil blueprints and factory assembly lines because it was the only management language industry executives understood.",
+              "In the 1960s, computing lacked an autonomous theoretical foundation for digital systems delivery. Systems were commissioned by corporate enterprises, defense programs, and transportation agencies where budgets were governed by executives with civil and industrial engineering backgrounds. To justify massive capital expenditure on room-sized mainframes and punch cards, engineering directors mapped programming to Taylorist assembly lines and civil construction blueprints—the only management language corporate boards recognized.",
           },
           {
-            question: "Is Quality Control bad in physical manufacturing?",
+            question: "How did Statistical Process Control (SPC) from physical factories become the basis of modern software QA?",
             answer:
-              "No, it is remarkably effective for physical goods. If Toyota stamps out 10,000 car doors, verifying that door #4,200 matches the blueprint tolerance to 0.01 mm ensures high quality. The failure is not in QC itself, but in pretending that writing creative, mutating software code is the same thing as stamping identical steel doors.",
+              "Walter Shewhart’s SPC work in the 1920s at Hawthorne Works was engineered to manage physical variations in physical parts using statistical thresholds and end-of-line inspections. When software engineering emerged, management mistook software code for physical manufacturing materials, erroneously assuming that software defects were random assembly deviations that could be caught by post-build inspectors running a checklist.",
+          },
+          {
+            question: "If Quality Control revolutionized physical automotive and aerospace manufacturing, why does it systematically fail when applied to software codebases?",
+            answer:
+              "Physical manufacturing centers on reproduction fidelity: once tooling is locked, thousands of identical units are stamped out from static materials like steel, where defects can be physically discarded into scrap bins without altering factory machinery. Software reproduction is instantaneous and free; software development is continuous design and invention. A defect in software resides in the logic, contracts, or architecture. Finding flaws at the end of the line requires tearing down schemas, service contracts, and state engines rather than tossing a single defective unit into a bin.",
           },
         ]}
       />
@@ -113,4 +67,4 @@ function ManufacturingCheatSheet() {
   );
 }
 
-export default memo(ManufacturingCheatSheet);
+export default memo(ManufacturingHeritage);
