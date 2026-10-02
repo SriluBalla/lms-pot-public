@@ -47,7 +47,7 @@ const POTKB = () => {
             heading="The Manufacturing Trap & The Broken QA Landscape"
             imageHref="#/pot-manufacturing-trap"
             dataTestId="pot-manufacturing-trap"
-            imageSrc="images/lms/pot/kb/ManufacturingTrap.png"
+           imageSrc="images/lms/pot/SDLC-KB-MTrap.png"
             imgAlt="The Manufacturing Trap & The Broken QA Landscape"
             colorClass="pot-course"
             onClick={() => handleNavigate("/course-manufacturing-trap")}

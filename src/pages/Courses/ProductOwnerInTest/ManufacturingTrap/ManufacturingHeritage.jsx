@@ -17,7 +17,7 @@ function ManufacturingHeritage() {
         heading="The Industrial Lineage: From Midvale Steel to the Mainframe Crisis"
         colorClass="lite-blue-r"
         id="industrial-lineage"
-        imageSrc="images/why/qcBefore.png"
+        imageSrc="images/lms/pot/mTrap/Manufacturing.png"
         imagePosition="right"
         imageAlt="Quality Control in physical manufacturing vs digital software"
       >

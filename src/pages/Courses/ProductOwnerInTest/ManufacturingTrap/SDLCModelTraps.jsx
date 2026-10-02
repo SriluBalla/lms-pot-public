@@ -29,7 +29,7 @@ function SDLCModelTraps() {
         headingLevel="h3"
         colorClass="lite-blue-r"
         id="waterfall-trap"
-        imageSrc="images/why/finalStep.png"
+        imageSrc="images/lms/pot/mTrap/SDLC-Waterfall.png"
         imagePosition="right"
         imageAlt="QA as a downstream bottleneck and gatekeeper in Waterfall"
       >
@@ -45,7 +45,7 @@ function SDLCModelTraps() {
         headingLevel="h3"
         colorClass="blue"
         id="agile-ticket-trap"
-        imageSrc="images/why/chimera.png"
+        imageSrc="images/lms/pot/mTrap/SDLC-Agile.png"
         imagePosition="left"
         imageAlt="The Chimera Monster: Squads building isolated ticket parts without seeing the product"
       >
@@ -61,7 +61,7 @@ function SDLCModelTraps() {
         headingLevel="h3"
         colorClass="lite-blue-r"
         id="safe-theater"
-        imageSrc="images/why/bomb.png"
+        imageSrc="images/lms/pot/mTrap/SDLC-Safe.png"
         imagePosition="right"
         imageAlt="Process bureaucracy drowning out technical truth"
       >
@@ -77,7 +77,7 @@ function SDLCModelTraps() {
         headingLevel="h3"
         colorClass="blue"
         id="devops-delusion"
-        imageSrc="images/why/automation.png"
+        imageSrc="images/lms/pot/mTrap/SDLC-DevOps.png"
         imagePosition="left"
         imageAlt="Overreliance on test scripts creating a false sense of security"
       >

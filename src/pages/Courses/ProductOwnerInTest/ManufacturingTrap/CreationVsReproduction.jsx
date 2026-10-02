@@ -9,13 +9,13 @@ function CreationVsReproduction() {
     <>
 
       <Heading
-        heading="Reproduction vs. Creation"
+        heading="Industrial Reproduction vs. Software Creation"
         headingLevel="h2"
       />
       <CourseContent
         heading="Reproduction vs. Creation: Manufacturing Succeeded & Software Fails"
-
         id="creation-vs-reproduction"
+        imageSrc="images/lms/pot/mTrap/CreationVsReproduction.png"
       >
         <p>
           To understand why manufacturing practices fail in software, we must first recognize why they succeeded in physical factories. In an automobile plant, the exorbitant cost lies in <i>physical reproduction</i>. Years of prototyping and materials science occur before tooling begins. Once mass production starts, the design is frozen.

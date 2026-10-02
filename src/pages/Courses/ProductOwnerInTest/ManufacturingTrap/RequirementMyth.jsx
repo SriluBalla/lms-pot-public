@@ -10,12 +10,12 @@ function RequirementMyth() {
       <Heading
         heading="The Requirement Myth"
         headingLevel="h2"
-        />
+      />
       <CourseContent
         heading="'Hypothesis' in Theory, 'Carved in Stone' in Reality"
         colorClass="lite-blue-r"
         id="requirement-myth"
-        imageSrc="images/why/testBefore.png"
+        imageSrc="images/lms/pot/mTrap/RequirementMyth.png"
         imagePosition="right"
         imageAlt="Writing test cases against unbuilt code based on static assumptions"
       >

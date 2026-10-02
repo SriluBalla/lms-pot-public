@@ -17,7 +17,7 @@ function AcceptanceCriteriaFallacy() {
         heading="The Acceptance Criteria Fallacy: Checking Is Not Testing"
         colorClass="blue"
         id="ac-fallacy"
-        imageSrc="images/why/redGreen.png"
+        imageSrc="images/lms/pot/mTrap/AcceptanceCriteriaFallacy.png"
         imagePosition="left"
         imageAlt="Checking vs Testing: The binary pass fail illusion"
       >
