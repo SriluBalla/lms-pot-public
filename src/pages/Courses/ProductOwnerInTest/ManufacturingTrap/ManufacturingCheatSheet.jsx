@@ -1,6 +1,7 @@
 import PrintButton from "@components/Button/PrintButton";
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import Table from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import "@styles/Perm/Print.css";
@@ -13,12 +14,14 @@ function ManufacturingCheatSheet() {
     <>
       <PrintButton
         target="#cheat-manufacturing-trap"
-        label="🖨 Print Module 1 Cheat Sheet"
+        label="🖨 Print Manufacturing vs Software Development"
       />
 
       <article className="pcs-content" id="cheat-manufacturing-trap">
+        <Heading
+          heading="🖨 The Manufacturing Trap & The Broken QA Landscape: Cheat Sheet"
+          />
         <CourseContent
-          heading="The Manufacturing Trap & The Broken QA Landscape"
           id="manufacturing-trap-cheatsheet"
         >
           <p>
@@ -31,6 +34,7 @@ function ManufacturingCheatSheet() {
 
         <Table
           heading="⚖️ Creation vs. Reproduction: The Core Divide"
+          headingLevel="h3"
           id="cheatsheet-creation-reproduction"
           colorClass="dont"
           headers={["Physical Manufacturing (Reproduction)", "Software Engineering (Invention)"]}
@@ -57,6 +61,7 @@ function ManufacturingCheatSheet() {
 
         <Table
           heading="🏗️ The 4 SDLC Models: Assumptions, Traps & The ROI Collapse"
+          headingLevel="h3"
           id="cheatsheet-sdlc-models"
           colorClass="blue"
           headers={[
@@ -96,6 +101,7 @@ function ManufacturingCheatSheet() {
 
         <Table
           heading="🔄 Paradigm Shift: Traditional QA vs. Product Owner in Test (POT)"
+          headingLevel="h3"
           id="cheatsheet-qa-vs-pot"
           colorClass="lite-blue"
           headers={["Operational Dimension", "Traditional QA Mindset", "Product Owner in Test (POT)"]}
@@ -134,7 +140,7 @@ function ManufacturingCheatSheet() {
 
         <PrsnUttar
           heading="Quick Revision: Probing the Chapter Fundamentals"
-          headingLevel="h2"
+          headingLevel="h3"
           id="cheatsheet-prsn-uttar"
           qaPairs={[
             {
