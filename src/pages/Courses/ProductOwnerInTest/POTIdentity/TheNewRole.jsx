@@ -1,81 +1,132 @@
 import Heading from "@components/Course/Heading";
 import CourseContent from "@components/Course/CourseContent";
+import Columns from "@components/Course/Columns";
 import Callout from "@components/Course/Callout";
 import PrsnUttar from "@components/Course/PrsnUttar";
 import { memo } from "react";
 
-function TheNewRole() {
+function IntroducingProductOwnerInTest() {
   return (
     <>
       <Heading
-        heading="The POT Identity: Independent Systems Interpreter"
+        heading="Introducing Product Owner in Test"
         headingLevel="h2"
-        id="pot-identity"
+        id="introducing-product-owner-in-test"
       />
 
       <CourseContent
-        heading="Defining the Role: Beyond the Ticket Boundary"
+        heading="Beyond the Ticket Boundary: The Product-Centric Shift"
         colorClass="lite-blue-r"
-        id="defining-pot-role"
-        imageSrc="images/why/HappyPots_Blue.png"
+        id="beyond-ticket-boundary"
+        imageSrc="images/chapter2/pot-ecosystem-boundary.png"
         imagePosition="right"
-        imageAlt="The Product Owner in Test standing beside the running product"
+        imageAlt="The Product Owner in Test observing the entire system across UI, API, and database boundaries"
       >
         <p>
-          The <b>Product Owner in Test (POT)</b> is an independent product evaluator dedicated to the integrity, consistency, and structural truth of software[cite: 3, 12]. 
+          The <b>Product Owner in Test (POT)</b> is an autonomous product evaluator dedicated to the structural integrity, functional consistency, and architectural truth of software. Rather than acting as a reactive inspector checking off tasks, the POT approaches the system as an enduring asset.
         </p>
         <p>
-          Traditional software delivery embeds testers directly inside sprint delivery squads[cite: 3, 12]. In that structure, a tester’s daily priorities are dictated by sprint velocity, burndown charts, and the narrow Acceptance Criteria of assigned Jira tickets[cite: 3, 4, 12]. When testing is confined to individual tickets, nobody evaluates how independent services interact or whether data remains valid across database schemas.
+          Conventional software delivery traps quality professionals directly inside sprint delivery pods. In this setup, daily tasks are dictated by sprint velocity, burndown metrics, and the narrow Acceptance Criteria (AC) of isolated Jira tickets. Verifying Acceptance Criteria only confirms that a developer satisfied the literal text of a single story; it completely overlooks cross-service side effects, broken database constraints, and contradictory application states.
         </p>
         <p>
-          A Product Owner in Test does not report to sprint delivery quotas[cite: 4]. The POT operates parallel to the engineering team, focusing entirely on the product as a whole[cite: 3, 4]. While the business Product Owner decides market priorities and feature requirements, the Product Owner in Test discovers, documents, and demonstrates how the software actually behaves in execution[cite: 3, 12, 17].
+          The Product Owner in Test does not report to sprint feature quotas and does not operate as an in-sprint ticket-signer. While the business Product Owner steers market strategy, roadmap prioritization, and commercial scope, the POT independently investigates, documents, and demonstrates how the software actually executes across UI, APIs, and databases.
         </p>
       </CourseContent>
 
       <Callout variant="tip">
-        <strong>The Rule of Independence:</strong> Exactly <b>One POT per Product</b>. The POT does not belong to a single developer pod or feature squad[cite: 3, 4]. This structural autonomy guarantees that quality evaluations remain objective, unhurried by sprint deadlines, and free from delivery pressure[cite: 3, 4].
+        <strong>The Rule of Independence:</strong> Exactly <b>One POT per Product</b>. The POT operates parallel to the engineering organization rather than reporting inside a sprint feature squad. This structural autonomy guarantees that quality evaluations remain objective, free from sprint delivery pressure, and completely unhurried by artificial burndown deadlines.
       </Callout>
 
-      <CourseContent
-        heading="The Three Fundamental Roles Compared"
+      <Columns
+        id="the-quality-triad"
+        heading="The Quality Triad: Quality Assurance, SDET, and POT"
         headingLevel="h3"
-        colorClass="blue"
-        id="three-roles"
+        colorClass="course-color"
+        notes="The POT operates on a distinct architectural plane: neither an in-sprint story verifier nor a test-runner scripter, but the custodian of end-to-end system truth."
+        columns={[
+          {
+            title: "Product Owner in Test (POT)",
+            colorClass: "green-c",
+            items: [
+              <strong>Operational Scope:</strong>,
+              "Autonomous and parallel to engineering. Exactly One POT per Product.",
+              <strong>Primary Focus:</strong>,
+              "Full-stack product integrity across UI, APIs, and database tables at the Settled Threshold.",
+              <strong>Artifacts & Output:</strong>,
+              "Living Check Cases, Diagnostic Maps, sanitized test data guides, and dual-track system demos.",
+              <strong>System Boundary:</strong>,
+              "The entire integrated software product as an enduring, unified system of record.",
+            ],
+          },
+          {
+            title: "Quality Assurance (QA)",
+            colorClass: "blue-c",
+            items: [
+              <strong>Operational Scope:</strong>,
+              "Embedded directly inside a sprint delivery pod or Scrum squad.",
+              <strong>Primary Focus:</strong>,
+              "Tactical story verification, Acceptance Criteria check-offs, and edge-case probing inside active sprint cards.",
+              <strong>Artifacts & Output:</strong>,
+              "Jira ticket status transitions, burndown clearance, and sprint defect tickets.",
+              <strong>System Boundary:</strong>,
+              "Confined to the isolated story branch and feature card under immediate construction.",
+            ],
+          },
+          {
+            title: "SDET",
+            colorClass: "blue-c",
+            items: [
+              <strong>Operational Scope:</strong>,
+              "Shared engineering services, platform teams, or pipeline enablement squads.",
+              <strong>Primary Focus:</strong>,
+              "Automation infrastructure, Playwright frameworks, CI/CD runners, and execution telemetry.",
+              <strong>Artifacts & Output:</strong>,
+              "Automated test scripts, pipeline configurations, mock fixtures, and CI pass/fail reports.",
+              <strong>System Boundary:</strong>,
+              "Code-level test harnesses, programmatic mocks, and regression execution suites.",
+            ],
+          },
+
+        ]}
+      />
+
+      <CourseContent
+        heading="Full-Stack Exploration: Uncovering System Truth"
+        headingLevel="h3"
+        colorClass="lite-blue-r"
+        id="full-stack-exploration"
       >
         <p>
-          To maintain clarity across an organization, three distinct quality titles are defined:
+          A Product Owner in Test does not limit testing to surface-level button clicking. Testing is human exploration and empirical discovery—answering the fundamental question: <em>&quot;How does the system actually work?&quot;</em>
         </p>
-        <ul>
-          <li>
-            <b>Quality Assistant (QA):</b> A skilled specialist embedded directly within an engineering squad[cite: 3]. The Quality Assistant executes day-to-day verification tasks, runs standardized check suites, and assists developers with story-level checks inside the sprint[cite: 3, 12].
-          </li>
-          <li>
-            <b>Software Development Engineer in Test (SDET):</b> A dedicated software engineer who writes and maintains programmatic frameworks, automation infrastructure, and CI/CD test runners[cite: 3, 4].
-          </li>
-          <li>
-            <b>Product Owner in Test (POT):</b> An autonomous systems interpreter aligned directly with the product[cite: 3, 4, 12]. The POT explores live environments, maps end-to-end data flows, authors living Check Cases, and demonstrates system readiness to technical and business leaders[cite: 3, 4, 12].
-          </li>
-        </ul>
+        <p>
+          By maintaining read-only access to source code, direct database query permissions, and network monitoring tools, the POT exposes systemic flaws such as the &quot;Zombie Pass&quot;—where the user interface displays a green success confirmation, but the API network payload returns a masked failure or the database silently drops critical persistent records.
+        </p>
       </CourseContent>
 
       <PrsnUttar
-        heading="The New Role"
-        id="prsn-the-new-role"
+        heading="Introducing Product Owner in Test"
+        id="prsn-introducing-pot"
         qaPairs={[
           {
             question: "Does the Product Owner in Test replace the business Product Owner (PO)?",
             answer:
-              "No. The business Product Owner owns product strategy, market value, customer priorities, and release roadmap trade-offs. The Product Owner in Test owns technical product truth: discovering how the software actually executes, ensuring testability, verifying data integrity across database tables, and demonstrating product readiness.",
+              "No. The business Product Owner owns commercial vision, customer prioritization, feature roadmaps, and business trade-offs. The Product Owner in Test owns technical product truth: discovering how the software actually behaves in execution, verifying cross-system data integrity, identifying functional contradictions, and demonstrating product readiness.",
           },
           {
             question: "Why must a POT operate independently instead of being embedded in a Scrum squad?",
             answer:
-              "When testers are embedded inside a squad, their performance is judged by whether the squad clears its sprint backlog. This creates immediate pressure to sign off on incomplete tickets. Operating independently allows the POT to inspect software objectively without sprint-velocity conflicts of interest.",
+              "When testers are embedded inside a squad, their performance is judged by whether the pod clears its two-week backlog. This creates immediate structural pressure to sign off on incomplete tickets. Operating parallel to engineering allows the POT to evaluate software objectively without sprint-velocity conflicts of interest.",
           },
           {
             question: "Why is the standard rule 'One POT per Product'?",
             answer:
-              "Dividing one person across multiple products fragments attention and recreates blind spots. Conversely, assigning multiple POTs to a single product creates conflicting documentation. One dedicated POT ensures singular ownership, deep architectural understanding, and an uncompromised product map.",
+              "Dividing one person across multiple products fragments attention and recreates blind spots. Conversely, assigning multiple POTs to a single product creates conflicting documentation. Exactly one dedicated POT ensures singular ownership, deep architectural understanding, and an uncompromised product map.",
+          },
+          {
+            question: "What is the primary deliverable of a POT if not bug tickets?",
+            answer:
+              "The primary output of a POT is the living Check Case—an authoritative, permanent functional blueprint of product behavior. Bugs and issues are an inevitable byproduct of thorough exploration, not the ultimate goal.",
           },
         ]}
       />
@@ -83,4 +134,4 @@ function TheNewRole() {
   );
 }
 
-export default memo(TheNewRole);
+export default memo(IntroducingProductOwnerInTest);

@@ -1,182 +1,173 @@
-import CourseContent from "@components/Course/CourseContent";
-import Callout from "@components/Course/Callout";
-import HeroTable from "@components/Course/Table";
 import PrintButton from "@components/Button/PrintButton";
+import Callout from "@/components/Course/Callout";
+import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
+import Table from "@/components/Course/Table";
+import PrsnUttar from "@/components/Course/PrsnUttar";
+import "@styles/Perm/Print.css";
 import { memo } from "react";
 
-function POTIdentityCheatSheet() {
+const BASE = import.meta.env.BASE_URL;
+
+function IntroducingPOTCheatSheet() {
   return (
     <>
-      <CourseContent
-        heading="Chapter 2 Cheat Sheet: The POT Identity & Architectural Mission"
-        headingLevel="h2"
-        colorClass="head-color"
-        id="pot-identity-cheatsheet"
-      >
-        <p>
-          A consolidated operational summary of the Product Owner in Test (POT) role, core boundaries, daily routines, full-stack exploration rules, and governance models[cite: 3, 4, 8]. Designed for rapid review and high-retention study[cite: 8, 17].
-        </p>
-        <div style={{ margin: "1rem 0" }}>
-          <PrintButton targetId="pot-cheatsheet-print-area" />
-        </div>
-      </CourseContent>
+      <PrintButton
+        target="#cheat-introducing-pot"
+        label="🖨 Print Introducing Product Owner in Test Cheat Sheet"
+      />
 
-      <div id="pot-cheatsheet-print-area">
-        {/* Core Identity & Rules */}
-        <Callout variant="tip">
-          <strong>Fundamental POT Axioms:</strong>
-          <ul style={{ margin: "0.5rem 0 0", paddingLeft: "1.2rem", lineHeight: "1.6" }}>
-            <li>
-              <strong>One POT per Product:</strong> Ensures singular vision, deep ownership, and an uncompromised product map[cite: 3, 4].
-            </li>
-            <li>
-              <strong>Structural Autonomy:</strong> Operates parallel to the engineering delivery squads, not within sprint delivery quotas or ticket burn-downs[cite: 3, 4, 8].
-            </li>
-            <li>
-              <strong>Truth Over Requirements:</strong> Testing investigates the living software reality independently of written tickets or static PRD claims[cite: 4, 10, 20].
-            </li>
-            <li>
-              <strong>Primary Deliverable:</strong> The Check Case—an authoritative functional blueprint documenting actual system behavior[cite: 3, 10]. Defects are treated as opportunities for improvement rather than performance metrics[cite: 3, 10, 20].
-            </li>
-            <li>
-              <strong>The Advisory Gate:</strong> Releases are a joint business-engineering decision[cite: 3, 4]. The POT provides clear risk profiles and live demos without acting as a bottleneck gatekeeper[cite: 3, 4, 22].
-            </li>
-          </ul>
-        </Callout>
+      <article className="pcs-content" id="cheat-introducing-pot">
+        <Heading
+          heading="🖨 Introducing Product Owner in Test: Cheat Sheet"
+        />
 
-        {/* 3 Quality Roles Matrix */}
-        <HeroTable
-          heading="The Three Quality Disciplines Compared"
+        <CourseContent id="introducing-pot-cheatsheet-intro">
+          <p>
+            The <strong>Product Owner in Test (POT)</strong> is an autonomous product evaluator dedicated to holistic software integrity, runtime behavior, and structural truth. This cheat sheet summarizes the operational boundaries, the tripartite quality structure, full-stack exploration layers, and the governance advisory model.
+          </p>
+        </CourseContent>
+
+        <Table
+          heading="🏛️ The Quality Triad: Structural Boundaries"
           headingLevel="h3"
+          id="cheatsheet-quality-triad"
           colorClass="blue"
-          headers={["Role", "Structural Placement", "Core Focus", "Primary Artifact"]}
-          accessors={["role", "placement", "focus", "artifact"]}
+          headers={[
+            "Dimension",
+            "Quality Assurance (QA)",
+            "SDET / Automation Engineer",
+            "Product Owner in Test (POT)",
+          ]}
+          accessors={["dimension", "qa", "sdet", "pot"]}
           rows={[
             {
-              role: "Quality Assistant (QA)",
-              placement: "Embedded in sprint delivery squad[cite: 3, 8].",
-              focus: "Ticket-level verification and story Acceptance Criteria[cite: 3, 4].",
-              artifact: "Pass/Fail logs, bug tickets, story checklists[cite: 3, 8].",
+              dimension: "Operational Alignment",
+              qa: "Embedded inside active Scrum delivery squads.",
+              sdet: "Platform engineering or shared automation pods.",
+              pot: "Autonomous product custodian; parallel to engineering squads.",
             },
             {
-              role: "SDET",
-              placement: "Engineering / Tooling squad[cite: 3, 4].",
-              focus: "Automation infrastructure, test runners, CI/CD pipeline checks[cite: 3, 4].",
-              artifact: "Test harness frameworks, automated check suites[cite: 3, 4].",
+              dimension: "Primary Objective",
+              qa: "Story verification and sprint backlog burndown.",
+              sdet: "Test automation infrastructure and pipeline speed.",
+              pot: "Full-stack software truth and system integrity.",
             },
             {
-              role: "Product Owner in Test (POT)",
-              placement: "Autonomous / Aligned directly to Product[cite: 3, 4].",
-              focus: "End-to-end product integrity, cross-service workflows, data truth[cite: 3, 4, 8].",
-              artifact: "Living Check Cases, verified test data wikis, product demos[cite: 3, 4, 8].",
+              dimension: "Primary Deliverable",
+              qa: "Bug reports and in-sprint card sign-offs.",
+              sdet: "Playwright test suites, CI runners, and mocks.",
+              pot: "Living Check Cases, Diagnostic Maps, and product demos.",
+            },
+            {
+              dimension: "Scope Limit",
+              qa: "Confined to the isolated Jira ticket boundary.",
+              sdet: "Confined to code-level test harnesses and scripts.",
+              pot: "Entire integrated application across UI, API, and DB.",
             },
           ]}
         />
 
-        {/* Daily Routine Matrix */}
-        <HeroTable
-          heading="Daily Operations: Embedded QA vs. POT"
+        <Table
+          heading="🔍 360° Product Exploration vs. Surface Checking"
           headingLevel="h3"
+          id="cheatsheet-360-exploration"
           colorClass="lite-blue"
-          headers={["Operational Dimension", "Embedded QA", "Product Owner in Test (POT)"]}
-          accessors={["dimension", "qa", "pot"]}
-          rows={[
-            {
-              dimension: "Morning Routine",
-              qa: "Standup status sync, checking assigned Jira tickets[cite: 4].",
-              pot: "Audits server logs, queries DB records, reviews PR merges[cite: 4, 14].",
-            },
-            {
-              dimension: "Execution Scope",
-              qa: "Acceptance Criteria on current sprint stories[cite: 3, 4].",
-              pot: "Exploratory testing across end-to-end user journeys[cite: 3, 4].",
-            },
-            {
-              dimension: "Code Access",
-              qa: "Rarely inspects repo; relies on packaged builds[cite: 4].",
-              pot: "Read-only repo access to inspect schemas, logic, and PR diffs[cite: 4, 14].",
-            },
-            {
-              dimension: "Handling Blockers",
-              qa: "Flags ticket as 'Blocked' and waits for developers[cite: 4].",
-              pot: "Inspects network payloads and DB state to isolate breakdown root causes[cite: 4, 14].",
-            },
-            {
-              dimension: "Sprint Milestone",
-              qa: "Burndown to zero tickets closed[cite: 4].",
-              pot: "Live system demo showing data flows and Check Case readiness[cite: 3, 4, 14].",
-            },
-          ]}
-        />
-
-        {/* 360 Full-Stack Audit Protocol */}
-        <HeroTable
-          heading="The 360° Software Integrity Layers"
-          headingLevel="h3"
-          colorClass="blue"
-          headers={["Layer", "Verification Target", "Inspection Method", "Risk Uncovered"]}
-          accessors={["layer", "target", "method", "risk"]}
+          headers={["Architectural Layer", "Focus of Investigation", "Systemic Trap Uncovered"]}
+          accessors={["layer", "focus", "trap"]}
           rows={[
             {
               layer: "User Interface (UI)",
-              target: "Visual layout, interactivity, user state[cite: 4, 25].",
-              method: "Direct exploratory interaction[cite: 4, 25].",
-              risk: "Broken workflows, visual overlap, cognitive friction[cite: 4, 20].",
+              focus: "Visual layout, interaction states, input handling, and usability.",
+              trap: "Surface cosmetic validation hiding broken backend transactions.",
             },
             {
               layer: "Network & API",
-              target: "HTTP status codes, headers, JSON payloads[cite: 4, 14].",
-              method: "DevTools Network tab, Postman/cURL[cite: 4, 14].",
-              risk: "Zombie 200 OKs, payload drops, unhandled 500 errors[cite: 4, 14, 20].",
+              focus: "HTTP payloads, status codes, response timing, and contract schemas.",
+              trap: "The 'Zombie 200' where the UI indicates success despite an API failure.",
             },
             {
-              layer: "Database (Persistence)",
-              target: "Record integrity, foreign keys, audit timestamps[cite: 4, 14].",
-              method: "Direct read-only SQL queries[cite: 4, 14].",
-              risk: "Data corruption, orphaned records, silent write drops[cite: 4, 14].",
+              layer: "Database & Persistence",
+              focus: "Direct SQL queries, foreign key constraints, audit logs, and table mutations.",
+              trap: "Data loss, null state writes, and dropped records that bypass the UI.",
             },
             {
               layer: "Codebase & Logic",
-              target: "PR diffs, migrations, service schemas[cite: 4, 14].",
-              method: "Read-only repository access[cite: 4, 14].",
-              risk: "Hidden edge cases, unhandled nulls, untested branches[cite: 4, 14].",
+              focus: "Read-only PR reviews, migration scripts, and application service logic.",
+              trap: "Undocumented assumptions and hidden regression paths.",
             },
           ]}
         />
 
-        {/* Boundary Rules */}
-        <HeroTable
-          heading="Enterprise Boundaries: What POT Is vs. Is NOT"
+        <Table
+          heading="⚖️ Governance: Gatekeeper vs. Advisory Model"
           headingLevel="h3"
-          colorClass="lite-blue"
-          headers={["Dimension", "What the POT IS", "What the POT IS NOT"]}
-          accessors={["dimension", "is", "isNot"]}
+          id="cheatsheet-governance-models"
+          colorClass="dont"
+          headers={["Governance Factor", "The Broken Gatekeeper Model", "The POT Advisory Model"]}
+          accessors={["factor", "gatekeeper", "advisory"]}
           rows={[
             {
-              dimension: "Defect Responsibility",
-              is: "System documentarian and explorer of product truth[cite: 3, 4, 25].",
-              isNot: "Dedicated bug hunter or ticket sign-off clerk[cite: 3, 4, 25].",
+              factor: "Authority Dynamic",
+              gatekeeper: "QA holds release veto power at pipeline end.",
+              advisory: "Release is a business risk decision owned by PO and Tech Lead.",
             },
             {
-              dimension: "Acceptance Criteria",
-              is: "Explores software behavior beyond written specs[cite: 3, 4, 20].",
-              isNot: "Validator of sprint ticket acceptance criteria[cite: 3, 4, 25].",
+              factor: "Team Relationship",
+              gatekeeper: "Adversarial; high friction against sprint delivery.",
+              advisory: "Collaborative; provides objective truth and risk evaluation.",
             },
             {
-              dimension: "Release Authority",
-              is: "Advises leaders via live demos and risk profiles[cite: 3, 4, 25].",
-              isNot: "Deployment gatekeeper or sole owner of product quality[cite: 3, 4, 25].",
+              factor: "Failure Accountability",
+              gatekeeper: "QA is made the convenient scapegoat for release bugs.",
+              advisory: "Quality and risk are collective organizational responsibilities.",
             },
             {
-              dimension: "Team Hierarchy",
-              is: "Independent systems interpreter[cite: 3, 4, 8].",
-              isNot: "QA manager or direct supervisor of sprint engineers[cite: 3, 4, 25].",
+              factor: "Release Channel",
+              gatekeeper: "Static spreadsheets and burndown clearance emails.",
+              advisory: "Live product demonstrations with running software.",
             },
           ]}
         />
-      </div>
+
+        <Callout type="tip" title="📌 Core Operational Axioms" compact>
+          <strong>1. One POT per Product:</strong> Structural autonomy requires independence from individual developer squads to avoid sprint-velocity conflicts of interest.
+          <br />
+          <strong>2. The Settled Threshold:</strong> Testing begins only when working, integrated software is deployed and tangible—not during mid-sprint code churn.
+          <br />
+          <strong>3. The Primary Asset:</strong> Bugs are an inevitable byproduct of exploration, not the goal. The primary deliverable is the <strong>Check Case</strong>—the living blueprint of product truth.
+        </Callout>
+
+        <PrsnUttar
+          heading="Introducing the POT"
+          headingLevel="h3"
+          id="cheatsheet-introducing-pot-prsn"
+          qaPairs={[
+            {
+              question: "Why can't the POT report directly to the Scrum Master or Engineering Lead?",
+              answer:
+                "Reporting inside sprint delivery creates an immediate structural conflict of interest. Sprint metrics incentivize rapid card closure over architectural depth. Autonomous positioning ensures evaluations remain objective.",
+            },
+            {
+              question: "What is the Settled Threshold rule?",
+              answer:
+                "The principle that software must be working, integrated, and deployed before deep exploratory testing occurs. Testing premature code churn burns hours on throwaway assertions.",
+            },
+            {
+              question: "How does the POT prevent the Zombie 200 trap?",
+              answer:
+                "By validating frontend actions simultaneously across the browser network tab, API payload responses, and direct SQL queries in the database.",
+            },
+            {
+              question: "What is the purpose of the mandatory Product Demonstration?",
+              answer:
+                "To walk business and technical leaders through living Check Cases in running environments, revealing system reality, data flow, and operational risks firsthand.",
+            },
+          ]}
+        />
+      </article>
     </>
   );
 }
 
-export default memo(POTIdentityCheatSheet);
+export default memo(IntroducingPOTCheatSheet);

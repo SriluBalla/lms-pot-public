@@ -59,13 +59,27 @@ const POTKB = () => {
 
           {/* Module 2: The POT Identity */}
           <HeroSimple
-            heading="The POT Identity: Independent Systems Interpreter"
-            imageHref="#/pot-identity"
-            dataTestId="pot-identity"
+            heading="Introducing Product Owner in Test"
+            imageHref="#/pot-introduction"
+            dataTestId="pot-introduction"
             imageSrc="images/why/HappyPots_Blue.png"
-            imgAlt="The POT Identity: Independent Systems Interpreter"
+            imgAlt="Introducing Product Owner in Test"
             colorClass="pot-course"
-            onClick={() => handleNavigate("/course-pot-identity")}
+            onClick={() => handleNavigate("/course-pot-introduction")}
+          >
+            <p>
+              Establish the operational definition, organizational autonomy, and core responsibilities of the Product Owner in Test. Learn why the fundamental rule is "One POT per Product," compare daily routines between embedded story checkers and an autonomous POT, explore the 360° software stack (UI, Network/API, Database persistence, and Code repos), and understand why the POT acts as an objective release advisor rather than a gatekeeping bottleneck.
+            </p>
+          </HeroSimple>
+
+          <HeroSimple
+            heading="POT Qualifications & Competency Matrix"
+            imageHref="#/pot-qualifications"
+            dataTestId="pot-qualifications"
+            imageSrc="images/why/HappyPots_Blue.png"
+            imgAlt="POT Qualifications & Competency Matrix"
+            colorClass="pot-course"
+            onClick={() => handleNavigate("/pot-qualifications")}
           >
             <p>
               Establish the operational definition, organizational autonomy, and core responsibilities of the Product Owner in Test. Learn why the fundamental rule is "One POT per Product," compare daily routines between embedded story checkers and an autonomous POT, explore the 360° software stack (UI, Network/API, Database persistence, and Code repos), and understand why the POT acts as an objective release advisor rather than a gatekeeping bottleneck.

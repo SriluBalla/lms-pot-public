@@ -14,7 +14,7 @@ const PotIdentity = () => {
 
   return (
     <Layout
-      title="Module 2: The POT Identity: Independent Systems Interpreter | Product Owner in Test"
+      title="Introducing Product Owner in Test"
       description="Establishing the operational identity, boundaries, daily routine, full-stack exploration scope, and release advisory model of the Product Owner in Test (POT)."
       keywords={[
         "Product Owner in Test",
@@ -30,7 +30,7 @@ const PotIdentity = () => {
         <div className="lesson-top-heading" style={{ width: "100%", margin: "1.5rem auto" }}>
           <Heading
             align="center"
-            heading="Module 2: The POT Identity: Independent Systems Interpreter"
+            heading="Introducing Product Owner in Test"
             headingLevel="h1"
           />
         </div>
