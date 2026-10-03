@@ -15,7 +15,7 @@ function ForcedEstimates() {
         <section aria-labelledby="forced-estimates">
           <h3>The Agile Concept: Respect for People and Estimate Integrity</h3>
           <p>
-            Agile operates on the principle that the people closest to the work—the Developers—are the best and most accurate source of estimates for that work. Estimates reflect the <strong>team’s professional judgment</strong> of complexity, effort, and uncertainty.
+            Agile operates on the principle that the people closest to the workthe Developersare the best and most accurate source of estimates for that work. Estimates reflect the <strong>team’s professional judgment</strong> of complexity, effort, and uncertainty.
           </p>
           <p>
             <strong>What Agile Intended:</strong> The principles of <strong>Respect</strong> and <strong>Self-Organization</strong> require that estimates are driven by the team, not dictated by external authority or management goals. Estimates are used for planning, not as externally mandated deadlines or targets.

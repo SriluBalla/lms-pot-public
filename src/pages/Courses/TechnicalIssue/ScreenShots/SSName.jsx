@@ -54,7 +54,7 @@ function SSName() {
         >
           <p>
             Many tools auto-assign generic names. With multiple attachments,
-            these become meaningless—no signal about <strong>where</strong> the
+            these become meaninglessno signal about <strong>where</strong> the
             image belongs, <strong>what</strong> it highlights, or{" "}
             <strong>why</strong> it matters.
           </p>
@@ -147,7 +147,7 @@ function SSName() {
         id="descriptive-file-names"
         dataTestId="descriptive-file-names"
         ariaLabel="How to create descriptive evidence file names"
-        heading="Descriptive File Names — What to Include"
+        heading="Descriptive File Names  What to Include"
         headingLevel="h2"
         imageSrc={`images/lms/issue/screenshot/SS-NameGood.png`}
         imageAlt="Annotated example showing how a descriptive filename maps to UI context"
@@ -186,7 +186,7 @@ function SSName() {
 
           <Callout type="tip" compact>
             Add a one-line caption in the ticket for each file, e.g.,{" "}
-            <strong>“Screenshot A — totals after adding 2 items”</strong>.
+            <strong>“Screenshot A  totals after adding 2 items”</strong>.
           </Callout>
         </section>
       </CourseContent>
@@ -197,7 +197,7 @@ function SSName() {
         dataTestId="example-issue-names"
         ariaLabel="Examples mapping issue names to evidence file names"
         colorClass="examples"
-        heading="Examples — Issue Name → Evidence File Name"
+        heading="Examples  Issue Name → Evidence File Name"
         headingLevel="h2"
       >
         <section
@@ -262,7 +262,7 @@ function SSName() {
             question:
               "What happens if I attach multiple screenshots with default names?",
             answer:
-              "They appear as Screenshot (24).png, Screenshot (25).png, Screenshot (26).png — reviewers cannot tell the order, purpose, or difference without opening each file.",
+              "They appear as Screenshot (24).png, Screenshot (25).png, Screenshot (26).png  reviewers cannot tell the order, purpose, or difference without opening each file.",
           },
           {
             question: "What is the benefit of renaming screenshots?",
@@ -277,7 +277,7 @@ function SSName() {
           {
             question: "How can I mirror the issue title in the file name?",
             answer:
-              "Use the same key terms (App, Area, Object, Symptom) as in the issue title. Example: Issue — Cart: Quantity not updating; File — Retail_Cart_QtyNotUpdating.png.",
+              "Use the same key terms (App, Area, Object, Symptom) as in the issue title. Example: Issue  Cart: Quantity not updating; File  Retail_Cart_QtyNotUpdating.png.",
           },
           {
             question: "How should I name before/after or multi-step evidence?",

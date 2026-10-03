@@ -22,7 +22,7 @@ function SetUpEnv() {
       Retesting in the wrong environment is one of the fastest ways to
       invalidate results. Even if the steps are correct and the data is
       precise, testing against the wrong build or configuration can make a
-      passing fix look broken — or worse, a broken fix look correct. That’s
+      passing fix look broken  or worse, a broken fix look correct. That’s
       why every retest begins with environment verification.
     </p>
 
@@ -42,8 +42,8 @@ function SetUpEnv() {
       <li>Capture environment identifiers such as build number, branch, or deployment ID.</li>
       <li>Record feature toggles and configuration states in the retest notes.</li>
       <li>Check cache/CDN invalidation and rollout flags (canary, blue/green).</li>
-      <li>Avoid testing too early — confirm the fix has been deployed before beginning.</li>
-      <li>Do not assume Stage and QA have identical configs — always verify.</li>
+      <li>Avoid testing too early  confirm the fix has been deployed before beginning.</li>
+      <li>Do not assume Stage and QA have identical configs  always verify.</li>
     </ul>
 
     <Callout type="danger" title="Wrong environment = false failures">

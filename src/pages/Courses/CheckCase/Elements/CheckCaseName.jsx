@@ -21,7 +21,7 @@ function CheckCaseName() {
       <CourseContent id="name-title-summary" data-testid="name-title-summary">
         <section aria-labelledby="name-title-head">
           <p>
-            A name gives identity—whether to a person, place, or thing. For a
+            A name gives identitywhether to a person, place, or thing. For a
             Check Case, it’s the primary identifier that sets the stage for
             functional verification. A well-chosen name acts as the headline,
             clearly signaling the feature being validated and making the check
@@ -108,7 +108,7 @@ function CheckCaseName() {
               <strong>Crash test:</strong> does not specify the user path or the data state being tested.
             </li>
             <li>
-              <strong>Data verification:</strong> generic—what data, where is it sourced from, and what is the expected state?
+              <strong>Data verification:</strong> genericwhat data, where is it sourced from, and what is the expected state?
             </li>
             <li>
               <strong>Login check:</strong> is it a valid login, invalid password, or a specific MFA flow?
@@ -120,7 +120,7 @@ function CheckCaseName() {
               <strong>Test as expected:</strong> provides no criteria for what "expected" actually means.
             </li>
             <li>
-              <strong>Check module:</strong> "module" is too broad—it doesn't specify the sub-feature or scenario.
+              <strong>Check module:</strong> "module" is too broadit doesn't specify the sub-feature or scenario.
             </li>
             <li>
               <strong>Performance test:</strong> what is the threshold and the specific user action being measured?
@@ -180,8 +180,8 @@ function CheckCaseName() {
               Starting the Check Case name with the product name establishes
               immediate functional context.
             </strong>{" "}
-            This ensures that everyone—from the Product Owner to a new Automation
-            Engineer—can instantly catalog where this requirement lives in the ecosystem.
+            This ensures that everyonefrom the Product Owner to a new Automation
+            Engineercan instantly catalog where this requirement lives in the ecosystem.
           </p>
 
           <h3>Why This Matters</h3>
@@ -209,7 +209,7 @@ function CheckCaseName() {
 
           <p>
             Some may feel the product name is redundant within a specific project.
-            In that case, <strong> an abbreviated name</strong> is a good compromise—but
+            In that case, <strong> an abbreviated name</strong> is a good compromisebut
             never omit the product identifier from the title.
           </p>
         </section>

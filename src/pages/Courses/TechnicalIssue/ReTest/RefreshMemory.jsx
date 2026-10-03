@@ -34,7 +34,7 @@ function RefreshMemory() {
             bug. This keeps recollection sharp and avoids relying solely on
             ticket text, which is often incomplete. Reproducing the bug again
             builds confidence that the fix is being validated against a known,
-            living problem — not just a theoretical description.
+            living problem  not just a theoretical description.
           </p>
 
           <h4>Key actions include:</h4>

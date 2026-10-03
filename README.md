@@ -1,4 +1,4 @@
-# 🧠 Product Owner in Test — LMS Platform - Public
+# 🧠 Product Owner in Test  LMS Platform - Public
 
 ## 🎯 Project Overview
 

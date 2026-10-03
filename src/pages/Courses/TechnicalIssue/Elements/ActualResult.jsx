@@ -71,7 +71,7 @@ function ActualResult() {
           <p>
             When the reporter is later asked to walk through the issue, the
             documented record quickly refreshes context. If the reporter is
-            unavailable, any teammate—especially the assignee—can understand,
+            unavailable, any teammateespecially the assigneecan understand,
             reproduce, and investigate the issue from the record alone.
           </p>
 
@@ -91,12 +91,12 @@ function ActualResult() {
             </li>
             <li>
               <strong>Capture Actual Behavior:</strong> Document the actual
-              result—even if temporary—to give developers concrete symptoms and
+              resulteven if temporaryto give developers concrete symptoms and
               clues toward root causes.
             </li>
             <li>
               <strong>Preserve first observation:</strong> record what you saw
-              initially to maintain a reliable history—even if it later
+              initially to maintain a reliable historyeven if it later
               self-resolves.
             </li>
             <li>
@@ -174,14 +174,14 @@ function ActualResult() {
               device).
             </li>
             <li>
-              Be specific—replace “didn’t work” with “Clicked{" "}
+              Be specificreplace “didn’t work” with “Clicked{" "}
               <strong>button</strong> <strong>Save</strong> → spinner displayed;
               no confirmation message; changes not saved.”
             </li>
           </ul>
 
           <blockquote>
-            “Your future self—and your teammates—will thank you for the details
+            “Your future selfand your teammateswill thank you for the details
             you write down today.”
           </blockquote>
         </section>
@@ -196,7 +196,7 @@ function ActualResult() {
         <section>
           <p>
             Avoid vague or uninformative descriptions. Here are commonly used,
-            but ineffective, ways to document actual results—and better
+            but ineffective, ways to document actual resultsand better
             alternatives.
           </p>
 
@@ -235,7 +235,7 @@ function ActualResult() {
               <strong>“Undesired behavior is happening”</strong>
               <ul>
                 <li>
-                  <strong>Why it’s weak:</strong> could mean anything—from a
+                  <strong>Why it’s weak:</strong> could mean anythingfrom a
                   crash to slowness.
                 </li>
                 <li>
@@ -477,7 +477,7 @@ function ActualResult() {
             question:
               "Why are vague phrases like 'doesn’t work' or 'UI glitch' harmful?",
             answer:
-              "They provide no actionable detail. Instead, describe the exact failure—for example, 'Clicking Export to CSV does nothing; console shows Missing export parameters.'",
+              "They provide no actionable detail. Instead, describe the exact failurefor example, 'Clicking Export to CSV does nothing; console shows Missing export parameters.'",
           },
           {
             question: "How do Actual Results help with re-testing?",

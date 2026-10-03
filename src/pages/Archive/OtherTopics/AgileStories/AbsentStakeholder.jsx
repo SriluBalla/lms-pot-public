@@ -18,7 +18,7 @@ function AbsentStakeholder() {
             Agile requires continuous and rapid feedback loops to minimize risk and maximize the chances of building the right product. The <strong>Sprint Review</strong> is the formal event where the team gathers critical feedback from stakeholders on the latest working software.
           </p>
           <p>
-            <strong>What Agile Intended:</strong> The core value is <strong>Customer Collaboration over Contract Negotiation</strong>. Stakeholders should be engaged as <strong>Agile Partners</strong>—collaborating throughout the sprint—not just appearing at the end as <strong>Gatekeepers</strong> to inspect and reject the final product. Delayed feedback is the most expensive kind of feedback.
+            <strong>What Agile Intended:</strong> The core value is <strong>Customer Collaboration over Contract Negotiation</strong>. Stakeholders should be engaged as <strong>Agile Partners</strong>collaborating throughout the sprintnot just appearing at the end as <strong>Gatekeepers</strong> to inspect and reject the final product. Delayed feedback is the most expensive kind of feedback.
           </p>
         </section>
       </CourseContent>

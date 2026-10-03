@@ -36,7 +36,7 @@ function IsolatedDecisionMaker() {
                         Annie (PO) works hard with the team, using data and user feedback to groom and prioritize the backlog for the next sprint. Just before planning, a highly opinionated Senior Stakeholder, <strong>Mr. Johnson</strong>, walks past Annie’s desk and casually says, "That 'search optimization' thing is a waste of time. My team needs that 'bulk data upload' done next. <strong>Make it happen.</strong>"
                     </p>
                     <p>
-                        Annie, terrified of Mr. Johnson's influence (who is known as the <strong>HIPPO</strong>—Highest Paid Person's Opinion), immediately scrambles to reprioritize the entire backlog. This decision is made without any supporting data or consultation with the Developers, instantly wasting the team's refinement efforts from the previous days.
+                        Annie, terrified of Mr. Johnson's influence (who is known as the <strong>HIPPO</strong>Highest Paid Person's Opinion), immediately scrambles to reprioritize the entire backlog. This decision is made without any supporting data or consultation with the Developers, instantly wasting the team's refinement efforts from the previous days.
                     </p>
 
                     <Callout type="warning" title="The Failure and Principles Betrayed">

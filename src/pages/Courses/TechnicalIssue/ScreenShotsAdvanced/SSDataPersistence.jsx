@@ -25,7 +25,7 @@ function SSDataPersistence() {
             reproducible, capture the <strong>before</strong> state, the exact
             <strong> action</strong> that attempts to persist data, and the{" "}
             <strong>after</strong>
-            state—ideally alongside Network/Console and, when possible, a
+            stateideally alongside Network/Console and, when possible, a
             database view.
           </p>
 
@@ -39,7 +39,7 @@ function SSDataPersistence() {
             <li>
               <strong>Precise triage:</strong> A three-state capture narrows the
               fault to UI logic, API/validation, cache, or database write
-              path—reducing guesswork.
+              pathreducing guesswork.
             </li>
             <li>
               <strong>Compliance and audit:</strong> Clear evidence trails are
@@ -151,10 +151,10 @@ function SSDataPersistence() {
         </section>
       </CourseContent>
 
-      {/* Examples — Mini Case Studies */}
+      {/* Examples  Mini Case Studies */}
       <CourseContent
         colorClass="examples"
-        heading="Examples — Mini Case Studies"
+        heading="Examples  Mini Case Studies"
         headingLevel="h3"
         id="ss-data-examples"
         imageSrc={`images/lms/issue/screenshot/SS-DataPer-Flow.png`}
@@ -282,7 +282,7 @@ function SSDataPersistence() {
         </section>
       </CourseContent>
 
-      {/* Drawbacks — full section (>5 points) */}
+      {/* Drawbacks  full section (>5 points) */}
       <CourseContent
         colorClass="drawback"
         heading="Drawbacks and Risks"
@@ -293,7 +293,7 @@ function SSDataPersistence() {
           <ul>
             <li>
               <strong>Data exposure:</strong> Screens can leak PII, tokens, and
-              internal IDs—always redact.
+              internal IDsalways redact.
             </li>
             <li>
               <strong>Out-of-order narratives:</strong> If the sequence isn’t
@@ -305,7 +305,7 @@ function SSDataPersistence() {
             </li>
             <li>
               <strong>Environment mismatch:</strong> Staging vs prod behavior
-              differs due to caches, flags, or auth—label environments.
+              differs due to caches, flags, or authlabel environments.
             </li>
             <li>
               <strong>Thin evidence:</strong> UI-only captures without
@@ -323,7 +323,7 @@ function SSDataPersistence() {
         </section>
       </CourseContent>
 
-      {/* Checklist — full section (>5 points) */}
+      {/* Checklist  full section (>5 points) */}
       <CourseContent
         colorClass="check-list"
         heading="Checklist for Data Persistence Evidence"
@@ -372,7 +372,7 @@ function SSDataPersistence() {
         </section>
       </CourseContent>
 
-      {/* QA Content — component will prefix “Prasn Uttar — ” */}
+      {/* QA Content  component will prefix “Prasn Uttar  ” */}
       <PrsnUttar
         heading="Data Persistence"
         id="qa-data"

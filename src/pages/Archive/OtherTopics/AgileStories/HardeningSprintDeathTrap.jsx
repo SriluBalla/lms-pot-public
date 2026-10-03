@@ -33,7 +33,7 @@ function HardeningSprintDeathTrap() {
         <section aria-labelledby="deferring-quality">
           <h3>The Anti-Pattern: Deferring Quality</h3>
           <p>
-            The deadline for a new app launch is fixed by Rakesh (VP). He pushes Annie (PO) to accept an optimistic plan that <strong>deliberately defers</strong> all non-feature critical work—security patches, complex data migration scripts, and full end-to-end testing—into a single, two-week "<strong>Hardening Sprint</strong>" scheduled just before the launch date.
+            The deadline for a new app launch is fixed by Rakesh (VP). He pushes Annie (PO) to accept an optimistic plan that <strong>deliberately defers</strong> all non-feature critical worksecurity patches, complex data migration scripts, and full end-to-end testinginto a single, two-week "<strong>Hardening Sprint</strong>" scheduled just before the launch date.
           </p>
           <p>
             When the hardening sprint arrives, the QA team is immediately overwhelmed. They find <strong>thousands of integration bugs</strong> because complex pieces of the application, which were developed separately, were never integrated or tested properly until the last moment. The promised two weeks turns into six weeks of catastrophic panic and firefighting, and the launch date is still missed.
@@ -66,7 +66,7 @@ function HardeningSprintDeathTrap() {
           {
             question: "What is the relationship between this failure and Technical Debt?",
             answer:
-              "Technical Debt is the inevitable result. It is the cost of deferring necessary maintenance. When this debt is addressed late, it requires compound interest—in this case, six weeks of panic instead of two weeks of work.",
+              "Technical Debt is the inevitable result. It is the cost of deferring necessary maintenance. When this debt is addressed late, it requires compound interestin this case, six weeks of panic instead of two weeks of work.",
           },
           {
             question: "How should the work deferred to the Hardening Sprint have been handled?",

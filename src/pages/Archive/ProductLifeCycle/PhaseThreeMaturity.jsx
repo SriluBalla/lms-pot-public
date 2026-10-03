@@ -53,7 +53,7 @@ function PhaseThreeMaturity() {
                 <p>
                     Data regarding user behavior reveals the "Critical Path." The POT analyzes 
                     which features are most frequently utilized and which are ignored. This 
-                    input is essential for prioritizing testing efforts—ensuring that the 90% 
+                    input is essential for prioritizing testing effortsensuring that the 90% 
                     of users on the "Main Street" of the app have a flawless experience.
                 </p>
 

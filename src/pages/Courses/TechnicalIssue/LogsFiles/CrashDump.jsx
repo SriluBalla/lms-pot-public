@@ -44,7 +44,7 @@ function CrashDumps() {
         </ul>
 
         <IssueExample
-          heading="Example Scenario 1 — Mobile App Crash on File Upload"
+          heading="Example Scenario 1  Mobile App Crash on File Upload"
           headingLevel="h4"
           labels={{ evidence: "Crash Dump:", why: "Why It Matters:" }}
           symptom={<>iOS app crashes instantly when uploading large files.</>}
@@ -68,7 +68,7 @@ function CrashDumps() {
         />
 
         <IssueExample
-          heading="Example Scenario 2 — Windows App Access Violation"
+          heading="Example Scenario 2  Windows App Access Violation"
           headingLevel="h4"
           labels={{ evidence: "Crash Dump:", why: "Why It Matters:" }}
           symptom={<>Desktop client crashes when saving a report.</>}

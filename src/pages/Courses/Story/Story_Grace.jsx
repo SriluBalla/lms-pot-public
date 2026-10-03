@@ -16,7 +16,7 @@ function StoryGrace() {
       >
         <p>
           The word <strong>bug</strong> often used today to describe errors or
-          flaws in computer programs—has a surprisingly vivid history rooted in
+          flaws in computer programshas a surprisingly vivid history rooted in
           both humor and engineering lore.
         </p>
         <p>
@@ -26,7 +26,7 @@ function StoryGrace() {
           contacts of Relay #70 in Panel F. The engineers carefully removed the
           moth and recorded the event in their logbook as the "first actual case
           of a bug being found." While the team was joking, their note helped
-          popularize the now-universal term “debugging”—a mainstay in software
+          popularize the now-universal term “debugging”a mainstay in software
           development and troubleshooting.
         </p>
         <p>
@@ -39,7 +39,7 @@ function StoryGrace() {
           engineering circles well before computers existed. Although the exact
           origin of the term remains unclear, it likely arose from the
           unpredictable, often tiny faults in early electrical and mechanical
-          systems—problems that could easily disrupt larger operations.
+          systemsproblems that could easily disrupt larger operations.
         </p>
         <p>The 1947 moth was merely the most famous bug. </p>
         <p>

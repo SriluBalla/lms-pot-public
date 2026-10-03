@@ -26,7 +26,7 @@ function IPCheatSheet() {
           Use this cheat sheet to quickly triage issues by considering{" "}
           <strong>Scope</strong> (what is affected), <strong>Severity</strong>{" "}
           (how bad it is), and the resulting <strong>Final Priority</strong>{" "}
-          (when it must be fixed). This framework is a guide only — always apply
+          (when it must be fixed). This framework is a guide only  always apply
           judgment based on context, users, and business needs.
         </p>
       </CourseContent>

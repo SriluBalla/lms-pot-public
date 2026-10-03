@@ -89,7 +89,7 @@ function DiagnosticMissionControl() {
             >
                 <p>
                     A Map that only shows where you are safe is dangerous. The POT methodology
-                    prioritizes identifying <strong>Dark Spots</strong>—areas with zero documented coverage.
+                    prioritizes identifying <strong>Dark Spots</strong>areas with zero documented coverage.
                 </p>
 
                 <Callout type="warning" title="Visibility Over Comfort" compact>
@@ -120,7 +120,7 @@ function DiagnosticMissionControl() {
                 </Callout>
 
                 <blockquote>
-                    The Map is the living evidence of the product's actual state—the only place
+                    The Map is the living evidence of the product's actual statethe only place
                     where software behavior is codified with 100% accuracy.
                 </blockquote>
             </CourseContent>

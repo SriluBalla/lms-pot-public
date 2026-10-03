@@ -24,7 +24,7 @@ function OrderOfExecution() {
                 id="sorting-strategy-head"
             >
                 <p>
-                    In a <strong>Product Owner in Test</strong> framework, the Order of Execution is not an administrative suggestion—it is a <strong>Core Element</strong>. It transforms a collection of isolated checks into a <strong>Functional Journey</strong>. By defining the sequence, you ensure the application moves through its lifecycle logically, where the success of one check establishes the <strong>Product Truth</strong> for the next.
+                    In a <strong>Product Owner in Test</strong> framework, the Order of Execution is not an administrative suggestionit is a <strong>Core Element</strong>. It transforms a collection of isolated checks into a <strong>Functional Journey</strong>. By defining the sequence, you ensure the application moves through its lifecycle logically, where the success of one check establishes the <strong>Product Truth</strong> for the next.
                 </p>
                 <p>
                     This strategy is known as <strong>Path Optimization</strong>. The goal is to mirror actual user behavior, maximizing coverage while eliminating "Test Bloat" by leveraging existing states rather than re-verifying redundant setups.
@@ -139,7 +139,7 @@ function OrderOfExecution() {
                 id="order-conclusion"
             >
                 <p>
-                    Sorting is not a clerical task; it is a <strong>Path Optimization</strong> strategy. By elevating the Order of Execution to a Core Element, you validate the product through its natural lifecycle—maximizing coverage while minimizing the burden of redundant setup.
+                    Sorting is not a clerical task; it is a <strong>Path Optimization</strong> strategy. By elevating the Order of Execution to a Core Element, you validate the product through its natural lifecyclemaximizing coverage while minimizing the burden of redundant setup.
                 </p>
             </CourseContent>
 

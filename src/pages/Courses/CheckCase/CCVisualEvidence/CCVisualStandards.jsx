@@ -34,8 +34,8 @@ function CCVisualStandards() {
             <strong> Highlighting</strong> and <strong>Naming</strong> standards. 
           </p>
           <p>
-            As a <strong>Product Owner in Test (POT)</strong>, your goal is to ensure that anyone—from a 
-            manual tester to an automation script—can interpret the evidence without additional verbal 
+            As a <strong>Product Owner in Test (POT)</strong>, your goal is to ensure that anyonefrom a 
+            manual tester to an automation scriptcan interpret the evidence without additional verbal 
             explanation. Consistency signals professionalism and ensures that pattern 
             recognition works in the reviewer's favor.
           </p>
@@ -43,7 +43,7 @@ function CCVisualStandards() {
           
 
           <Callout type="danger" title="The Traceability Breach" compact>
-            Evidence that is not properly named or highlighted is not "evidence"—it is noise. Poorly 
+            Evidence that is not properly named or highlighted is not "evidence"it is noise. Poorly 
             standardized visuals reduce the reliability of the test suite and significantly slow down 
             the audit and triage process.
           </Callout>

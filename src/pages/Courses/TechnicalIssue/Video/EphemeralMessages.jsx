@@ -70,7 +70,7 @@ function EphemeralMessages() {
             </li>
             <li>
               <strong>Show placement + context:</strong> Make it obvious if it’s
-              a toast, transient banner, or inline alert—keep surrounding UI.
+              a toast, transient banner, or inline alertkeep surrounding UI.
             </li>
             <li>
               <strong>Paste the exact text:</strong> Include the message
@@ -101,15 +101,15 @@ function EphemeralMessages() {
             dataTestId="callout--ephemeral-pitfalls"
             listItems={[
               "Tight crops that hide the trigger and placement.",
-              "Relying on memory for exact wording—capture it verbatim.",
-              "Skipping capture because it’s “hard to catch”—record and extract a still.",
+              "Relying on memory for exact wordingcapture it verbatim.",
+              "Skipping capture because it’s “hard to catch”record and extract a still.",
               "Inconsistent severity styling that misrepresents importance.",
             ]}
           />
         </section>
       </CourseContent>
 
-      {/* Examples (h3, examples) — mini case studies */}
+      {/* Examples (h3, examples)  mini case studies */}
       <CourseContent
         imageSrc={`images/lms/issue/screenshot/EphMess.png`}
         imageAlt="Ephemeral messages in different placements"
@@ -124,7 +124,7 @@ function EphemeralMessages() {
           data-testid="section--errors-ephemeral-examples"
         >
           <article>
-            <h4>1) Save confirmation — toast</h4>
+            <h4>1) Save confirmation  toast</h4>
             <p>
               <strong>What happened:</strong> After clicking <strong>Save</strong>,
               a toast appears: <code>Profile updated successfully</code>.{" "}
@@ -136,7 +136,7 @@ function EphemeralMessages() {
           </article>
 
           <article>
-            <h4>2) Cart update — transient banner</h4>
+            <h4>2) Cart update  transient banner</h4>
             <p>
               <strong>What happened:</strong> Adding an item triggers a top
               banner: <code>1 item added to your cart</code>.{" "}
@@ -148,7 +148,7 @@ function EphemeralMessages() {
           </article>
 
           <article>
-            <h4>3) Copy to clipboard — small toast</h4>
+            <h4>3) Copy to clipboard  small toast</h4>
             <p>
               <strong>What happened:</strong> Clicking <strong>Copy</strong>{" "}
               shows a bottom toast: <code>Link copied to clipboard</code>.{" "}
@@ -160,7 +160,7 @@ function EphemeralMessages() {
           </article>
 
           <article>
-            <h4>4) Offline warning — transient notice</h4>
+            <h4>4) Offline warning  transient notice</h4>
             <p>
               <strong>What happened:</strong> Connection drops; banner flashes:{" "}
               <code>You are offline. Some actions may not be saved</code>.{" "}
@@ -172,7 +172,7 @@ function EphemeralMessages() {
           </article>
 
           <article>
-            <h4>5) Auto-save — timestamped toast</h4>
+            <h4>5) Auto-save  timestamped toast</h4>
             <p>
               <strong>What happened:</strong> Editor shows{" "}
               <code>All changes saved at 10:42 AM</code>.{" "}
@@ -185,7 +185,7 @@ function EphemeralMessages() {
         </section>
       </CourseContent>
 
-      {/* QAContent — heading is topic only; component auto-prefixes */}
+      {/* QAContent  heading is topic only; component auto-prefixes */}
       <PrsnUttar
         id="qa-ephemeral"
         heading="Ephemeral Message Screenshots"

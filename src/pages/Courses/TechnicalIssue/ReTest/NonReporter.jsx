@@ -278,7 +278,7 @@ function NonReporter() {
           {
             question: "What should be re-documented?",
             answer:
-              "Steps executed, exact data identifiers, environment/build details, and blast-radius checks—written in the validator’s own words.",
+              "Steps executed, exact data identifiers, environment/build details, and blast-radius checkswritten in the validator’s own words.",
           },
           {
             question: "How to proceed if the original reporter is unavailable?",

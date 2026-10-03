@@ -20,7 +20,7 @@ function CCDataCheatSheet() {
       >
         <CourseContent
           colorClass="white"
-          heading="🧭 Data & State Construction — Cheat Sheet"
+          heading="🧭 Data & State Construction  Cheat Sheet"
           headingLevel="h1"
           id="data-prereq-cheat-sheet"
         >

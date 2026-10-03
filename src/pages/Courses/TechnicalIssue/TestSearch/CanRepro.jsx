@@ -125,7 +125,7 @@ function CanRepro() {
           data-testid="section--eliminate-human-error"
         >
           <p>
-            Not all issues are caused by faulty code — many arise from{" "}
+            Not all issues are caused by faulty code  many arise from{" "}
             <strong>human error</strong> during development, testing, or
             maintenance. Oversights, miscommunication, or incorrect assumptions
             can introduce issues that would not otherwise exist. Proactive
@@ -217,7 +217,7 @@ function CanRepro() {
 
       <HeroTable
         colorClass="course-color"
-        heading="Do's and Don'ts — Minimizing Human Error in Testing"
+        heading="Do's and Don'ts  Minimizing Human Error in Testing"
         id="human-error-dodont"
         headers={["Area", "✅ Do", "⛔ Don’t"]}
         accessors={["area", "do", "dont"]}

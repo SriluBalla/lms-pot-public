@@ -18,7 +18,7 @@ function ScalingSDLCGovernance() {
                         The ultimate test of modern Agile is not whether one small team can adopt Scrum, but whether the <strong>entire enterprise</strong> can coordinate the efforts of hundreds of teams to deliver a unified, high-value product. This requires shifting organizational models beyond the team level.
                     </p>
                     <p>
-                        <strong>What Agile Intended:</strong> Scaling requires addressing <strong>governance, portfolio alignment, and organizational funding models</strong>—the primary systemic blockers that cause "Agile-in-name-only" failures in large companies. The focus shifts from managing individual projects to managing persistent capabilities.
+                        <strong>What Agile Intended:</strong> Scaling requires addressing <strong>governance, portfolio alignment, and organizational funding models</strong>the primary systemic blockers that cause "Agile-in-name-only" failures in large companies. The focus shifts from managing individual projects to managing persistent capabilities.
                     </p>
                 </section>
             </CourseContent>
@@ -39,7 +39,7 @@ function ScalingSDLCGovernance() {
                         <strong>The Traditional Trap:</strong> Historically, executives defined annual budgets and goals, leading to long-term roadmaps based on guesses. This violates the core Agile value of <strong>Responding to Change</strong>.
                     </p>
                     <p>
-                        <strong>The Agile Solution:</strong> Portfolio Management focuses on managing <strong>Epics or Initiatives</strong>—large, high-level bodies of work that are constantly reviewed and prioritized based on <strong>economic value and risk</strong>. This ensures work flowing to the teams is always aligned with the company's current strategic priorities.
+                        <strong>The Agile Solution:</strong> Portfolio Management focuses on managing <strong>Epics or Initiatives</strong>large, high-level bodies of work that are constantly reviewed and prioritized based on <strong>economic value and risk</strong>. This ensures work flowing to the teams is always aligned with the company's current strategic priorities.
                     </p>
 
 

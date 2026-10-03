@@ -19,8 +19,8 @@ function OtherArtifacts() {
         id="other-artifacts"
       >
         <p>
-          Some issues need <strong>auxiliary artifacts</strong>—emails, audit
-          trails, third-party screenshots, or hardware stats— to provide
+          Some issues need <strong>auxiliary artifacts</strong>emails, audit
+          trails, third-party screenshots, or hardware stats to provide
           cross-system context and credibility.
         </p>
 
@@ -39,7 +39,7 @@ function OtherArtifacts() {
         </ul>
 
         <IssueExample
-          heading="Example Scenario 1 — Payment Failure Email"
+          heading="Example Scenario 1  Payment Failure Email"
           headingLevel="h4"
           labels={{ evidence: "Artifact:", why: "Why It Matters:" }}
           symptom={<>UI shows “Payment processed successfully.”</>}
@@ -52,7 +52,7 @@ function OtherArtifacts() {
         />
 
         <IssueExample
-          heading="Example Scenario 2 — Hardware Resource Constraint"
+          heading="Example Scenario 2  Hardware Resource Constraint"
           headingLevel="h4"
           labels={{ evidence: "Artifact:", why: "Why It Matters:" }}
           symptom={<>App freezes during report generation.</>}

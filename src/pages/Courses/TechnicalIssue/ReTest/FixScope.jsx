@@ -21,7 +21,7 @@ function FixScope() {
           <p>
             Before beginning any retest, pause to confirm the{" "}
             <strong>exact scope</strong> of the fix. This is more than checking
-            which file changed — it means translating developer notes, PR (pull
+            which file changed  it means translating developer notes, PR (pull
             request) descriptions, and commit messages into a clear
             understanding of what has been altered and why. A scope check sets
             the tester’s compass: what should now behave differently, where side
@@ -55,11 +55,11 @@ function FixScope() {
               Write down the fix’s expected behavior in precise, testable terms.
             </li>
             <li>
-              List ripple areas that could be affected — modules, screens,
+              List ripple areas that could be affected  modules, screens,
               services, APIs, or data pipelines.
             </li>
             <li>
-              Document migrations or data changes — schema updates, cleanup
+              Document migrations or data changes  schema updates, cleanup
               scripts, or backfills.
             </li>
             <li>
@@ -151,7 +151,7 @@ function FixScope() {
           Because the scope check wasn’t done, the tester never realized that
           tax and invoice generation were part of the same calculation pipeline.
           The result was refunds, customer frustration, and an emergency hotfix
-          — all because only the narrow symptom was retested.
+           all because only the narrow symptom was retested.
         </p>
 
         <Callout type="warning" title="Scope assumption is dangerous">

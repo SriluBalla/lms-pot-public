@@ -45,7 +45,7 @@ function SignatureMindset() {
           <p>
             Setting the <strong>Status</strong> of a ticket after retest is more than a clerical action.
             Sometimes the decision can be made independently. Sometimes quick team input is appropriate.
-            In <strong>critical cases</strong>, the decision should never be made alone — multiple eyes and
+            In <strong>critical cases</strong>, the decision should never be made alone  multiple eyes and
             sign-offs are the path to confidence.
           </p>
 
@@ -56,7 +56,7 @@ function SignatureMindset() {
           </p>
 
           <Callout type="warning" title="Final Reminder">
-            Avoid hurrying to close tickets — the sign-off becomes part of the permanent record.
+            Avoid hurrying to close tickets  the sign-off becomes part of the permanent record.
             Retesting should strengthen the product’s reliability and the team’s credibility. Treat it with
             the purpose it deserves.
           </Callout>
@@ -70,28 +70,28 @@ function SignatureMindset() {
           </p>
 
           <p>
-            When an issue is closed, it is not just a status change — it is a
+            When an issue is closed, it is not just a status change  it is a
             <strong> signature on the product’s quality</strong>.
           </p>
 
           <ul>
             <li>
-              <strong>Ownership</strong> — The fix is explicitly vouched for.
+              <strong>Ownership</strong>  The fix is explicitly vouched for.
             </li>
             <li>
-              <strong>Integrity</strong> — If it is not fixed, it will not be marked as fixed.
+              <strong>Integrity</strong>  If it is not fixed, it will not be marked as fixed.
             </li>
             <li>
-              <strong>Clarity</strong> — Re-test notes make the actions and outcomes obvious.
+              <strong>Clarity</strong>  Re-test notes make the actions and outcomes obvious.
             </li>
             <li>
-              <strong>Legacy</strong> — Six months from now, the record should stand on its own without further explanation.
+              <strong>Legacy</strong>  Six months from now, the record should stand on its own without further explanation.
             </li>
           </ul>
 
           <p>
             Closing is not rubber-stamping; it is <strong>certifying</strong>.
-            Each sign-off carries the weight of reputation — and should be treated with that gravity.
+            Each sign-off carries the weight of reputation  and should be treated with that gravity.
           </p>
         </section>
       </CourseContent>

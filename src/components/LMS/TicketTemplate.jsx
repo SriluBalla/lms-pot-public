@@ -286,7 +286,7 @@ function TicketTemplate(props) {
       <h3 style={{ marginTop: 0 }}>
         {title}{" "}
         {environment ? (
-          <span style={{ fontWeight: 400, fontSize: 14 }}>— {environment}</span>
+          <span style={{ fontWeight: 400, fontSize: 14 }}> {environment}</span>
         ) : null}
         {containerId && (
           <a
@@ -512,7 +512,7 @@ function TicketTemplate(props) {
                             {JSON.stringify(e.meta, null, 2)}
                           </code>
                         ) : (
-                          <em>—</em>
+                          <em></em>
                         )}
                       </td>
                     </tr>

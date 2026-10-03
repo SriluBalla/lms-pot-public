@@ -21,7 +21,7 @@ function IssueName() {
       <CourseContent id="name-title-summary" data-testid="name-title-summary">
         <section aria-labelledby="name-title-head">
           <p>
-            A name gives identity—whether to a person, place, or thing. For an
+            A name gives identitywhether to a person, place, or thing. For an
             issue, it’s the unique identifier that sets the stage for the entire
             report. A well-chosen name acts as the headline, clearly signaling
             the nature of the problem and making the report an accessible,
@@ -103,7 +103,7 @@ function IssueName() {
               on which platform?
             </li>
             <li>
-              <strong>Data issue:</strong> too generic—what data, where, and how
+              <strong>Data issue:</strong> too genericwhat data, where, and how
               is it affected?
             </li>
             <li>
@@ -119,7 +119,7 @@ function IssueName() {
               the expected behavior?
             </li>
             <li>
-              <strong>Bug in module:</strong> “module” is too vague—name it and
+              <strong>Bug in module:</strong> “module” is too vaguename it and
               describe the impact.
             </li>
             <li>
@@ -169,7 +169,7 @@ function IssueName() {
               Overlap, Crash, Bleed).
             </li>
             <li>
-              <strong>Correction:</strong> expected outcome—what should have
+              <strong>Correction:</strong> expected outcomewhat should have
               happened or how it should work.
             </li>
           </ul>
@@ -198,8 +198,8 @@ function IssueName() {
               Starting the issue name with the product name establishes a clear
               and immediate context.
             </strong>{" "}
-            This ensures that everyone—testers, developers, support staff, or
-            new team members—can quickly identify the application or product the
+            This ensures that everyonetesters, developers, support staff, or
+            new team memberscan quickly identify the application or product the
             issue pertains to.
           </p>
 
@@ -229,7 +229,7 @@ function IssueName() {
 
           <p>
             Some may feel the product name is redundant. In that case,{" "}
-            <strong>an abbreviated name</strong> is a good compromise—but never
+            <strong>an abbreviated name</strong> is a good compromisebut never
             omit the product identifier entirely.
           </p>
         </section>
@@ -243,13 +243,13 @@ function IssueName() {
           {
             question: "Why should the issue name start with the product name?",
             answer:
-              "Starting with the product name establishes immediate context. It tells everyone—testers, developers, support staff, or new team members—exactly which application or product the issue concerns.",
+              "Starting with the product name establishes immediate context. It tells everyonetesters, developers, support staff, or new team membersexactly which application or product the issue concerns.",
           },
           {
             question:
               "Isn’t that redundant if the team already knows the product?",
             answer:
-              "It may feel redundant, but products usually outlive teams and projects. People come and go, but the product continues to need support. By including the product name, the issue log stays consistent over time. If redundancy is a concern, an abbreviated name is fine—but never omit it entirely.",
+              "It may feel redundant, but products usually outlive teams and projects. People come and go, but the product continues to need support. By including the product name, the issue log stays consistent over time. If redundancy is a concern, an abbreviated name is finebut never omit it entirely.",
           },
           {
             question:
@@ -344,7 +344,7 @@ function IssueName() {
             </li>
             <li>
               <strong>Enable communication:</strong> provide a quick, accessible
-              summary for all stakeholders—not just engineers.
+              summary for all stakeholdersnot just engineers.
             </li>
             <li>
               <strong>Enhance reference:</strong> make issues easy to find and
@@ -365,7 +365,7 @@ function IssueName() {
             An issue name is the anchor of the report. It sets the tone, guides
             readers to the right place, and ensures the issue can be searched,
             tracked, and understood long after the fix. Clear names are not
-            optional—they are the foundation of effective issue management.
+            optionalthey are the foundation of effective issue management.
           </p>
         </section>
       </CourseContent>

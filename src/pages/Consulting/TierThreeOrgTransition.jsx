@@ -9,7 +9,7 @@ function TierThreeOrgTransition() {
     {
       question: "Why focus on 'Check Architecture' instead of adding more automation scripts?",
       answer:
-        "Mindlessly adding automated checks for every single line of code creates brittle, high-maintenance test bloat that slows down deployments. We guide the engineering and QA team toward a pragmatic testing pyramid—prioritizing essential unit checks on core logic, component tests on key flows, and atomic Check Cases where they protect business value.",
+        "Mindlessly adding automated checks for every single line of code creates brittle, high-maintenance test bloat that slows down deployments. We guide the engineering and QA team toward a pragmatic testing pyramidprioritizing essential unit checks on core logic, component tests on key flows, and atomic Check Cases where they protect business value.",
     },
     {
       question: "How do we transition offshore QA teams away from the 'Ticket-Checking Trap'?",

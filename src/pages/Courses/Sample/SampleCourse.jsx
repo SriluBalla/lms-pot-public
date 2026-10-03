@@ -49,7 +49,7 @@ function SampleCourse() {
 
       <HeroTable
         colorClass="course-color"
-        heading="Do's and Don'ts — Minimizing Human Error in Testing"
+        heading="Do's and Don'ts  Minimizing Human Error in Testing"
         id="human-error-dodont"
         headers={["Area", "✅ Do", "⛔ Don’t"]}
         accessors={["area", "do", "dont"]}
@@ -191,7 +191,7 @@ function SampleCourse() {
       <HeroColumn
         heading="Scope of Work"
         colorClass="lite-blue"
-        notes="The scope for POT is not 'Does this ticket pass?' — but 'How does this entire product behave, fail, succeed, and scale?'"
+        notes="The scope for POT is not 'Does this ticket pass?'  but 'How does this entire product behave, fail, succeed, and scale?'"
         columns={[
           {
             title: "Traditional QA focuses on:",

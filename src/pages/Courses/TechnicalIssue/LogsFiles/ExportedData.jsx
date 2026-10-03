@@ -53,7 +53,7 @@ function ExportedData() {
         </ul>
 
         <IssueExample
-          heading="Example Scenario 1 — Report Totals Don’t Match"
+          heading="Example Scenario 1  Report Totals Don’t Match"
           headingLevel="h4"
           labels={{ evidence: "Export (CSV):", why: "Why It Matters:" }}
           symptom={
@@ -68,7 +68,7 @@ function ExportedData() {
           }
           why={
             <>
-              Export proves the discrepancy is not visual rounding—it’s a
+              Export proves the discrepancy is not visual roundingit’s a
               calculation or sync issue.
             </>
           }
@@ -90,13 +90,13 @@ function ExportedData() {
         />
 
         <IssueExample
-          heading="Example Scenario 2 — Missing Records in Export"
+          heading="Example Scenario 2  Missing Records in Export"
           headingLevel="h4"
           labels={{ evidence: "Export (XLSX):", why: "Why It Matters:" }}
           symptom={<>UI shows 25 active users in a group.</>}
           evidence={<>Only 20 rows are present, 5 users missing.</>}
           impact={
-            <>Incomplete compliance report—auditors can’t verify membership.</>
+            <>Incomplete compliance reportauditors can’t verify membership.</>
           }
           attach={
             <>
@@ -141,7 +141,7 @@ function ExportedData() {
 
         <h4>Why Summarizing Matters</h4>
         <ul>
-          <li>Saves time — others don’t have to dig through long threads.</li>
+          <li>Saves time  others don’t have to dig through long threads.</li>
           <li>
             Preserves the <strong>decision point</strong> for knowledge
             transfer.
@@ -162,7 +162,7 @@ function ExportedData() {
         </ul>
 
         <IssueExample
-          heading="Example Scenario — Fix Suggested in Chat"
+          heading="Example Scenario  Fix Suggested in Chat"
           headingLevel="h4"
           labels={{ evidence: "Chat Reference:", why: "Why It Matters:" }}
           symptom={
@@ -189,7 +189,7 @@ function ExportedData() {
           }
           issueTitle={
             <>
-              “Coupon SAVE20 fails at checkout — chat notes suggest service
+              “Coupon SAVE20 fails at checkout  chat notes suggest service
               doesn’t accept category overrides.”
             </>
           }

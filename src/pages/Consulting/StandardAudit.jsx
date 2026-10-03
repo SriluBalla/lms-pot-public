@@ -77,7 +77,7 @@ function StandardAudit() {
               </h2>
               <p className="section-subtitle">
                 To deliver diagnostic product truth within 30 days without slowing down your
-                engineers, we operate under a strict autonomy contract. We require access—not meetings.
+                engineers, we operate under a strict autonomy contract. We require accessnot meetings.
               </p>
             </header>
 
@@ -136,7 +136,7 @@ function StandardAudit() {
                 <h3 className="card-heading">1. The Diagnostic Product Map</h3>
                 <p>
                   A structural blueprint mapping <em>Pages → Elements → Flows → Functions</em>.
-                  Exposes all system <strong>Dark Spots</strong>—untested corners, silent failure
+                  Exposes all system <strong>Dark Spots</strong>untested corners, silent failure
                   modes, and integration vulnerabilities.
                 </p>
               </article>
@@ -146,7 +146,7 @@ function StandardAudit() {
                 <p>
                   Standardized, atomic <strong>Type-First Check Cases</strong> covering your core
                   journeys. Each check integrates navigation breadcrumbs with UI, API, and DB
-                  assertions—immediately automatable without clarification.
+                  assertionsimmediately automatable without clarification.
                 </p>
               </article>
 
@@ -162,7 +162,7 @@ function StandardAudit() {
                 <h3 className="card-heading">4. Live Executive Readiness Demo</h3>
                 <p>
                   A 60-minute stakeholder session where we demonstrate the system as it
-                  actually behaves under load, edge cases, and unexpected inputs—giving you a clear
+                  actually behaves under load, edge cases, and unexpected inputsgiving you a clear
                   go/no-go roadmap.
                 </p>
               </article>

@@ -63,7 +63,7 @@ function StoryLoginSSO() {
               </em>
             </li>
             <li>
-              <em>“SSO not validated — assumed out of scope.”</em>
+              <em>“SSO not validated  assumed out of scope.”</em>
             </li>
           </ul>
           …then the blame would have shifted. Instead of scapegoating QA,

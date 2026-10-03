@@ -63,7 +63,7 @@ function SetTicketStatus() {
                 corruption.
               </li>
               <li>
-                Do not sign off on individual components in isolation —
+                Do not sign off on individual components in isolation 
                 end-to-end flows must be proven.
               </li>
             </ul>

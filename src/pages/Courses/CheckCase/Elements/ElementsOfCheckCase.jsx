@@ -116,7 +116,7 @@ function ElementsOfCheckCase() {
           </li>
           <li>
             <strong>The Logic:</strong> If the navigation fails, the test is
-            marked as <strong>"Blocked,"</strong> not "Failed"—this distinguishes
+            marked as <strong>"Blocked,"</strong> not "Failed"this distinguishes
             environmental pathing issues from actual feature defects.
           </li>
           <li>
@@ -221,7 +221,7 @@ function ElementsOfCheckCase() {
         <Callout type="warning" title="The Integration Rule" compact>
           <strong>Expected Results</strong> are no longer a separate section at the end.
           In the POT framework, they are integrated into <strong>every</strong> Navigation and Action step.
-          If a step doesn't have a result, it’s a guess—not a check.
+          If a step doesn't have a result, it’s a guessnot a check.
         </Callout>
 
         <p>
@@ -263,7 +263,7 @@ function ElementsOfCheckCase() {
               <strong>Build Deep Product Knowledge:</strong> The act of creating
               a Check Case forces the POT to understand the <strong>full stack</strong>.
               Execution is an opportunity to learn the data flows, API
-              responses, and DB triggers—not just the UI buttons.
+              responses, and DB triggersnot just the UI buttons.
             </li>
             <li>
               <strong>Document the Full Integration:</strong> A check is

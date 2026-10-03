@@ -51,7 +51,7 @@ function WaterSpiral() {
 
         <h4>II. The Critical Warning Ignored</h4>
         <p>
-          Royce’s paper did not stop at the flawed sequential diagram; it immediately dedicated the rest of the text to outlining necessary improvements—mechanisms that would make the process reliable. He argued that the pure sequential flow was fundamentally broken because design flaws are only discovered during the testing phase, by which point the project is too advanced and too expensive to revert and fix the core design.
+          Royce’s paper did not stop at the flawed sequential diagram; it immediately dedicated the rest of the text to outlining necessary improvementsmechanisms that would make the process reliable. He argued that the pure sequential flow was fundamentally broken because design flaws are only discovered during the testing phase, by which point the project is too advanced and too expensive to revert and fix the core design.
         </p>
 
         <ul>
@@ -60,7 +60,7 @@ function WaterSpiral() {
         </ul>
 
         <p>
-          In essence, the model Royce actually proposed was a highly documented, risk-mitigated iterative process—a model far closer in spirit to the V-Model or early iterative methods than the rigid flow it became known for.
+          In essence, the model Royce actually proposed was a highly documented, risk-mitigated iterative processa model far closer in spirit to the V-Model or early iterative methods than the rigid flow it became known for.
         </p>
 
         <h4>III. The Irony of Simplification</h4>
@@ -78,7 +78,7 @@ function WaterSpiral() {
         </ul>
 
         <p>
-          In this practiced, flawed version: change was effectively impossible and risk was maximized—design errors were hidden until the final testing phase, making the cost of fixing them exponentially higher.
+          In this practiced, flawed version: change was effectively impossible and risk was maximizeddesign errors were hidden until the final testing phase, making the cost of fixing them exponentially higher.
         </p>
       </CourseContent>
 
@@ -94,7 +94,7 @@ function WaterSpiral() {
           The transition from the rigid Waterfall Model to iterative methodologies was driven by one core
           realization: software development is a process of discovery, not simply construction. Waterfall’s
           critical flaw lay in its assumption that all requirements could be finalized and understood perfectly
-          up front. In reality, requirements change, technology risks emerge, and estimates prove faulty—all of
+          up front. In reality, requirements change, technology risks emerge, and estimates prove faultyall of
           which lead to catastrophic failure when discovered late.
         </p>
 
@@ -132,7 +132,7 @@ function WaterSpiral() {
             <p>
               Instead of proceeding immediately to design, the team explicitly evaluates risks associated with the
               objectives and alternatives. Risk identification asks, "What could go wrong?" Risk mitigation then
-              develops strategies to neutralize the most critical risks—often by building a small prototype, running
+              develops strategies to neutralize the most critical risksoften by building a small prototype, running
               simulations, conducting competitive analysis, or performing focused research before committing to full-scale
               development.
             </p>
@@ -172,7 +172,7 @@ function WaterSpiral() {
         </ul>
 
         <p>
-          Although the full Spiral—heavy on documentation and formal reviews—was not always practical for commercial projects,
+          Although the full Spiralheavy on documentation and formal reviewswas not always practical for commercial projects,
           its core tenet, that risk management must govern development, paved the way for modern adaptive methodologies
           such as Agile and DevOps.
         </p>
@@ -190,7 +190,7 @@ function WaterSpiral() {
         <p>
           The transition from traditional release cycles (annual or quarterly) to Continuous Delivery was
           driven by one core realization: software must evolve at the speed of the market. The critical flaw
-          in traditional, separate Dev and Ops teams lay in the handoff—a moment of friction where a feature
+          in traditional, separate Dev and Ops teams lay in the handoffa moment of friction where a feature
           that worked in development failed in production, leading to slow, costly, and unreliable releases.
         </p>
 
@@ -220,7 +220,7 @@ function WaterSpiral() {
             <strong>Plan, Code, Build (Integration)</strong>
             <p>
               Teams collaborate on a shared backlog and toolchain. Continuous Integration requires frequent merges
-              to a central repository that automatically trigger builds and automated tests—catching errors within
+              to a central repository that automatically trigger builds and automated testscatching errors within
               minutes and keeping the cost of fixes low.
             </p>
           </li>

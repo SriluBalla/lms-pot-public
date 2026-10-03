@@ -288,7 +288,7 @@ function ConsultingOverview() {
                     <strong>Inspection Across Layers:</strong> Every action is demonstrated alongside network requests, server logs, and resulting database mutations.
                   </li>
                   <li>
-                    <strong>Real Product Health:</strong> The demo forces total alignment across product, design, and engineering—eliminating subjective debates about ticket status.
+                    <strong>Real Product Health:</strong> The demo forces total alignment across product, design, and engineeringeliminating subjective debates about ticket status.
                   </li>
                 </ul>
               </article>

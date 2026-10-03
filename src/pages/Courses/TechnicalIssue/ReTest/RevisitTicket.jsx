@@ -44,7 +44,7 @@ function RevisitTicket() {
             <strong>Capture</strong> the original failure conditions clearly.
           </li>
           <li>
-            <strong>Ask:</strong> Why did this matter? — was it revenue, data
+            <strong>Ask:</strong> Why did this matter?  was it revenue, data
             integrity, compliance, or user trust?
           </li>
         </ul>
@@ -70,7 +70,7 @@ function RevisitTicket() {
           {
             question: "Why is revisiting ticket history important?",
             answer:
-              "It prevents mechanical 'checkbox testing.' Understanding why the issue mattered—such as lost revenue, corrupted data, compliance breaches, or user frustration—keeps validation sharp and intentional.",
+              "It prevents mechanical 'checkbox testing.' Understanding why the issue matteredsuch as lost revenue, corrupted data, compliance breaches, or user frustrationkeeps validation sharp and intentional.",
           },
           {
             question: "What conditions must be captured?",

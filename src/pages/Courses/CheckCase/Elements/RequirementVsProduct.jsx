@@ -107,7 +107,7 @@ function RequirementVsProduct() {
       >
         <p>
           To eliminate human error, we assume the person executing a Check Case is a <strong>Robot</strong> that does not 
-          understand logic or reasoning—only specific instructions.
+          understand logic or reasoningonly specific instructions.
         </p>
 
         <Callout type="info" title="The Newtonian Principle" compact>

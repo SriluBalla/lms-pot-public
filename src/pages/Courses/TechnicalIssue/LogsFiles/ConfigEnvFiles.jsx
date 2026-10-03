@@ -57,7 +57,7 @@ function ConfigEnvFiles() {
         </ul>
 
         <IssueExample
-          heading="Example Scenario 1 — Wrong API Endpoint in Production"
+          heading="Example Scenario 1  Wrong API Endpoint in Production"
           headingLevel="h4"
           labels={{ evidence: "Config:", why: "Why It Matters:" }}
           symptom={<>File upload works in staging, but fails in production.</>}
@@ -87,7 +87,7 @@ function ConfigEnvFiles() {
         />
 
         <IssueExample
-          heading="Example Scenario 2 — Feature Flag Missing in QA"
+          heading="Example Scenario 2  Feature Flag Missing in QA"
           headingLevel="h4"
           labels={{ evidence: "Config:", why: "Why It Matters:" }}
           symptom={<>“New Dashboard” feature visible in staging but not QA.</>}
@@ -123,7 +123,7 @@ function ConfigEnvFiles() {
           type="tip"
           title="Best Practices for Config Attachments"
           listItems={[
-            "Only share relevant snippets (e.g., base URLs, flags) — redact secrets.",
+            "Only share relevant snippets (e.g., base URLs, flags)  redact secrets.",
             "Always include environment name + build version with configs.",
             "If configs differ, highlight differences with diff or side-by-side comparison.",
             "Pair config evidence with timestamped logs for clarity.",
@@ -143,7 +143,7 @@ function ConfigEnvFiles() {
             question:
               "Why do config/env files often explain environment-specific issues?",
             answer:
-              "They capture the actual runtime setup—API endpoints, feature flags, secrets, and build variables—that differ between environments. This makes them the fastest way to expose environment-only bugs.",
+              "They capture the actual runtime setupAPI endpoints, feature flags, secrets, and build variablesthat differ between environments. This makes them the fastest way to expose environment-only bugs.",
           },
           {
             question:

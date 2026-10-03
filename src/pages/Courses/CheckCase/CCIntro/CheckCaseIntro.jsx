@@ -54,7 +54,7 @@ function CheckCaseIntro() {
 
                 <p>
                     A Check Case is the <strong>preservation of matured system knowledge</strong>. It
-                    represents the "As-Built" state of the product—the definitive technical manual
+                    represents the "As-Built" state of the productthe definitive technical manual
                     for how the software actually behaves in the wild.
                 </p>
 
@@ -71,7 +71,7 @@ function CheckCaseIntro() {
                 <p>
                     In the POT methodology, we do not settle for "good enough" documentation.
                     A Check Case must meet a rigorous architectural standard. These are the
-                    <strong> Three Pillars of Truth</strong>—the non-negotiable requirements
+                    <strong> Three Pillars of Truth</strong>the non-negotiable requirements
                     that separate a Check Case from a standard test script.
                 </p>
 
@@ -92,8 +92,8 @@ function CheckCaseIntro() {
                 rows={[
                     {
                         phase: <strong>Start</strong>,
-                        traditional: "Writing from a Jira ticket—documenting a theoretical 'wish list' before the code even exists.",
-                        pot: "Exploring live, settled code—documenting the 'As-Built' reality after the Settled Threshold is reached."
+                        traditional: "Writing from a Jira ticketdocumenting a theoretical 'wish list' before the code even exists.",
+                        pot: "Exploring live, settled codedocumenting the 'As-Built' reality after the Settled Threshold is reached."
                     },
                     {
                         phase: <strong>Structure</strong>,
@@ -127,7 +127,7 @@ function CheckCaseIntro() {
                 id="critique-section"
             >
                 <p>
-                    In most environments, <strong>Test Cases (TCs)</strong> are treated as disposable artifacts—born in a ticket,
+                    In most environments, <strong>Test Cases (TCs)</strong> are treated as disposable artifactsborn in a ticket,
                     living for a sprint, and eventually left to rot in a "Regression Suite" that no one trusts.
                     This creates <strong>Documentation Debt</strong>.
                 </p>
@@ -145,7 +145,7 @@ function CheckCaseIntro() {
                 <h3>The Release Expiry & "Zombie TCs"</h3>
                 <p>
                     Traditional TCs are transactional and tied to a release version. Once deployed, the documentation is
-                    considered "done." But features evolve; transactional cases quickly become <strong>"Zombie TCs"</strong>—scripts
+                    considered "done." But features evolve; transactional cases quickly become <strong>"Zombie TCs"</strong>scripts
                     that pass but no longer reflect the current truth of the product.
                 </p>
                 <Callout type="tip" title="The POT Standard" compact>

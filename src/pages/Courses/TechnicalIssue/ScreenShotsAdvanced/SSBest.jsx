@@ -117,7 +117,7 @@ function SSBest() {
             <strong>proves location and environment</strong>, accelerates{" "}
             <strong>reproduction</strong>, and shortens{" "}
             <strong>time-to-fix</strong>. Adding DevTools, timestamps, and
-            role/flag details connects symptoms to causes—reducing
+            role/flag details connects symptoms to causesreducing
             back-and-forth and preventing misdiagnosis.
           </p>
         </section>
@@ -139,7 +139,7 @@ function SSBest() {
       </CourseContent>
       {/* Quick Rules (up-leveled for advanced scenarios) */}
       <HeroTable
-        heading="Attaching Evidence — Quick Rules"
+        heading="Attaching Evidence  Quick Rules"
         id="attach-rules"
         colorClass="course-color"
         headers={["Practice", "Why", "Tip"]}
@@ -148,7 +148,7 @@ function SSBest() {
           {
             p: "Keep full-page anchors (URL, tab title, env/flag, time zone)",
             w: "Proves exact route, environment, and time context",
-            t: "If private, redact the value—don’t crop out the anchor",
+            t: "If private, redact the valuedon’t crop out the anchor",
           },
           {
             p: "Show environment proof",
@@ -236,7 +236,7 @@ function SSBest() {
             </li>
             <li>
               <strong>Cache/extension noise:</strong> Stale cache, extensions,
-              or experimental flags can fabricate bugs—normalize or disclose
+              or experimental flags can fabricate bugsnormalize or disclose
               them.
             </li>
             <li>
@@ -258,8 +258,8 @@ function SSBest() {
               verification on a real device misses OS/engine quirks.
             </li>
             <li>
-              <strong>Redaction mistakes:</strong> Leaking PII/secrets—or
-              over-redacting the very fields needed to debug—both waste cycles.
+              <strong>Redaction mistakes:</strong> Leaking PII/secretsor
+              over-redacting the very fields needed to debugboth waste cycles.
             </li>
             <li>
               <strong>Static for motion:</strong> Using still images for
@@ -274,16 +274,16 @@ function SSBest() {
           </Callout>
         </section>
       </CourseContent>
-      /* --- Prasna Uttar — Common Q&A (applies to all topics) --- */
+      /* --- Prasna Uttar  Common Q&A (applies to all topics) --- */
       <PrsnUttar
         id="qa-advanced-all"
-        heading="Advanced Screenshots — All Topics"
+        heading="Advanced Screenshots  All Topics"
         qaPairs={[
           {
             question:
               "What are the minimum anchors every screenshot should show?",
             answer:
-              "Route (URL + tab title), environment/variant, and—when applicable—browser/device/OS/locale/mode. Add timestamps for time-sensitive flows.",
+              "Route (URL + tab title), environment/variant, andwhen applicablebrowser/device/OS/locale/mode. Add timestamps for time-sensitive flows.",
           },
           {
             question:

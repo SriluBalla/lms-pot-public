@@ -21,7 +21,7 @@ function ElementsCheatSheet() {
       >
         <CourseContent
           colorClass="white"
-          heading="🧭 Elements of a Check Case — Cheat Sheet"
+          heading="🧭 Elements of a Check Case  Cheat Sheet"
           headingLevel="h1"
           id="check-core-cheat-sheet"
         >
@@ -41,7 +41,7 @@ function ElementsCheatSheet() {
               {
                 col1: "1. Name (Identity)",
                 col2: "Product: Area / Feature: Scenario: Verification",
-                col3: "The 'Address'—instantly identifies functional scope and environment-agnostic context.",
+                col3: "The 'Address'instantly identifies functional scope and environment-agnostic context.",
               },
               {
                 col1: "2. Order (Sequence)",
@@ -64,7 +64,7 @@ function ElementsCheatSheet() {
 
         <section aria-labelledby="check-name">
           <HeroTable
-            heading="2️⃣ Naming Patterns — The 'Functional Address'"
+            heading="2️⃣ Naming Patterns  The 'Functional Address'"
             id="check-name"
             colorClass="lite-blue-r"
             headers={["Pattern Type", "POT Gold Standard Example", "Vague (Avoid)"]}
@@ -117,7 +117,7 @@ function ElementsCheatSheet() {
 
         <section aria-labelledby="check-order">
           <HeroTable
-            heading="3️⃣ Order of Execution — Path Optimization"
+            heading="3️⃣ Order of Execution  Path Optimization"
             id="check-order"
             colorClass="lite-blue-r"
             headers={["Dos (Path Optimization)", "Avoids (Alphabetical Chaos)"]}

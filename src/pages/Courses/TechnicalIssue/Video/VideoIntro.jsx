@@ -28,8 +28,8 @@ function VideoIntro() {
             reporter and reviewer: they let teams{" "}
             <strong>see the issue unfold in real time</strong>
             without interpretation or guesswork. Always keep{" "}
-            <strong>URL + tab title</strong>, environment/flag, and—when timing
-            matters—<strong>UI timestamp + OS clock/time zone</strong> in frame.
+            <strong>URL + tab title</strong>, environment/flag, andwhen timing
+            matters<strong>UI timestamp + OS clock/time zone</strong> in frame.
           </p>
         </section>
       </CourseContent>
@@ -77,7 +77,7 @@ function VideoIntro() {
           </ul>
 
           <Callout type="note" title="Quick rule of thumb">
-            If timing, sequence, or motion matters—record a video.
+            If timing, sequence, or motion mattersrecord a video.
           </Callout>
 
           <Callout
@@ -85,7 +85,7 @@ function VideoIntro() {
             title="Pro Tips"
             compact
             listItems={[
-              "🎯 Keep clips under 30s—one flow, one point.",
+              "🎯 Keep clips under 30sone flow, one point.",
               "🧭 Keep URL/env visible; add UI time + OS clock if timing matters.",
               "🖱️ Turn on cursor/touch and keystroke overlays to show intent.",
               "🔈 Mute audio unless the sound is the bug (SR narration, alerts).",
@@ -133,15 +133,15 @@ function VideoIntro() {
           </ul>
 
           <Callout type="warning" title="Don’t crop anchors" compact>
-            If secrets appear, <strong>redact</strong> them—don’t crop away the
+            If secrets appear, <strong>redact</strong> themdon’t crop away the
             URL/env/clock you need to prove context.
           </Callout>
         </section>
       </CourseContent>
 
-      {/* Recording Settings — Quick Guide */}
+      {/* Recording Settings  Quick Guide */}
       <HeroTable
-        heading="Recording Settings — Quick Guide"
+        heading="Recording Settings  Quick Guide"
         id="video-settings"
         colorClass="check-list"
         headers={["Setting", "Recommended", "Why / Notes"]}
@@ -274,7 +274,7 @@ function VideoIntro() {
         <section aria-labelledby="video-drawbacks">
           <ul>
             <li>
-              <strong>Too long:</strong> reviewers miss the signal—keep it under
+              <strong>Too long:</strong> reviewers miss the signalkeep it under
               30s per point.
             </li>
             <li>
@@ -291,10 +291,10 @@ function VideoIntro() {
             </li>
             <li>
               <strong>Cache/extension noise:</strong> stale assets or extensions
-              fabricate issues—normalize or disclose them.
+              fabricate issuesnormalize or disclose them.
             </li>
             <li>
-              <strong>PII leaks:</strong> notifications/pop-ups expose data—use
+              <strong>PII leaks:</strong> notifications/pop-ups expose datause
               DND and redact overlays.
             </li>
             <li>
@@ -370,7 +370,7 @@ function VideoIntro() {
           {
             question: "Do I still need a screenshot?",
             answer:
-              "Yes—attach one annotated still that shows anchors and highlights the key frame for quick scanning in the ticket.",
+              "Yesattach one annotated still that shows anchors and highlights the key frame for quick scanning in the ticket.",
           },
         ]}
       />

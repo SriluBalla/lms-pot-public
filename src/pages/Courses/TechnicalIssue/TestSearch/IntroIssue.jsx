@@ -164,7 +164,7 @@ function IssueIntro() {
         </section>
       </CourseContent>
 
-      {/* Prasna Uttar — learning dialogue */}
+      {/* Prasna Uttar  learning dialogue */}
       <PrsnUttar
         heading="Finding and Reproducing Issues"
         id="issue-intro-qa"
@@ -254,8 +254,8 @@ function IssueIntro() {
             challenging to diagnose.
           </p>
           <p>
-            Once all evidence—screenshots, reproduction steps, and environment
-            details—has been gathered, the issue should be logged as an{" "}
+            Once all evidencescreenshots, reproduction steps, and environment
+            detailshas been gathered, the issue should be logged as an{" "}
             <strong>intermittent issue</strong> with supporting information
             attached.
           </p>

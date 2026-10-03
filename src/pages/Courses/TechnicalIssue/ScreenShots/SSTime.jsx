@@ -9,7 +9,7 @@ function SSTime() {
     <>
       
 
-      {/* Intro — What & Why */}
+      {/* Intro  What & Why */}
       <CourseContent
         id="time-evidence"
         dataTestId="time-evidence"
@@ -119,7 +119,7 @@ function SSTime() {
         </section>
       </CourseContent>
 
-      {/* Examples — time-sensitive patterns (merged & deduped) */}
+      {/* Examples  time-sensitive patterns (merged & deduped) */}
       <CourseContent
         id="time-examples"
         dataTestId="time-examples"
@@ -305,7 +305,7 @@ function SSTime() {
 
       {/* Prasn-Uttar (QAContent) */}
       <PrsnUttar
-        heading="Time & Timing — Prasn Uttar"
+        heading="Time & Timing  Prasn Uttar"
         headingLevel="h2"
         id="time-qacontent"
         qaPairs={[

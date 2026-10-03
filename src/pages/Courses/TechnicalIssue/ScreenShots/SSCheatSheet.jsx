@@ -181,7 +181,7 @@ function ScreenshotsCheatSheet() {
           </ul>
           <Callout type="warning" compact>
             Rename default system files (e.g., <code>Screenshot (24).png</code>,
-            <code>IMG_20250916.png</code>) before attaching—generic names slow
+            <code>IMG_20250916.png</code>) before attachinggeneric names slow
             triage and confuse sequences.
           </Callout>
         </CourseContent>
@@ -280,7 +280,7 @@ function ScreenshotsCheatSheet() {
           id="qa-screenshots-basics"
           dataTestId="qa-screenshots"
           ariaLabel="Q&A on Screenshot Basics"
-          heading="Screenshots (Basics) — Prasn Uttar"
+          heading="Screenshots (Basics)  Prasn Uttar"
           qaPairs={[
             {
               question: "When should I attach a screenshot to an issue?",
@@ -290,7 +290,7 @@ function ScreenshotsCheatSheet() {
             {
               question: "How much of the screen should I capture?",
               answer:
-                "Enough to prove identity and context: whole screen for cross-app flows, app for nav/header context, section for most issues, element for typos—paired with a wider shot if needed.",
+                "Enough to prove identity and context: whole screen for cross-app flows, app for nav/header context, section for most issues, element for typospaired with a wider shot if needed.",
             },
             {
               question: "How do I annotate without clutter?",

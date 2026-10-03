@@ -73,14 +73,14 @@ function VideoEvidence() {
             Target a single symptom per clip. If you need multiple angles, use multiple short clips rather than one long take.
           </Callout>
           <Callout type="warning" title="Don’t Crop Anchors" compact>
-            If secrets appear, <strong>redact</strong> them—don’t crop away the URL/env/clock you need to prove context.
+            If secrets appear, <strong>redact</strong> themdon’t crop away the URL/env/clock you need to prove context.
           </Callout>
         </section>
       </CourseContent>
 
       {/* Recording Settings Quick Guide */}
       <HeroTable
-        heading="Recording Settings — Quick Guide"
+        heading="Recording Settings  Quick Guide"
         id="video-settings"
         colorClass="yellow"
         headers={["Setting", "Recommended", "Why / Notes"]}
@@ -98,7 +98,7 @@ function VideoEvidence() {
         ]}
       />
 
-      {/* Examples — Ephemeral / Animations / Intermittent */}
+      {/* Examples  Ephemeral / Animations / Intermittent */}
       <CourseContent
         colorClass="examples"
         heading="Examples for Video Evidence"
@@ -109,7 +109,7 @@ function VideoEvidence() {
       >
         <section aria-labelledby="video-examples">
           <article>
-            <h4>1) Ephemeral Message (Toast) — Save Confirmation</h4>
+            <h4>1) Ephemeral Message (Toast)  Save Confirmation</h4>
             <p>
               <strong>What happened:</strong> A toast disappears in &lt;2s after <strong>Save</strong>.{" "}
               <strong>Capture:</strong> <em>Click Save → toast appears → toast fades</em>, with URL and header visible.{" "}
@@ -118,7 +118,7 @@ function VideoEvidence() {
           </article>
 
           <article>
-            <h4>2) Animation — Dropdown Transition Jank</h4>
+            <h4>2) Animation  Dropdown Transition Jank</h4>
             <p>
               <strong>What happened:</strong> Dropdown should fade in 150ms; it pops instantly in Safari.{" "}
               <strong>Capture:</strong> 60fps clip with DevTools open (Styles → transition), same viewport across browsers.{" "}
@@ -127,7 +127,7 @@ function VideoEvidence() {
           </article>
 
           <article>
-            <h4>3) Intermittent — Session Expires After Login</h4>
+            <h4>3) Intermittent  Session Expires After Login</h4>
             <p>
               <strong>What happened:</strong> After OTP, a modal shows “Session expired.” Sporadic.{" "}
               <strong>Capture:</strong> Two short runs showing <em>before → submit → modal</em> plus OS clock and UI timestamp.{" "}
@@ -136,7 +136,7 @@ function VideoEvidence() {
           </article>
 
           <article>
-            <h4>4) Responsive — Control Overlaps at 414px</h4>
+            <h4>4) Responsive  Control Overlaps at 414px</h4>
             <p>
               <strong>What happened:</strong> At 414px portrait, “Checkout” overlaps “Total.”{" "}
               <strong>Capture:</strong> Clip toggling 390 ↔ 414 ↔ 430 px in DevTools; labels the failing breakpoint.{" "}
@@ -155,12 +155,12 @@ function VideoEvidence() {
       >
         <section aria-labelledby="video-drawbacks">
           <ul>
-            <li><strong>Too long:</strong> Reviewers miss the signal—keep it under 30s per point.</li>
+            <li><strong>Too long:</strong> Reviewers miss the signalkeep it under 30s per point.</li>
             <li><strong>Missing anchors:</strong> Cropping out URL/env/time kills reproducibility.</li>
             <li><strong>Low legibility:</strong> Tiny UI at 4K or over-compressed text becomes unreadable.</li>
             <li><strong>No input visualization:</strong> Without cursor/touch/keystrokes, intent is unclear.</li>
-            <li><strong>Cache/extension noise:</strong> Stale assets or extensions fabricate issues—normalize or disclose them.</li>
-            <li><strong>PII leaks:</strong> Notifications/pop-ups expose data—use DND and redact overlays.</li>
+            <li><strong>Cache/extension noise:</strong> Stale assets or extensions fabricate issuesnormalize or disclose them.</li>
+            <li><strong>PII leaks:</strong> Notifications/pop-ups expose datause DND and redact overlays.</li>
             <li><strong>One-off flukes:</strong> Intermittent failures need 2–3 short runs to show pattern.</li>
           </ul>
         </section>
@@ -186,7 +186,7 @@ function VideoEvidence() {
         </section>
       </CourseContent>
 
-      {/* Prasna Uttar — Video */}
+      {/* Prasna Uttar  Video */}
       <PrsnUttar
         id="qa-video-evidence"
         heading="Video Evidence"
@@ -219,7 +219,7 @@ function VideoEvidence() {
           {
             question: "Do I still need a screenshot?",
             answer:
-              "Yes—attach one annotated still that shows anchors and highlights the key frame for quick scanning."
+              "Yesattach one annotated still that shows anchors and highlights the key frame for quick scanning."
           }
         ]}
       />

@@ -256,7 +256,7 @@ function FinalPriority() {
           {
             question: "What are examples of Minor vs Average severity?",
             answer:
-              "Minor: typos, color mismatches, or redundant tooltips — cosmetic and ignorable. Average: trailing decimals in totals, or functions that require an extra refresh — minor annoyance but still usable.",
+              "Minor: typos, color mismatches, or redundant tooltips  cosmetic and ignorable. Average: trailing decimals in totals, or functions that require an extra refresh  minor annoyance but still usable.",
           },
           {
             question: "When does an issue escalate to 'Major' severity?",

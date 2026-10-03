@@ -28,7 +28,7 @@ function CCDataSheets() {
                 </p>
                 <p>
                     By moving complex setup steps to this document, the POT protects the Check Case from 
-                    <strong>functional debt</strong>—where a single change in a database schema or a 
+                    <strong>functional debt</strong>where a single change in a database schema or a 
                     third-party system would otherwise require editing dozens of individual checks.
                 </p>
             </CourseContent>

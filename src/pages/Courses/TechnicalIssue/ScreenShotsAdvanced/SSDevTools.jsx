@@ -132,10 +132,10 @@ function SSDevTools() {
         </section>
       </CourseContent>
 
-      {/* Examples — Mini Case Studies */}
+      {/* Examples  Mini Case Studies */}
       <CourseContent
         colorClass="examples"
-        heading="Examples — Mini Case Studies"
+        heading="Examples  Mini Case Studies"
         headingLevel="h3"
         id="ss-devtools-examples"
         imageSrc={`images/lms/issue/screenshot/SS-DevTools-Examples.png`}
@@ -143,7 +143,7 @@ function SSDevTools() {
       >
         <section aria-labelledby="ss-devtools-examples">
           <article>
-            <h4>1) Missing Product Image — 404 in Network</h4>
+            <h4>1) Missing Product Image  404 in Network</h4>
             <p>
               <strong>What happened:</strong> A product tile shows a broken
               image icon on the catalog page.
@@ -162,7 +162,7 @@ function SSDevTools() {
           </article>
 
           <article>
-            <h4>2) Checkout Failure — 500 on Payment API</h4>
+            <h4>2) Checkout Failure  500 on Payment API</h4>
             <p>
               <strong>What happened:</strong> Users receive a generic error
               after clicking Pay.
@@ -182,7 +182,7 @@ function SSDevTools() {
           </article>
 
           <article>
-            <h4>3) Misaligned Button — CSS Specificity Override</h4>
+            <h4>3) Misaligned Button  CSS Specificity Override</h4>
             <p>
               <strong>What happened:</strong> Primary CTA is shifted on a
               marketing page but not elsewhere.
@@ -202,7 +202,7 @@ function SSDevTools() {
           </article>
 
           <article>
-            <h4>4) Blank Screen — TypeError in Console</h4>
+            <h4>4) Blank Screen  TypeError in Console</h4>
             <p>
               <strong>What happened:</strong> A dashboard route renders blank
               for some users.
@@ -224,7 +224,7 @@ function SSDevTools() {
           </article>
 
           <article>
-            <h4>5) CORS Preflight — 403 on OPTIONS</h4>
+            <h4>5) CORS Preflight  403 on OPTIONS</h4>
             <p>
               <strong>What happened:</strong> A feature works locally but fails
               in staging.
@@ -245,7 +245,7 @@ function SSDevTools() {
         </section>
       </CourseContent>
 
-      {/* Drawbacks — full section (unique, >5 points) */}
+      {/* Drawbacks  full section (unique, >5 points) */}
       <CourseContent
         colorClass="drawback"
         heading="Drawbacks and Risks"
@@ -288,10 +288,10 @@ function SSDevTools() {
         </section>
       </CourseContent>
 
-      {/* Checklist — full section (>5 points) */}
+      {/* Checklist  full section (>5 points) */}
       <CourseContent
         colorClass="check-list"
-        heading="Checklist — Before You Attach"
+        heading="Checklist  Before You Attach"
         headingLevel="h4"
         id="ss-devtools-checklist"
       >
@@ -332,7 +332,7 @@ function SSDevTools() {
         </section>
       </CourseContent>
 
-      {/* QA Content — component will prefix “Prasn Uttar — ” */}
+      {/* QA Content  component will prefix “Prasn Uttar  ” */}
       <PrsnUttar
         heading="Side-by-Side Browser DevTools"
         id="qa-devtools"
@@ -350,7 +350,7 @@ function SSDevTools() {
           {
             question: "How do I keep evidence reproducible?",
             answer:
-              "Include URL, environment, timestamps, and—if available—request IDs. In Network, select the failing request and capture headers/response/timing. Provide HAR or Copy-as-cURL in the issue body for copy/paste replay.",
+              "Include URL, environment, timestamps, andif availablerequest IDs. In Network, select the failing request and capture headers/response/timing. Provide HAR or Copy-as-cURL in the issue body for copy/paste replay.",
           },
           {
             question: "What about privacy and security?",
@@ -360,7 +360,7 @@ function SSDevTools() {
           {
             question: "Can I use throttling or Disable cache?",
             answer:
-              "Yes—when diagnosing performance, caching, or race conditions. State which toggles you used so others can reproduce under the same conditions.",
+              "Yeswhen diagnosing performance, caching, or race conditions. State which toggles you used so others can reproduce under the same conditions.",
           },
           {
             question:

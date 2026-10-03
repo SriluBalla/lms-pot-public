@@ -98,12 +98,12 @@ function SetTicketStatus() {
             <strong>Developer</strong>, with <strong>DevOps/Release</strong>{" "}
             tagged for investigation. The tester’s role is to prove the
             difference is real and pinpoint whether it comes from build, config,
-            data, or infrastructure — not to debate whether QA “should be
+            data, or infrastructure  not to debate whether QA “should be
             enough.”
           </p>
 
           <IssueExample
-            heading="Environment-Specific Failure — QA Pass, Stage Fail"
+            heading="Environment-Specific Failure  QA Pass, Stage Fail"
             status="Open"
             assignedTo="Developer"
             symptom="Checkout succeeds in QA but returns HTTP 500 in Stage when applying a coupon."
@@ -334,7 +334,7 @@ function SetTicketStatus() {
               </li>
               <li>Don’t assume the slowdown is unrelated without evidence.</li>
               <li>
-                Don’t bury findings in comments — open a separate, linked issue.
+                Don’t bury findings in comments  open a separate, linked issue.
               </li>
               <li>
                 Don’t decide in isolation; involve product/release owners.

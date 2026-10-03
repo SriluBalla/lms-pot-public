@@ -62,7 +62,7 @@ function RetestCheatSheet() {
             {
               rule: "Side-Effects Are First-Class",
               explanation:
-                "Performance drops, logging floods, and UX quirks are issues — not comments. Track them formally.",
+                "Performance drops, logging floods, and UX quirks are issues  not comments. Track them formally.",
             },
             {
               rule: "Document Timing",
@@ -264,7 +264,7 @@ function RetestCheatSheet() {
                   </li>
                   <li>
                     <strong>Take ownership:</strong> Mark Fixed only with
-                    personal confidence — your validation = accountability.
+                    personal confidence  your validation = accountability.
                   </li>
                 </ul>
               ),
@@ -354,7 +354,7 @@ function RetestCheatSheet() {
           but accountability rests with your evidence.
         </Callout>
 
-        {/* Segregated Teams — Cheatsheet */}
+        {/* Segregated Teams  Cheatsheet */}
         <HeroTable
           heading="Segregated Teams Cheatsheet"
           id="segregated-teams-steps"
@@ -481,7 +481,7 @@ function RetestCheatSheet() {
           every PR, commit, and deploy note as a clue to verify in reality.
         </Callout>
 
-        {/* Set Status — Cheat Sheet */}
+        {/* Set Status  Cheat Sheet */}
         <HeroTable
           id="status-outcomes-retest"
           data-testid="status-outcomes-retest"
@@ -625,7 +625,7 @@ function RetestCheatSheet() {
           data-testid="status-golden-rules"
         >
           <ul>
-            <li>Status communicates stability and risk — not just a label.</li>
+            <li>Status communicates stability and risk  not just a label.</li>
             <li>Attach fresh evidence before any status change.</li>
             <li>Link related issues to preserve context and traceability.</li>
             <li>

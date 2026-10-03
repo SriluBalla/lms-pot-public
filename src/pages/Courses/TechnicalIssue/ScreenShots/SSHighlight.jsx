@@ -73,12 +73,12 @@ function SSHighlight() {
         </section>
       </CourseContent>
 
-      {/* Red Boxes — explanation with image */}
+      {/* Red Boxes  explanation with image */}
       <CourseContent
         id="red-boxes"
         dataTestId="red-boxes"
-        ariaLabel="Red boxes — problem areas"
-        heading={<span className="anno-red">Red Boxes — Problem Areas</span>}
+        ariaLabel="Red boxes  problem areas"
+        heading={<span className="anno-red">Red Boxes  Problem Areas</span>}
         headingLevel="h2"
         imageSrc={`images/lms/issue/screenshot/SS-RedBox.png`}
         imageAlt="Example red box highlighting a misaligned button in a form"
@@ -130,9 +130,9 @@ function SSHighlight() {
         </section>
       </CourseContent>
 
-      {/* Red Boxes — Do vs Don't */}
+      {/* Red Boxes  Do vs Don't */}
       <HeroTable
-        heading={<span className="anno-red">Red Boxes — Dos Don'ts</span>}
+        heading={<span className="anno-red">Red Boxes  Dos Don'ts</span>}
         colorClass="dont"
         id="table-red-boxes"
         headers={["Do ✅", "Don’t ❌"]}
@@ -167,8 +167,8 @@ function SSHighlight() {
       <CourseContent
         id="blue-boxes"
         dataTestId="blue-boxes"
-        ariaLabel="Blue boxes — context or correct reference"
-        heading={<span className="anno-blue">Blue Boxes — Context</span>}
+        ariaLabel="Blue boxes  context or correct reference"
+        heading={<span className="anno-blue">Blue Boxes  Context</span>}
         headingLevel="h2"
         imageSrc={`images/lms/issue/screenshot/SS-BlueBox.png`}
         imageAlt="Example blue box highlighting correct total as reference"
@@ -202,7 +202,7 @@ function SSHighlight() {
       </CourseContent>
 
       <HeroTable
-        heading={<span className="anno-blue">Blue Boxes — Dos Don'ts</span>}
+        heading={<span className="anno-blue">Blue Boxes  Dos Don'ts</span>}
         id="table-blue-boxes"
         colorClass="dont"
         headers={["Do ✅", "Don’t ❌"]}
@@ -233,8 +233,8 @@ function SSHighlight() {
       <CourseContent
         id="red-arrows"
         dataTestId="red-arrows"
-        ariaLabel="Red arrows — cause and effect"
-        heading={<span className="anno-red">Red Arrows — Cause → Effect</span>}
+        ariaLabel="Red arrows  cause and effect"
+        heading={<span className="anno-red">Red Arrows  Cause → Effect</span>}
         imageSrc={`images/lms/issue/screenshot/SS-RedArrow.png`}
         imageAlt="Example red arrow connecting button click to error message"
       >
@@ -272,7 +272,7 @@ function SSHighlight() {
       </CourseContent>
 
       <HeroTable
-        heading={<span className="anno-red">Red Arrows — Dos Don'ts</span>}
+        heading={<span className="anno-red">Red Arrows  Dos Don'ts</span>}
         id="table-red-arrows"
         colorClass="dont"
         headers={["Do ✅", "Don’t ❌"]}
@@ -301,8 +301,8 @@ function SSHighlight() {
       <CourseContent
         id="green-boxes"
         dataTestId="green-boxes"
-        ariaLabel="Green boxes — expected or resolved state"
-        heading={<span className="anno-green">Green Boxes — Resolved</span>}
+        ariaLabel="Green boxes  expected or resolved state"
+        heading={<span className="anno-green">Green Boxes  Resolved</span>}
         imageSrc={`images/lms/issue/screenshot/SS-GreenBox.png`}
         imageAlt="Example green box highlighting corrected subtotal after fix"
       >
@@ -329,7 +329,7 @@ function SSHighlight() {
       </CourseContent>
 
       <HeroTable
-        heading={<span className="anno-green">Green Boxes — Dos Don'ts</span>}
+        heading={<span className="anno-green">Green Boxes  Dos Don'ts</span>}
         id="table-green-boxes"
         colorClass="dont"
         headers={["Do ✅", "Don’t ❌"]}
@@ -358,8 +358,8 @@ function SSHighlight() {
       <CourseContent
         id="green-arrows"
         dataTestId="green-arrows"
-        ariaLabel="Green arrows — resolution flow"
-        heading={<span className="anno-green">Green Arrows — Resolution</span>}
+        ariaLabel="Green arrows  resolution flow"
+        heading={<span className="anno-green">Green Arrows  Resolution</span>}
         headingLevel="h2"
         imageSrc={`images/lms/issue/screenshot/SS-GreenArrow.png`}
         imageAlt="Example green arrow connecting action to corrected behavior"
@@ -399,7 +399,7 @@ function SSHighlight() {
         <section aria-labelledby="annotation-text">
           <ul>
             <li>
-              <strong>Length:</strong> Keep annotations short—ideally 2–5 words.
+              <strong>Length:</strong> Keep annotations shortideally 2–5 words.
               Use nouns, labels, or brief phrases rather than sentences. For
               example, <code>“Wrong total”</code> or <code>“Null email”</code>
               is clearer and faster to scan than a full sentence like “This

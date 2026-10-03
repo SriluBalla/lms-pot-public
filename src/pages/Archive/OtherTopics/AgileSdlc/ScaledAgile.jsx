@@ -61,7 +61,7 @@ function ScaledAgile() {
           },
           {
             topic: "Traditional Trap",
-            traditional: "Executives defined annual budgets and goals, leading to long-term roadmaps based on guesses — slow to react and violating 'Responding to Change'.",
+            traditional: "Executives defined annual budgets and goals, leading to long-term roadmaps based on guesses  slow to react and violating 'Responding to Change'.",
             modern: "Maximizing Flow (delivering value continuously).",
           },
           {
@@ -108,7 +108,7 @@ function ScaledAgile() {
 
           <li>
             <strong>The Nexus Daily Scrum:</strong> A daily meeting for representatives from each team (and often the NIT members)
-            to identify and address cross-team dependencies and integration issues—the primary scaling challenge.
+            to identify and address cross-team dependencies and integration issuesthe primary scaling challenge.
           </li>
         </ul>
         <h3>Nexus: An Enterprise-Friendly Approach
@@ -172,7 +172,7 @@ function ScaledAgile() {
           },
           {
             question: "Why is Nexus considered an \"Enterprise-Friendly Approach\"?",
-            answer: "Expert: It solves the most critical technical challenge of large-scale development—ensuring all components integrate successfully—with minimal overhead. It honors the foundational principles of Agile by promoting disciplined, self-managing teams while enabling large-scale delivery.",
+            answer: "Expert: It solves the most critical technical challenge of large-scale developmentensuring all components integrate successfullywith minimal overhead. It honors the foundational principles of Agile by promoting disciplined, self-managing teams while enabling large-scale delivery.",
           },
           {
             question: "What is the ultimate takeaway about successful Agile scaling?",

@@ -30,7 +30,7 @@ function Animated() {
           <h3 id="dynamic-transitions-why">Why it matters</h3>
           <ul>
             <li>
-              <strong>Timing-sensitive bugs:</strong> Flickers or frame glitches can last a split second—only video reveals them.
+              <strong>Timing-sensitive bugs:</strong> Flickers or frame glitches can last a split secondonly video reveals them.
             </li>
             <li>
               <strong>Reproducibility:</strong> A complete sequence lets developers re-run the exact steps and confirm fixes.
@@ -58,7 +58,7 @@ function Animated() {
               <strong>Pre-roll & post-roll:</strong> start recording 2–3s before the interaction and stop 2–3s after the outcome to preserve context.
             </li>
             <li>
-              <strong>Keep anchors visible:</strong> show <strong>URL + tab title</strong>, environment/flag, and—if timing matters—<strong>UI time + OS clock</strong>.
+              <strong>Keep anchors visible:</strong> show <strong>URL + tab title</strong>, environment/flag, andif timing matters<strong>UI time + OS clock</strong>.
             </li>
             <li>
               <strong>Pick the right FPS:</strong> use <strong>60 fps</strong> for jank/animation timing; <strong>30 fps</strong> is fine for most flows.
@@ -92,7 +92,7 @@ function Animated() {
         </section>
       </CourseContent>
 
-      {/* Examples (h3) — mini case studies */}
+      {/* Examples (h3)  mini case studies */}
       <CourseContent
         colorClass="examples"
         heading="Examples for Dynamic/Transition Video Evidence"
@@ -151,8 +151,8 @@ function Animated() {
             <li><strong>Over-annotation:</strong> Heavy shapes can obscure the UI and the moment of failure.</li>
             <li><strong>Missing anchors:</strong> Cropping out URL/env/time breaks reproducibility.</li>
             <li><strong>Only end state shown:</strong> Without the interaction, reviewers can’t see cause → effect.</li>
-            <li><strong>Over-compression:</strong> Text and fine motion become unreadable—prefer MP4 over long GIFs.</li>
-            <li><strong>Privacy leaks:</strong> Notifications and tokens appear in recordings—use DND and redact.</li>
+            <li><strong>Over-compression:</strong> Text and fine motion become unreadableprefer MP4 over long GIFs.</li>
+            <li><strong>Privacy leaks:</strong> Notifications and tokens appear in recordingsuse DND and redact.</li>
           </ul>
         </section>
       </CourseContent>
@@ -178,7 +178,7 @@ function Animated() {
         </section>
       </CourseContent>
 
-      {/* Prasna Uttar — Q&A (always included) */}
+      {/* Prasna Uttar  Q&A (always included) */}
       <PrsnUttar
         id="qa-dynamic-transitions"
         heading="Dynamic Content & Transitions"
@@ -201,7 +201,7 @@ function Animated() {
           {
             question: "Should I use GIFs for tiny motion defects?",
             answer:
-              "Yes—2–8s looping GIFs work for micro issues. For timing, multi-step flows, or audio, use MP4 with anchors."
+              "Yes2–8s looping GIFs work for micro issues. For timing, multi-step flows, or audio, use MP4 with anchors."
           },
           {
             question: "What DevTools details matter most for transitions?",

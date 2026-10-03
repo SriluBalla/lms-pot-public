@@ -36,7 +36,7 @@ function WeaponizedVelocity() {
                 <section aria-labelledby="antipattern-weaponized-velocity">
 
                     <p>
-                        Rakesh (VP of Engineering) sends a monthly <strong>Agile Performance Scorecard</strong> to the entire IT department, displaying team-by-team velocity in a competitive leaderboard format. Jeff's team, responsible for the highly regulated and complex payment module, handles intricate security checks and extensive legacy refactoring—critical work that often results in fewer visible "Done" stories per sprint.
+                        Rakesh (VP of Engineering) sends a monthly <strong>Agile Performance Scorecard</strong> to the entire IT department, displaying team-by-team velocity in a competitive leaderboard format. Jeff's team, responsible for the highly regulated and complex payment module, handles intricate security checks and extensive legacy refactoringcritical work that often results in fewer visible "Done" stories per sprint.
                     </p>
                     <p>
                         Jeff’s team consistently ranks lowest. Rakesh publicly questions Jeff’s manager, demanding to know why Jeff's team is <strong>lacking efficiency.</strong> Under this pressure, Jeff recognizes the system is flawed: a complex story point requiring weeks of security work scores the same as a simple marketing story point on Rakesh's chart.

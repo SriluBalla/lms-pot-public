@@ -126,7 +126,7 @@ function DataInIssue() {
         <ul>
           <li>
             <strong>Ambiguous:</strong> “Valid account” could mean a basic user,
-            a premium user, or a new account — each may behave differently.
+            a premium user, or a new account  each may behave differently.
           </li>
           <li>
             <strong>Not easy to reproduce:</strong> Without data on hand, the
@@ -176,7 +176,7 @@ function DataInIssue() {
           </li>
           <li>
             You want the issue to be <strong>immediately reproducible</strong>{" "}
-            by anyone reading it — no extra lookup required.
+            by anyone reading it  no extra lookup required.
           </li>
         </ul>
 
@@ -191,7 +191,7 @@ function DataInIssue() {
             since the data is tied to the step.
           </li>
           <li>
-            It keeps the issue report <strong>self-sufficient</strong> —
+            It keeps the issue report <strong>self-sufficient</strong> 
             everything needed is in one place.
           </li>
         </ul>

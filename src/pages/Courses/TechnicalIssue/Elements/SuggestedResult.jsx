@@ -38,7 +38,7 @@ function SuggestedResult() {
           <p>
             Teams often inherit applications with missing or incomplete
             requirements. Modernizing legacy products isn’t just a UI
-            refresh—older code can introduce compatibility issues, outdated
+            refresholder code can introduce compatibility issues, outdated
             patterns, and unclear functionality.
           </p>
 
@@ -81,7 +81,7 @@ function SuggestedResult() {
             When the <strong>expected result</strong> is unknown and the team
             lacks clear product guidance, the reporter can still keep the ticket
             actionable by proposing a <strong>Suggested Result</strong>. A
-            suggested result is not a guess—it’s a reasoned, evidence-based
+            suggested result is not a guessit’s a reasoned, evidence-based
             proposal that gives the team something concrete to discuss, refine,
             or confirm.
           </p>
@@ -175,7 +175,7 @@ function SuggestedResult() {
               <span className="example-icon">📏</span>
               <strong className="highlight">Follow Standards:</strong> For
               industry-governed areas (error messages, accessibility), propose
-              behavior consistent with best practices—e.g.,{" "}
+              behavior consistent with best practicese.g.,{" "}
               <span className="action">
                 lockout after 3 failed login attempts
               </span>
@@ -354,7 +354,7 @@ function SuggestedResult() {
             question:
               "What’s an example of a good Suggested Result from this module?",
             answer:
-              "Apply consistent email validation across Web, iOS, and Android based on known best practices—or mirror the Delete confirmation flow for a new Archive feature.",
+              "Apply consistent email validation across Web, iOS, and Android based on known best practicesor mirror the Delete confirmation flow for a new Archive feature.",
           },
           {
             question: "When should I raise a Question instead?",
@@ -370,7 +370,7 @@ function SuggestedResult() {
           {
             question: "What should a Question include to be actionable?",
             answer:
-              "A single decision point, relevant context, and—ideally—a brief Suggested Result (e.g., mirror existing pattern) for quick confirm/refine.",
+              "A single decision point, relevant context, andideallya brief Suggested Result (e.g., mirror existing pattern) for quick confirm/refine.",
           },
           {
             question: "How do we close the loop once a decision is made?",

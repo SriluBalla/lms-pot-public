@@ -208,7 +208,7 @@ function PhaseOneIntro() {
                     {
                         question: "During the 'Decline' or 'Sunset' phase, where is the most critical information regarding legacy risks found?",
                         answer:
-                            "The focus shifts to the Legacy Bug Backlog and Third-Party Integration Contracts. One must also identify the 'Knowledge Anchors'—Subject Matter Experts (SMEs) who retain the tribal knowledge of system quirks not documented in current files.",
+                            "The focus shifts to the Legacy Bug Backlog and Third-Party Integration Contracts. One must also identify the 'Knowledge Anchors'Subject Matter Experts (SMEs) who retain the tribal knowledge of system quirks not documented in current files.",
                     },
                     {
                         question: "What is the best way to extract 'Invisible Scope' from a team during any phase?",

@@ -19,7 +19,7 @@ function DesignReferences() {
         id="design-references"
       >
         <p>
-          Sometimes the issue is not data or crashes—it's whether the product
+          Sometimes the issue is not data or crashesit's whether the product
           <strong> looks and behaves as intended</strong>. Attach{" "}
           <em>design references</em>
           (mockups, style guides, Figma links) to highlight gaps between actual
@@ -35,7 +35,7 @@ function DesignReferences() {
         </ul>
 
         <IssueExample
-          heading="Example Scenario 1 — Button Styling Mismatch"
+          heading="Example Scenario 1  Button Styling Mismatch"
           headingLevel="h4"
           labels={{ evidence: "Design Reference:", why: "Why It Matters:" }}
           symptom={<>“Submit” button appears grey with sharp corners.</>}
@@ -48,7 +48,7 @@ function DesignReferences() {
         />
 
         <IssueExample
-          heading="Example Scenario 2 — Navigation Flow Off"
+          heading="Example Scenario 2  Navigation Flow Off"
           headingLevel="h4"
           labels={{ evidence: "Design Reference:", why: "Why It Matters:" }}
           symptom={

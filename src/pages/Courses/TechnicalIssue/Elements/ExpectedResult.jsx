@@ -19,8 +19,8 @@ function ExpectedResult() {
         <p>
           Documenting the <strong>Expected Result</strong> is essential. It
           provides a concrete standard to compare against the application’s{" "}
-          <strong>Actual Result</strong>, so anyone—new or seasoned team
-          members—can quickly judge whether behavior truly deviates from the
+          <strong>Actual Result</strong>, so anyonenew or seasoned team
+          memberscan quickly judge whether behavior truly deviates from the
           intended functionality.
         </p>
 
@@ -40,7 +40,7 @@ function ExpectedResult() {
 
         <p>
           In short: the <strong>Expected Result</strong> states the intended,
-          observable outcome. Keep it concise, specific, and testable—the
+          observable outcome. Keep it concise, specific, and testablethe
           yardstick against which the <strong>Actual</strong> is measured.
         </p>
       </CourseContent>

@@ -15,7 +15,7 @@ export default function EmailNotification() {
         <section aria-labelledby="email-notification-issue">
           <p>
             For issues related to emails or application notifications, capture
-            <strong> both sides of the flow</strong>—the user action that
+            <strong> both sides of the flow</strong>the user action that
             triggers the message and the message that was (or wasn’t) delivered.
             Clear, paired evidence helps developers reproduce the problem
             quickly and verify the fix with confidence.
@@ -138,7 +138,7 @@ export default function EmailNotification() {
               <strong>Missing email entirely:</strong> “Invite User” shows
               success toast in the app, but the invitee receives nothing.
               <em>Evidence:</em> App “success” state, filtered inbox/Spam view,
-              and—if possible—mail provider log showing a 550 bounce due to
+              andif possiblemail provider log showing a 550 bounce due to
               DMARC/SPF.
             </li>
             <li>
@@ -179,23 +179,23 @@ export default function EmailNotification() {
           <h3>Good Issue Titles (Samples)</h3>
           <ul>
             <li>
-              <strong>Email:</strong> Prod: Password Reset — Link points to
+              <strong>Email:</strong> Prod: Password Reset  Link points to
               localhost instead of HTTPS reset URL
             </li>
             <li>
-              <strong>Notification:</strong> Web: Comment Notification —
+              <strong>Notification:</strong> Web: Comment Notification 
               Placeholder <code>[FirstName]</code> not replaced
             </li>
             <li>
-              <strong>Deliverability:</strong> Invite Email — Not delivered to{" "}
+              <strong>Deliverability:</strong> Invite Email  Not delivered to{" "}
               <code>@company.com</code> domains (SPF/DMARC fail)
             </li>
             <li>
-              <strong>Delay:</strong> Order Shipped Notification — Delivered 45+
+              <strong>Delay:</strong> Order Shipped Notification  Delivered 45+
               minutes after event (queue backlog)
             </li>
             <li>
-              <strong>Localization:</strong> Account Alerts — Email sent in
+              <strong>Localization:</strong> Account Alerts  Email sent in
               English when locale = de-DE
             </li>
           </ul>
@@ -233,7 +233,7 @@ export default function EmailNotification() {
         id="email-notification-issue"
       >
         <TicketTemplate
-          title="Password Reset Email — Wrong Link"
+          title="Password Reset Email  Wrong Link"
           environment="Prod"
           subtype="email"
           actor="User: jane.doe@example.com (Customer)"
@@ -279,7 +279,7 @@ export default function EmailNotification() {
             },
           ]}
           links={[
-            { label: "Network log — reset POST", href: "#" },
+            { label: "Network log  reset POST", href: "#" },
             { label: "Provider dashboard event", href: "#" },
           ]}
           notes={`Steps:

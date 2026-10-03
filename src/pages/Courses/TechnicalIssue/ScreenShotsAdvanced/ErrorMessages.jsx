@@ -25,7 +25,7 @@ function ErrorMessages() {
         >
           <p>
             When you capture an error or system notification, the value isn’t
-            just the text—it’s the{" "}
+            just the textit’s the{" "}
             <strong>message plus the surrounding context</strong>. Tight crops
             hide critical clues like the action that triggered it, the section
             it appeared in, or nearby UI. Context turns a vague alert into an
@@ -77,7 +77,7 @@ function ErrorMessages() {
             </li>
             <li>
               <strong>Show placement + context:</strong> Make it obvious if it
-              is a toast, inline alert, banner, or modal—keep surrounding UI.
+              is a toast, inline alert, banner, or modalkeep surrounding UI.
             </li>
             <li>
               <strong>Add metadata when present:</strong> Timestamps, error
@@ -100,7 +100,7 @@ function ErrorMessages() {
         </section>
       </CourseContent>
 
-      {/* Examples (h3, examples) — mini case studies */}
+      {/* Examples (h3, examples)  mini case studies */}
       <CourseContent
         imageSrc={`images/lms/issue/screenshot/BadError.png`}
         imageAlt="Ineffective error capture method"
@@ -115,7 +115,7 @@ function ErrorMessages() {
           data-testid="section--error-examples"
         >
           <article>
-            <h4>1) Form submission — validation error (inline)</h4>
+            <h4>1) Form submission  validation error (inline)</h4>
             <p>
               <strong>What happened:</strong> Submitting an empty “Email” field
               shows “Invalid email.” <strong>What was captured:</strong> The
@@ -127,7 +127,7 @@ function ErrorMessages() {
           </article>
 
           <article>
-            <h4>2) API failure — toast with correlation ID</h4>
+            <h4>2) API failure  toast with correlation ID</h4>
             <p>
               <strong>What happened:</strong> Saving profile throws a toast:
               “Something went wrong. ID: 6f2a…”.{" "}
@@ -139,7 +139,7 @@ function ErrorMessages() {
           </article>
 
           <article>
-            <h4>3) Auth — modal error after MFA</h4>
+            <h4>3) Auth  modal error after MFA</h4>
             <p>
               <strong>What happened:</strong> After OTP entry, a modal shows
               “Session expired.” <strong>What was captured:</strong> OTP screen
@@ -150,7 +150,7 @@ function ErrorMessages() {
           </article>
 
           <article>
-            <h4>4) Permissions — banner on restricted route</h4>
+            <h4>4) Permissions  banner on restricted route</h4>
             <p>
               <strong>What happened:</strong> Visiting /admin shows banner
               “Access denied.” <strong>What was captured:</strong> Full URL, nav
@@ -162,7 +162,7 @@ function ErrorMessages() {
         </section>
       </CourseContent>
 
-      {/* QAContent — heading is topic only; component auto-prefixes */}
+      {/* QAContent  heading is topic only; component auto-prefixes */}
       <PrsnUttar
         id="qa-error-messages"
         heading="Error Message Screenshots"
@@ -171,7 +171,7 @@ function ErrorMessages() {
           {
             question: "What makes an error screenshot credible to engineering?",
             answer:
-              "It proves trigger, placement, and exact text, and includes IDs/timestamps when available—so logs and code paths can be matched quickly.",
+              "It proves trigger, placement, and exact text, and includes IDs/timestamps when availableso logs and code paths can be matched quickly.",
           },
           {
             question:

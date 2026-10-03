@@ -36,9 +36,7 @@ import CCVisualEvidence from "@courses/CheckCase/CCVisualEvidence/01_CCVisualEvi
 
 // 🏫 Knowledge Blocks > Product Owner in Test
 import ProductOwnerInTest from "@courses/ProductOwnerInTest/POT_KB.jsx";
-import ManufacturingTrap from "@courses/ProductOwnerInTest/ManufacturingTrap/01_ManufacturingTrap.jsx";
-import PotIdentity from "@courses/ProductOwnerInTest/POTIdentity/01_POTIdentity.jsx";
-import Qualifications from "@courses/ProductOwnerInTest/Qualifications/01_Qualifications.jsx";
+import ManufacturingHistory from "@courses/ProductOwnerInTest/ManufacturingHistory/01_ManufacturingHistory.jsx";
 
 // 🏫 Knowledge Blocks > Helpers - Copy Paste - SQL, etc.
 import HelperKB from "@courses/Helpers/HelperKB.jsx";
@@ -94,9 +92,7 @@ const routes = [
 
   // 🏫 Product Owner in Test Knowledge Block
   { path: "/kb-product-owner-test", element: <ProductOwnerInTest /> },
-  { path: "/pot-manufacturing-trap", element: <ManufacturingTrap /> },
-  { path: "/pot-introduction", element: <PotIdentity /> },
-  { path: "/pot-qualifications", element: <Qualifications /> },
+  { path: "/pot-manufacturing-history", element: <ManufacturingHistory /> },
 
 
   // 💼 Consulting Pages

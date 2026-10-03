@@ -72,7 +72,7 @@ function ActiveInactive() {
           </p>
           <p className="what-not-to-do">
             <strong>What Not to Do:</strong> Don’t assume the previous fix was
-            permanent and skip linking the past ticket—this loses valuable
+            permanent and skip linking the past ticketthis loses valuable
             debugging history.
           </p>
 
@@ -84,7 +84,7 @@ function ActiveInactive() {
           </p>
           <p className="what-not-to-do">
             <strong>What Not to Do:</strong> Don’t simply reopen the old ticket
-            without showing new reproducible steps—this risks the issue being
+            without showing new reproducible stepsthis risks the issue being
             closed again without proper review.
           </p>
 
@@ -99,7 +99,7 @@ function ActiveInactive() {
           </p>
           <p className="what-not-to-do">
             <strong>What Not to Do:</strong> Don’t reopen the old ticket or
-            debate in its comments—this can derail the discussion and confuse
+            debate in its commentsthis can derail the discussion and confuse
             the record.
           </p>
         </section>
@@ -170,8 +170,8 @@ function ActiveInactive() {
             data-testid="callout--active-why-matters"
           >
             Active issues are opportunities to strengthen the backlog. Each
-            thoughtful contribution — whether confirming, enriching, or
-            re-documenting — builds a stronger knowledge base. Shallow comments,
+            thoughtful contribution  whether confirming, enriching, or
+            re-documenting  builds a stronger knowledge base. Shallow comments,
             incomplete notes, or confrontations weaken trust and waste team
             cycles.
           </Callout>
@@ -234,7 +234,7 @@ function ActiveInactive() {
             dataTestId="callout--active-best-practices"
             listItems={[
               "Confirm the ticket truly matches the issue before adding input.",
-              "Avoid creating duplicates—comment instead when details are sufficient.",
+              "Avoid creating duplicatescomment instead when details are sufficient.",
               "Add missing context (steps, screenshots, logs) if needed.",
               "Tag the ticket owner to ensure visibility of updates.",
               "If collaboration stalls, create a new ticket and link the original.",
@@ -263,7 +263,7 @@ function ActiveInactive() {
             question:
               "How should I handle a ticket that was closed as Not Reproducible?",
             answer:
-              "Don’t reopen it. Instead, create a new ticket with your updated, reproducible steps. Include what changed — environment, data, or build — so developers see why it’s now verifiable.",
+              "Don’t reopen it. Instead, create a new ticket with your updated, reproducible steps. Include what changed  environment, data, or build  so developers see why it’s now verifiable.",
           },
           {
             question: "What about a ticket closed as 'Won’t Fix'?",

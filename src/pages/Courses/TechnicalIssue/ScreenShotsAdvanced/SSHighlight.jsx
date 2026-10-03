@@ -50,15 +50,15 @@ function SSHighlight() {
         </section>
       </CourseContent>
 
-      {/* Red Boxes — explanation with image */}
+      {/* Red Boxes  explanation with image */}
       <CourseContent
         id="red-boxes"
         dataTestId="red-boxes"
-        ariaLabel="Red boxes — problem areas"
-        heading={<span className="anno-red">Red Boxes — Problem Areas</span>}
+        ariaLabel="Red boxes  problem areas"
+        heading={<span className="anno-red">Red Boxes  Problem Areas</span>}
         headingLevel="h2"
         imageSrc={`images/lms/issue/screenshot/SS-RedBox.png`}
-        imageAlt="Red Boxes — Problem Areas"
+        imageAlt="Red Boxes  Problem Areas"
         imagePosition="right"
       >
         <section aria-labelledby="red-boxes">
@@ -109,10 +109,10 @@ function SSHighlight() {
         </section>
       </CourseContent>
 
-      {/* Red Boxes — Do vs Don't */}
+      {/* Red Boxes  Do vs Don't */}
 
       <HeroTable
-        heading="Red Boxes — Do vs Don’t"
+        heading="Red Boxes  Do vs Don’t"
         id="table-red-boxes"
         headers={["Do ✅", "Don’t ❌"]}
         accessors={["do", "dont"]}
@@ -140,7 +140,7 @@ function SSHighlight() {
       <CourseContent
         id="red-boxes-dovsdont"
         dataTestId="red-boxes-dovsdont"
-        ariaLabel="Red boxes — do versus don't"
+        ariaLabel="Red boxes  do versus don't"
       >
         <Callout type="tip" compact>
           If one image feels crowded, split into a short sequence (A, B, C…) and
@@ -148,19 +148,19 @@ function SSHighlight() {
         </Callout>
       </CourseContent>
 
-      {/* Blue Boxes — explanation with image */}
+      {/* Blue Boxes  explanation with image */}
       <CourseContent
         id="blue-boxes"
         dataTestId="blue-boxes"
-        ariaLabel="Blue boxes — correct or setup context"
+        ariaLabel="Blue boxes  correct or setup context"
         heading={
           <span className="anno-blue">
-            Blue Boxes — Correct / Setup Context
+            Blue Boxes  Correct / Setup Context
           </span>
         }
         headingLevel="h2"
         imageSrc={`images/lms/issue/screenshot/SS-BlueBox.png`}
-        imageAlt="Blue Boxes — Correct / Setup Context"
+        imageAlt="Blue Boxes  Correct / Setup Context"
         imagePosition="right"
       >
         <section aria-labelledby="blue-boxes">
@@ -189,10 +189,10 @@ function SSHighlight() {
         </section>
       </CourseContent>
 
-      {/* Blue Boxes — Do vs Don't */}
+      {/* Blue Boxes  Do vs Don't */}
 
       <HeroTable
-        heading="Blue Boxes — Do vs Don’t"
+        heading="Blue Boxes  Do vs Don’t"
         id="table-blue-boxes"
         headers={["Do ✅", "Don’t ❌"]}
         accessors={["do", "dont"]}
@@ -222,7 +222,7 @@ function SSHighlight() {
       <CourseContent
         id="blue-boxes-dovsdont"
         dataTestId="blue-boxes-dovsdont"
-        ariaLabel="Blue boxes — do versus don't"
+        ariaLabel="Blue boxes  do versus don't"
       >
         <Callout type="tip" compact>
           Keep labels short (3–7 words). If more explanation is needed, put it
@@ -230,15 +230,15 @@ function SSHighlight() {
         </Callout>
       </CourseContent>
 
-      {/* Red Arrows — explanation with image */}
+      {/* Red Arrows  explanation with image */}
       <CourseContent
         id="red-arrows"
         dataTestId="red-arrows"
-        ariaLabel="Red arrows — cause and effect"
-        heading={<span className="anno-red">Red Arrows — Cause → Effect</span>}
+        ariaLabel="Red arrows  cause and effect"
+        heading={<span className="anno-red">Red Arrows  Cause → Effect</span>}
         headingLevel="h2"
         imageSrc={`images/lms/issue/screenshot/SS-RedArrow.png`}
-        imageAlt="Red Arrows — Cause to Effect"
+        imageAlt="Red Arrows  Cause to Effect"
         imagePosition="right"
       >
         <section aria-labelledby="red-arrows">
@@ -275,9 +275,9 @@ function SSHighlight() {
         </section>
       </CourseContent>
 
-      {/* Red Arrows — Do vs Don't */}
+      {/* Red Arrows  Do vs Don't */}
       <HeroTable
-        heading="Red Arrows — Do vs Don’t"
+        heading="Red Arrows  Do vs Don’t"
         id="table-red-arrows"
         headers={["Do ✅", "Don’t ❌"]}
         accessors={["do", "dont"]}
@@ -303,7 +303,7 @@ function SSHighlight() {
       <CourseContent
         id="red-arrows-dovsdont"
         dataTestId="red-arrows-dovsdont"
-        ariaLabel="Red arrows — do versus don't"
+        ariaLabel="Red arrows  do versus don't"
       >
         <Callout type="tip" compact>
           Mirror the sequence in your steps: “A → B → C”. Label images (A, B, C)

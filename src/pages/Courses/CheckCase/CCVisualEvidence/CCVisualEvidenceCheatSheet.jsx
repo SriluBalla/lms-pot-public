@@ -26,7 +26,7 @@ function CCVisualEvidenceCheatSheet() {
       >
         <CourseContent
           colorClass="white"
-          heading="🧭 Visual Evidence in Check Cases — Cheat Sheet"
+          heading="🧭 Visual Evidence in Check Cases  Cheat Sheet"
           headingLevel="h1"
           id="visual-evidence-cheat-sheet"
         >

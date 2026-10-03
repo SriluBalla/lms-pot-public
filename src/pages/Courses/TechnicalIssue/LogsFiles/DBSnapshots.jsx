@@ -18,7 +18,7 @@ function DBSnapshots() {
         id="db-snapshots-queries"
       >
         <p>
-          Sometimes an issue isn’t just UI—it’s whether the{" "}
+          Sometimes an issue isn’t just UIit’s whether the{" "}
           <strong>data was correctly written, updated, or deleted</strong>. DB
           snapshots or query results validate persistence and expose silent
           failures.
@@ -46,7 +46,7 @@ function DBSnapshots() {
         </ul>
 
         <IssueExample
-          heading="Example Scenario 1 — User Profile Not Saved"
+          heading="Example Scenario 1  User Profile Not Saved"
           headingLevel="h4"
           labels={{ evidence: "DB Query:", why: "Why It Matters:" }}
           symptom={<>User updates phone number → UI shows success.</>}
@@ -70,7 +70,7 @@ function DBSnapshots() {
         />
 
         <IssueExample
-          heading="Example Scenario 2 — Duplicate Orders"
+          heading="Example Scenario 2  Duplicate Orders"
           headingLevel="h4"
           labels={{ evidence: "DB Query:", why: "Why It Matters:" }}
           symptom={
@@ -151,7 +151,7 @@ function DBSnapshots() {
             question:
               "When should I pull a DB snapshot versus relying on UI evidence?",
             answer:
-              "Any time the symptom suggests persistence problems—missing/duplicate records, totals that don’t add up, or actions that ‘succeed’ in the UI but don’t change stored data. The DB is the source of truth.",
+              "Any time the symptom suggests persistence problemsmissing/duplicate records, totals that don’t add up, or actions that ‘succeed’ in the UI but don’t change stored data. The DB is the source of truth.",
           },
           {
             question: "How do I make DB evidence reproducible and safe?",

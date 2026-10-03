@@ -47,7 +47,7 @@ function PillarMap() {
                 </p>
                 <ul>
                     <li><strong>The Action:</strong> The application is organized into a clear hierarchy: <strong>Pages &gt; Elements &gt; Flows &gt; Functions &gt; Features.</strong></li>
-                    <li><strong>The Identification of "Dark Spots":</strong> Because the map is structured logically, it organically reveals gaps—areas of the product with zero documented coverage.</li>
+                    <li><strong>The Identification of "Dark Spots":</strong> Because the map is structured logically, it organically reveals gapsareas of the product with zero documented coverage.</li>
                     <li><strong>The Value:</strong> In traditional models, these are hidden risks. In the POT methodology, "Dark Spots" are identified early so stakeholders can make informed decisions about exposure.</li>
                 </ul>
             </CourseContent>
@@ -57,7 +57,7 @@ function PillarMap() {
                 id="pillar-3-diagnostics"
             >
                 <p>
-                    In the POT methodology, a failure is more than a "bug"—it is a <strong>data point on a Coordinate System</strong>.
+                    In the POT methodology, a failure is more than a "bug"it is a <strong>data point on a Coordinate System</strong>.
                     Because the Protocol (Pillar 2) is so rigid, the failure point acts as a sensor.
                 </p>
 

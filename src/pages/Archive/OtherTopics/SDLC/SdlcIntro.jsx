@@ -49,7 +49,7 @@ function SdlcIntro() {
         <p>
           The concept of a structured development process emerged as IT teams in the 1960s began working on large-scale management information systems. The formalized model most people associate with the SDLC, the Waterfall Model, was first described in a 1970 paper by Winston W. Royce.
         </p>
-        <p><strong>The Insightful Misconception:</strong> Perhaps the most surprising and interesting fact is what people get wrong about Waterfall. Royce, in his original 1970 paper, did not propose Waterfall as a good idea. He presented the rigid, sequential, "do-each-step-once" flow as a flawed, risky, and failure-prone approach and immediately followed it up with recommended improvements, including feedback loops and iteration. Despite his explicit warnings, the simplified linear diagram of the sequential flow was adopted—particularly by government and large regulated organizations—as the standard practice for decades. This resulted in the famous "river of no return" analogy, where issues discovered late were catastrophically expensive to fix.
+        <p><strong>The Insightful Misconception:</strong> Perhaps the most surprising and interesting fact is what people get wrong about Waterfall. Royce, in his original 1970 paper, did not propose Waterfall as a good idea. He presented the rigid, sequential, "do-each-step-once" flow as a flawed, risky, and failure-prone approach and immediately followed it up with recommended improvements, including feedback loops and iteration. Despite his explicit warnings, the simplified linear diagram of the sequential flow was adoptedparticularly by government and large regulated organizationsas the standard practice for decades. This resulted in the famous "river of no return" analogy, where issues discovered late were catastrophically expensive to fix.
         </p>
       </CourseContent>
 
@@ -100,16 +100,16 @@ function SdlcIntro() {
 
         <ul>
           <li>
-            <strong>1970s - 1980s — Reaction and Formalization:</strong> The inherent risks of Waterfall spurred alternatives. The Iterative Model and Prototyping emerged, recognizing that building software is a learning process. The Spiral Model (Barry Boehm, 1986) made risk analysis the central activity of each cycle.
+            <strong>1970s - 1980s  Reaction and Formalization:</strong> The inherent risks of Waterfall spurred alternatives. The Iterative Model and Prototyping emerged, recognizing that building software is a learning process. The Spiral Model (Barry Boehm, 1986) made risk analysis the central activity of each cycle.
           </li>
           <li>
-            <strong>1990s — Speed and Adaptability:</strong> As the internet and commercial software accelerated, rigidity became a competitive disadvantage. Methodologies like Rapid Application Development (RAD) prioritized speed, user involvement, and building functional prototypes over exhaustive documentation.
+            <strong>1990s  Speed and Adaptability:</strong> As the internet and commercial software accelerated, rigidity became a competitive disadvantage. Methodologies like Rapid Application Development (RAD) prioritized speed, user involvement, and building functional prototypes over exhaustive documentation.
           </li>
           <li>
-            <strong>The New Millennium — The Agile Revolution (2001):</strong> The Agile Manifesto emphasized working software, customer collaboration, and responding to change. Frameworks like Scrum and Kanban delivered value incrementally in short sprints.
+            <strong>The New Millennium  The Agile Revolution (2001):</strong> The Agile Manifesto emphasized working software, customer collaboration, and responding to change. Frameworks like Scrum and Kanban delivered value incrementally in short sprints.
           </li>
           <li>
-            <strong>Today — The Continuous SDLC (DevOps):</strong> DevOps automates the delivery pipeline (CI/CD), embedding quality from commit to deployment and blurring development and maintenance phases.
+            <strong>Today  The Continuous SDLC (DevOps):</strong> DevOps automates the delivery pipeline (CI/CD), embedding quality from commit to deployment and blurring development and maintenance phases.
           </li>
         </ul>
 

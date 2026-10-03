@@ -35,8 +35,8 @@ export default function Introduction() {
           QC procedures have been perfected over decades in industries like
           automotive, aerospace, electronics, and pharmaceuticals, where
           reliability and safety are paramount. The same foundational
-          principles—inspection, standardization, defect prevention, and
-          continuous improvement—are now mirrored in software quality practices.
+          principlesinspection, standardization, defect prevention, and
+          continuous improvementare now mirrored in software quality practices.
         </p>
       </CourseContent>
 
@@ -52,7 +52,7 @@ export default function Introduction() {
           {" "}
           In manufacturing, the process begins only after clear needs and
           requirements are identified. Following research and development,
-          prototypes are created and tested—sometimes by internal teams,
+          prototypes are created and testedsometimes by internal teams,
           sometimes by beta customers. Once the product is ready for mass
           production, the Quality Control (QC) team takes over, working from a
           predefined set of inspection criteria.{" "}
@@ -64,7 +64,7 @@ export default function Introduction() {
           reaching customers. Whether inspecting a car’s braking system,
           verifying the stitching on a garment, or confirming the purity of a
           pharmaceutical compound, QC inspectors relied on these structured
-          lists to guide their evaluations. The goal was consistency—ensuring
+          lists to guide their evaluations. The goal was consistencyensuring
           that the hundredth item off the line was as reliable as the first.{" "}
         </p>{" "}
         <h3>Pharmaceutical Influence</h3>{" "}
@@ -72,7 +72,7 @@ export default function Introduction() {
           {" "}
           The pharmaceutical industry took this concept even further. Regulatory
           agencies such as the FDA in the United States required that every
-          batch be tested against documented standards—dosage accuracy, purity
+          batch be tested against documented standardsdosage accuracy, purity
           levels, expiration stability. These requirements gave rise to{" "}
           <strong>Good Manufacturing Practices (GMP)</strong> and{" "}
           <strong>Standard Operating Procedures (SOPs)</strong>. Each SOP was
@@ -83,7 +83,7 @@ export default function Introduction() {
         <p>
           {" "}
           This meticulous, documentation-driven approach ensured not just
-          quality, but also traceability—something software QA teams would later
+          quality, but also traceabilitysomething software QA teams would later
           adopt for defect tracking and audit trails.{" "}
         </p>{" "}
         <h3>The Shift to Software</h3>{" "}
@@ -93,7 +93,7 @@ export default function Introduction() {
           century, early QA efforts borrowed heavily from manufacturing logic.
           The thinking was: if checklists ensure consistent quality in physical
           goods, they should work for code too. This gave rise to{" "}
-          <strong>software test cases</strong> —structured, repeatable scripts
+          <strong>software test cases</strong> structured, repeatable scripts
           designed to verify specific functionality.{" "}
         </p>{" "}
         <p>
@@ -102,7 +102,7 @@ export default function Introduction() {
           products are often mass-produced in batches with proven requirements.
           Once a formula or blueprint is perfected, it may remain unchanged for
           years. In contrast, software features, integrations, and schemas are
-          often <strong>one-of-a-kind builds</strong> —assembled once, deployed
+          often <strong>one-of-a-kind builds</strong> assembled once, deployed
           once, and then replaced or upgraded in subsequent releases. There is
           no physical batch to sample from; each release is its own “batch of
           one.”{" "}
@@ -110,7 +110,7 @@ export default function Introduction() {
         <h3>Why Manufacturing Processes Fall Short for Software</h3>{" "}
         <p>
           {" "}
-          Traditional manufacturing QA assumes stability—unchanging designs,
+          Traditional manufacturing QA assumes stabilityunchanging designs,
           fixed processes, and predictable failure modes. Software QA operates
           in a world of constant change: requirements evolve, integrations
           shift, third-party APIs update without notice, and environments differ
@@ -132,8 +132,8 @@ export default function Introduction() {
         <ul>
           <li>
             <b>Checking:</b> Products are examined at multiple points along the
-            production line—via visual inspection, mechanical testing, or
-            chemical/material analysis—to ensure compliance with requirements.
+            production linevia visual inspection, mechanical testing, or
+            chemical/material analysisto ensure compliance with requirements.
             <em>Example:</em> In electronics, solder joints are inspected under
             microscopes; in pharmaceuticals, chemical composition is tested to
             meet FDA standards.
@@ -145,13 +145,13 @@ export default function Introduction() {
             operators are involved.
           </li>
           <li>
-            <b>Defect Prevention:</b> QC doesn’t just catch problems—it aims to
+            <b>Defect Prevention:</b> QC doesn’t just catch problemsit aims to
             stop them from happening. This might involve fine-tuning machinery
             or adjusting raw material sourcing before defects appear.
           </li>
           <li>
             <b>Continuous Improvement:</b> QC processes are iterative. Data from
-            inspections feed into long-term process improvements—reducing cycle
+            inspections feed into long-term process improvementsreducing cycle
             times, minimizing waste, and enhancing product reliability.
           </li>
           <li>
@@ -160,8 +160,8 @@ export default function Introduction() {
             monitored to track performance over time.
           </li>
           <li>
-            <b>Calibration:</b> Measurement tools—from torque wrenches to
-            spectrometers—are regularly calibrated to ensure results remain
+            <b>Calibration:</b> Measurement toolsfrom torque wrenches to
+            spectrometersare regularly calibrated to ensure results remain
             accurate and repeatable.
           </li>
         </ul>

@@ -249,7 +249,7 @@ function SearchCheatSheet() {
           compact
           data-testid="callout--cheat-golden-rule"
         >
-          An issue ticket is more than a note for developers — it is a
+          An issue ticket is more than a note for developers  it is a
           <strong> record, communication tool, and history log</strong> for
           everyone involved. Write it so anyone can understand, reproduce, and
           act on it.
@@ -288,7 +288,7 @@ function SearchCheatSheet() {
             {
               question: "How do I reduce human error during testing?",
               answer:
-                "Verify database state and test data; confirm configs/flags; check build stability; align with current requirements and design files. Don’t assume—verify.",
+                "Verify database state and test data; confirm configs/flags; check build stability; align with current requirements and design files. Don’t assumeverify.",
             },
             {
               question: "Why search the backlog before logging a new issue?",

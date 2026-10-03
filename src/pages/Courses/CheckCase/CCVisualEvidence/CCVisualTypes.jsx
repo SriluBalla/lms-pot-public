@@ -44,7 +44,7 @@ function CCVisualTypes() {
 
       <HeroTable
         colorClass="course-color"
-        heading="The Four Pillars of Visual Evidence — Expanded"
+        heading="The Four Pillars of Visual Evidence  Expanded"
         id="visual-types-table-expanded"
         headers={["Evidence Type", "The Strategic 'Why'", "What 'Good' Looks Like (Newbie to Expert)"]}
         accessors={["type", "purpose", "elements"]}

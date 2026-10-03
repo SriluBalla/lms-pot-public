@@ -91,7 +91,7 @@ function Standardization() {
       </CourseContent>
 
       <Callout type="info" title="Organizational MVP 1 Requirements" compact>
-        The POT also enforces that critical foundational elements—database setup, API setup, environment provisioning, and release processes—are established early in the development process to prevent rushed or incomplete setups that cause later complications.
+        The POT also enforces that critical foundational elementsdatabase setup, API setup, environment provisioning, and release processesare established early in the development process to prevent rushed or incomplete setups that cause later complications.
       </Callout>
     </>
   );

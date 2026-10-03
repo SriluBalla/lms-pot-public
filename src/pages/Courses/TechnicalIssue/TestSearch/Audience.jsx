@@ -33,7 +33,7 @@ function Audience() {
           data-testid="section--audience-for-issue-ticket"
         >
           <p>
-            The issue report isn’t just for the development team—it’s for{" "}
+            The issue report isn’t just for the development teamit’s for{" "}
             <strong>everyone</strong> who may need to understand the problem.
             While developers, product managers, and QA colleagues are common
             readers, the audience can also include managers, executives, and
@@ -149,7 +149,7 @@ function Audience() {
             },
             {
               col1: "Executives (VP, CTO, CEO)",
-              col2: "High-level summary of business impact, risk, and cost. No technical steps—just the implications.",
+              col2: "High-level summary of business impact, risk, and cost. No technical stepsjust the implications.",
             },
             {
               col1: "Founders / Owners",
@@ -180,7 +180,7 @@ function Audience() {
           data-testid="section--audience-conclusion"
         >
           <p>
-            An issue ticket is more than a technical note — it is a record, a
+            An issue ticket is more than a technical note  it is a record, a
             communication tool, and a source of truth for everyone involved in
             product delivery. Writing tickets with the full audience in mind
             creates clarity, speeds up resolution, and preserves valuable

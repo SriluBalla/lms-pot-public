@@ -54,7 +54,7 @@ export default function Manufacture() {
             <ul>
               <li>
                 <strong>Overlapping Phases:</strong> Requirements gathering,
-                design, coding, and testing often occur in parallel — especially
+                design, coding, and testing often occur in parallel  especially
                 in Agile and Scrum.
               </li>
             </ul>

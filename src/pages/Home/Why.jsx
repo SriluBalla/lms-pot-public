@@ -85,7 +85,7 @@ const Why = () => {
           >
             <p>
               Automation is a tool that does what a human tells it to do. In
-              certain cases, automation is essential — but it’s not a substitute
+              certain cases, automation is essential  but it’s not a substitute
               for human insight. Many organizations mistakenly assume that
               automated scripts alone can ensure product quality, ignoring the
               value of exploratory testing, contextual analysis, and nuanced
@@ -107,7 +107,7 @@ const Why = () => {
               person are hard for others to understand and utilize. QA
               documentation often lacks consistency or clarity. Without a
               standard structure, teams struggle to understand, reuse, or build
-              upon QA outputs — weakening collaboration and reducing efficiency.
+              upon QA outputs  weakening collaboration and reducing efficiency.
             </p>
           </HeroSimple>
 
@@ -156,7 +156,7 @@ const Why = () => {
           >
             <p>
               QA teams are frequently restricted to verifying what's written in
-              tickets/stories — a fragmented view that ignores product-wide
+              tickets/stories  a fragmented view that ignores product-wide
               behaviors, cross-system integration, and real user journeys.
             </p>
           </HeroSimple>
@@ -173,7 +173,7 @@ const Why = () => {
             <p>
               Whether in Waterfall or Agile frameworks, the role of QA has
               largely remained unchanged. Test cases crafted without firsthand
-              experience of the product lack critical context—like how users
+              experience of the product lack critical contextlike how users
               actually engage with the system. This undermines product insight
               and team collaboration.
             </p>
@@ -189,7 +189,7 @@ const Why = () => {
             heading="QA as the Scapegoat"
           >
             <p>
-              QA teams are often invisible when things go right—and front and
+              QA teams are often invisible when things go rightand front and
               center when things don’t. Even when QA had flagged risks, they’re
               still held responsible when those risks become reality.
             </p>
@@ -221,7 +221,7 @@ const Why = () => {
             heading="The Impact"
           >
             <p>
-              This fragmented approach creates a fragile QA ecosystem—where
+              This fragmented approach creates a fragile QA ecosystemwhere
               quality becomes a checkbox, not a mindset. The result? Missed
               risks, reactive firefighting, and a growing disconnect between
               what’s built and what users actually experience.
@@ -235,17 +235,17 @@ const Why = () => {
             imagePosition="right"
             colorClass="lite-blue-r"
             imageAlt="The answer is Product Owner in Test"
-            heading="A new Testing Role — With a Singular Focus on the PRODUCT"
+            heading="A new Testing Role  With a Singular Focus on the PRODUCT"
           >
             <p>
               We can’t expect different results by repeating the same
-              approaches. It’s time for more than just a role change — we need a
+              approaches. It’s time for more than just a role change  we need a
               new framework. One that centers entirely on the product, not just
               the process, politics, or tools.
             </p>
             <p>
               Introducing{" "}
-              <Link to="/qa-to-pot">Product Owner in Test</Link> — a role
+              <Link to="/qa-to-pot">Product Owner in Test</Link>  a role
               designed to illuminate the product for the entire organization.
             </p>
           </HeroSimple>

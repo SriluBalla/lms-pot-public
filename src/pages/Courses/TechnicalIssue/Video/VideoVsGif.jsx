@@ -15,7 +15,7 @@ function VideoVsGif() {
         imageSrc={`images/lms/issue/video/V-Gif.png`}
         imageAlt="Video vs GIF usage in defect reporting"
         imagePosition="right"
-        heading="🎬 Video vs GIF — When to Use Each"
+        heading="🎬 Video vs GIF  When to Use Each"
         headingLevel="h1"
         id="video-vs-gif"
       >
@@ -115,7 +115,7 @@ function VideoVsGif() {
         </section>
       </CourseContent>
 
-      {/* Examples (h3) — mini case studies */}
+      {/* Examples (h3)  mini case studies */}
       <CourseContent
         colorClass="examples"
         heading="Examples for Video vs GIF Evidence"
@@ -188,7 +188,7 @@ function VideoVsGif() {
             </li>
             <li>
               <strong>Overuse of GIF:</strong> Long/complex GIFs become
-              unreadable and heavyweight—use MP4 instead.
+              unreadable and heavyweightuse MP4 instead.
             </li>
             <li>
               <strong>Overuse of Video:</strong> For tiny UI nits, videos slow
@@ -241,7 +241,7 @@ function VideoVsGif() {
         </section>
       </CourseContent>
 
-      {/* Prasna Uttar — Q&A */}
+      {/* Prasna Uttar  Q&A */}
       <PrsnUttar
         id="qa-video-vs-gif"
         heading="Video vs GIF"
@@ -264,7 +264,7 @@ function VideoVsGif() {
           {
             question: "What anchors should a video show?",
             answer:
-              "URL + tab title, environment/flag, and—if timing matters—UI timestamp + OS clock/time zone. Consider DevTools when cause isn’t visual.",
+              "URL + tab title, environment/flag, andif timing mattersUI timestamp + OS clock/time zone. Consider DevTools when cause isn’t visual.",
           },
           {
             question: "Can I include both formats?",

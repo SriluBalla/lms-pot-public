@@ -9,7 +9,7 @@ function TierTwoRetainer() {
     {
       question: "Does the POT act as a release gatekeeper or block deployments?",
       answer:
-        "No. Release decisions belong to the business and engineering leadership. The POT never gatekeeps releases or dictates product decisions. Instead, the POT provides objective, demonstrable truth about how the system currently functions—running live demos and documenting Check Cases so leadership can make informed, risk-aware go/no-go decisions.",
+        "No. Release decisions belong to the business and engineering leadership. The POT never gatekeeps releases or dictates product decisions. Instead, the POT provides objective, demonstrable truth about how the system currently functionsrunning live demos and documenting Check Cases so leadership can make informed, risk-aware go/no-go decisions.",
     },
     {
       question: "How is a Fractional POT different from an embedded QA tester?",
@@ -24,7 +24,7 @@ function TierTwoRetainer() {
     {
       question: "How does the POT handle test data across lower environments?",
       answer:
-        "The POT does not police staging environments. Instead, the POT champions clean data practices—such as scrubbing customer PII when copying production snapshots—and authors high-value, reusable test datasets. Every dataset created by the POT is documented with purpose so any developer or designer can reproduce complex states effortlessly.",
+        "The POT does not police staging environments. Instead, the POT champions clean data practicessuch as scrubbing customer PII when copying production snapshotsand authors high-value, reusable test datasets. Every dataset created by the POT is documented with purpose so any developer or designer can reproduce complex states effortlessly.",
     },
   ];
 
@@ -52,7 +52,7 @@ function TierTwoRetainer() {
             <p className="lead-text max-w-prose">
               <strong>You cannot weigh a baby before it is born.</strong> In growing multi-service 
               platforms, passing a sprint ticket does not guarantee the product works. The Fractional 
-              Product Owner in Test™ provides dedicated, independent product exploration—investigating 
+              Product Owner in Test™ provides dedicated, independent product explorationinvestigating 
               how features interact across service boundaries, surfacing contradictions, and safeguarding 
               data sanity without slowing down development velocity.
             </p>
@@ -114,7 +114,7 @@ function TierTwoRetainer() {
                 <h3 className="card-heading">Reusable Test Data, Not Staging Tyranny</h3>
                 <p>
                   The POT does not police lower environments with rigid gatekeeping. Instead, the POT 
-                  leads through high-value utility—authoring and maintaining reusable test datasets 
+                  leads through high-value utilityauthoring and maintaining reusable test datasets 
                   accompanied by clean SQL documentation.
                 </p>
                 <p>
@@ -187,7 +187,7 @@ function TierTwoRetainer() {
                 Operational Commitments: Unblocker &amp; Weekly Demos
               </h2>
               <p className="section-subtitle">
-                A fractional engagement succeeds through clear autonomy and mandatory rhythm—not sprint bureaucracy.
+                A fractional engagement succeeds through clear autonomy and mandatory rhythmnot sprint bureaucracy.
               </p>
             </header>
 

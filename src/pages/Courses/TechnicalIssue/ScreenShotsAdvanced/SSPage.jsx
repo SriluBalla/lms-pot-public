@@ -28,7 +28,7 @@ function SSPage() {
             <strong>URL</strong>, and the <strong>browser tab</strong>. These
             establish precise location, page identity, and environment. After
             capture, remove only the whitespace that doesn’t aid
-            understanding—keep anchors visible.
+            understandingkeep anchors visible.
           </p>
         </section>
 
@@ -50,12 +50,12 @@ function SSPage() {
         </section>
       </CourseContent>
 
-      {/* SINGLE PAGE — Examples */}
+      {/* SINGLE PAGE  Examples */}
       <CourseContent
         colorClass="course-color"
         imageSrc={`images/lms/issue/screenshot/SS-Page-Example.png`}
         imageAlt="Single-page screenshot examples with URL/tab anchors visible"
-        heading="Single Page Screenshots — Examples"
+        heading="Single Page Screenshots  Examples"
         headingLevel="h3"
         id="single-page-examples"
         data-testid="course-content--single-page-examples"
@@ -68,7 +68,7 @@ function SSPage() {
             <h4 id="example-single-settings">Settings Disclosure</h4>
             <ul>
               <li>
-                <strong>Context:</strong> {`{Product X}`} — URL and tab shown
+                <strong>Context:</strong> {`{Product X}`}  URL and tab shown
                 for page identity.
               </li>
               <li>
@@ -87,7 +87,7 @@ function SSPage() {
             <h4 id="example-single-validation">Inline Validation</h4>
             <ul>
               <li>
-                <strong>Context:</strong> Registration form — URL and tab
+                <strong>Context:</strong> Registration form  URL and tab
                 visible to confirm environment.
               </li>
               <li>
@@ -185,11 +185,11 @@ function SSPage() {
         </section>
       </CourseContent>
 
-      {/* MULTIPLE PAGES — Examples */}
+      {/* MULTIPLE PAGES  Examples */}
       <CourseContent
         imageSrc={`images/lms/issue/screenshot/SS-MultiPage.png`}
         imageAlt="Multi-page composite examples arranged in user-flow order"
-        heading="Multiple Pages Screenshots — Examples"
+        heading="Multiple Pages Screenshots  Examples"
         headingLevel="h3"
         id="multiple-pages-examples"
         data-testid="course-content--multiple-pages-examples"
@@ -268,7 +268,7 @@ function SSPage() {
             </li>
             <li>
               <strong>Call out diffs:</strong> Subtle changes (labels, totals,
-              states) get a thin highlight box—avoid heavy blocks.
+              states) get a thin highlight boxavoid heavy blocks.
             </li>
           </ul>
         </section>
@@ -381,7 +381,7 @@ function SSPage() {
           {
             question: "Can I crop whitespace or empty areas?",
             answer:
-              "Yes. Remove whitespace that adds no value, but leave visible context—like labels, controls, or reference points—intact.",
+              "Yes. Remove whitespace that adds no value, but leave visible contextlike labels, controls, or reference pointsintact.",
           },
         ]}
       />

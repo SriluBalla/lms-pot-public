@@ -18,7 +18,7 @@ function TimeBoxedDecisionVacuum() {
             Timeboxes in Scrum (e.g., Sprint Planning, Sprint Review) are <strong>maximum durations</strong> designed to ensure events are efficient and stay focused on a single goal. However, they are not intended to be artificial deadlines that prevent necessary work from being done.
           </p>
           <p>
-            <strong>What Agile Intended:</strong> The goal of Sprint Planning is for the Developers to confidently commit to a Sprint Goal and create a plan (Sprint Backlog) to achieve it. This is supported by the principle of <strong>Simplicity</strong>—"the art of maximizing the amount of work not done." Completing necessary design up front maximizes simplicity and minimizes wasted effort later.
+            <strong>What Agile Intended:</strong> The goal of Sprint Planning is for the Developers to confidently commit to a Sprint Goal and create a plan (Sprint Backlog) to achieve it. This is supported by the principle of <strong>Simplicity</strong>"the art of maximizing the amount of work not done." Completing necessary design up front maximizes simplicity and minimizes wasted effort later.
           </p>
         </section>
       </CourseContent>

@@ -28,7 +28,7 @@ function PrepareTestData() {
           </p>
 
           <p>
-            Test data is not static — it ages and changes. An account that was 3
+            Test data is not static  it ages and changes. An account that was 3
             months old during the original failure might now be 6 months old; a
             coupon valid yesterday might now be expired. Unless data freshness
             is checked, results can be misleading. Recording exact identifiers
@@ -133,7 +133,7 @@ function PrepareTestData() {
           display a proper error message.
         </p>
         <p>
-          The tester retested using a “valid” coupon code — checkout succeeded,
+          The tester retested using a “valid” coupon code  checkout succeeded,
           and the ticket was marked <strong>Fixed</strong>. But production users
           kept reporting crashes with expired coupons. When support escalated,
           it turned out the tester had never recreated the original failing

@@ -25,7 +25,7 @@ const QAtoPOT = () => {
                 software development, the introduction of the{" "}
                 <strong>Product Owner in Test (POT)</strong> represents a
                 paradigm shift. This page explores how POT differs
-                fundamentally from QA across 10 key dimensions—not just in
+                fundamentally from QA across 10 key dimensionsnot just in
                 responsibilities, but in mindset, structure, and product ownership.
               </>
             }
@@ -69,7 +69,7 @@ const QAtoPOT = () => {
               {
                 aspect: "Engagement Timing",
                 qa: "Reactive; occurring post-development during sprint testing.",
-                pot: "Proactive throughout the lifecycle—design, build, test, and demo.",
+                pot: "Proactive throughout the lifecycledesign, build, test, and demo.",
               },
               {
                 aspect: "Terminology",
@@ -83,8 +83,8 @@ const QAtoPOT = () => {
               },
               {
                 aspect: "Team Role",
-                qa: "Quality Assistant — focused on tactical execution.",
-                pot: "Strategic Product Interpreter — focused on systems thinking.",
+                qa: "Quality Assistant  focused on tactical execution.",
+                pot: "Strategic Product Interpreter  focused on systems thinking.",
               },
               {
                 aspect: "Release Role",
@@ -106,7 +106,7 @@ const QAtoPOT = () => {
                   <p>
                     QA is traditionally positioned within development teams and
                     closely follows the sprint model, where tasks are defined by
-                    stories or tickets. Their role is primarily reactive —
+                    stories or tickets. Their role is primarily reactive 
                     verifying that a feature works as intended based on
                     acceptance criteria and reporting issues found.
                   </p>
@@ -131,7 +131,7 @@ const QAtoPOT = () => {
           <HeroColumn
             heading="Scope of Work"
             colorClass="lite-blue"
-            notes="The scope for POT is not 'Does this ticket pass?' — but 'How does this entire product behave, fail, succeed, and scale?'"
+            notes="The scope for POT is not 'Does this ticket pass?'  but 'How does this entire product behave, fail, succeed, and scale?'"
             columns={[
               {
                 title: "Traditional QA focuses on:",
@@ -198,8 +198,8 @@ const QAtoPOT = () => {
                 content: (
                   <p>
                     The POT is independent of the engineering or product team.
-                    The POT owns nothing but the product — not the team, not the
-                    release gates, not the tickets — just the <em>truth</em> of
+                    The POT owns nothing but the product  not the team, not the
+                    release gates, not the tickets  just the <em>truth</em> of
                     the product.
                   </p>
                 ),
@@ -217,7 +217,7 @@ const QAtoPOT = () => {
                 colorClass: "red-c",
                 content: (
                   <p>
-                    QA often performs <em>checking</em> — validating pass/fail
+                    QA often performs <em>checking</em>  validating pass/fail
                     criteria against requirements.
                   </p>
                 ),
@@ -227,7 +227,7 @@ const QAtoPOT = () => {
                 colorClass: "green-c",
                 content: (
                   <p>
-                    POT performs <em>testing</em> — an exploratory, creative,
+                    POT performs <em>testing</em>  an exploratory, creative,
                     human activity to discover how the product behaves beyond
                     its requirements.
                   </p>
@@ -285,7 +285,7 @@ const QAtoPOT = () => {
                 content: (
                   <ul>
                     <li>
-                      QA is often brought in late — after dev, before release.
+                      QA is often brought in late  after dev, before release.
                     </li>
                     <li>
                       They may or may not be present in product design or
@@ -324,7 +324,7 @@ const QAtoPOT = () => {
           <HeroColumn
             heading="Release Involvement"
             colorClass="lite-blue"
-            notes="However, POT is not a release gatekeeper — they advise, they do not decide."
+            notes="However, POT is not a release gatekeeper  they advise, they do not decide."
             columns={[
               {
                 title: "QA",

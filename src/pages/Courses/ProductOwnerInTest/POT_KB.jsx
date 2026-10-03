@@ -15,7 +15,7 @@ const POTKB = () => {
   return (
     <Layout
       title="Product Owner in Test Knowledge Block | Product Owner in Test"
-      description="Foundational courses and certifications for the Product Owner in Test (POT) paradigm—moving beyond legacy manufacturing QA toward total software integrity."
+      description="Foundational courses and certifications for the Product Owner in Test (POT) paradigmmoving beyond legacy manufacturing QA toward total software integrity."
       keywords={[
         "Product Owner in Test",
         "POT Knowledge Block",
@@ -42,18 +42,22 @@ const POTKB = () => {
             dataTestId="heading-product-owner-test-kb"
           />
 
-          {/* Module 1: The Manufacturing Trap */}
+          {/* Module 1: The Manufacturing History */}
           <HeroSimple
-            heading="The Manufacturing Trap & The Broken QA Landscape"
-            imageHref="#/pot-manufacturing-trap"
-            dataTestId="pot-manufacturing-trap"
-           imageSrc="images/lms/pot/SDLC-KB-MTrap.png"
-            imgAlt="The Manufacturing Trap & The Broken QA Landscape"
+            heading="The Manufacturing History"
+            imageHref="#/pot-manufacturing-history"
+            dataTestId="pot-manufacturing-history"
+            imageSrc="images/lms/pot/kb/POT-Manufacturing.png"
+            imgAlt="The Manufacturing History"
             colorClass="pot-course"
-            onClick={() => handleNavigate("/course-manufacturing-trap")}
+            onClick={() => handleNavigate("/course-manufacturing-history")}
           >
             <p>
-              Examine how software engineering borrowed its delivery and inspection models from 19th-century physical factories and 1960s mainframe constraints. This module exposes why assembly-line Quality Control collapses when applied to mutating digital logic, unpacks the five systemic failures of legacy QA (The Ticket Trap, The Scapegoat Cycle, The Acceptance Criteria Fallacy, The Automation Delusion, and Documentation Debt), and breaks down how Waterfall, Scrum, SAFe, and CI/CD pipelines isolate testers and destroy ROI.
+              Software delivery borrowed its playbooks directly from 19th-century
+              industrial plants, civil engineering blueprints, and automotive assembly lines.
+              This chapter traces the historical origins of Waterfall, Agile, SAFe, and CI/CD
+              to expose why treating living digital logic like stamped steel systematically breaks
+              software quality.
             </p>
           </HeroSimple>
 
@@ -72,19 +76,6 @@ const POTKB = () => {
             </p>
           </HeroSimple>
 
-          <HeroSimple
-            heading="POT Qualifications & Competency Matrix"
-            imageHref="#/pot-qualifications"
-            dataTestId="pot-qualifications"
-            imageSrc="images/why/HappyPots_Blue.png"
-            imgAlt="POT Qualifications & Competency Matrix"
-            colorClass="pot-course"
-            onClick={() => handleNavigate("/pot-qualifications")}
-          >
-            <p>
-              Establish the operational definition, organizational autonomy, and core responsibilities of the Product Owner in Test. Learn why the fundamental rule is "One POT per Product," compare daily routines between embedded story checkers and an autonomous POT, explore the 360° software stack (UI, Network/API, Database persistence, and Code repos), and understand why the POT acts as an objective release advisor rather than a gatekeeping bottleneck.
-            </p>
-          </HeroSimple>
         </div>
       </div>
     </Layout>

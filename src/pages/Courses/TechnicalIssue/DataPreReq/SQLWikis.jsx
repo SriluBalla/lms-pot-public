@@ -53,7 +53,7 @@ function SQLWikis() {
       </CourseContent>
 
       <HeroTable
-        heading="SQL Templates — Typical Needs"
+        heading="SQL Templates  Typical Needs"
         id="data-sql-templates"
         colorClass="course-color"
         headers={["Goal", "Template", "Notes"]}
@@ -122,7 +122,7 @@ function SQLWikis() {
       />
 
       <IssueExample
-        heading="Example — Order Mismatch Repro with SQL"
+        heading="Example  Order Mismatch Repro with SQL"
         headingLevel="h4"
         labels={{ evidence: "SQL / Results:", why: "Why It Matters:" }}
         symptom={
@@ -148,7 +148,7 @@ function SQLWikis() {
         ]}
         why={
           <>
-            Proves discrepancy is not UI rounding — latest persisted order total
+            Proves discrepancy is not UI rounding  latest persisted order total
             differs from dashboard aggregate.
           </>
         }
@@ -171,7 +171,7 @@ function SQLWikis() {
         type="tip"
         title="Best Practices for Database Queries"
         listItems={[
-          "Use a read-only role — never mutate data from the ticket.",
+          "Use a read-only role  never mutate data from the ticket.",
           "Add timestamp & timezone to your result notes for log alignment.",
           "Export results as CSV/TXT; avoid screenshots of query grids.",
           "Limit to necessary columns and redact PII if sharing broadly.",
@@ -232,7 +232,7 @@ function SQLWikis() {
       <CourseContent
         imageSrc={`images/lms/issue/prereq/Data-Wikis.png`}
         imageAlt="Test data maintained in wikis"
-        heading="📚 Test Data in Wikis — Shared & Organized"
+        heading="📚 Test Data in Wikis  Shared & Organized"
         id="data-wikis"
       >
         <p>
@@ -290,7 +290,7 @@ function SQLWikis() {
           </li>
           <li>
             <strong>Update regularly:</strong> Data and environment may change
-            several times during execution — document changes and date them in
+            several times during execution  document changes and date them in
             the wiki.
           </li>
           <li>
@@ -327,7 +327,7 @@ function SQLWikis() {
         title="Best Practices for Test Data Management"
         listItems={[
           "Keep data environment-tagged (QA, Staging, Prod) so readers know where it works.",
-          "Use tables in wikis for accounts, roles, and IDs — easier to scan quickly.",
+          "Use tables in wikis for accounts, roles, and IDs  easier to scan quickly.",
           "Always include setup + cleanup instructions (create, reset, delete).",
           "Date-stamp updates so teams know when data was last refreshed.",
           "Cross-link to Check Cases that depend on the dataset.",

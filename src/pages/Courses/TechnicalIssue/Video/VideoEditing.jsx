@@ -99,7 +99,7 @@ function VideoEditing() {
         </section>
       </CourseContent>
 
-      {/* Examples (h3) — mini case studies */}
+      {/* Examples (h3)  mini case studies */}
       <CourseContent
         colorClass="examples"
         heading="Examples for Video Editing"
@@ -155,8 +155,8 @@ function VideoEditing() {
             <li><strong>Missing anchors:</strong> cropping out URL/env/clock breaks reproducibility.</li>
             <li><strong>Unreadable quality:</strong> 4K scaled down or over-compressed clips make UI text illegible.</li>
             <li><strong>No input visualization:</strong> without cursor/touch/keystrokes, reviewer can’t see intent.</li>
-            <li><strong>Cache/extension noise:</strong> stale assets or extensions can fabricate differences—normalize or disclose.</li>
-            <li><strong>PII leaks:</strong> notifications/pop-ups expose data—use DND and redact overlays.</li>
+            <li><strong>Cache/extension noise:</strong> stale assets or extensions can fabricate differencesnormalize or disclose.</li>
+            <li><strong>PII leaks:</strong> notifications/pop-ups expose datause DND and redact overlays.</li>
             <li><strong>Single run for flaky issues:</strong> intermittent bugs need 2–3 short runs to demonstrate a pattern.</li>
           </ul>
         </section>
@@ -183,7 +183,7 @@ function VideoEditing() {
         </section>
       </CourseContent>
 
-      {/* Prasna Uttar — QAContent (always included) */}
+      {/* Prasna Uttar  QAContent (always included) */}
       <PrsnUttar
         id="qa-video-editing"
         heading="Video Editing"
@@ -201,7 +201,7 @@ function VideoEditing() {
           {
             question: "When should I record DevTools alongside the UI?",
             answer:
-              "Whenever the cause isn’t purely visual—failed requests, console errors, CSS overrides, cache headers, or security/CSP issues."
+              "Whenever the cause isn’t purely visualfailed requests, console errors, CSS overrides, cache headers, or security/CSP issues."
           },
           {
             question: "What if I missed the transient moment (e.g., a toast)?",

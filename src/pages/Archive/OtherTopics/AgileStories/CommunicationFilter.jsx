@@ -15,7 +15,7 @@ function CommunicationFilter() {
                 <section aria-labelledby="communication-filter-game">
                     <h3>The Agile Concept: Direct Customer Collaboration</h3>
                     <p>
-                        Agile emphasizes getting feedback from the source of truth—the customer—as directly and frequently as possible. This minimizes interpretation and ensures the team is building the right thing.
+                        Agile emphasizes getting feedback from the source of truththe customeras directly and frequently as possible. This minimizes interpretation and ensures the team is building the right thing.
                     </p>
                     <p>
                         <strong>What Agile Intended:</strong> The core value is <strong>Customer Collaboration over Contract Negotiation</strong>. This is supported by the principle: "Business people and developers must work together daily throughout the project." Direct collaboration eliminates silos and ensures the shared understanding of requirements is constantly maintained.

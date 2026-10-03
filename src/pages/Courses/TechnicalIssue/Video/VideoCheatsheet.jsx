@@ -93,14 +93,14 @@ function VideoCheatsheet() {
           id="video-drawbacks"
         >
           <ul>
-            <li><strong>Too long:</strong> 5-minute raw captures bury the signal—split into focused clips.</li>
+            <li><strong>Too long:</strong> 5-minute raw captures bury the signalsplit into focused clips.</li>
             <li><strong>Missing anchors:</strong> cropping out URL/env/clock breaks reproducibility.</li>
             <li><strong>Low legibility:</strong> 4K downscaled or over-compressed text becomes unreadable.</li>
             <li><strong>No input visualization:</strong> intent unclear without cursor/touch/keystrokes.</li>
             <li><strong>Over-editing:</strong> removing waits without labels undermines trust.</li>
-            <li><strong>Cache/extension noise:</strong> stale assets or extensions fabricate diffs—normalize or disclose.</li>
-            <li><strong>PII leaks:</strong> notifications/tokens in view—use DND and redact.</li>
-            <li><strong>Wrong format:</strong> long/complex GIFs are huge and band colors—use MP4.</li>
+            <li><strong>Cache/extension noise:</strong> stale assets or extensions fabricate diffsnormalize or disclose.</li>
+            <li><strong>PII leaks:</strong> notifications/tokens in viewuse DND and redact.</li>
+            <li><strong>Wrong format:</strong> long/complex GIFs are huge and band colorsuse MP4.</li>
             <li><strong>Single run for flaky issues:</strong> intermittent bugs need 2–3 short runs to show a pattern.</li>
           </ul>
         </CourseContent>

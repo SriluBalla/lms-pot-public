@@ -20,7 +20,7 @@ function VideoNaming() {
       >
         <section aria-labelledby="video-naming">
           <p>
-            Video filenames act like mini tickets. A good name <strong>tells a reviewer where to look, what happened, and under which environment</strong>—before they even press play. Treat names as structured metadata you can scan and search.
+            Video filenames act like mini tickets. A good name <strong>tells a reviewer where to look, what happened, and under which environment</strong>before they even press play. Treat names as structured metadata you can scan and search.
           </p>
 
           {/* Why it matters (h3) */}
@@ -60,7 +60,7 @@ function VideoNaming() {
               <strong>Number sequences:</strong> append <code>_Step01</code>, <code>_Step02</code> to map to ticket steps; add <code>_Before</code>/<code>_After</code> for fix validation and <code>_Speed2x</code> for sped segments.
             </li>
             <li>
-              <strong>Include stable IDs when safe:</strong> masked user/data IDs (<code>User1234</code>, <code>OrderA1B2</code>) to correlate logs—never raw PII.
+              <strong>Include stable IDs when safe:</strong> masked user/data IDs (<code>User1234</code>, <code>OrderA1B2</code>) to correlate logsnever raw PII.
             </li>
             <li>
               <strong>Keep it filesystem-friendly:</strong> letters, numbers, dashes, underscores only; avoid spaces and special characters.
@@ -83,7 +83,7 @@ function VideoNaming() {
         </section>
       </CourseContent>
 
-      {/* Examples (h3) — mini case studies */}
+      {/* Examples (h3)  mini case studies */}
       <CourseContent
         colorClass="examples"
         heading="Examples for Video Naming"
@@ -150,7 +150,7 @@ function VideoNaming() {
             <li>Start with <strong>App(Platform/Env)</strong>.</li>
             <li>Add <strong>Module-Feature</strong> and a concise <strong>Result</strong> verb.</li>
             <li>Append <strong>_StepNN</strong> for sequences; <strong>_Before</strong>/<strong>_After</strong> for fixes; <strong>_Speed2x</strong> if sped up.</li>
-            <li>Include masked IDs (<strong>User1234</strong>, <strong>OrderA1B2</strong>) if they aid traceability—never raw PII.</li>
+            <li>Include masked IDs (<strong>User1234</strong>, <strong>OrderA1B2</strong>) if they aid traceabilitynever raw PII.</li>
             <li>Use safe characters (A–Z, 0–9, <code>-</code>, <code>_</code>); no spaces/symbols.</li>
             <li>Keep length reasonable (&lt;~120 chars); align keywords with the ticket title for search.</li>
             <li>Prefer <strong>.mp4</strong> (H.264); ensure the extension matches the file.</li>
@@ -158,13 +158,13 @@ function VideoNaming() {
         </section>
       </CourseContent>
 
-      {/* Prasna Uttar — QAContent (learning dialogue) */}
+      {/* Prasna Uttar  QAContent (learning dialogue) */}
       <PrsnUttar
         id="qa-video-naming"
         heading="Video Naming"
         qaPairs={[
           {
-            question: "Underscores or dashes—does it matter?",
+            question: "Underscores or dashesdoes it matter?",
             answer:
               "Pick one convention and stick to it org-wide. We recommend dashes for fields and underscores for suffixes (e.g., _Step01, _Before, _Speed2x) to keep parsing consistent."
           },
@@ -176,7 +176,7 @@ function VideoNaming() {
           {
             question: "Can I include user/order IDs?",
             answer:
-              "Yes—mask them (User1234, OrderA1B2) for traceability. Never include emails, tokens, or full names in filenames."
+              "Yesmask them (User1234, OrderA1B2) for traceability. Never include emails, tokens, or full names in filenames."
           },
           {
             question: "How do I name multi-clip sequences?",

@@ -22,7 +22,7 @@ function ElementsCheatSheet() {
         aria-labelledby="elements-core-cheat-sheet"
       >
         <Heading
-          heading="🧭 Elements of an Issue — Core (Required) Cheat Sheet"
+          heading="🧭 Elements of an Issue  Core (Required) Cheat Sheet"
           headingLevel="h1"
           id="elements-core-cheat-sheet"
         / >
@@ -38,7 +38,7 @@ function ElementsCheatSheet() {
               {
                 col1: "Name (Title)",
                 col2: "Product + scope (Device/Browser/Env) + location + feature + problem / expected",
-                col3: "Acts like an address—instantly points to where/what/how.",
+                col3: "Acts like an addressinstantly points to where/what/how.",
               },
               {
                 col1: "Steps to Reproduce",
@@ -356,7 +356,7 @@ function ElementsCheatSheet() {
         </CourseContent>
         <Callout type="tip" title="⚡ Golden Rule" compact>
           An issue’s <strong>Name, Steps, and Expected vs. Actual</strong> are
-          the minimum bar. Write them so anyone—developer, tester, or PM—can
+          the minimum bar. Write them so anyonedeveloper, tester, or PMcan
           understand, reproduce, and verify the fix without guessing.
         </Callout>
 
@@ -397,7 +397,7 @@ function ElementsCheatSheet() {
             {
               question: "What’s the golden rule of issue reporting?",
               answer:
-                "An issue’s Name, Steps, and Expected vs. Actual must be written so anyone—developer, tester, or product manager—can reproduce and verify the fix without guessing.",
+                "An issue’s Name, Steps, and Expected vs. Actual must be written so anyonedeveloper, tester, or product managercan reproduce and verify the fix without guessing.",
             },
           ]}
         />

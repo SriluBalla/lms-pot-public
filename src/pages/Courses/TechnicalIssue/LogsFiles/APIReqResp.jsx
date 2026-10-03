@@ -38,7 +38,7 @@ function APIReqResp() {
         </ul>
 
         <IssueExample
-          heading="Example Scenario 1 — Missing Field in Response"
+          heading="Example Scenario 1  Missing Field in Response"
           headingLevel="h4"
           labels={{ evidence: "Request / Response:", why: "Why It Matters:" }}
           symptom={<>UI shows “Address not available” in user profile.</>}
@@ -68,7 +68,7 @@ function APIReqResp() {
         />
 
         <IssueExample
-          heading="Example Scenario 2 — Wrong Status Code Returned"
+          heading="Example Scenario 2  Wrong Status Code Returned"
           headingLevel="h4"
           labels={{ evidence: "Request / Response:", why: "Why It Matters:" }}
           symptom={

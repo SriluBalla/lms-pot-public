@@ -24,7 +24,7 @@ function ACExpectedResult() {
           Documenting the <strong>Expected Result</strong> is the core of the POT mission.
           While an Issue report uses expected results to highlight a failure, a Check Case
           uses them to define the <strong>Product Truth</strong>. It provides the definitive
-          standard that anyone—from a new developer to a stakeholder—can use to understand
+          standard that anyonefrom a new developer to a stakeholdercan use to understand
           how the functionality is designed to behave.
         </p>
 
@@ -254,7 +254,7 @@ function ACExpectedResult() {
         id="expected-result-conclusion"
       >
         <p>
-          In the POT framework, the Expected Result is not a guess — it is the documented reality of the product. By providing specific, measurable, and observable outcomes, you create a durable "Source of Truth" that stabilizes the product's functionality for the entire team.
+          In the POT framework, the Expected Result is not a guess  it is the documented reality of the product. By providing specific, measurable, and observable outcomes, you create a durable "Source of Truth" that stabilizes the product's functionality for the entire team.
         </p>
       </CourseContent>
 
@@ -270,7 +270,7 @@ function ACExpectedResult() {
           {
             question: "How does this differ from just 'testing a requirement'?",
             answer:
-              "Testing a requirement is reactive and often limited by the original ticket. Documenting functionality is proactive—it captures the current state of the product, including nuances that may not have been in the original requirement."
+              "Testing a requirement is reactive and often limited by the original ticket. Documenting functionality is proactiveit captures the current state of the product, including nuances that may not have been in the original requirement."
           },
           {
             question: "Why should I avoid vague phrases like 'works as intended'?",

@@ -121,7 +121,7 @@ function IPGuide() {
           <li>Typos or inconsistent fonts</li>
           <li>Images or icons not loading correctly</li>
           <li>
-            Example: An unaligned button or missing logo — cosmetic but not
+            Example: An unaligned button or missing logo  cosmetic but not
             blocking
           </li>
         </ul>
@@ -158,7 +158,7 @@ function IPGuide() {
           <li>Corrupted or missing data records</li>
           <li>Failures when saving or loading user data</li>
           <li>
-            Example: Account balances displaying incorrectly — immediate
+            Example: Account balances displaying incorrectly  immediate
             compliance and trust concerns
           </li>
         </ul>
@@ -176,7 +176,7 @@ function IPGuide() {
           <li>Search filters returning irrelevant or no results</li>
           <li>Feature logic behaving inconsistently</li>
           <li>
-            Example: “Submit Order” button not working — prevents
+            Example: “Submit Order” button not working  prevents
             revenue-critical task completion
           </li>
         </ul>
@@ -196,7 +196,7 @@ function IPGuide() {
           <li>Widespread login/authentication failures</li>
           <li>High-severity security vulnerabilities</li>
           <li>
-            Example: Entire application down or accounts exposed — demands
+            Example: Entire application down or accounts exposed  demands
             immediate engineering response
           </li>
         </ul>
@@ -235,7 +235,7 @@ function IPGuide() {
           <li>Slight color mismatch in theme</li>
           <li>Negligible performance lag on non-critical pages</li>
           <li>
-            Example: A help icon using the wrong shade of blue — noticeable but
+            Example: A help icon using the wrong shade of blue  noticeable but
             harmless
           </li>
         </ul>
@@ -416,7 +416,7 @@ function IPGuide() {
           <li>Cross-site scripting (XSS) or SQL injection risks</li>
           <li>
             Example: Error logs exposing stack traces with database credentials
-            — urgent security patch required
+             urgent security patch required
           </li>
         </ul>
       </CourseContent>

@@ -27,7 +27,7 @@ function PillarProductBelonging() {
 
                 <h3>The Philosophical Shift: From "Wish" to "Fact"</h3>
                 <p>
-                    Traditional documentation is born from a theoretical "wish list"—the PRD or Figma file describing how software <em>should</em> behave.
+                    Traditional documentation is born from a theoretical "wish list"the PRD or Figma file describing how software <em>should</em> behave.
                     In the POT world, we recognize that what is planned and what survives the build process are often two different things.
                 </p>
 
@@ -43,13 +43,13 @@ function PillarProductBelonging() {
                 <h3>The "Post-Observation" Rule</h3>
                 <p>
                     <strong>You cannot weigh a baby before it is born.</strong> In the POT methodology, you do not "predict" the software;
-                    you codify its reality. Documentation begins only after the <strong>Settled Threshold</strong> is reached—the
+                    you codify its reality. Documentation begins only after the <strong>Settled Threshold</strong> is reachedthe
                     point where volatility ends and behavior becomes the standard.
                 </p>
 
                 <p>
-                    <strong>The Action:</strong> The POT explores the product in its real environment—investigating code, databases,
-                    and UI quirks—to understand exactly <em>how</em> a feature works.
+                    <strong>The Action:</strong> The POT explores the product in its real environmentinvestigating code, databases,
+                    and UI quirksto understand exactly <em>how</em> a feature works.
                 </p>
 
                 <p>
@@ -64,7 +64,7 @@ function PillarProductBelonging() {
                 </p>
                 <ul>
                     <li><strong>Gardening:</strong> If the "Product Truth" changes, the CC is updated. If a feature is removed from the product, the CC is deleted.</li>
-                    <li><strong>The Source of Truth:</strong> Instead of hunting through old Jira tickets for legacy logic, stakeholders consult <strong>The Map</strong>—the only place where software behavior is codified with 100% accuracy.</li>
+                    <li><strong>The Source of Truth:</strong> Instead of hunting through old Jira tickets for legacy logic, stakeholders consult <strong>The Map</strong>the only place where software behavior is codified with 100% accuracy.</li>
                 </ul>
 
                 <Callout type="info" title="The POT Standard" compact>
@@ -82,7 +82,7 @@ function PillarProductBelonging() {
 
                 <p>
                     This transforms documentation from a chore into a strategic asset that explains exactly how the gears of the product turn.
-                    When your documentation is grounded in reality rather than intent, you don't just "report" on the product—you own the knowledge of it.
+                    When your documentation is grounded in reality rather than intent, you don't just "report" on the productyou own the knowledge of it.
                 </p>
 
                 <p>
@@ -101,7 +101,7 @@ function PillarProductBelonging() {
                 qaPairs={[
                     {
                         question: "If I'm not using the requirements as my source of truth, aren't I just testing whatever the developer built, even if it's wrong?",
-                        answer: "You use the PRD to challenge the build during the exploration phase—that’s where you find bugs! But you don't codify a Check Case until the conflict is resolved. A Check Case is a map of the territory, not a drawing of what we hope the territory looks like."
+                        answer: "You use the PRD to challenge the build during the exploration phasethat’s where you find bugs! But you don't codify a Check Case until the conflict is resolved. A Check Case is a map of the territory, not a drawing of what we hope the territory looks like."
                     },
                     {
                         question: "My manager expects to see a list of Test Cases in Jira before the sprint starts. How do I explain the delay?",

@@ -14,7 +14,7 @@ export default function APIssues() {
         imageAlt="API request/response overview"
         imagePosition="right"
         colorClass="lite-blue-r"
-        heading="API Issues — How to Capture and Report"
+        heading="API Issues  How to Capture and Report"
         headingLevel="h3"
         id="api-overview"
       >
@@ -62,25 +62,25 @@ export default function APIssues() {
           <ul>
             <li>
               <strong>Screenshot: API Request</strong> (Postman/Swagger/DevTools
-              Network) — show method, URL, headers, and body. Example body:{" "}
+              Network)  show method, URL, headers, and body. Example body:{" "}
               <code>{`{ "product": "laptop" }`}</code> to{" "}
               <code>/search-products</code>.
             </li>
             <li>
-              <strong>Screenshot: API Response</strong> — status, payload, and
+              <strong>Screenshot: API Response</strong>  status, payload, and
               timing. Annotate the exact incorrect field(s).
             </li>
             <li>
-              <strong>Timing/Perf</strong> — response time (e.g.,{" "}
+              <strong>Timing/Perf</strong>  response time (e.g.,{" "}
               <code>5,023 ms</code>), waterfall if relevant.
             </li>
             <li>
-              <strong>Environment & user</strong> — e.g.,{" "}
+              <strong>Environment & user</strong>  e.g.,{" "}
               <em>Prod, role=Customer</em>, user id/email, and timestamps
               (UTC/local).
             </li>
             <li>
-              <strong>Expected vs. Actual</strong> — one or two lines
+              <strong>Expected vs. Actual</strong>  one or two lines
               summarizing what should happen vs. what happened.
             </li>
           </ul>
@@ -186,7 +186,7 @@ export default function APIssues() {
               <strong>Request:</strong> <code>GET /nonexistent-endpoint</code>
             </li>
             <li>
-              <strong>Response:</strong> <code>404 Not Found</code> — “Endpoint
+              <strong>Response:</strong> <code>404 Not Found</code>  “Endpoint
               does not exist”.
             </li>
             <li>
@@ -221,7 +221,7 @@ export default function APIssues() {
               (should be <code>POST</code>).
             </li>
             <li>
-              <strong>Response:</strong> <code>405 Method Not Allowed</code> —
+              <strong>Response:</strong> <code>405 Method Not Allowed</code> 
               “Use POST instead of GET”.
             </li>
             <li>
@@ -298,7 +298,7 @@ export default function APIssues() {
               <strong>Request:</strong> <code>DELETE /remove-cart-item</code>
             </li>
             <li>
-              <strong>Response:</strong> <code>403 Forbidden</code> — “User does
+              <strong>Response:</strong> <code>403 Forbidden</code>  “User does
               not have permission…”
             </li>
             <li>
@@ -366,7 +366,7 @@ export default function APIssues() {
               <strong>Request:</strong> Rapid <code>POST /add-to-cart</code>
             </li>
             <li>
-              <strong>Response:</strong> <code>429 Too Many Requests</code> —
+              <strong>Response:</strong> <code>429 Too Many Requests</code> 
               “Rate limit exceeded. Please wait 30 seconds.”
             </li>
             <li>
@@ -400,7 +400,7 @@ export default function APIssues() {
             </li>
             <li>
               <strong>Response:</strong> <code>502 Bad Gateway</code> or{" "}
-              <code>503 Service Unavailable</code> — “Downstream service not
+              <code>503 Service Unavailable</code>  “Downstream service not
               available.”
             </li>
             <li>
@@ -465,7 +465,7 @@ export default function APIssues() {
               problem, blue box = reference).
             </li>
             <li>
-              <strong>Call out the exact rows/fields</strong> — select the
+              <strong>Call out the exact rows/fields</strong>  select the
               failing request in Network, expand the JSON node, and highlight
               keys.
             </li>
@@ -489,39 +489,39 @@ export default function APIssues() {
         <section>
           <ul>
             <li>
-              <strong>Contract:</strong> Prod: /products — Response uses{" "}
+              <strong>Contract:</strong> Prod: /products  Response uses{" "}
               <code>image_url</code> but UI expects <code>product_image</code>
             </li>
             <li>
-              <strong>Data:</strong> Search API — <code>price</code> returns{" "}
+              <strong>Data:</strong> Search API  <code>price</code> returns{" "}
               <code>null</code> for “laptop” category
             </li>
             <li>
-              <strong>Method:</strong> Feedback — 405 Method Not Allowed (GET
+              <strong>Method:</strong> Feedback  405 Method Not Allowed (GET
               used; API requires POST)
             </li>
             <li>
-              <strong>Auth:</strong> Remove Cart Item — 403 Forbidden for
+              <strong>Auth:</strong> Remove Cart Item  403 Forbidden for
               role=Customer (missing scope)
             </li>
             <li>
-              <strong>Perf:</strong> /fetch-user-data — Response time 5s
+              <strong>Perf:</strong> /fetch-user-data  Response time 5s
               (exceeds SLA)
             </li>
             <li>
-              <strong>Rate Limit:</strong> Add to Cart — 429 Too Many Requests;{" "}
+              <strong>Rate Limit:</strong> Add to Cart  429 Too Many Requests;{" "}
               <code>Retry-After: 30</code>
             </li>
             <li>
-              <strong>Dependency:</strong> Weather Info — 503 Downstream service
+              <strong>Dependency:</strong> Weather Info  503 Downstream service
               unavailable (provider incident)
             </li>
             <li>
-              <strong>Integrity:</strong> Update Profile — 200 OK but value not
+              <strong>Integrity:</strong> Update Profile  200 OK but value not
               persisted on refetch
             </li>
             <li>
-              <strong>Routing:</strong> GET /nonexistent-endpoint — 404 Not
+              <strong>Routing:</strong> GET /nonexistent-endpoint  404 Not
               Found (incorrect path)
             </li>
           </ul>

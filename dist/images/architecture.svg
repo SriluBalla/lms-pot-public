@@ -17,7 +17,7 @@
   </defs>
 
   <!-- Title -->
-  <text x="470" y="26" text-anchor="middle" class="text title">my-lms-app — High-level Architecture</text>
+  <text x="470" y="26" text-anchor="middle" class="text title">my-lms-app  High-level Architecture</text>
 
   <!-- Browser -->
   <rect x="36" y="68" width="180" height="72" class="box" />

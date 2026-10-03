@@ -137,8 +137,8 @@ function IssueSteps() {
         <p>
           Writing detailed action steps for each ticket may seem tedious and
           redundant, but it offers significant advantages. In practice, we
-          handle multiple products, projects, and activities—testing, reviewing,
-          automation—often simultaneously. With so many moving parts, it’s easy
+          handle multiple products, projects, and activitiestesting, reviewing,
+          automationoften simultaneously. With so many moving parts, it’s easy
           to lose track of each product’s functionality. Relying on memory leads
           to delays and human error.
         </p>
@@ -158,7 +158,7 @@ function IssueSteps() {
         id="recommended-issue-steps"
       >
         <section id="repro-steps-guidance">
-          <h3>Reproduction Steps — Make Them Exact</h3>
+          <h3>Reproduction Steps  Make Them Exact</h3>
 
           <p>
             <strong>
@@ -172,7 +172,7 @@ function IssueSteps() {
           </p>
 
           <p>
-            Reproduction steps should be simple and to the point—much like a
+            Reproduction steps should be simple and to the pointmuch like a
             check case. This approach saves time and ensures consistency,
             allowing reviewers to replicate the problem without guesswork.
           </p>
@@ -360,7 +360,7 @@ function IssueSteps() {
           {
             question: "When should I use inline checkpoints (=>)?",
             answer:
-              "Use them when intermediate expectations matter before the final step—e.g., a Save button enabling or a toast confirming progress—so reviewers don’t miss gating conditions.",
+              "Use them when intermediate expectations matter before the final stepe.g., a Save button enabling or a toast confirming progressso reviewers don’t miss gating conditions.",
           },
           {
             question: "Should I copy from existing check cases?",
@@ -390,7 +390,7 @@ function IssueSteps() {
           {
             question: "How do steps help months later?",
             answer:
-              "They preserve the path to the failure so anyone can retest after the fix—even if the original reporter is unavailable or the team has changed.",
+              "They preserve the path to the failure so anyone can retest after the fixeven if the original reporter is unavailable or the team has changed.",
           },
         ]}
       />

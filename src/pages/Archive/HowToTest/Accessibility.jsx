@@ -95,7 +95,7 @@ export default function Accessibility() {
 
           <article aria-labelledby="ex-missing-alt">
             <h5 id="ex-missing-alt">
-              Example 1 — Missing or Incorrect Alt Text
+              Example 1  Missing or Incorrect Alt Text
             </h5>
             <ul>
               <li>
@@ -118,7 +118,7 @@ export default function Accessibility() {
 
           <article aria-labelledby="ex-contrast">
             <h5 id="ex-contrast">
-              Example 2 — Poor Contrast in High‑Contrast Mode
+              Example 2  Poor Contrast in High‑Contrast Mode
             </h5>
             <ul>
               <li>
@@ -141,7 +141,7 @@ export default function Accessibility() {
           </article>
 
           <article aria-labelledby="ex-colorblind">
-            <h5 id="ex-colorblind">Example 3 — Color‑Only Status Indicators</h5>
+            <h5 id="ex-colorblind">Example 3  Color‑Only Status Indicators</h5>
             <ul>
               <li>
                 <strong>Scenario:</strong> Success/Failure shown only by
@@ -163,7 +163,7 @@ export default function Accessibility() {
           </article>
 
           <article aria-labelledby="ex-text-scaling">
-            <h5 id="ex-text-scaling">Example 4 — Text Scaling Breaks Layout</h5>
+            <h5 id="ex-text-scaling">Example 4  Text Scaling Breaks Layout</h5>
             <ul>
               <li>
                 <strong>Scenario:</strong> At 200% system font size, button text
@@ -185,7 +185,7 @@ export default function Accessibility() {
           </article>
 
           <article aria-labelledby="ex-keyboard">
-            <h5 id="ex-keyboard">Example 5 — Broken Keyboard Navigation</h5>
+            <h5 id="ex-keyboard">Example 5  Broken Keyboard Navigation</h5>
             <ul>
               <li>
                 <strong>Scenario:</strong> Tab order skips a form field; focus
@@ -234,7 +234,7 @@ export default function Accessibility() {
         imagePosition="right"
         colorClass="lite-blue-r"
         id="devtools-side-by-side"
-        heading="UI and Browser DevTools — Side-by-Side Capture"
+        heading="UI and Browser DevTools  Side-by-Side Capture"
       >
         <section aria-labelledby="devtools-side-by-side-heading">
           <p>
@@ -309,7 +309,7 @@ export default function Accessibility() {
           <h3>Expanded Examples</h3>
 
           <article aria-labelledby="ex-missing-image">
-            <h4 id="ex-missing-image">Example 1 — Missing Image (404)</h4>
+            <h4 id="ex-missing-image">Example 1  Missing Image (404)</h4>
             <ul>
               <li>
                 <strong>UI:</strong> Product thumbnail appears as a broken image
@@ -332,7 +332,7 @@ export default function Accessibility() {
           </article>
 
           <article aria-labelledby="ex-dead-click">
-            <h4 id="ex-dead-click">Example 2 — Button Click Does Nothing</h4>
+            <h4 id="ex-dead-click">Example 2  Button Click Does Nothing</h4>
             <ul>
               <li>
                 <strong>UI:</strong> “Submit” button has no visible effect.
@@ -354,7 +354,7 @@ export default function Accessibility() {
 
           <article aria-labelledby="ex-responsive-overlap">
             <h4 id="ex-responsive-overlap">
-              Example 3 — Responsive Layout Overlap
+              Example 3  Responsive Layout Overlap
             </h4>
             <ul>
               <li>
@@ -377,7 +377,7 @@ export default function Accessibility() {
           </article>
 
           <article aria-labelledby="ex-slow-hero">
-            <h4 id="ex-slow-hero">Example 4 — Slow Page Load</h4>
+            <h4 id="ex-slow-hero">Example 4  Slow Page Load</h4>
             <ul>
               <li>
                 <strong>UI:</strong> Hero image appears after several seconds.
@@ -399,7 +399,7 @@ export default function Accessibility() {
 
           <article aria-labelledby="ex-empty-chart">
             <h4 id="ex-empty-chart">
-              Example 5 — Empty Chart Due to API Error
+              Example 5  Empty Chart Due to API Error
             </h4>
             <ul>
               <li>

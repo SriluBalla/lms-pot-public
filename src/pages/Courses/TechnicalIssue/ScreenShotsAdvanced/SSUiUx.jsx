@@ -52,7 +52,7 @@ function UiUxDiscrepancies() {
         </section>
       </CourseContent>
 
-      {/* Best Practices (1) — Detection & Categorization */}
+      {/* Best Practices (1)  Detection & Categorization */}
       <CourseContent
         imageSrc={`images/lms/issue/screenshot/UI-Categories.png`}
         imageAlt="Categories of UI/UX"
@@ -84,7 +84,7 @@ function UiUxDiscrepancies() {
         </section>
       </CourseContent>
 
-      {/* Best Practices (2) — Evidence & Comparison */}
+      {/* Best Practices (2)  Evidence & Comparison */}
       <CourseContent
         colorClass="best-practices"
         heading="Evidence & Comparison for UI/UX screenshots"
@@ -151,7 +151,7 @@ function UiUxDiscrepancies() {
         </section>
       </CourseContent>
 
-      {/* Examples (h3, examples) — mini case studies */}
+      {/* Examples (h3, examples)  mini case studies */}
       <CourseContent
         imageSrc={`images/lms/issue/screenshot/UIUX-Examples.png`}
         imageAlt="Examples of UI/UX issues with annotations"
@@ -166,7 +166,7 @@ function UiUxDiscrepancies() {
           data-testid="section--uiux-examples"
         >
           <article>
-            <h4>1) Font size inconsistency — body text</h4>
+            <h4>1) Font size inconsistency  body text</h4>
             <p>
               <strong>What happened:</strong> Design specified 16px body; build
               rendered 14px on product cards.{" "}
@@ -178,7 +178,7 @@ function UiUxDiscrepancies() {
           </article>
 
           <article>
-            <h4>2) Button alignment — baseline drift</h4>
+            <h4>2) Button alignment  baseline drift</h4>
             <p>
               <strong>What happened:</strong> Primary button baseline sat +4px
               above adjacent input. <strong>What was captured:</strong> Overlay
@@ -189,7 +189,7 @@ function UiUxDiscrepancies() {
           </article>
 
           <article>
-            <h4>3) Color mismatch — brand primary</h4>
+            <h4>3) Color mismatch  brand primary</h4>
             <p>
               <strong>What happened:</strong> Primary buttons used #0A84FF vs
               spec #007AFF. <strong>What was captured:</strong> Build vs token
@@ -200,7 +200,7 @@ function UiUxDiscrepancies() {
           </article>
 
           <article>
-            <h4>4) Missing focus state — accessibility</h4>
+            <h4>4) Missing focus state  accessibility</h4>
             <p>
               <strong>What happened:</strong> Keyboard navigation had no visible
               focus ring. <strong>What was captured:</strong> GIF of tabbing
@@ -211,7 +211,7 @@ function UiUxDiscrepancies() {
           </article>
 
           <article>
-            <h4>5) Modal size deviation — viewport overflow</h4>
+            <h4>5) Modal size deviation  viewport overflow</h4>
             <p>
               <strong>What happened:</strong> Spec 640px modal rendered at
               720px, pushing the CTA below the fold on 768px width.{" "}
@@ -223,7 +223,7 @@ function UiUxDiscrepancies() {
         </section>
       </CourseContent>
 
-      {/* Prasna Uttar — QAContent always included; heading auto-prefixed by component */}
+      {/* Prasna Uttar  QAContent always included; heading auto-prefixed by component */}
       <PrsnUttar
         id="qa-uiux-discrepancies"
         heading="UI/UX Screenshots"

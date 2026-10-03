@@ -13,18 +13,18 @@ const MANIFESTO_PILLARS = [
       </>
     ),
     points: [
-      "We do not serve the process — we serve the product.",
+      "We do not serve the process  we serve the product.",
       "Processes are tools, not goals. They guide us, but they must never blind us to reality.",
       "We bypass rigid rituals that ignore real-world behavior and customer impact.",
       "We prioritize working features, observable data, and user experience over procedural perfection.",
-      "We adapt the process to fit product exploration — never forcing the product into procedural molds.",
+      "We adapt the process to fit product exploration  never forcing the product into procedural molds.",
       "What matters most is not how faithfully a checklist was completed, but the integrity of what was built for the user.",
     ],
     poem: [
       "The checklist never felt the user's friction.",
       "The template never touched the live screen.",
       "Only the running product holds the truth.",
-      "We follow the system as it lives — not a blueprint drawn on paper.",
+      "We follow the system as it lives  not a blueprint drawn on paper.",
     ],
   },
   {
@@ -37,7 +37,7 @@ const MANIFESTO_PILLARS = [
       </>
     ),
     points: [
-      "Every unexpected behavior is a signal — an opportunity to refine, reimagine, and fortify the system.",
+      "Every unexpected behavior is a signal  an opportunity to refine, reimagine, and fortify the system.",
       "We do not hunt defects merely to assign blame or mark tickets as failed.",
       "We examine where software diverges from intended value, leveraging that insight to architect lasting solutions.",
       "Our mission is not declaring, 'Something is broken,' but asking, 'How can this system be solved for good?'",
@@ -60,8 +60,8 @@ const MANIFESTO_PILLARS = [
       </>
     ),
     points: [
-      "The product is what it is — not what it was imagined to be. We uncover how software behaves in the real world under live conditions.",
-      "Testing is human exploration and discovery — not binary, checkbox checking.",
+      "The product is what it is  not what it was imagined to be. We uncover how software behaves in the real world under live conditions.",
+      "Testing is human exploration and discovery  not binary, checkbox checking.",
       "By inspecting the product holistically, we illuminate inconsistencies across UX flows, database states, API boundaries, security, and performance.",
       "Asking 'How does it really work?' rather than 'Does it pass the ticket?' transforms testing from a bureaucratic chore into strategic insight.",
     ],
@@ -105,7 +105,7 @@ const MANIFESTO_PILLARS = [
       </>
     ),
     points: [
-      "We author Check Cases after exploring the running product — eliminating test cases built on speculative assumptions.",
+      "We author Check Cases after exploring the running product  eliminating test cases built on speculative assumptions.",
       "Tests authored before code is settled validate theoretical intent, but miss technical and architectural reality.",
       "Check Cases are living, declarative blueprints capturing actual behavior: explicit navigation, atomic actions, seed queries, and integrated outcomes.",
       "They support the product through audits, releases, refactoring, and regression cycles because they reflect grounded truth.",
@@ -115,7 +115,7 @@ const MANIFESTO_PILLARS = [
       "You cannot draw an accurate map of a land you have never walked.",
       "We do not invent steps; we trace living paths.",
       "We do not guess at data; we query its state.",
-      "Check Cases are codified after the journey — not traced from wishful blueprints.",
+      "Check Cases are codified after the journey  not traced from wishful blueprints.",
       "Only when we understand the product can we truly protect it.",
     ],
   },
@@ -130,7 +130,7 @@ const GUIDING_PRINCIPLES = [
       <>
         Quality cannot be certified by pass rates or manufactured by paperwork. It is{" "}
         <strong>supported</strong>, <strong>observed</strong>, and <strong>refined</strong> through continuous collaboration. Our role is to{" "}
-        <strong>assist teams and engineering organizations</strong> in doing their best work — not by policing processes, but by illuminating reality.
+        <strong>assist teams and engineering organizations</strong> in doing their best work  not by policing processes, but by illuminating reality.
       </>
     ),
   },
@@ -142,11 +142,11 @@ const GUIDING_PRINCIPLES = [
       "You can't measure value from diagrams, specs, or intentions alone. Checking disconnected pieces in isolation never exposes systemic behavior. We require working, integrated software to observe, interact, and establish the true product baseline.",
   },
   {
-    title: "We stand at the product's edge — where development ends and reality begins.",
+    title: "We stand at the product's edge  where development ends and reality begins.",
     subtitle: "The running software is truth.",
     variant: "principle-item--cyan",
     content:
-      "Clean code and clear requirements are great — but they are not the product. The product begins where plans end and live usage begins. We test what's real, engaging with the system as a whole to discover how it actually behaves.",
+      "Clean code and clear requirements are great  but they are not the product. The product begins where plans end and live usage begins. We test what's real, engaging with the system as a whole to discover how it actually behaves.",
   },
   {
     title: "Every working feature deserves to be questioned.",
@@ -161,11 +161,11 @@ const GUIDING_PRINCIPLES = [
     ],
   },
   {
-    title: "We do not 'break' the product — we discover where it is broken.",
+    title: "We do not 'break' the product  we discover where it is broken.",
     subtitle: "Testing reveals existing seams.",
     variant: "principle-item--emerald",
     content:
-      "We don't cause the issue — we reveal it. We do not test to destroy. We test to discover, to understand, and to fortify the product before real users encounter the breakdown.",
+      "We don't cause the issue  we reveal it. We do not test to destroy. We test to discover, to understand, and to fortify the product before real users encounter the breakdown.",
   },
   {
     title: "Check Cases are not renamed Test Cases.",

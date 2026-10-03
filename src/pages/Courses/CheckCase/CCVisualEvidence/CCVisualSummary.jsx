@@ -40,7 +40,7 @@ function CCVisualSummary() {
           </p>
 
           <Callout type="tip" title="The POT Standard of Excellence" compact>
-            A Product Owner in Test ensures that visuals are not just "proof" of a pass—they are 
+            A Product Owner in Test ensures that visuals are not just "proof" of a passthey are 
             the definitive source of truth that preserves the product's integrity across its entire 
             lifecycle.
           </Callout>
@@ -51,7 +51,7 @@ function CCVisualSummary() {
 
       <HeroTable
         colorClass="course-color"
-        heading="Check Case Readiness Checklist — The Final Audit"
+        heading="Check Case Readiness Checklist  The Final Audit"
         id="readiness-checklist-table"
         headers={["POT Audit Area", "The Critical Verification Point", "POT Status"]}
         accessors={["area", "point", "status"]}

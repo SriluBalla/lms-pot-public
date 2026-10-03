@@ -132,7 +132,7 @@ function CheckCaseLifeCycle() {
                 </ul>
                 <Callout type="tip" title="The Standard" compact>
                     If you aren't pruning, you are growing a forest of "Zombie TCs." We
-                    garden to ensure the suite represents 100% of the live product—no
+                    garden to ensure the suite represents 100% of the live productno
                     more, no less.
                 </Callout>
             </CourseContent>

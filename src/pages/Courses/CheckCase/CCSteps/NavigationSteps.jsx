@@ -27,7 +27,7 @@ function NavigationSteps() {
                 </p>
                 <p>
                     Traditional testing often creates "Step Bloat" by treating every click as a critical test point.
-                    The POT approach treats navigation as <strong>setup noise</strong>—essential movement that
+                    The POT approach treats navigation as <strong>setup noise</strong>essential movement that
                     needs validation but shouldn't distract from the core functional logic.
                 </p>
 
@@ -36,7 +36,7 @@ function NavigationSteps() {
                         <h4>The Strategy of 'Blocked' vs. 'Failed'</h4>
                         <ul>
                             <li><strong>Blocked:</strong> If navigation fails, the environment or path is unstable. The feature itself hasn't failed; we simply couldn't reach it.</li>
-                            <li><strong>Failed:</strong> If an Action step fails, the functional logic of the feature—the Product Truth—is broken.</li>
+                            <li><strong>Failed:</strong> If an Action step fails, the functional logic of the featurethe Product Truthis broken.</li>
                         </ul>
                     </div>
                 </section>
@@ -165,7 +165,7 @@ function NavigationSteps() {
                     },
                     {
                         question: "How much detail should a breadcrumb include?",
-                        answer: "Provide a clear 'Functional Address' (e.g., Settings > Users > Permissions). Avoid describing mouse movements like 'Hover' or 'Scroll'—focus on the landmarks found in the UI."
+                        answer: "Provide a clear 'Functional Address' (e.g., Settings > Users > Permissions). Avoid describing mouse movements like 'Hover' or 'Scroll'focus on the landmarks found in the UI."
                     },
                     {
                         question: "Should I include login steps in every check?",

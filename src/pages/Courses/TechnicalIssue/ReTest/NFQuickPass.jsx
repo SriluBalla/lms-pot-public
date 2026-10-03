@@ -24,7 +24,7 @@ function NonFunctionalQuickPass() {
             load correctly but take seconds longer; an element may render fine
             but fail accessibility checks; a process may succeed functionally
             but double-count analytics or leak sensitive data. These issues are
-            just as damaging as the original bug — sometimes more so, because
+            just as damaging as the original bug  sometimes more so, because
             they affect business trust, compliance, and long-term
             maintainability.
           </p>
@@ -68,7 +68,7 @@ function NonFunctionalQuickPass() {
 
           <Callout type="tip" title="Integrate non-functional checks">
             Performance, accessibility, telemetry, and privacy are not optional
-            extras — they are part of the fix. Record evidence (timings, a11y
+            extras  they are part of the fix. Record evidence (timings, a11y
             tool output, log snippets) alongside functional proof.
           </Callout>
 

@@ -32,7 +32,7 @@ function SearchBacklog() {
         >
           <p>
             Before creating a new issue, the very first step is to{" "}
-            <strong>search the backlog</strong> — not just active tickets, but
+            <strong>search the backlog</strong>  not just active tickets, but
             also closed or resolved ones. The backlog is a shared memory of
             everything the team has faced: symptoms, fixes, regressions, and
             lessons learned. Skipping this step risks duplicating effort,
@@ -98,7 +98,7 @@ function SearchBacklog() {
           data-testid="section--search-backlog-effective"
         >
           <p>
-            Searching a backlog isn’t just typing a word into the bar — it’s
+            Searching a backlog isn’t just typing a word into the bar  it’s
             about{" "}
             <strong>reconstructing the issue in the system’s language</strong>{" "}
             so you uncover both exact matches and related history. Effective
@@ -109,14 +109,14 @@ function SearchBacklog() {
             <li>
               <strong>Use precise, descriptive terms:</strong> Instead of vague
               input like “checkout bug”, craft a query such as{" "}
-              <code>“checkout discount not applied Chrome”</code> — this
+              <code>“checkout discount not applied Chrome”</code>  this
               captures the feature, the failure, and the environment.
             </li>
             <li>
               <strong>Apply filters to narrow the field:</strong>
               <ul data-testid="list--search-filters">
                 <li>
-                  <strong>Status:</strong> Check both open and closed tickets —
+                  <strong>Status:</strong> Check both open and closed tickets 
                   the problem may have recurred.
                 </li>
                 <li>
@@ -142,7 +142,7 @@ function SearchBacklog() {
             </li>
             <li>
               <strong>Cross-check related modules:</strong> Bugs rarely live
-              alone — a discount failure in checkout may also impact invoice
+              alone  a discount failure in checkout may also impact invoice
               generation or cart preview. Search across connected modules to
               broaden coverage.
             </li>
@@ -213,7 +213,7 @@ function SearchBacklog() {
             title="Why This Matters"
             data-testid="callout--search-poor-why"
           >
-            A poor backlog search doesn’t just waste minutes — it wastes entire
+            A poor backlog search doesn’t just waste minutes  it wastes entire
             cycles. Duplicates force developers to re-investigate solved
             problems, flood product owners with noise, and bury meaningful
             history under clutter. Testers lose credibility when leadership
@@ -223,7 +223,7 @@ function SearchBacklog() {
         </section>
       </CourseContent>
 
-      {/* Prasna Uttar — learning dialogue */}
+      {/* Prasna Uttar  learning dialogue */}
       <PrsnUttar
       heading="Search Backlog"
         id="search-backlog-qa"

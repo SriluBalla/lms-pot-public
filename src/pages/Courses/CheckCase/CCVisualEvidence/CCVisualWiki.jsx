@@ -29,7 +29,7 @@ function CCVisualWiki() {
           <p>
             For global applications, a "Pass" in one region does not guarantee a "Pass" in another. 
             Internationalization <strong>(I18n)</strong> and Localization <strong>(L10n)</strong> introduce 
-            invisible variables—character expansion, font-rendering quirks, and cultural context—that 
+            invisible variablescharacter expansion, font-rendering quirks, and cultural contextthat 
             text-based descriptions cannot capture.
           </p>
 
@@ -45,7 +45,7 @@ function CCVisualWiki() {
           <Callout type="warning" title="The Expansion & Mirroring Trap" compact>
             A common "Aha!" moment: English text often expands by <strong>30–50%</strong> when translated into 
             German or French, causing buttons to break or labels to overlap. Meanwhile, Right-to-Left (RTL) 
-            languages like Arabic require the <em>entire UI</em> to mirror—not just the text.
+            languages like Arabic require the <em>entire UI</em> to mirrornot just the text.
           </Callout>
         </section>
       </CourseContent>

@@ -20,7 +20,7 @@ function StepsCheatSheet() {
       >
         <CourseContent
           colorClass="white"
-          heading="🧭 Navigation vs. Action — The POT Cheatsheet"
+          heading="🧭 Navigation vs. Action  The POT Cheatsheet"
           headingLevel="h1"
           id="nav-action-cheatsheet"
         >

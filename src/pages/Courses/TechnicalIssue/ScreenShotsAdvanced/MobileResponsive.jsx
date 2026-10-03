@@ -201,7 +201,7 @@ function MobileResponsive() {
         </section>
       </CourseContent>
 
-      {/* QAContent — heading auto-prefixed */}
+      {/* QAContent  heading auto-prefixed */}
       <PrsnUttar
         id="qa-mobile-responsive"
         heading="Mobile Responsive Screenshots"

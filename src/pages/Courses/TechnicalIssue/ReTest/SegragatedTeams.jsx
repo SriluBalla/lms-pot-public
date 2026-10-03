@@ -12,7 +12,7 @@ function SegragatedTeams() {
       
 
       <Heading
-        heading="Segregated Teams — Mindset Matters"
+        heading="Segregated Teams  Mindset Matters"
         headingLevel="h1"
         id="why-mindset-head"
         data-testid="segregated-head"
@@ -34,7 +34,7 @@ function SegragatedTeams() {
           </p>
           <p>
             Segregated setups demand more than box-ticking. Testers are not simply
-            verifying a checklist — they are translators and investigators. Every
+            verifying a checklist  they are translators and investigators. Every
             pull request, commit note, and deploy guide is a clue, not a
             conclusion. The real job is to turn these fragments into a coherent
             story:
@@ -48,8 +48,8 @@ function SegragatedTeams() {
           <p>
             In this model, effective testing is less about trusting documentation
             and more about <strong>challenging</strong> it. The tester becomes the
-            narrator of the issue’s journey — from symptom → fix → validation →
-            verified outcome — leaving behind evidence that builds trust across teams.
+            narrator of the issue’s journey  from symptom → fix → validation →
+            verified outcome  leaving behind evidence that builds trust across teams.
           </p>
         </section>
       </CourseContent>
@@ -113,7 +113,7 @@ function SegragatedTeams() {
           <ul>
             <li>Does the deploy note explain how to reach the feature in the UI/API?</li>
             <li>Are special roles, flags, or seeded data required?</li>
-            <li>If details are missing, ask early — avoid guessing cycles.</li>
+            <li>If details are missing, ask early  avoid guessing cycles.</li>
           </ul>
           <Callout type="note" title="Why this matters">
             Expect enough clarity to reproduce conditions. A quick clarifying
@@ -153,7 +153,7 @@ function SegragatedTeams() {
       >
         <section aria-labelledby="step-5-retest-evidence">
           <ul>
-            <li>Treat PR/deploy notes as inputs — not gospel.</li>
+            <li>Treat PR/deploy notes as inputs  not gospel.</li>
             <li>Validate in action: does the fix behave as described?</li>
             <li>If notes say “affects only module X,” probe adjacent module Y for silent change.</li>
           </ul>
@@ -204,7 +204,7 @@ function SegragatedTeams() {
               <li>Rebuild scope from artifacts; never assume notes are complete.</li>
               <li>Document required data, roles, and toggles explicitly in the retest.</li>
               <li>Cross-check environment differences before declaring success.</li>
-              <li>Hold the line on evidence — Fixed requires proof.</li>
+              <li>Hold the line on evidence  Fixed requires proof.</li>
             </ul>
           </Callout>
         </section>
@@ -228,7 +228,7 @@ function SegragatedTeams() {
             <li>Translate fix scope into a targeted regression strategy.</li>
           </ul>
           <Callout type="tip" title="The tester as narrator">
-            The strongest testers are narrators — reconstructing the story of the
+            The strongest testers are narrators  reconstructing the story of the
             issue → fix → validation → outcome and leaving a trail of evidence others can trust.
           </Callout>
         </section>
@@ -243,7 +243,7 @@ function SegragatedTeams() {
           {
             question: "What is the tester’s role in segregated setups?",
             answer:
-              "Translator, investigator, and narrator — turning dev artifacts into a coherent validation story with reproducible evidence."
+              "Translator, investigator, and narrator  turning dev artifacts into a coherent validation story with reproducible evidence."
           },
           {
             question: "How should scope be established?",

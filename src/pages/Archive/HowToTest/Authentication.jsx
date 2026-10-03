@@ -99,8 +99,8 @@ export default function Authentication() {
           Authentication ensures the system knows <strong>who</strong> the user
           is, and authorization ensures they can only do what they are permitted
           to do. Failures in these processes can expose security risks or block
-          legitimate usage. Providing complete evidence—including
-          request/response data and role context—helps development teams quickly
+          legitimate usage. Providing complete evidenceincluding
+          request/response data and role contexthelps development teams quickly
           isolate and resolve the root cause.
         </p>
       </CourseContent>

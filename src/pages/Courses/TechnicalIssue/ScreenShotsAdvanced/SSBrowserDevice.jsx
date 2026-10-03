@@ -25,7 +25,7 @@ function SSBrowserDevice() {
         >
           <p>
             Browser and device-specific issues are mismatches that appear in one
-            environment but not another—Safari renders flat corners while Chrome
+            environment but not anotherSafari renders flat corners while Chrome
             shows rounded; iPhone clips a CTA while Android doesn’t; a Firefox
             build misaligns tables that look perfect in Edge. The fastest path
             to root cause is evidence that proves <strong>where</strong> the
@@ -100,7 +100,7 @@ function SSBrowserDevice() {
         </section>
       </CourseContent>
 
-      {/* Examples (h3) — mini case studies */}
+      {/* Examples (h3)  mini case studies */}
       <CourseContent
         heading="Examples"
         headingLevel="h3"
@@ -115,7 +115,7 @@ function SSBrowserDevice() {
           data-testid="section--browser-device-examples"
         >
           <article>
-            <h4>1) Safari vs Chrome — Border Radius Mismatch</h4>
+            <h4>1) Safari vs Chrome  Border Radius Mismatch</h4>
             <p>
               <strong>What happened:</strong> Primary buttons looked flat in
               Safari but rounded in Chrome on the same page.
@@ -131,7 +131,7 @@ function SSBrowserDevice() {
           </article>
 
           <article>
-            <h4>2) Firefox Table Alignment — Windows Only</h4>
+            <h4>2) Firefox Table Alignment  Windows Only</h4>
             <p>
               <strong>What happened:</strong> Numeric columns drifted 2–4 px in
               Firefox 120 on Windows; Chrome/Edge were correct.
@@ -146,7 +146,7 @@ function SSBrowserDevice() {
           </article>
 
           <article>
-            <h4>3) iOS vs Android — Modal CTA Clipped</h4>
+            <h4>3) iOS vs Android  Modal CTA Clipped</h4>
             <p>
               <strong>What happened:</strong> The modal’s bottom CTA was cut off
               on Android 14, but fit correctly on iOS 17.3.
@@ -162,7 +162,7 @@ function SSBrowserDevice() {
           </article>
 
           <article>
-            <h4>4) Mixed Content — Edge Warns, Chrome Silent</h4>
+            <h4>4) Mixed Content  Edge Warns, Chrome Silent</h4>
             <p>
               <strong>What happened:</strong> Edge surfaced a mixed-content
               warning on a dashboard; Chrome loaded without a banner.
@@ -177,7 +177,7 @@ function SSBrowserDevice() {
           </article>
 
           <article>
-            <h4>5) Touch vs Click — Dropdown Fails on iOS</h4>
+            <h4>5) Touch vs Click  Dropdown Fails on iOS</h4>
             <p>
               <strong>What happened:</strong> Desktop click worked everywhere;
               tapping the dropdown on Safari iOS did nothing.
@@ -194,9 +194,9 @@ function SSBrowserDevice() {
         </section>
       </CourseContent>
 
-      {/* Prasn Uttar (QAContent) — always included */}
+      {/* Prasn Uttar (QAContent)  always included */}
       <PrsnUttar
-        heading="Prasn Uttar — Browser & Device-Specific Screenshots"
+        heading="Prasn Uttar  Browser & Device-Specific Screenshots"
         headingLevel="h2"
         id="qa-browser-device"
         data-testid="qacontent--browser-device"

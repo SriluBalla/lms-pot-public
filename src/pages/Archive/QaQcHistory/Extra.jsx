@@ -57,7 +57,7 @@ export default function Extra() {
         </ol>
       </CourseContent>
       <HeroTable
-        heading="Timeline of QA Evolution — From Manufacturing to Software"
+        heading="Timeline of QA Evolution  From Manufacturing to Software"
         id="qa-history-timeline"
         colorClass="lite-blue-r"
         headers={[
@@ -248,8 +248,8 @@ export default function Extra() {
               </li>
               <li>
                 <strong>Repeatability:</strong> Each batch of the same product
-                type undergoes the same inspections — dimensional measurements,
-                material integrity, performance tests — ensuring every unit
+                type undergoes the same inspections  dimensional measurements,
+                material integrity, performance tests  ensuring every unit
                 matches the approved standard.
               </li>
               <li>
@@ -280,7 +280,7 @@ export default function Extra() {
             <ul>
               <li>
                 <strong>Overlapping Phases:</strong> Requirements gathering,
-                design, coding, and testing often occur in parallel — especially
+                design, coding, and testing often occur in parallel  especially
                 in Agile and Scrum.
               </li>
               <li>
@@ -358,7 +358,7 @@ export default function Extra() {
       />
 
       <HeroTable
-        heading="QC vs QA vs POT — Side-by-Side Comparison"
+        heading="QC vs QA vs POT  Side-by-Side Comparison"
         id="qc-qa-pot-comparison"
         colorClass="lite-blue-r"
         headers={[
@@ -445,7 +445,7 @@ export default function Extra() {
       />
 
       <CourseContent
-        heading="QC vs QA vs POT — How They Differ and Align"
+        heading="QC vs QA vs POT  How They Differ and Align"
         headingLevel="h3"
         id="qc-qa-pot-narrative"
       >
@@ -462,8 +462,8 @@ export default function Extra() {
           }
           pot={
             <>
-              <b>Software QA</b> overlaps every stage of the SDLC — from
-              planning, coding, integration, and release — validating that
+              <b>Software QA</b> overlaps every stage of the SDLC  from
+              planning, coding, integration, and release  validating that
               software behaves as specified.
               <br />
               <b>POT</b> extends even further: shaping test priorities upfront
@@ -488,7 +488,7 @@ export default function Extra() {
               responses, data flows, and UI behavior.
               <br />
               <b>POT</b> oversees user journeys, compliance rules, and release
-              readiness — ensuring that testing traces back to business impact,
+              readiness  ensuring that testing traces back to business impact,
               not just code coverage.
             </>
           }
@@ -508,8 +508,8 @@ export default function Extra() {
               <b>QA</b> applies reusable test cases and regression suites that
               evolve with software.
               <br />
-              <b>POT</b> introduces “Check Cases” — living artifacts mapped to
-              risks, business value, and KPIs — updated dynamically as the
+              <b>POT</b> introduces “Check Cases”  living artifacts mapped to
+              risks, business value, and KPIs  updated dynamically as the
               product grows.
             </>
           }

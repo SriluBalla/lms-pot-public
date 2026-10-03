@@ -65,7 +65,7 @@ function PillarAutonomous() {
                         <hl-blue>"Type in field Email = [Value]"</hl-blue> and <hl-green>"Observe URL Path = /dashboard."</hl-green>
                     </li>
                     <li>
-                        <strong>The Present Tense:</strong> Check Cases are written exclusively in the present tense—the
+                        <strong>The Present Tense:</strong> Check Cases are written exclusively in the present tensethe
                         language of an <strong>Instruction Manual</strong>. We do not say <hl-orange>"The user should see..."</hl-orange>;
                         we state what is <strong>currently observed</strong>.
                     </li>
@@ -158,7 +158,7 @@ function PillarAutonomous() {
                     },
                     {
                         question: <>How do I handle complex flows if every case is autonomous?</>,
-                        answer: <>Use <strong>Fixed Pathing</strong>. Instead of one giant narrative, break the flow into discrete logic gates. If a step feels like a story, it isn't autonomous yet—break it down until it's just 'What we Observe.'</>
+                        answer: <>Use <strong>Fixed Pathing</strong>. Instead of one giant narrative, break the flow into discrete logic gates. If a step feels like a story, it isn't autonomous yetbreak it down until it's just 'What we Observe.'</>
                     }
                 ]}
             />

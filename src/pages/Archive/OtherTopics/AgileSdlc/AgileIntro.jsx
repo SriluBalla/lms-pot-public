@@ -102,7 +102,7 @@ function AgileIntro() {
           <li>Working software is the primary measure of progress.</li>
           <li>Agile processes promote sustainable development. The sponsors, developers, and users should be able to maintain a constant pace indefinitely.</li>
           <li>Continuous attention to technical excellence and good design enhances agility.</li>
-          <li>Simplicity—the art of maximizing the amount of work not done—is essential.</li>
+          <li>Simplicitythe art of maximizing the amount of work not doneis essential.</li>
         </ol>
 
         <h5>Reflection & Improvement Focus</h5>
@@ -113,7 +113,7 @@ function AgileIntro() {
         <p>
           In summary: The Agile Manifesto serves as the ethical code of modern software development. It shifted the
           industry's mindset from a manufacturing-based process to a knowledge-based, human-centric, and adaptive
-          process—favoring small, frequent updates informed by real-world usage.
+          processfavoring small, frequent updates informed by real-world usage.
         </p>
       </CourseContent>
 
@@ -156,7 +156,7 @@ function AgileIntro() {
           },
           {
             question: "Which principles focus on Technical Excellence and Sustainability?",
-            answer: "Working software is the primary measure of progress; Agile processes promote sustainable development so teams can maintain a constant pace; Continuous attention to technical excellence and good design enhances agility; Simplicity—the art of maximizing the amount of work not done—is essential.",
+            answer: "Working software is the primary measure of progress; Agile processes promote sustainable development so teams can maintain a constant pace; Continuous attention to technical excellence and good design enhances agility; Simplicitythe art of maximizing the amount of work not doneis essential.",
           },
           {
             question: "What is the principle related to continuous improvement and reflection?",

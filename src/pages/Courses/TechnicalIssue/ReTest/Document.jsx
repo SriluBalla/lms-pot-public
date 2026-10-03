@@ -18,7 +18,7 @@ function DocumentMeticulously() {
       >
         <section aria-labelledby="retest-document-meticulously">
           <p>
-            Documentation in retesting is not busywork — it is{" "}
+            Documentation in retesting is not busywork  it is{" "}
             <strong>knowledge preservation</strong>. A tester’s notes form the
             historical record of what was tested, how it was tested, and why the
             ticket was closed. Six months later, when a regression or audit
@@ -31,9 +31,9 @@ function DocumentMeticulously() {
             identical to the original ticket. Test data must be listed with
             exact identifiers (usernames, IDs, queries, configuration states),
             not vague descriptions. Environments must be named explicitly,
-            because behavior often differs between environments — Dev, QA,
+            because behavior often differs between environments  Dev, QA,
             Stage, or Prod. Finally, evidence must be attached at the point of
-            truth — the exact moment when the expected and actual results were
+            truth  the exact moment when the expected and actual results were
             observed. Without this discipline, future readers are forced to
             guess or repeat work, undermining efficiency and trust.
           </p>
@@ -60,7 +60,7 @@ function DocumentMeticulously() {
                 be forgotten by tomorrow.
               </li>
               <li>
-                Use side-by-side evidence (“Before” vs “After”) — developers
+                Use side-by-side evidence (“Before” vs “After”)  developers
                 love it, auditors trust it.
               </li>
               <li>
@@ -76,7 +76,7 @@ function DocumentMeticulously() {
 
           <Callout type="danger" title="What to avoid">
             <ul>
-              <li>Never rely only on memory — it fades fast.</li>
+              <li>Never rely only on memory  it fades fast.</li>
               <li>Avoid vague notes like “works fine” or “tested in QA.”</li>
               <li>Don’t omit environment, build, or toggle states.</li>
               <li>
@@ -84,11 +84,11 @@ function DocumentMeticulously() {
                 correct.
               </li>
               <li>
-                Don’t close the ticket if regressions surface — file and link
+                Don’t close the ticket if regressions surface  file and link
                 them.
               </li>
               <li>
-                Don’t delay attaching evidence — context is lost when added
+                Don’t delay attaching evidence  context is lost when added
                 later.
               </li>
             </ul>
@@ -132,7 +132,7 @@ function DocumentMeticulously() {
           {
             question: "What are best practices for structuring documentation?",
             answer:
-              "Use a reusable Retest Log template with columns like Environment | Steps | Data | Result | Evidence. Over-document rather than under-document — clarity is never wasted.",
+              "Use a reusable Retest Log template with columns like Environment | Steps | Data | Result | Evidence. Over-document rather than under-document  clarity is never wasted.",
           },
           {
             question: "What mistakes should be avoided?",
@@ -154,7 +154,7 @@ function DocumentMeticulously() {
           A critical data bug was fixed where duplicate invoices were being
           generated under certain account conditions. The tester validated the
           fix, wrote “tested in QA, works” in the ticket, and marked it{" "}
-          <strong>Fixed</strong> — but attached no data identifiers or evidence.
+          <strong>Fixed</strong>  but attached no data identifiers or evidence.
         </p>
         <p>
           Three months later, a customer reported duplicates again. When the
@@ -188,7 +188,7 @@ function DocumentMeticulously() {
           or assumptions about what “should” be fixed. The tester’s update is
           the official record that determines whether code moves forward or
           loops back for more work. A status update without clarity is worse
-          than none at all — it misleads developers, product owners, and release
+          than none at all  it misleads developers, product owners, and release
           managers into making decisions on false information.
         </p>
         <p>
@@ -247,7 +247,7 @@ function DocumentMeticulously() {
           <p>
             In production, the bug reappeared immediately, blocking transactions
             for hundreds of customers. Escalations revealed that the ticket
-            history showed it as “Fixed” — without evidence. Developers felt
+            history showed it as “Fixed”  without evidence. Developers felt
             blindsided, the tester’s credibility took a hit, and the release had
             to be rolled back.
           </p>
@@ -275,7 +275,7 @@ function DocumentMeticulously() {
             product’s permanent record. This means attaching artifacts to the
             ticket, connecting related issues and pull requests (PRs), and
             noting any dependencies or rollback requirements. Without this step,
-            the fix remains a private action — visible only to the tester —
+            the fix remains a private action  visible only to the tester 
             rather than a transparent, auditable event in the development
             lifecycle.
           </p>
@@ -322,7 +322,7 @@ function DocumentMeticulously() {
               </li>
               <li>Don’t assume others know where artifacts are stored.</li>
               <li>
-                Don’t delay linking issues — traceability depends on timeliness.
+                Don’t delay linking issues  traceability depends on timeliness.
               </li>
             </ul>
           </Callout>
@@ -355,7 +355,7 @@ function DocumentMeticulously() {
           {
             question: "How does linking related issues and PRs help?",
             answer:
-              "It creates traceability across the chain of work — from the original symptom, to the fix, to validation, to release notes. This reduces confusion and prevents knowledge from getting lost.",
+              "It creates traceability across the chain of work  from the original symptom, to the fix, to validation, to release notes. This reduces confusion and prevents knowledge from getting lost.",
           },
           {
             question: "What role does timeliness play in sharing results?",

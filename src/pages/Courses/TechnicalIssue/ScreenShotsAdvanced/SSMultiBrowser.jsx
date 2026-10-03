@@ -93,13 +93,13 @@ function SSMultiBrowser() {
             compact
             dataTestId="callout--multi-browser-tip"
             listItems={[
-              "One image with multiple browsers side by side delivers instant clarity—reviewers see the difference without reading extra text.",
+              "One image with multiple browsers side by side delivers instant clarityreviewers see the difference without reading extra text.",
             ]}
           />
         </section>
       </CourseContent>
 
-      {/* Examples (h3) — mini case studies */}
+      {/* Examples (h3)  mini case studies */}
       <CourseContent
         heading="Examples for Multi-Browser Screenshots"
         headingLevel="h3"
@@ -114,7 +114,7 @@ function SSMultiBrowser() {
           data-testid="section--multi-browser-examples"
         >
           <article>
-            <h4>1) Button Styling — Chrome vs Safari vs Firefox</h4>
+            <h4>1) Button Styling  Chrome vs Safari vs Firefox</h4>
             <p>
               <strong>What happened:</strong> Chrome rendered buttons with
               rounded corners, Safari flattened edges, and Firefox showed
@@ -129,7 +129,7 @@ function SSMultiBrowser() {
           </article>
 
           <article>
-            <h4>2) Dropdown Menu — Interaction Modes</h4>
+            <h4>2) Dropdown Menu  Interaction Modes</h4>
             <p>
               <strong>What happened:</strong> Chrome required click, Edge opened
               on hover, Safari did not open at all.
@@ -143,7 +143,7 @@ function SSMultiBrowser() {
           </article>
 
           <article>
-            <h4>3) Image Rendering — Blurred in Firefox</h4>
+            <h4>3) Image Rendering  Blurred in Firefox</h4>
             <p>
               <strong>What happened:</strong> Firefox displayed blurred product
               images while Chrome and Edge rendered sharp.
@@ -157,7 +157,7 @@ function SSMultiBrowser() {
           </article>
 
           <article>
-            <h4>4) Form Validation — Divergent Feedback</h4>
+            <h4>4) Form Validation  Divergent Feedback</h4>
             <p>
               <strong>What happened:</strong> Chrome showed inline validation,
               Safari displayed a modal alert, Edge ignored the rule.
@@ -172,7 +172,7 @@ function SSMultiBrowser() {
         </section>
       </CourseContent>
 
-      {/* Prasn Uttar (QAContent) — always included */}
+      {/* Prasn Uttar (QAContent)  always included */}
       <PrsnUttar
         id="qa-multi-browser"
         heading="Multi-Browser Screenshots"
@@ -181,7 +181,7 @@ function SSMultiBrowser() {
           {
             question: "What is a multi-browser issue?",
             answer:
-              "It’s when the same feature behaves differently across browsers—whether rendering, styling, or interaction.",
+              "It’s when the same feature behaves differently across browserswhether rendering, styling, or interaction.",
           },
           {
             question: "How should I capture them?",
@@ -201,7 +201,7 @@ function SSMultiBrowser() {
           {
             question: "How do these screenshots help long-term?",
             answer:
-              "They serve as regression evidence—teams can confirm fixes across all browsers during future releases.",
+              "They serve as regression evidenceteams can confirm fixes across all browsers during future releases.",
           },
         ]}
       />

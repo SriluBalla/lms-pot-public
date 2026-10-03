@@ -20,7 +20,7 @@ function BlastRadiusDependencies() {
         <section aria-labelledby="retest-blast-radius">
           <p>
             Even when a fix is stable, there is a surrounding zone of risk.
-            Software rarely changes in isolation — it can ripple into{" "}
+            Software rarely changes in isolation  it can ripple into{" "}
             <strong>upstream dependencies</strong>
             (features this fix relies on), <strong>
               downstream consumers
@@ -71,7 +71,7 @@ function BlastRadiusDependencies() {
           </ul>
 
           <Callout type="tip" title="Test the blast radius">
-            Most regressions do not appear on the exact fix line — they surface
+            Most regressions do not appear on the exact fix line  they surface
             in surrounding paths. Targeted blast-radius checks reduce surprise
             production incidents.
           </Callout>
@@ -139,14 +139,14 @@ function BlastRadiusDependencies() {
         </p>
         <p>
           Within a week, customers began reporting failures in checkout sessions
-          — carts were being cleared unexpectedly after login. Investigation
+           carts were being cleared unexpectedly after login. Investigation
           showed that the login patch changed how session tokens were refreshed,
           which directly impacted checkout (a{" "}
           <strong>downstream dependency</strong>).
         </p>
         <Callout type="warning" title="Lesson learned">
           Testing only the “fix” is not enough. Every change has upstream,
-          downstream, and adjacent ripple effects — and they must be validated
+          downstream, and adjacent ripple effects  and they must be validated
           before closure.
         </Callout>
       </CourseContent>

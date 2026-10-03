@@ -91,7 +91,7 @@ function SSAccessibility() {
         </section>
       </CourseContent>
 
-      {/* Examples (h3, examples) — mini case studies */}
+      {/* Examples (h3, examples)  mini case studies */}
       <CourseContent
         colorClass="examples"
         heading="Examples for Accessibility screenshots"
@@ -102,7 +102,7 @@ function SSAccessibility() {
       >
         <section aria-labelledby="ss-accessibility-examples">
           <article>
-            <h4>1) Missing alt text — product gallery</h4>
+            <h4>1) Missing alt text  product gallery</h4>
             <p>
               <strong>What happened:</strong> Images were announced as “graphic”
               with no description in a product carousel.{" "}
@@ -114,7 +114,7 @@ function SSAccessibility() {
           </article>
 
           <article>
-            <h4>2) Keyboard trap — modal dialog</h4>
+            <h4>2) Keyboard trap  modal dialog</h4>
             <p>
               <strong>What happened:</strong> Focus entered a modal and could
               not escape with <kbd>Esc</kbd> or tabbing to the close button.{" "}
@@ -127,7 +127,7 @@ function SSAccessibility() {
           </article>
 
           <article>
-            <h4>3) Contrast failure — primary button in high contrast</h4>
+            <h4>3) Contrast failure  primary button in high contrast</h4>
             <p>
               <strong>What happened:</strong> In forced-colors mode, button text
               blended into the background. <strong>What was captured:</strong>{" "}
@@ -139,7 +139,7 @@ function SSAccessibility() {
           </article>
 
           <article>
-            <h4>4) Ambiguous status — color alone</h4>
+            <h4>4) Ambiguous status  color alone</h4>
             <p>
               <strong>What happened:</strong> Red/green status chips looked
               identical in a color-vision simulator.{" "}
@@ -151,7 +151,7 @@ function SSAccessibility() {
           </article>
 
           <article>
-            <h4>5) Form fields — missing labels</h4>
+            <h4>5) Form fields  missing labels</h4>
             <p>
               <strong>What happened:</strong> Screen reader announced fields as
               “edit text” with no context. <strong>What was captured:</strong>{" "}
@@ -164,7 +164,7 @@ function SSAccessibility() {
         </section>
       </CourseContent>
 
-      {/* QAContent — heading is topic only; component auto-prefixes */}
+      {/* QAContent  heading is topic only; component auto-prefixes */}
       <PrsnUttar
         id="qa-accessibility"
         heading="Accessibility Screenshots"

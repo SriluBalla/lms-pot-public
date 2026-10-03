@@ -32,7 +32,7 @@ function TierOneSingleApp() {
             <p className="lead-text">
               <strong>The Software Tells the Truth.</strong> For startups and single-application 
               systems, requirements change daily and Jira tickets rarely match the code. The POT 
-              does not validate paper assumptions—we get into the running software, APIs, database, 
+              does not validate paper assumptionswe get into the running software, APIs, database, 
               and source code to discover how the product actually behaves and where contradictions exist.
             </p>
           </CourseContent>

@@ -80,7 +80,7 @@ function IntroData() {
         <p>
           Screenshots are helpful for showing{" "}
           <strong>what happened visually</strong>, but they should never be the{" "}
-          <strong>only</strong> source of test data. A screenshot is an image —
+          <strong>only</strong> source of test data. A screenshot is an image 
           it cannot be copied, searched, or pasted into tools. Relying on
           screenshots alone forces developers to guess or manually retype data,
           which introduces mistakes and not to mention the wasted time.
@@ -102,7 +102,7 @@ function IntroData() {
         accessors={["col1", "col2"]}
         rows={[
           {
-            col1: "Developer has to read and retype a long URL from an image — prone to typos.",
+            col1: "Developer has to read and retype a long URL from an image  prone to typos.",
             col2: "URL is provided as text; developer can copy-paste it directly.",
           },
           {
@@ -111,7 +111,7 @@ function IntroData() {
           },
           {
             col1: "Time wasted in back-and-forth to confirm the correct value.",
-            col2: "No confusion — text + screenshot together tell the full story.",
+            col2: "No confusion  text + screenshot together tell the full story.",
           },
         ]}
       />
@@ -148,7 +148,7 @@ function IntroData() {
           },
           {
             col1: "Screenshots Only",
-            col2: "Not machine-readable — error-prone and inefficient.",
+            col2: "Not machine-readable  error-prone and inefficient.",
           },
           {
             col1: "Non-standard Reports",

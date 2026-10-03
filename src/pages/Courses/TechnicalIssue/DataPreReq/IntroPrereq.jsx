@@ -65,8 +65,8 @@ function IntroPreReq() {
         </ul>
 
         <p>
-          By treating prerequisites as first-class citizens — clear, referenced,
-          and reusable — you eliminate guesswork, preserve knowledge, and speed
+          By treating prerequisites as first-class citizens  clear, referenced,
+          and reusable  you eliminate guesswork, preserve knowledge, and speed
           up both initial testing and re-testing.
         </p>
 
@@ -140,7 +140,7 @@ If password rotation required, user is sent to /force-reset ONCE, then proceeds 
           },
           {
             col1: "Use vague descriptions like 'Have a valid account'.",
-            col2: "‘Valid’ is ambiguous — does it mean admin, standard user, premium customer, or expired trial? Ambiguity forces developers to guess, leading to inconsistent reproduction and delays.",
+            col2: "‘Valid’ is ambiguous  does it mean admin, standard user, premium customer, or expired trial? Ambiguity forces developers to guess, leading to inconsistent reproduction and delays.",
           },
           {
             col1: "Skip documenting environment differences.",

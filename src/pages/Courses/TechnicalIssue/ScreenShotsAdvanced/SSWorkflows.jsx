@@ -164,10 +164,10 @@ function SSWorkflowCollage() {
         </section>
       </CourseContent>
 
-      {/* Examples — Mini Case Studies */}
+      {/* Examples  Mini Case Studies */}
       <CourseContent
         colorClass="examples"
-        heading="Examples — Mini Case Studies for Workflow Collages"
+        heading="Examples  Mini Case Studies for Workflow Collages"
         headingLevel="h3"
         id="ss-workflow-examples"
         imageSrc={`images/lms/issue/screenshot/SS-Annotated.png`}
@@ -175,7 +175,7 @@ function SSWorkflowCollage() {
       >
         <section aria-labelledby="ss-workflow-examples">
           <article>
-            <h4>1) Tax Mismatch — Admin Config → ETL → DB → Checkout UI</h4>
+            <h4>1) Tax Mismatch  Admin Config → ETL → DB → Checkout UI</h4>
             <p>
               <strong>What happened:</strong> Customers are charged 10% tax in
               checkout, while the business expects 7% for the region.
@@ -197,7 +197,7 @@ function SSWorkflowCollage() {
           </article>
 
           <article>
-            <h4>2) SSO Loop — IdP Config → OIDC Logs → App Error</h4>
+            <h4>2) SSO Loop  IdP Config → OIDC Logs → App Error</h4>
             <p>
               <strong>What happened:</strong> Users bounce between the IdP and
               the app with a generic sign-in error.
@@ -218,7 +218,7 @@ function SSWorkflowCollage() {
 
           <article>
             <h4>
-              3) Permission Drift — Admin Role Grant → Audit Log → Portal
+              3) Permission Drift  Admin Role Grant → Audit Log → Portal
               Controls
             </h4>
             <p>
@@ -241,7 +241,7 @@ function SSWorkflowCollage() {
 
           <article>
             <h4>
-              4) Localization Regression — Language Switch → Reload → Mixed
+              4) Localization Regression  Language Switch → Reload → Mixed
               Locale
             </h4>
             <p>
@@ -263,7 +263,7 @@ function SSWorkflowCollage() {
 
           <article>
             <h4>
-              5) Mobile Sync Conflict — Offline Edit → Reconnect → Merge Failure
+              5) Mobile Sync Conflict  Offline Edit → Reconnect → Merge Failure
             </h4>
             <p>
               <strong>What happened:</strong> A field edited offline is lost
@@ -285,7 +285,7 @@ function SSWorkflowCollage() {
         </section>
       </CourseContent>
 
-      {/* Drawbacks — full section since we have >5 distinct points */}
+      {/* Drawbacks  full section since we have >5 distinct points */}
       <CourseContent
         imageSrc={`images/lms/issue/screenshot/Wfl-Bad.png`}
         imageAlt="Annotated collage Drawbacks"
@@ -328,10 +328,10 @@ function SSWorkflowCollage() {
         </section>
       </CourseContent>
 
-      {/* Checklist — full section with >5 points (Yellow) */}
+      {/* Checklist  full section with >5 points (Yellow) */}
       <CourseContent
         colorClass="check-list"
-        heading="Checklist — Before You Attach"
+        heading="Checklist  Before You Attach"
         headingLevel="h4"
         id="ss-workflow-checklist"
       >
@@ -369,7 +369,7 @@ function SSWorkflowCollage() {
         </section>
       </CourseContent>
 
-      {/* QA Content — Prasn Uttar (always last, didactic) */}
+      {/* QA Content  Prasn Uttar (always last, didactic) */}
       <PrsnUttar
         heading="Workflow Collage"
         id="qa-workflow"
@@ -388,7 +388,7 @@ function SSWorkflowCollage() {
           {
             question: "What should my annotation strategy be?",
             answer:
-              "Annotate for intent. Use short labels that capture causal links (e.g., Config sets tax=7%, ETL ran at 02:00 UTC, DB shows 7%, UI renders 10%). Avoid long text inside images—keep detailed reasoning in the issue body.",
+              "Annotate for intent. Use short labels that capture causal links (e.g., Config sets tax=7%, ETL ran at 02:00 UTC, DB shows 7%, UI renders 10%). Avoid long text inside imageskeep detailed reasoning in the issue body.",
           },
           {
             question: "What if my flow is time-dependent (e.g., nightly sync)?",
@@ -415,7 +415,7 @@ function SSWorkflowCollage() {
             question:
               "How do I protect privacy while keeping the capture useful?",
             answer:
-              "Redact tokens, emails, and PII. Keep structural markers—table names, columns, IDs—so developers can reproduce. If you blur values, add a label indicating the field type to preserve meaning.",
+              "Redact tokens, emails, and PII. Keep structural markerstable names, columns, IDsso developers can reproduce. If you blur values, add a label indicating the field type to preserve meaning.",
           },
           {
             question: "What file naming scheme helps reviewers?",

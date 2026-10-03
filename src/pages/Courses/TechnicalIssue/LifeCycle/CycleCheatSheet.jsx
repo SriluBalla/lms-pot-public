@@ -34,8 +34,8 @@ function IssueLifeCycleCheatSheet() {
             <p>
               The issue life cycle provides a clear, standardized framework for
               managing defects in software development. By moving an issue
-              through a defined set of stages—from its initial reporting in the
-              New status to its final resolution as Closed—teams ensure that no
+              through a defined set of stagesfrom its initial reporting in the
+              New status to its final resolution as Closedteams ensure that no
               problem is overlooked. This systematic approach enhances
               communication, clarifies accountability, and allows teams to
               prioritize work based on business impact. While the specific names

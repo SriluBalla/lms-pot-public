@@ -116,7 +116,7 @@ const CheckCaseKB = () => {
             imgAlt="Software Product Life Cycle"
             colorClass="check-course"
           >
-            <p> The Software Product Life Cycle (SPLC) represents the developmental journey of a product from its initial conceptualization through to its eventual retirement or migration. Regardless of the entry point, a Product Owner in Test (POT) must prioritize the acquisition of high-fidelity inputs—such as logic models, technical contracts, or production telemetry—to ensure they can proactively protect the system's "Golden Path" and maintain a shared understanding of success across the team. </p>
+            <p> The Software Product Life Cycle (SPLC) represents the developmental journey of a product from its initial conceptualization through to its eventual retirement or migration. Regardless of the entry point, a Product Owner in Test (POT) must prioritize the acquisition of high-fidelity inputssuch as logic models, technical contracts, or production telemetryto ensure they can proactively protect the system's "Golden Path" and maintain a shared understanding of success across the team. </p>
           </HeroSimple>
 
         </div>

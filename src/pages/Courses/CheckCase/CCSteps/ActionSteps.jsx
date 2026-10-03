@@ -40,7 +40,7 @@ function ActionSteps() {
         <p>
           In the POT framework, we move away from "to-do lists" and toward
           <strong> Functional Contracts</strong>. Action Steps and Expected Results
-          are the heartbeat of a Check Case—they are inseparable. Every action must
+          are the heartbeat of a Check Casethey are inseparable. Every action must
           trigger an observable system response. If an action has no result, it is noise.
         </p>
       </CourseContent>
@@ -54,8 +54,8 @@ function ActionSteps() {
         <section>
           <p>
             A clear name defines the identity of a check case, but the <strong> Action Steps </strong>
-            define the executable path. These steps act as the definitive guide for anyone—human
-            or machine—to execute a check case. Clear, concise steps
+            define the executable path. These steps act as the definitive guide for anyonehuman
+            or machineto execute a check case. Clear, concise steps
             ensure that the product is measured against a consistent yardstick every time.
           </p>
 
@@ -171,7 +171,7 @@ function ActionSteps() {
         id="recommended-check-steps"
       >
         <section id="check-steps-guidance">
-          <h3>Steps — Make Them Executable</h3>
+          <h3>Steps  Make Them Executable</h3>
 
           <p>
             <strong>
@@ -264,12 +264,12 @@ function ActionSteps() {
           {
             question: "What does it mean for a step to be 'Atomic'?",
             answer:
-              "An atomic step represents a single interaction—one click, one type, or one selection. This makes the check easier to debug, more precise for automation engineers to script, and eliminates any ambiguity for the executor."
+              "An atomic step represents a single interactionone click, one type, or one selection. This makes the check easier to debug, more precise for automation engineers to script, and eliminates any ambiguity for the executor."
           },
           {
             question: "How do well-written action steps eliminate 'Tribal Knowledge'?",
             answer:
-              "By using exact UI labels (e.g., 'Click button Save') instead of generic instructions (e.g., 'Submit the form'), you ensure that anyone—even a person who has never seen the application—can execute the check with 100% accuracy."
+              "By using exact UI labels (e.g., 'Click button Save') instead of generic instructions (e.g., 'Submit the form'), you ensure that anyoneeven a person who has never seen the applicationcan execute the check with 100% accuracy."
           },
           {
             question: "Why do we use the 'Type-First' nomenclature in steps?",

@@ -17,7 +17,7 @@ function CCPrereq() {
                 <p>
                     In a Check Case, there is <strong>no room for prerequisites</strong>. 
                     In traditional testing, prerequisites act as a <strong>dead end</strong> for the executor. 
-                    Even an experienced tester is often blocked by a "hidden assumption"—a requirement 
+                    Even an experienced tester is often blocked by a "hidden assumption"a requirement 
                     that was true when the case was written but has since expired or changed.
                 </p>
                 <p>

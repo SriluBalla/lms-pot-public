@@ -15,7 +15,7 @@ function StoryBagging() {
       >
         <p>
           Self-checkout systems in grocery stores are infamous for shouting
-          <strong>“Unexpected item in bagging area”</strong> — even when nothing
+          <strong>“Unexpected item in bagging area”</strong>  even when nothing
           is there except a banana or the customer’s hand.
         </p>
 
@@ -44,7 +44,7 @@ function StoryBagging() {
             </li>
             <li>
               Test with <strong>actual end-user behavior</strong> (bags, hands,
-              light items) — not just lab data.
+              light items)  not just lab data.
             </li>
             <li>
               Remember: <strong>annoyed users = failed functionality</strong>,

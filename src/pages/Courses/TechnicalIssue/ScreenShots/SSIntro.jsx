@@ -7,11 +7,11 @@ import { memo } from "react";
 function ScreenshotsIntro() {
   return (
     <>
-      {/* Screenshots — Intro (h1) */}
+      {/* Screenshots  Intro (h1) */}
       <CourseContent
         id="screenshots-intro"
         dataTestId="screenshots-intro"
-        ariaLabel="Screenshots — page introduction"
+        ariaLabel="Screenshots  page introduction"
         imageSrc={`images/lms/issue/screenshot/Screenshot.png`}
         imageAlt="Screenshots"
       >
@@ -19,7 +19,7 @@ function ScreenshotsIntro() {
           <p>
             Screenshots are the most common and effective form of{" "}
             <strong>issue evidence</strong>. A single clear image can capture
-            what words often struggle to explain—showing the{" "}
+            what words often struggle to explainshowing the{" "}
             <strong>problem</strong>, its <strong>context</strong>, and its{" "}
             <strong>impact</strong> instantly.
           </p>
@@ -50,7 +50,7 @@ function ScreenshotsIntro() {
 
           <p>
             Screenshots reduce ambiguity, shorten back-and-forth, and give every
-            team member—tester, developer, or product owner—a shared view of the
+            team membertester, developer, or product ownera shared view of the
             problem. In many cases,{" "}
             <strong>
               one screenshot can replace paragraphs of explanation
@@ -61,7 +61,7 @@ function ScreenshotsIntro() {
 
           <Callout type="note" title="Picture speaks a thousand words">
             <p>
-              —so does a <strong>screenshot</strong> for an issue. Where written
+              so does a <strong>screenshot</strong> for an issue. Where written
               descriptions can become vague, misunderstood, or incomplete, a
               screenshot provides <strong>immediate clarity</strong>.
             </p>
@@ -97,13 +97,13 @@ function ScreenshotsIntro() {
               <strong>Creates an objective record:</strong> A screenshot freezes
               what was seen, where it occurred, and when it happened. This
               becomes a reference point that survives environment resets, code
-              changes, or shifting memory—useful for audits, compliance, and
+              changes, or shifting memoryuseful for audits, compliance, and
               regression tracking later.
             </li>
           </ul>
           <p>
             Screenshots work as clear, verifiable evidence. They reduce
-            confusion, speed up investigation, and preserve context—often saving
+            confusion, speed up investigation, and preserve contextoften saving
             significant time and effort on the path to resolution.
           </p>
         </section>
@@ -326,7 +326,7 @@ function ScreenshotsIntro() {
           {
             question: "What is a good caption format inside the ticket?",
             answer:
-              "Short and explicit: “Screenshot B — Cart Summary after applying SAVE10; subtotal unchanged; expected discount missing.” Keep captions near the referenced step.",
+              "Short and explicit: “Screenshot B  Cart Summary after applying SAVE10; subtotal unchanged; expected discount missing.” Keep captions near the referenced step.",
           },
           {
             question: "How do I compare Before vs After effectively?",

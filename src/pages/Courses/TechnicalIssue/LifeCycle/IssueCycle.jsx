@@ -98,7 +98,7 @@ function IssueLifeCycle() {
           </p>
 
           <p>
-            <strong>Discovery:</strong> An issue can be discovered by anyone—a
+            <strong>Discovery:</strong> An issue can be discovered by anyonea
             software tester, a developer, or even an end-user during a beta
             test. The key is that a discrepancy between expected and actual
             behavior has been found.

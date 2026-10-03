@@ -119,7 +119,7 @@ function DataCheatsheet() {
             {
               question: "What’s the golden rule for data and prerequisites?",
               answer:
-                "Keep them in one place — either within the ticket or a linked wiki. A single, well-documented source saves time, avoids confusion, and supports long-term knowledge preservation.",
+                "Keep them in one place  either within the ticket or a linked wiki. A single, well-documented source saves time, avoids confusion, and supports long-term knowledge preservation.",
             },
           ]}
         />

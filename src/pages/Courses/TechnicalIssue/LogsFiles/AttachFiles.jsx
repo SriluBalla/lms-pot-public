@@ -13,7 +13,7 @@ function AttachFiles() {
       <CourseContent
         imageSrc={`images/lms/issue/fileslogs/SS-Attach.png`}
         imageAlt="Attaching files and artifacts to issues"
-        heading="Attaching Files to Issues — What & When"
+        heading="Attaching Files to Issues  What & When"
         id="attaching-files-to-issues"
       >
         <section aria-labelledby="attaching-files-to-issues">
@@ -33,7 +33,7 @@ function AttachFiles() {
           </p>
           <p>
             Attaching the right files transforms a vague report into{" "}
-            <strong>actionable, traceable proof</strong>—cutting triage time and
+            <strong>actionable, traceable proof</strong>cutting triage time and
             making fixes safer.
           </p>
         </section>
@@ -139,12 +139,12 @@ function AttachFiles() {
           {
             a: "Browser Console",
             b: "DevTools → Console → Right-click → Save as… (or copy with stacks)",
-            c: "console.log — include first failure after page load",
+            c: "console.log  include first failure after page load",
           },
           {
             a: "Network HAR",
             b: "DevTools → Network → Reproduce → Right-click → Save all as HAR (with content)",
-            c: "payment_failure.har — captures req/resp, headers, timing",
+            c: "payment_failure.har  captures req/resp, headers, timing",
           },
           {
             a: "API Req/Resp",
@@ -164,7 +164,7 @@ function AttachFiles() {
           {
             a: "Config / Env",
             b: "Share relevant snippet/diff only (no secrets)",
-            c: "config.diff.txt — highlight changed flags/URLs",
+            c: "config.diff.txt  highlight changed flags/URLs",
           },
           {
             a: "DB Snapshot / Query",
@@ -339,7 +339,7 @@ function AttachFiles() {
         </ul>
       </CourseContent>
 
-      {/* Prasna Uttar — learning dialogue */}
+      {/* Prasna Uttar  learning dialogue */}
       <PrsnUttar
       heading="Attaching Files and Logs to Issues"
         id="attach-files-qa"

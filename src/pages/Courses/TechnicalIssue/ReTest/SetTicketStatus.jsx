@@ -23,7 +23,7 @@ function SetTicketStatus() {
         <section aria-labelledby="set-ticket-status">
           <p>
             Setting the right ticket status during retesting is not just an
-            administrative step — it’s a signal of product health, team
+            administrative step  it’s a signal of product health, team
             accountability, and release readiness. Each scenario in regression
             handling requires a disciplined choice: whether to re-open, keep in
             testing, mark fixed, or leave open for linked regressions. Clear,
@@ -236,7 +236,7 @@ function SetTicketStatus() {
               <strong>“Still failing”</strong>
               or <strong>“Not Fixed”</strong> on their own. Without fresh,
               time-stamped artifacts, there is no proof the retest occurred.
-              Always attach updated evidence — screenshots, logs, or videos — so
+              Always attach updated evidence  screenshots, logs, or videos  so
               the audit trail is clear, reproducible, and defensible months
               later.
             </p>
@@ -309,7 +309,7 @@ function SetTicketStatus() {
             <strong>In Testing</strong>, and the change escalated to both the
             developer and the Product Owner (or POT) for review. The decision on
             whether the new behavior is acceptable belongs to product leadership
-            — not to the individual tester. Product knowledge, organizational
+             not to the individual tester. Product knowledge, organizational
             context, and software practice standards must guide the call.
           </p>
 
@@ -463,7 +463,7 @@ function SetTicketStatus() {
           {
             question: "What evidence should always be attached?",
             answer:
-              "Screenshots, logs, videos, or queries captured at the moment of verification — paired with clear retest notes.",
+              "Screenshots, logs, videos, or queries captured at the moment of verification  paired with clear retest notes.",
           },
           {
             question: "Why is evidence required if the fix works?",

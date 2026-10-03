@@ -63,7 +63,7 @@ function TerminologyEvolution() {
             Automation is a powerful tool, but it only executes tasks as instructed by a human. Automation cannot perform testing on its own; it can only **check** for the specific state of the system the code was written for.
           </p>
           <p>
-            Therefore, all automated processes—Unit Tests, Integration Tests, End-to-End Tests—should be accurately referred to as **Automated Checking**.
+            Therefore, all automated processesUnit Tests, Integration Tests, End-to-End Testsshould be accurately referred to as **Automated Checking**.
           </p>
         </section>
 

@@ -241,7 +241,7 @@ function IssueVerifiedReady() {
       </CourseContent>
 
       <PrsnUttar
-        heading="In Production / Closed — Q&A"
+        heading="In Production / Closed  Q&A"
         headingLevel="h2"
         id="issue-in-production-closed-qa"
         data-testid="issue-in-production-closed-qa"
@@ -383,10 +383,10 @@ function IssueVerifiedReady() {
                 Do not reopen without new evidence tied to the current build.
               </li>
               <li>
-                Do not remove the prior context—append; don’t overwrite history.
+                Do not remove the prior contextappend; don’t overwrite history.
               </li>
               <li>
-                Do not reassign without an owner—set clear ownership and next
+                Do not reassign without an ownerset clear ownership and next
                 action before leaving the ticket.
               </li>
               <li>
@@ -399,7 +399,7 @@ function IssueVerifiedReady() {
       </CourseContent>
 
       <PrsnUttar
-        heading="Reopened — Q&A"
+        heading="Reopened  Q&A"
         headingLevel="h2"
         id="issue-reopened-qa"
         data-testid="issue-reopened-qa"

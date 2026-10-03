@@ -138,7 +138,7 @@ function Localization() {
         </section>
       </CourseContent>
 
-      {/* Examples (h3, examples) — mini case studies */}
+      {/* Examples (h3, examples)  mini case studies */}
       <CourseContent
         imageSrc={`images/lms/issue/screenshot/L-Examples.png`}
         imageAlt="Localization sample examples"
@@ -149,7 +149,7 @@ function Localization() {
       >
         <section aria-labelledby="l10n-examples">
           <article>
-            <h4>1) Truncated button — French checkout</h4>
+            <h4>1) Truncated button  French checkout</h4>
             <p>
               <strong>What happened:</strong> <code>fr-FR</code> button shows{" "}
               <code>Checko…</code> instead of <code>Payer</code>.{" "}
@@ -161,7 +161,7 @@ function Localization() {
           </article>
 
           <article>
-            <h4>2) Incorrect date format — German orders</h4>
+            <h4>2) Incorrect date format  German orders</h4>
             <p>
               <strong>What happened:</strong> <code>de-DE</code> displayed{" "}
               <code>MM/DD/YYYY</code> instead of <code>DD.MM.YYYY</code>.{" "}
@@ -173,7 +173,7 @@ function Localization() {
           </article>
 
           <article>
-            <h4>3) RTL layout break — Arabic nav</h4>
+            <h4>3) RTL layout break  Arabic nav</h4>
             <p>
               <strong>What happened:</strong> <code>ar-SA</code> navbar stayed
               left-aligned; chevrons pointed the wrong way.{" "}
@@ -185,7 +185,7 @@ function Localization() {
           </article>
 
           <article>
-            <h4>4) Currency symbol & placement — Japanese pricing</h4>
+            <h4>4) Currency symbol & placement  Japanese pricing</h4>
             <p>
               <strong>What happened:</strong> Shown as <code>$100 JPY</code>{" "}
               instead of <code>¥100</code>. <strong>What was captured:</strong>{" "}
@@ -196,7 +196,7 @@ function Localization() {
           </article>
 
           <article>
-            <h4>5) Missing translation — Spanish settings</h4>
+            <h4>5) Missing translation  Spanish settings</h4>
             <p>
               <strong>What happened:</strong> One menu item remained in English
               for <code>es-MX</code>. <strong>What was captured:</strong> Menu
@@ -208,7 +208,7 @@ function Localization() {
         </section>
       </CourseContent>
 
-      {/* Drawbacks (h4, drawback) — topic-unique pitfalls */}
+      {/* Drawbacks (h4, drawback)  topic-unique pitfalls */}
       <CourseContent
         heading="Drawbacks for Localization and Internationalization screenshots"
         headingLevel="h4"
@@ -223,7 +223,7 @@ function Localization() {
             </li>
             <li>
               <strong>No baseline:</strong> Only showing the broken locale
-              forces guesswork—include a reference (usually English).
+              forces guessworkinclude a reference (usually English).
             </li>
             <li>
               <strong>Missing markers:</strong> No locale tag or environment
@@ -282,7 +282,7 @@ function Localization() {
         </section>
       </CourseContent>
 
-      {/* QAContent — heading is topic only; component auto-prefixes */}
+      {/* QAContent  heading is topic only; component auto-prefixes */}
       <PrsnUttar
         heading="Localization and Internationalization Screenshots"
         id="l10n-qacontent"

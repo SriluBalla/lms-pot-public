@@ -15,7 +15,7 @@ function SSAdvancedIntro() {
             <strong>Advanced screenshots</strong> go beyond basic capture and
             highlighting. They help communicate{" "}
             <strong>complex scenarios</strong>
-            —multi-page flows, browser-specific issues, cross-application
+            multi-page flows, browser-specific issues, cross-application
             dependencies, dynamic transitions, mobile breakpoints, and
             localization quirks. When a single static image can’t tell the full
             story, advanced techniques provide a clear, navigable narrative for

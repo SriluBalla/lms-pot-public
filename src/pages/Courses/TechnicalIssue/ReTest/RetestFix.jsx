@@ -30,8 +30,8 @@ function RetestFix() {
             A fix that “seems to work” without evidence is nothing more than
             opinion. Six months later, no one will remember what was tested,
             what data was used, or why the ticket was marked fixed. By capturing
-            proof — screenshots, short videos, API requests/responses, database
-            queries, or logs (with sensitive data redacted) — the tester creates
+            proof  screenshots, short videos, API requests/responses, database
+            queries, or logs (with sensitive data redacted)  the tester creates
             a durable record. This transforms a pass/fail decision into a
             verifiable artifact, allowing future reviewers, auditors, or new
             team members to trust the sign-off without question.
@@ -123,7 +123,7 @@ function RetestFix() {
         </p>
         <p>
           The tester re-ran the export, saw the CSV open fine, and marked the
-          ticket <strong>Fixed</strong> — but did not attach any evidence.
+          ticket <strong>Fixed</strong>  but did not attach any evidence.
         </p>
         <p>
           Two releases later, another tester reviewed the ticket during a
@@ -136,7 +136,7 @@ function RetestFix() {
 
         <Callout type="info" title="Lesson learned">
           Without artifacts, every retest risks becoming invisible. Evidence
-          doesn’t just prove the fix today — it preserves confidence tomorrow.
+          doesn’t just prove the fix today  it preserves confidence tomorrow.
         </Callout>
       </CourseContent>
     </>

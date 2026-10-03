@@ -33,7 +33,7 @@ function BureaucraticCICDPipe() {
                 <section aria-labelledby="manual-control-finish-line">
                     <h3>The Anti-Pattern: Manual Control at the Finish Line</h3>
                     <p>
-                        <strong>The Story (Elaborated):</strong> Apex Solutions implements a Continuous Integration/Continuous Delivery (CI/CD) pipeline, successfully automating the testing, building, and staging of code—a key DevOps/Agile tool.
+                        <strong>The Story (Elaborated):</strong> Apex Solutions implements a Continuous Integration/Continuous Delivery (CI/CD) pipeline, successfully automating the testing, building, and staging of codea key DevOps/Agile tool.
                     </p>
                     <p>
                         However, the organization refuses to automate the final deployment step. Every release must still go through a <strong>two-day manual sign-off process</strong> involving four separate department heads (Legal, Marketing, Security, and Operations). These approvers, viewing their job as <strong>Gatekeepers</strong>, often reject the release due to minor, non-critical issues or simply due to slow email response times.

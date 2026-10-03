@@ -54,7 +54,7 @@ function App() {
         />
       </Helmet>
 
-      {/* No basename here — HashRouter handles everything after '#/' */}
+      {/* No basename here  HashRouter handles everything after '#/' */}
       <Router
         future={{
           v7_startTransition: true,

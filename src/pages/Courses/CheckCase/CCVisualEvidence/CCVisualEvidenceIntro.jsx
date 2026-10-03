@@ -21,7 +21,7 @@ function CCVisualEvidenceIntro() {
       >
         <section aria-labelledby="visuals-strategy">
           <p>
-            In traditional testing, a screenshot is often a <strong>reactive artifact</strong>—a piece of evidence captured only after something fails to prove to a developer that a bug exists. In the <strong>Product Owner in Test (POT)</strong> framework, we flip this narrative entirely.
+            In traditional testing, a screenshot is often a <strong>reactive artifact</strong>a piece of evidence captured only after something fails to prove to a developer that a bug exists. In the <strong>Product Owner in Test (POT)</strong> framework, we flip this narrative entirely.
           </p>
 
           <p>
@@ -32,7 +32,7 @@ function CCVisualEvidenceIntro() {
 
           <h3>The Concept of the "Golden State"</h3>
           <p>
-            Think of a Check Case visual as the <strong>"Golden State"</strong>—the approved, high-fidelity version of the product that represents the absolute standard of success. While an issue report focuses on what went wrong, the Check Case visual focuses on what <em>must go right</em>.
+            Think of a Check Case visual as the <strong>"Golden State"</strong>the approved, high-fidelity version of the product that represents the absolute standard of success. While an issue report focuses on what went wrong, the Check Case visual focuses on what <em>must go right</em>.
           </p>
           <p>
             This visual serves as an immutable <strong>source of truth</strong> for dynamic pages that words often struggle to describe. If a layout shifts by even a few pixels, or a color token is slightly off, the visual blueprint makes the discrepancy obvious, even if the system doesn't throw a formal error code.
@@ -44,7 +44,7 @@ function CCVisualEvidenceIntro() {
 
           <h3>Reducing Technical and Cognitive Friction</h3>
           <p>
-            When you integrate high-quality screenshots and clips directly into your test architecture, you aren't just "adding pictures"—you are <strong>optimizing the workflow</strong>:
+            When you integrate high-quality screenshots and clips directly into your test architecture, you aren't just "adding pictures"you are <strong>optimizing the workflow</strong>:
           </p>
           <ul>
             <li>
@@ -64,7 +64,7 @@ function CCVisualEvidenceIntro() {
 
 
           <Callout type="tip" title="The POT Principle of Truth" compact>
-            If the UI does not match the "Golden State" visual, the contract is breached and the state is invalid—regardless of whether an error message is displayed.
+            If the UI does not match the "Golden State" visual, the contract is breached and the state is invalidregardless of whether an error message is displayed.
           </Callout>
         </section>
       </CourseContent>
@@ -158,7 +158,7 @@ function CCVisualEvidenceIntro() {
             question: "What is the risk of documenting a 'Pass' without technical signals like DevTools?",
             answer: (
               <>
-                A UI can look "Correct" while the system is failing silently underneath. Without DevTools or Data Persistence proof, you might miss a <strong>Zombie State</strong>—where the UI shows a success toast, but the Network panel shows a 500 error or the Database remains empty. Including these technical signals ensures your "Pass" is a validation of the entire system, not just the pixels.
+                A UI can look "Correct" while the system is failing silently underneath. Without DevTools or Data Persistence proof, you might miss a <strong>Zombie State</strong>where the UI shows a success toast, but the Network panel shows a 500 error or the Database remains empty. Including these technical signals ensures your "Pass" is a validation of the entire system, not just the pixels.
               </>
             )
           }

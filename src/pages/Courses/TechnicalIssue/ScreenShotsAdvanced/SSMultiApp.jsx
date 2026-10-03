@@ -24,10 +24,10 @@ function SSMultiApp() {
           data-testid="section--multi-app-issues"
         >
           <p>
-            When a defect spans <strong>multiple applications</strong>—for
+            When a defect spans <strong>multiple applications</strong>for
             example an Admin Console, a background{" "}
             <strong>sync service / job</strong>, a <strong>database</strong>,
-            and the <strong>end-user portal</strong>—the only way to avoid
+            and the <strong>end-user portal</strong>the only way to avoid
             guesswork is to capture the entire flow. Your goal is to render the
             system-of-systems visible: show the
             <strong> configuration</strong> that drives behavior, the{" "}
@@ -140,7 +140,7 @@ function SSMultiApp() {
       {/* Examples (h3, Violet) */}
       <CourseContent
         colorClass="examples"
-        heading="Examples — Mini Case Studies"
+        heading="Examples  Mini Case Studies"
         headingLevel="h3"
         id="multi-app-examples"
         data-testid="course-content--multi-app-examples"
@@ -248,7 +248,7 @@ function SSMultiApp() {
           {
             question: "What defines a multi-application issue?",
             answer:
-              "Any defect where behavior spans two or more systems (admin/back office, integration/sync, database, UI). The signal is a mismatch between layers—for example, correct config and DB values but incorrect UI output.",
+              "Any defect where behavior spans two or more systems (admin/back office, integration/sync, database, UI). The signal is a mismatch between layersfor example, correct config and DB values but incorrect UI output.",
           },
           {
             question:
@@ -271,7 +271,7 @@ function SSMultiApp() {
             question:
               "What’s the most common root-cause pattern in multi-app defects?",
             answer:
-              "Stale or partial propagation—e.g., cache not invalidated after admin changes, partial sync failures, or UI relying on outdated tokens/claims. Your evidence should either confirm propagation or pinpoint where it stalled.",
+              "Stale or partial propagatione.g., cache not invalidated after admin changes, partial sync failures, or UI relying on outdated tokens/claims. Your evidence should either confirm propagation or pinpoint where it stalled.",
           },
         ]}
       />

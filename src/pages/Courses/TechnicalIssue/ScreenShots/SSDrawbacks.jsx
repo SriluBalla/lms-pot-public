@@ -33,7 +33,7 @@ function SSDrawback() {
       <CourseContent
         id="pitfall-over-cropping"
         dataTestId="pitfall-over-cropping"
-        ariaLabel="Common Mistakes — over-cropping screenshots"
+        ariaLabel="Common Mistakes  over-cropping screenshots"
         colorClass="drawback"
         heading="Capturing Only the Problem Element for screenshots"
         headingLevel="h3"
@@ -59,7 +59,7 @@ function SSDrawback() {
           </Callout>
           <Callout type="warning" compact>
             Avoid over-zooming that hides where the element lives or cuts off
-            anchors and orientation cues—don’t force reviewers to guess the
+            anchors and orientation cuesdon’t force reviewers to guess the
             screen or module.
           </Callout>
         </section>
@@ -69,7 +69,7 @@ function SSDrawback() {
       <CourseContent
         id="pitfall-cluttered"
         dataTestId="pitfall-cluttered"
-        ariaLabel="Common Mistakes — cluttered screenshots"
+        ariaLabel="Common Mistakes  cluttered screenshots"
         colorClass="drawback"
         heading="Cluttered Screenshot for screenshots"
         headingLevel="h3"
@@ -95,7 +95,7 @@ function SSDrawback() {
               </li>
               <li>
                 <strong>Element</strong>: When a single control/state is the
-                problem—keep nearby labels in frame.
+                problemkeep nearby labels in frame.
               </li>
             </ul>
           </Callout>
@@ -118,7 +118,7 @@ function SSDrawback() {
       <CourseContent
         id="pitfall-low-quality"
         dataTestId="pitfall-low-quality"
-        ariaLabel="Common Mistakes — low-quality screenshots"
+        ariaLabel="Common Mistakes  low-quality screenshots"
         colorClass="drawback"
         heading="Low-Quality Screenshots for screenshots"
         headingLevel="h3"
@@ -150,9 +150,9 @@ function SSDrawback() {
       <CourseContent
         id="highlighting-inconsistent"
         dataTestId="highlighting-inconsistent"
-        ariaLabel="Screenshots — Common Mistake: Inconsistent Highlighting"
+        ariaLabel="Screenshots  Common Mistake: Inconsistent Highlighting"
         colorClass="red"
-        heading="Screenshots — Common Mistake: Inconsistent Highlighting for screenshots"
+        heading="Screenshots  Common Mistake: Inconsistent Highlighting for screenshots"
         headingLevel="h1"
         imageSrc={`images/lms/issue/screenshot/SS-Irrelevant.png`}
         imageAlt="Common Mistake: Inconsistent Highlighting"
@@ -197,9 +197,9 @@ function SSDrawback() {
       <CourseContent
         id="overuse-annotations"
         dataTestId="overuse-annotations"
-        ariaLabel="Screenshots — Common Mistake: Overuse of Annotations"
+        ariaLabel="Screenshots  Common Mistake: Overuse of Annotations"
         colorClass="red"
-        heading="Screenshots — Common Mistake: Overuse of Annotations for screenshots"
+        heading="Screenshots  Common Mistake: Overuse of Annotations for screenshots"
         headingLevel="h2"
         imageSrc={`images/lms/issue/screenshot/SS-Clutt.png`}
         imageAlt="Common Mistake: Overuse of Annotations"
@@ -230,7 +230,7 @@ function SSDrawback() {
 
           <Callout type="warning" compact>
             Keep labels to <strong>3–7 words</strong>. Avoid covering the defect
-            itself—place boxes/labels adjacent so the element remains visible.
+            itselfplace boxes/labels adjacent so the element remains visible.
           </Callout>
         </section>
       </CourseContent>
@@ -239,9 +239,9 @@ function SSDrawback() {
       <CourseContent
         id="file-names-system"
         dataTestId="file-names-system"
-        ariaLabel="Screenshots — Common Mistake: System-Generated File Names"
+        ariaLabel="Screenshots  Common Mistake: System-Generated File Names"
         colorClass="red"
-        heading="Screenshots — Common Mistake: System-Generated File Names for screenshots"
+        heading="Screenshots  Common Mistake: System-Generated File Names for screenshots"
         headingLevel="h2"
         imageSrc={`images/lms/issue/screenshot/SS-Name.png`}
         imageAlt="Common Mistake: System-Generated File Names"
@@ -270,9 +270,9 @@ function SSDrawback() {
       <CourseContent
         id="without-reference"
         dataTestId="without-reference"
-        ariaLabel="Screenshots — Common Mistake: Visuals without reference in description"
+        ariaLabel="Screenshots  Common Mistake: Visuals without reference in description"
         colorClass="red"
-        heading="Screenshots — Common Mistake: Visuals Without Reference in Description for screenshots"
+        heading="Screenshots  Common Mistake: Visuals Without Reference in Description for screenshots"
         headingLevel="h2"
       >
         <section aria-labelledby="without-reference">

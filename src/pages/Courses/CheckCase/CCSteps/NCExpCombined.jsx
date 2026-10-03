@@ -24,7 +24,7 @@ function NCExpCombined() {
                     <p>
                         In the POT framework, Check Case names are strictly focused on <strong>functionality</strong>.
                         Unlike Issue reports, Check Cases do not carry the device or platform in their names.
-                        This is because platforms and devices are non-functional variables—they are swappable,
+                        This is because platforms and devices are non-functional variablesthey are swappable,
                         updatable, and will shift as technology evolves.
                     </p>
 
@@ -32,7 +32,7 @@ function NCExpCombined() {
                         <li>
                             <strong>Focus on Functionality:</strong> Validating a requirement is not our final goal.
                             Our goal is to document the <strong> product truth</strong> at the moment of documentation.
-                            The core logic—how the application processes data or handles a user state—is the
+                            The core logichow the application processes data or handles a user stateis the
                             stable heart of the check.
                         </li>
                         <li>
@@ -53,7 +53,7 @@ function NCExpCombined() {
                         "Pass/Fail" status on a bloated Check Case cannot accurately represent the state
                         of the product. By keeping the Check Case focused strictly on
                         <strong> Functionality</strong>, you ensure that failures are recorded exactly
-                        where they occurred—in the execution record. This preserves the Check Case as a
+                        where they occurredin the execution record. This preserves the Check Case as a
                         clean, durable "Source of Truth" for how the product is designed to behave.
                     </p>
                 </section>

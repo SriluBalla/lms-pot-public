@@ -103,7 +103,7 @@ function CCData() {
                 qaPairs={[
                     {
                         question: "Why can't I just say 'Use AdminUser1' if I know the account is there?",
-                        answer: "That is blind usage. By stating the criteria—such as 'a user with role_id=1'—you establish the functional requirement. This ensures the executor verifies that the system is connecting to the correct source, rather than just clicking through preset data."
+                        answer: "That is blind usage. By stating the criteriasuch as 'a user with role_id=1'you establish the functional requirement. This ensures the executor verifies that the system is connecting to the correct source, rather than just clicking through preset data."
                     },
                     {
                         question: "When should I choose between a SQL query and a Data Sheet?",
