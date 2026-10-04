@@ -61,6 +61,22 @@ const POTKB = () => {
             </p>
           </HeroSimple>
 
+          <HeroSimple
+            heading="The Software Is Unique Every Time"
+            imageHref="#/pot-software-unique"
+            dataTestId="pot-software-unique"
+            imageSrc="images/lms/pot/kb/KB-SoftwareUnique.png"
+            imgAlt="The Software Is Unique Every Time"
+            colorClass="pot-course"
+            onClick={() => handleNavigate("/course-software-unique")}
+          >
+            <p>
+              Software is never mass-produced; every build, configuration, and runtime environment represents 100% continuous design and invention.
+              This chapter breaks down the economic divide between manufacturing reproduction and software creation, exposes the fallacy of interchangeable components,
+              and establishes why true verification begins only after the system settles into working, tangible reality.
+            </p>
+          </HeroSimple>
+
           {/* Module 2: The POT Identity */}
           <HeroSimple
             heading="Introducing Product Owner in Test"

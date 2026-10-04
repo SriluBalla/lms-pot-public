@@ -37,6 +37,7 @@ import CCVisualEvidence from "@courses/CheckCase/CCVisualEvidence/01_CCVisualEvi
 // 🏫 Knowledge Blocks > Product Owner in Test
 import ProductOwnerInTest from "@courses/ProductOwnerInTest/POT_KB.jsx";
 import ManufacturingHistory from "@courses/ProductOwnerInTest/ManufacturingHistory/01_ManufacturingHistory.jsx";
+import SoftwareUnique from "@courses/ProductOwnerInTest/SoftwareUnique/01_SoftwareUnique.jsx";
 
 // 🏫 Knowledge Blocks > Helpers - Copy Paste - SQL, etc.
 import HelperKB from "@courses/Helpers/HelperKB.jsx";
@@ -93,7 +94,7 @@ const routes = [
   // 🏫 Product Owner in Test Knowledge Block
   { path: "/kb-product-owner-test", element: <ProductOwnerInTest /> },
   { path: "/pot-manufacturing-history", element: <ManufacturingHistory /> },
-
+  { path: "/pot-software-unique", element: <SoftwareUnique /> },
 
   // 💼 Consulting Pages
   { path: "/consulting/standard-audit", element: <StandardAudit /> },

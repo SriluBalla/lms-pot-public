@@ -1,6 +1,6 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
-import HeroColumn from "@/components/Course/Columns";
+import Columns from "@/components/Course/Columns";
 import { memo } from "react";
 
 const BASE = import.meta.env.BASE_URL;
@@ -8,7 +8,7 @@ const BASE = import.meta.env.BASE_URL;
 function ElementsOfIssue() {
   return (
     <>
-      <HeroColumn
+      <Columns
         heading="Issue Report Elements"
         columns={[
           {
