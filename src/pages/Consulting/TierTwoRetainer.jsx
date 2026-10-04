@@ -1,7 +1,7 @@
 import React, { memo } from "react";
 import { Link } from "react-router-dom";
 import Layout from "@components/Layout/Layout";
-import PrsnUttar from "@components/course/PrsnUttar";
+// import PrsnUttar from "@components/course/PrsnUttar";
 import "@styles/main.css";
 
 function TierTwoRetainer() {
@@ -287,7 +287,7 @@ function TierTwoRetainer() {
                 Frequently Asked Questions
               </h2>
             </header>
-            <PrsnUttar items={retainerFaq} />
+            {/* <PrsnUttar items={retainerFaq} /> */}
           </section>
 
         </main>
