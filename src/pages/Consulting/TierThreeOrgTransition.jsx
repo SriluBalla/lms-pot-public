@@ -288,7 +288,7 @@ function TierThreeOrgTransition() {
                 Frequently Asked Questions
               </h2>
             </header>
-            <PrsnUttar items={transformationFaq} />
+            {/* <PrsnUttar items={transformationFaq} /> */}
           </section>
 
         </main>
