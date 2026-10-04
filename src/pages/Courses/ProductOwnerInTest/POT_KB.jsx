@@ -14,7 +14,7 @@ const POTKB = () => {
 
   return (
     <Layout
-      title="Product Owner in Test Knowledge Block | Product Owner in Test"
+      title="Product Owner in Test Knowledge Block"
       description="Foundational courses and certifications for the Product Owner in Test (POT) paradigmmoving beyond legacy manufacturing QA toward total software integrity."
       keywords={[
         "Product Owner in Test",
@@ -37,7 +37,7 @@ const POTKB = () => {
           aria-labelledby="knowledge-paths"
         >
           <HeroHeading
-            heading="Product Owner in Test Role and Responsibilities"
+            heading="Product Owner in Test"
             id="product-owner-test-kb"
             dataTestId="heading-product-owner-test-kb"
           />
@@ -47,7 +47,7 @@ const POTKB = () => {
             heading="The Manufacturing History"
             imageHref="#/pot-manufacturing-history"
             dataTestId="pot-manufacturing-history"
-            imageSrc="images/lms/pot/kb/POT-Manufacturing.png"
+            imageSrc="images/lms/pot/kb/KB-Manufacturing.png"
             imgAlt="The Manufacturing History"
             colorClass="pot-course"
             onClick={() => handleNavigate("/course-manufacturing-history")}
