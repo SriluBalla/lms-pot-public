@@ -4,7 +4,7 @@ import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
 import "@styles/main.css";
 import "@styles/Course/Hero.css";
-import "@styles/Course/TOC.css";
+import "@styles/Course/Toc.css";
 import { CCDataAllFiles } from "./01_CCDataAllFiles";
 
 const STICKY_OFFSET = 88;
