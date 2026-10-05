@@ -38,6 +38,7 @@ import CCVisualEvidence from "@courses/CheckCase/CCVisualEvidence/01_CCVisualEvi
 import ProductOwnerInTest from "@courses/ProductOwnerInTest/POT_KB.jsx";
 import ManufacturingHistory from "@courses/ProductOwnerInTest/ManufacturingHistory/01_ManufacturingHistory.jsx";
 import SoftwareUnique from "@courses/ProductOwnerInTest/SoftwareUnique/01_SoftwareUnique.jsx";
+import TestingVsChecking from "@courses/ProductOwnerInTest/TestingVsChecking/01_TestingVsChecking.jsx";
 
 // 🏫 Knowledge Blocks > Helpers - Copy Paste - SQL, etc.
 import HelperKB from "@courses/Helpers/HelperKB.jsx";
@@ -95,6 +96,7 @@ const routes = [
   { path: "/kb-product-owner-test", element: <ProductOwnerInTest /> },
   { path: "/pot-manufacturing-history", element: <ManufacturingHistory /> },
   { path: "/pot-software-unique", element: <SoftwareUnique /> },
+  { path: "/pot-testing-vs-checking", element: <TestingVsChecking /> },
 
   // 💼 Consulting Pages
   { path: "/consulting/standard-audit", element: <StandardAudit /> },

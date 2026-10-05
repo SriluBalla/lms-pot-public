@@ -77,6 +77,20 @@ const POTKB = () => {
             </p>
           </HeroSimple>
 
+          <HeroSimple
+            heading="Checking vs. Testing"
+            imageHref="#/pot-testing-vs-checking"
+            dataTestId="pot-testing-vs-checking"
+            imageSrc="images/lms/pot/kb/KB-CheckvsTest.png"
+            imgAlt="Checking vs. Testing"
+            colorClass="pot-course"
+            onClick={() => handleNavigate("/course-testing-vs-checking")}
+          >
+            <p>
+              Testing is human-centric empirical exploration, while checking is deterministic, algorithmic, and binary. This chapter deconstructs the difference between human exploration and machine assertion, exposes why requirements compliance masks system failure, and reframes bugs as opportunities for structural improvement.
+            </p>
+          </HeroSimple>
+
           {/* Module 2: The POT Identity */}
           <HeroSimple
             heading="Introducing Product Owner in Test"
