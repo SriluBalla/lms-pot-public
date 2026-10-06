@@ -206,24 +206,24 @@ function ThePlannedCheckingReality() {
         heading="The Checking Reality"
         qaPairs={[
           {
-            question: "Q: Why is ninety percent of industry testing categorized as planned checking?",
+            question: "Why is ninety percent of industry testing categorized as planned checking?",
             answer:
-              "A: Because most teams restrict testers to verifying Jira ticket bullet points. Walking down a pre-written list of expected outcomes to confirm a green checkbox is mechanical verification. It validates that code matches what was written down, but it does not explore how the software actually behaves as an integrated entity.",
+              "Because most teams restrict testers to verifying Jira ticket bullet points. Walking down a pre-written list of expected outcomes to confirm a green checkbox is mechanical verification. It validates that code matches what was written down, but it does not explore how the software actually behaves as an integrated entity.",
           },
           {
-            question: "Q: What should testers do when the developer or Product Owner hasn't provided testing instructions?",
+            question: "What should testers do when the developer or Product Owner hasn't provided testing instructions?",
             answer:
-              "A: Explore the software directly. The running product, its APIs, and the database schema are the ultimate source of truth. Testers don't need a script written by others to inspect network payloads, probe edge values, evaluate user friction, or verify data persistence. Testing is discovery, not execution of assigned instructions.",
+              "Explore the software directly. The running product, its APIs, and the database schema are the ultimate source of truth. Testers don't need a script written by others to inspect network payloads, probe edge values, evaluate user friction, or verify data persistence. Testing is discovery, not execution of assigned instructions.",
           },
           {
-            question: "Q: Can automated test runners perform testing?",
+            question: "Can automated test runners perform testing?",
             answer:
-              "A: No. Automated tools execute instructions written by humans. A runner executes deterministic code, evaluates binary assertions, and logs Pass or Fail. Tools lack critical thinking, context, and the ability to notice unstated user friction or visual collapse. Automation checks; only humans test.",
+              "No. Automated tools execute instructions written by humans. A runner executes deterministic code, evaluates binary assertions, and logs Pass or Fail. Tools lack critical thinking, context, and the ability to notice unstated user friction or visual collapse. Automation checks; only humans test.",
           },
           {
-            question: "Q: Does the POT model discard automated checking?",
+            question: "Does the POT model discard automated checking?",
             answer:
-              "A: Not at all. Checking is essential for regression stability. Once human testing explores settled software and confirms how it behaves, that functional truth is codified into a permanent Check Case and handed over to automated runners like Playwright. Checking guards settled ground so humans can explore new territory.",
+              "Not at all. Checking is essential for regression stability. Once human testing explores settled software and confirms how it behaves, that functional truth is codified into a permanent Check Case and handed over to automated runners like Playwright. Checking guards settled ground so humans can explore new territory.",
           },
         ]}
       />

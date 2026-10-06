@@ -43,19 +43,19 @@ function HumanEmpiricalTesting() {
         heading="Probing Human Exploration"
         qaPairs={[
           {
-            question: "Q: If uncovering behaviors cannot be reliably estimated, how is testing planned?",
+            question: "If uncovering behaviors cannot be reliably estimated, how is testing planned?",
             answer:
-              "A: Testing is governed by risk prioritization and timeboxes, not linear ticket estimates. Dedicated exploration windows focus on critical system boundaries like session handoffs, database persistence, and integration seams.",
+              "Testing is governed by risk prioritization and timeboxes, not linear ticket estimates. Dedicated exploration windows focus on critical system boundaries like session handoffs, database persistence, and integration seams.",
           },
           {
-            question: "Q: What is the direct output of human exploration?",
+            question: "What is the direct output of human exploration?",
             answer:
-              "A: The Check Case library. Human testing explores settled software, understands its real behavior, and mints permanent, repeatable Check Cases that document how the product functions.",
+              "The Check Case library. Human testing explores settled software, understands its real behavior, and mints permanent, repeatable Check Cases that document how the product functions.",
           },
           {
-            question: "Q: What happens after a behavior is documented into a Check Case?",
+            question: "What happens after a behavior is documented into a Check Case?",
             answer:
-              "A: It enters the checking pipeline. Once functional truth is verified and codified, it serves as the exact specification for automated runners to guard against regression, freeing the human to explore the next frontier.",
+              "It enters the checking pipeline. Once functional truth is verified and codified, it serves as the exact specification for automated runners to guard against regression, freeing the human to explore the next frontier.",
           },
         ]}
       />

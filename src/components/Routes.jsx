@@ -3,10 +3,14 @@ import Home from "@pages/Home/Index.jsx";
 import NotFound from "@pages/Home/NotFound.jsx";
 
 // About Pages
-import QAStories from "@pages/About/QAStories.jsx";
 import PotManifesto from "@pages/About/Pot-Manifesto.jsx";
 import QAtoPot from "@pages/About/QAtoPot.jsx";
 import Why from "@pages/About/Why.jsx";
+
+// About Pages > Story Pages
+import KBStories from "@pages/Stories/KB-Stories.jsx";
+import DevicesHardwareStories from "@pages/Stories/DevicesHardware/01_DevicesHardwareStories.jsx";
+import IdentitySessionsState from "@pages/Stories/IdentitySessionsState/01_IdentitySessionsStateStories.jsx";
 
 // Public Pages > Footer
 import PrivacyPolicy from "@pages/Home/Footer/PrivacyPolicy.jsx";
@@ -63,12 +67,18 @@ import TierThreeOrgTransition from "@pages/Consulting/TierThreeOrgTransition.jsx
 const routes = [
   // 🌐 Public Pages
   { path: "/", element: <Home /> },
+
   // About Pages
   { path: "/qa-to-pot", element: <QAtoPot /> },
   { path: "/why/*", element: <Why /> },
   { path: "/pot-manifesto", element: <PotManifesto /> },
-  { path: "/qa-stories", element: <QAStories /> },
 
+  // About Pages > Stories Pages
+  { path: "/kb-stories", element: <KBStories /> },
+  { path: "/stories-devices-hardware", element: <DevicesHardwareStories /> },
+  { path: "/stories-identity-sessions-state", element: <IdentitySessionsState /> },
+
+  // Footer Pages
   { path: "/privacy-policy", element: <PrivacyPolicy /> },
   { path: "/terms-conditions", element: <TermsConditions /> },
   { path: "/faq", element: <FAQ /> },

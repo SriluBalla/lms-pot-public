@@ -121,24 +121,24 @@ function RequirementIllusion() {
         heading="The Requirement Illusion"
         qaPairs={[
           {
-            question: "Q: Why do acceptance criteria routinely fail to capture visual and usability defects?",
+            question: "Why do acceptance criteria routinely fail to capture visual and usability defects?",
             answer:
-              "A: Acceptance criteria are written as functional bullet points, not sensory human experiences. A ticket specifies 'Display login button.' It does not account for contrast ratios under sunlight, screen glare on budget monitors, virtual keyboards covering input fields on mobile screens, or cognitive confusion.",
+              "Acceptance criteria are written as functional bullet points, not sensory human experiences. A ticket specifies 'Display login button.' It does not account for contrast ratios under sunlight, screen glare on budget monitors, virtual keyboards covering input fields on mobile screens, or cognitive confusion.",
           },
           {
-            question: "Q: Can something that completely satisfies the written ticket requirement still be a critical bug?",
+            question: "Can something that completely satisfies the written ticket requirement still be a critical bug?",
             answer:
-              "A: Yes. A ticket might explicitly request: 'Allow users to change their password in settings without entering their existing password.' Meeting that requirement produces code that passes every ticket check, but in production, it creates an immediate account-takeover risk on any unattended laptop. Product truth overrides ticket compliance.",
+              "Yes. A ticket might explicitly request: 'Allow users to change their password in settings without entering their existing password.' Meeting that requirement produces code that passes every ticket check, but in production, it creates an immediate account-takeover risk on any unattended laptop. Product truth overrides ticket compliance.",
           },
           {
-            question: "Q: What is a 'Zombie Pass'?",
+            question: "What is a 'Zombie Pass'?",
             answer:
-              "A: A Zombie Pass occurs when an automated check or ticket inspector confirms that a UI success banner appeared, while remaining completely blind to the fact that the backend API returned a 500 error and the database dropped the record. The requirement on the ticket was met, but the software lied to the user.",
+              "A Zombie Pass occurs when an automated check or ticket inspector confirms that a UI success banner appeared, while remaining completely blind to the fact that the backend API returned a 500 error and the database dropped the record. The requirement on the ticket was met, but the software lied to the user.",
           },
           {
-            question: "Q: Who is responsible for checking that the basic ticket requirement was met?",
+            question: "Who is responsible for checking that the basic ticket requirement was met?",
             answer:
-              "A: The developer who wrote the feature. Before declaring code ready, engineering verifies that their implementation meets the stated ticket criteria. The Product Owner in Test explores what happens beyond those paper boundaries—probing edge behaviors, security seams, and data persistence.",
+              "The developer who wrote the feature. Before declaring code ready, engineering verifies that their implementation meets the stated ticket criteria. The Product Owner in Test explores what happens beyond those paper boundaries—probing edge behaviors, security seams, and data persistence.",
           },
         ]}
       />

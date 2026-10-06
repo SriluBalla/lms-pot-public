@@ -35,19 +35,19 @@ function DefectEvolution() {
         heading="Defects as Learning Opportunities"
         qaPairs={[
           {
-            question: "Q: Why are bugs called byproducts rather than the primary goal of testing?",
+            question: "Why are bugs called byproducts rather than the primary goal of testing?",
             answer:
-              "A: Aiming only for bugs produces reactive ticket-counters who stop exploring as soon as an issue is logged. The durable asset of testing is the Check Case library—the verified blueprint of the software. Bugs are simply what falls out during thorough exploration.",
+              "Aiming only for bugs produces reactive ticket-counters who stop exploring as soon as an issue is logged. The durable asset of testing is the Check Case library—the verified blueprint of the software. Bugs are simply what falls out during thorough exploration.",
           },
           {
-            question: "Q: How does a POT communicate issues without sparking defensive arguments?",
+            question: "How does a POT communicate issues without sparking defensive arguments?",
             answer:
-              "A: By presenting objective cause-and-effect evidence across the full stack: UI presentation, network payload, and database record. Issues are presented neutrally as structural insights to harden the product, not as developer mistakes.",
+              "By presenting objective cause-and-effect evidence across the full stack: UI presentation, network payload, and database record. Issues are presented neutrally as structural insights to harden the product, not as developer mistakes.",
           },
           {
-            question: "Q: What happens after an issue is resolved by engineering?",
+            question: "What happens after an issue is resolved by engineering?",
             answer:
-              "A: Once the structural fix settles, the POT updates or authors the permanent Check Case for that path. The verified reality is permanently documented and added to the automated checking suite.",
+              "Once the structural fix settles, the POT updates or authors the permanent Check Case for that path. The verified reality is permanently documented and added to the automated checking suite.",
           },
         ]}
       />

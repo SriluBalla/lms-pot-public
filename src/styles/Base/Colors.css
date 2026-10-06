@@ -92,6 +92,15 @@
   padding: 1rem;
 }
 
+.story-course {
+  background-color: #f4ebfa;
+  border-bottom: 3px solid violet;
+  border-left: 4px solid violet;
+  border-radius: 6px;
+  margin: 0.5rem 0;
+  padding: 1rem;
+}
+
 
 .pro-tip {
   background-color: #f8fafc;
@@ -156,6 +165,12 @@
   --card-accent: #8b5cf6;
   background-color: #f5f3ff;
   border-left: 4px solid #8b5cf6;
+}
+
+.purple-r {
+  --card-accent: #8b5cf6;
+  background-color: #f5f3ff;
+  border-right: 4px solid #8b5cf6;
 }
 
 .violet {

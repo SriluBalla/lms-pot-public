@@ -104,6 +104,9 @@ const Header = () => {
               <NavLink to="/why" className="dropdown-link" onClick={closeAllMenus}>
                 Why?
               </NavLink>
+              <NavLink to="/kb-stories" className="dropdown-link" onClick={closeAllMenus}>
+                Software Stories
+              </NavLink>
             </div>
           </div>
 
