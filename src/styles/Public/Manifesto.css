@@ -112,10 +112,10 @@
 .manifesto-card-header {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: center;
   margin-bottom: 1.25rem;
   border-bottom: 1px solid rgba(0, 0, 0, 0.06);
-  padding-bottom: 0.75rem;
+  padding: 1rem;
 }
 
 .manifesto-back-top {

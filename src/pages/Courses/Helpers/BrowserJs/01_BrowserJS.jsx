@@ -26,12 +26,12 @@ const BrowserJS = () => {
       <div style={{ display: "flex", alignItems: "flex-start" }}>
         <div className="body__outline">
           <div className="main-body">
-            <HeroHeading colorClass="" heading="📘 Browser Console & Javascript" />
+            <HeroHeading colorClass="" heading="🌎 Browser Console & Javascript" />
 
             <div className="course-content-toc">
               <div style={{ width: "250px", marginLeft: "1rem" }}>
                 <TableOfContents
-                  title="📘 Browser Console & Javascript"
+                  title="🌎 Browser Console & Javascript"
                   containerSelector=".body__outline"
                   className="toc"
                   stickyOffset={STICKY_OFFSET}

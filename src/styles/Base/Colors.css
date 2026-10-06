@@ -63,10 +63,6 @@
   border-left: 4px solid #7c3aed;
 }
 
-.guiding-principle {
-  background-color: #f0fdf4;
-  border-left: 4px solid #16a34a;
-}
 
 .helper-course {
   background-color: #f0fdf4;
@@ -156,10 +152,16 @@
   border-left: 4px solid #f97316;
 }
 
-.purple,
-.violet {
+.purple {
+  --card-accent: #8b5cf6;
   background-color: #f5f3ff;
   border-left: 4px solid #8b5cf6;
+}
+
+.violet {
+  --card-accent: #6366f1;
+  background-color: #eef2ff;
+  border-left: 4px solid #6366f1;
 }
 
 .red {

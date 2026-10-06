@@ -1,17 +1,17 @@
 // 🌐 Public Pages
 import Home from "@pages/Home/Index.jsx";
 import NotFound from "@pages/Home/NotFound.jsx";
-import PotManifesto from "@pages/Home/Pot-Manifesto.jsx";
-import QAtoPot from "@pages/Home/QAtoPot.jsx";
-import Why from "@pages/Home/Why.jsx";
+
+// About Pages
+import QAStories from "@pages/About/QAStories.jsx";
+import PotManifesto from "@pages/About/Pot-Manifesto.jsx";
+import QAtoPot from "@pages/About/QAtoPot.jsx";
+import Why from "@pages/About/Why.jsx";
 
 // Public Pages > Footer
 import PrivacyPolicy from "@pages/Home/Footer/PrivacyPolicy.jsx";
 import TermsConditions from "@pages/Home/Footer/TermsConditions.jsx";
 import FAQ from "@pages/Home/Footer/FAQ.jsx";
-
-// 🏫 Knowledge Blocks
-import SampleCourse from "@courses/Sample/01_Sample.jsx";
 
 // 🏫 Knowledge Blocks > Technical Issue Reporting
 import TechnicalIssueKB from "@courses/TechnicalIssue/TechnicalIssueKB.jsx";
@@ -40,6 +40,12 @@ import ManufacturingHistory from "@courses/ProductOwnerInTest/ManufacturingHisto
 import SoftwareUnique from "@courses/ProductOwnerInTest/SoftwareUnique/01_SoftwareUnique.jsx";
 import TestingVsChecking from "@courses/ProductOwnerInTest/TestingVsChecking/01_TestingVsChecking.jsx";
 
+// 🏫 Knowledge Blocks > Testing 360° 
+import ZombiePass from "@pages/Testing/ZombiePass/01_ZombiePass.jsx";
+import NetworkSeam from "@pages/Testing/NetworkSeam/01_NetworkSeam.jsx";
+import DatabaseReality from "@pages/Testing/DatabaseReality/01_DatabaseReality.jsx";
+import IdentitySession from "@pages/Testing/IdentitySession/01_IdentitySession.jsx";
+
 // 🏫 Knowledge Blocks > Helpers - Copy Paste - SQL, etc.
 import HelperKB from "@courses/Helpers/HelperKB.jsx";
 import APIcurl from "@courses/Helpers/APICurl/01_APIcurl.jsx";
@@ -57,9 +63,11 @@ import TierThreeOrgTransition from "@pages/Consulting/TierThreeOrgTransition.jsx
 const routes = [
   // 🌐 Public Pages
   { path: "/", element: <Home /> },
+  // About Pages
   { path: "/qa-to-pot", element: <QAtoPot /> },
   { path: "/why/*", element: <Why /> },
   { path: "/pot-manifesto", element: <PotManifesto /> },
+  { path: "/qa-stories", element: <QAStories /> },
 
   { path: "/privacy-policy", element: <PrivacyPolicy /> },
   { path: "/terms-conditions", element: <TermsConditions /> },
@@ -97,6 +105,12 @@ const routes = [
   { path: "/pot-manufacturing-history", element: <ManufacturingHistory /> },
   { path: "/pot-software-unique", element: <SoftwareUnique /> },
   { path: "/pot-testing-vs-checking", element: <TestingVsChecking /> },
+
+  // 🏫 Testing 360° Knowledge Block
+  { path: "/testing-zombie-pass", element: <ZombiePass /> },
+  { path: "/testing-network-seam", element: <NetworkSeam /> },
+  { path: "/testing-database-reality", element: <DatabaseReality /> },
+  { path: "/testing-identity-session", element: <IdentitySession /> },
 
   // 💼 Consulting Pages
   { path: "/consulting/standard-audit", element: <StandardAudit /> },

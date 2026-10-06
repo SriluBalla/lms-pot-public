@@ -15,6 +15,10 @@ const Footer = () => {
           </span>
         </div>
         <div className="footer-links">
+          <Link to="/kb-helpers" className="footer_link">
+            Helpers
+          </Link>
+          <span className="footer-divider">|</span>
           <Link to="/privacy-policy" className="footer_link">
             Privacy Policy
           </Link>

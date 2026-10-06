@@ -32,7 +32,7 @@ const TechnicalIssueKB = () => {
           aria-labelledby="knowledge-paths"
         >
           <Heading
-            heading="Technical Issue - Knowledge Paths"
+            heading="Technical Issue Reporting"
             id="technical-issue-heading"
             dataTestId="heading-technical-issue"
           />

@@ -26,12 +26,12 @@ const SqlQueries = () => {
       <div style={{ display: "flex", alignItems: "flex-start" }}>
         <div className="body__outline">
           <div className="main-body">
-            <HeroHeading colorClass="" heading="📘 SQL Queries" />
+            <HeroHeading colorClass="" heading="🛢️ SQL Queries" />
 
             <div className="course-content-toc">
               <div style={{ width: "250px", marginLeft: "1rem" }}>
                 <TableOfContents
-                  title="📘 SQL Queries"
+                  title=" SQL Queries"
                   containerSelector=".body__outline"
                   className="toc"
                   stickyOffset={STICKY_OFFSET}

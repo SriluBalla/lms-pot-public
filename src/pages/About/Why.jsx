@@ -28,7 +28,7 @@ const Why = () => {
           aria-labelledby="why-pot-heading"
         >
           <Heading
-            heading="QA Challenges and the Need for a Product Owner in Test"
+            heading="Need for a Product Owner in Test"
             id="why-pot-heading"
             dataTestId="heading-why-pot"
           />

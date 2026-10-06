@@ -1,11 +1,11 @@
 import "@styles/Perm/Header.css";
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 
 /**
  * @component Header
  * @description Main navigation header featuring multi-tier dropdown menus
- * for About, Courses, and Helpers.
+ * for About, Certifications, Consulting, and Testing 360°.
  */
 const Header = () => {
   const [activeDropdown, setActiveDropdown] = useState(null);
@@ -16,20 +16,33 @@ const Header = () => {
     setActiveDropdown((prev) => (prev === menuKey ? null : menuKey));
   };
 
-  const closeAllMenus = () => {
+  const closeAllMenus = useCallback(() => {
     setActiveDropdown(null);
     setMobileMenuOpen(false);
-  };
+  }, []);
 
+  // Handle outside click & Escape key dismissal
   useEffect(() => {
     const handleOutsideClick = (event) => {
       if (navRef.current && !navRef.current.contains(event.target)) {
         closeAllMenus();
       }
     };
+
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") {
+        closeAllMenus();
+      }
+    };
+
     document.addEventListener("mousedown", handleOutsideClick);
-    return () => document.removeEventListener("mousedown", handleOutsideClick);
-  }, []);
+    document.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      document.removeEventListener("mousedown", handleOutsideClick);
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [closeAllMenus]);
 
   const logoImg = `${import.meta.env.BASE_URL}images/global/Logo.png`;
 
@@ -47,10 +60,12 @@ const Header = () => {
 
         {/* Mobile Menu Hamburger Toggle */}
         <button
+          type="button"
           className="nav-mobile-toggle"
           onClick={() => setMobileMenuOpen((prev) => !prev)}
           aria-label="Toggle navigation menu"
           aria-expanded={mobileMenuOpen}
+          aria-controls="primary-nav-menu"
         >
           <span className="hamburger-bar"></span>
           <span className="hamburger-bar"></span>
@@ -58,7 +73,68 @@ const Header = () => {
         </button>
 
         {/* Dropdown Navigation Menus */}
-        <nav ref={navRef} className={`nav-menu ${mobileMenuOpen ? "active" : ""}`}>
+        <nav
+          id="primary-nav-menu"
+          ref={navRef}
+          className={`nav-menu ${mobileMenuOpen ? "active" : ""}`}
+          aria-label="Main Navigation"
+        >
+          {/* Menu: About */}
+          <div
+            className={`nav-item dropdown ${activeDropdown === "about" ? "open" : ""}`}
+            onMouseEnter={() => window.innerWidth > 768 && setActiveDropdown("about")}
+            onMouseLeave={() => window.innerWidth > 768 && setActiveDropdown(null)}
+          >
+            <button
+              type="button"
+              className="dropdown-trigger"
+              onClick={() => toggleDropdown("about")}
+              aria-haspopup="true"
+              aria-expanded={activeDropdown === "about"}
+            >
+              About <span className="dropdown-caret" aria-hidden="true">▾</span>
+            </button>
+            <div className="dropdown-menu">
+              <NavLink to="/qa-to-pot" className="dropdown-link" onClick={closeAllMenus}>
+                POT vs QA
+              </NavLink>
+              <NavLink to="/pot-manifesto" className="dropdown-link" onClick={closeAllMenus}>
+                Manifesto
+              </NavLink>
+              <NavLink to="/why" className="dropdown-link" onClick={closeAllMenus}>
+                Why?
+              </NavLink>
+            </div>
+          </div>
+
+          {/* Menu: Certifications */}
+          <div
+            className={`nav-item dropdown ${activeDropdown === "certificates" ? "open" : ""}`}
+            onMouseEnter={() => window.innerWidth > 768 && setActiveDropdown("certificates")}
+            onMouseLeave={() => window.innerWidth > 768 && setActiveDropdown(null)}
+          >
+            <button
+              type="button"
+              className="dropdown-trigger"
+              onClick={() => toggleDropdown("certificates")}
+              aria-haspopup="true"
+              aria-expanded={activeDropdown === "certificates"}
+            >
+              Certifications <span className="dropdown-caret" aria-hidden="true">▾</span>
+            </button>
+            <div className="dropdown-menu">
+              <NavLink to="/kb-check-case" className="dropdown-link" onClick={closeAllMenus}>
+                📜 Certified Check-Case Design Professional (CCDP)
+              </NavLink>
+              <NavLink to="/kb-technical-issue" className="dropdown-link" onClick={closeAllMenus}>
+                🐞 Certified Issue Reporting Professional (CIRP)
+              </NavLink>
+              <NavLink to="/kb-product-owner-test" className="dropdown-link" onClick={closeAllMenus}>
+                🎓 Certified Product Owner in Test (CPOT Capstone)
+              </NavLink>
+            </div>
+          </div>
+
           {/* Menu: Consulting */}
           <div
             className={`nav-item dropdown ${activeDropdown === "consulting" ? "open" : ""}`}
@@ -69,9 +145,10 @@ const Header = () => {
               type="button"
               className="dropdown-trigger"
               onClick={() => toggleDropdown("consulting")}
+              aria-haspopup="true"
               aria-expanded={activeDropdown === "consulting"}
             >
-              Consulting <span className="dropdown-caret">▾</span>
+              Consulting <span className="dropdown-caret" aria-hidden="true">▾</span>
             </button>
             <div className="dropdown-menu">
               <NavLink
@@ -95,102 +172,44 @@ const Header = () => {
               >
                 Tier Two - Retainer
               </NavLink>
-               <NavLink
+              <NavLink
                 to="/consulting/tier-three-org-transition"
                 className="dropdown-link"
                 onClick={closeAllMenus}
               >
                 Tier Three - Organizational Transition
               </NavLink>
-              <NavLink
-                to="/consulting/standard-audit"
-                className="dropdown-link"
-                onClick={closeAllMenus}
-              >
-                Standard Audit (Startups)
-              </NavLink>
-            </div>
-          </div>
-          {/* Menu: About */}
-          <div
-            className={`nav-item dropdown ${activeDropdown === "about" ? "open" : ""}`}
-            onMouseEnter={() => window.innerWidth > 768 && setActiveDropdown("about")}
-            onMouseLeave={() => window.innerWidth > 768 && setActiveDropdown(null)}
-          >
-            <button
-              type="button"
-              className="dropdown-trigger"
-              onClick={() => toggleDropdown("about")}
-              aria-expanded={activeDropdown === "about"}
-            >
-              About <span className="dropdown-caret">▾</span>
-            </button>
-            <div className="dropdown-menu">
-              <NavLink to="/qa-to-pot" className="dropdown-link" onClick={closeAllMenus}>
-                Pot vs QA
-              </NavLink>
-              <NavLink to="/pot-manifesto" className="dropdown-link" onClick={closeAllMenus}>
-                Manifesto
-              </NavLink>
-              <NavLink to="/why" className="dropdown-link" onClick={closeAllMenus}>
-                Why?
-              </NavLink>
+
             </div>
           </div>
 
-          {/* Menu: Courses */}
+          {/* Menu: Testing 360° */}
           <div
-            className={`nav-item dropdown ${activeDropdown === "courses" ? "open" : ""}`}
-            onMouseEnter={() => window.innerWidth > 768 && setActiveDropdown("courses")}
+            className={`nav-item dropdown ${activeDropdown === "testing360" ? "open" : ""}`}
+            onMouseEnter={() => window.innerWidth > 768 && setActiveDropdown("testing360")}
             onMouseLeave={() => window.innerWidth > 768 && setActiveDropdown(null)}
           >
             <button
               type="button"
               className="dropdown-trigger"
-              onClick={() => toggleDropdown("courses")}
-              aria-expanded={activeDropdown === "courses"}
+              onClick={() => toggleDropdown("testing360")}
+              aria-haspopup="true"
+              aria-expanded={activeDropdown === "testing360"}
             >
-              Courses <span className="dropdown-caret">▾</span>
+              Testing 360° <span className="dropdown-caret" aria-hidden="true">▾</span>
             </button>
             <div className="dropdown-menu">
-              <NavLink to="/kb-check-case" className="dropdown-link" onClick={closeAllMenus}>
-                Check Case
+              <NavLink to="/testing-zombie-pass" className="dropdown-link" onClick={closeAllMenus}>
+                Zombie Pass
               </NavLink>
-              <NavLink to="/kb-technical-issue" className="dropdown-link" onClick={closeAllMenus}>
-                Technical Issue Report
+              <NavLink to="/testing-network-seam" className="dropdown-link" onClick={closeAllMenus}>
+                Network & API Seam
               </NavLink>
-              <NavLink to="/kb-product-owner-test" className="dropdown-link" onClick={closeAllMenus}>
-                Product Owner in Test
+              <NavLink to="/testing-database-reality" className="dropdown-link" onClick={closeAllMenus}>
+                Database Reality
               </NavLink>
-            </div>
-          </div>
-
-          {/* Menu: Helpers */}
-          <div
-            className={`nav-item dropdown ${activeDropdown === "helpers" ? "open" : ""}`}
-            onMouseEnter={() => window.innerWidth > 768 && setActiveDropdown("helpers")}
-            onMouseLeave={() => window.innerWidth > 768 && setActiveDropdown(null)}
-          >
-            <button
-              type="button"
-              className="dropdown-trigger"
-              onClick={() => toggleDropdown("helpers")}
-              aria-expanded={activeDropdown === "helpers"}
-            >
-              Helpers <span className="dropdown-caret">▾</span>
-            </button>
-            <div className="dropdown-menu">
-              <NavLink to="/course-sql-queries" className="dropdown-link" onClick={closeAllMenus}>
-                Sql Queries
-              </NavLink>
-              <NavLink to="/course-browser-console" className="dropdown-link" onClick={closeAllMenus}>
-                Browser Console
-              </NavLink>
-              <NavLink to="/course-api-curl" className="dropdown-link" onClick={closeAllMenus}>
-                cURL & API
-              </NavLink>
-              <NavLink to="/kb-helpers" className="dropdown-link" onClick={closeAllMenus}>
-                All Helpers
+              <NavLink to="/testing-identity-session" className="dropdown-link" onClick={closeAllMenus}>
+                Identity & Session
               </NavLink>
             </div>
           </div>
