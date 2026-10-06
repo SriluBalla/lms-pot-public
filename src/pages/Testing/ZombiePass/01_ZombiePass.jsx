@@ -3,8 +3,6 @@ import TableOfContents from "@components/LMS/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
 import "@styles/main.css";
-import "@styles/Course/Hero.css";
-import "@styles/Course/TOC.css";
 import { ZombiePassAllFiles } from "./01_ZombiePassAllFiles";
 
 const STICKY_OFFSET = 88;
