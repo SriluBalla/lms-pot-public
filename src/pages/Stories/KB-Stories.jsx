@@ -42,7 +42,7 @@ const KBStories = () => {
           <HeroSimple
             heading="Devices, Hardware & Runtimes"
             imageHref="#/stories-devices-hardware"
-            imageSrc="images/story/HardwareRuntime.png"
+            imageSrc="images/story/KB-HardwareRuntime.png"
             imgAlt="Hardware devices, clocks, and physical screen viewports"
             colorClass="story-course"
             dataTestId="bucket-device-hardware"
@@ -57,7 +57,7 @@ const KBStories = () => {
           <HeroSimple
             heading="Identity, Sessions & State"
             imageHref="#/stories-identity-sessions-state"
-            imageSrc="images/story/IdentityState.png"
+            imageSrc="images/story/KB-IdentityState.png"
             imgAlt="Multi-tab browser conflicts and session token leaks"
             colorClass="story-course"
             dataTestId="bucket-identity-state"
@@ -70,9 +70,9 @@ const KBStories = () => {
 
           {/* BUCKET 3 */}
           <HeroSimple
-            heading="Architecture, Seams & Deploys"
+            heading="Architecture, Integrations & Deploys"
             imageHref="#/stories-architecture-integrations-deployments"
-            imageSrc="images/story/ArchitectureSeams.png"
+            imageSrc="images/story/KB-ArchIntDeploy.png"
             imgAlt="Broken integration seams, dynamic config files, and deployment drift"
             colorClass="story-course"
             dataTestId="bucket-architecture-seams"
@@ -86,7 +86,7 @@ const KBStories = () => {
           {/* BUCKET 4 */}
           <HeroSimple
             heading="Data, Databases & Backend Logic"
-            imageHref="#/stories-data-backend"
+            imageHref="#/stories-data-backend-logic"
             imageSrc="images/story/DataBackend.png"
             imgAlt="Database queries, sorting collations, and decimal calculations"
             colorClass="story-course"

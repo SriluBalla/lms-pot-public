@@ -12,6 +12,7 @@ import KBStories from "@pages/Stories/KB-Stories.jsx";
 import DevicesHardwareStories from "@pages/Stories/DevicesHardware/01_DevicesHardwareStories.jsx";
 import IdentitySessionsState from "@pages/Stories/IdentitySessionsState/01_IdentitySessionsStateStories.jsx";
 import ArchIntDeplyStories from "@pages/Stories/ArchIntDeply/01_ArchIntDeplyStories.jsx";
+import DataBackendStories from "@pages/Stories/DataBackendLogic/01_DataBackendStories.jsx";
 
 // Public Pages > Footer
 import PrivacyPolicy from "@pages/Home/Footer/PrivacyPolicy.jsx";
@@ -79,6 +80,8 @@ const routes = [
   { path: "/stories-devices-hardware", element: <DevicesHardwareStories /> },
   { path: "/stories-identity-sessions-state", element: <IdentitySessionsState /> },
   { path: "/stories-architecture-integrations-deployments", element: <ArchIntDeplyStories /> },
+  { path: "/stories-data-backend-logic", element: <DataBackendStories /> },
+
 
   // Footer Pages
   { path: "/privacy-policy", element: <PrivacyPolicy /> },
