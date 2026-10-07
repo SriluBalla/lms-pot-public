@@ -87,7 +87,7 @@ const KBStories = () => {
           <HeroSimple
             heading="Data, Databases & Backend Logic"
             imageHref="#/stories-data-backend-logic"
-            imageSrc="images/story/DataBackend.png"
+            imageSrc="images/story/KB-DataBackend.png"
             imgAlt="Database queries, sorting collations, and decimal calculations"
             colorClass="story-course"
             dataTestId="bucket-data-backend"
