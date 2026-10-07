@@ -71,7 +71,7 @@ const KBStories = () => {
           {/* BUCKET 3 */}
           <HeroSimple
             heading="Architecture, Seams & Deploys"
-            imageHref="#/stories-architecture-seams"
+            imageHref="#/stories-architecture-integrations-deployments"
             imageSrc="images/story/ArchitectureSeams.png"
             imgAlt="Broken integration seams, dynamic config files, and deployment drift"
             colorClass="story-course"
