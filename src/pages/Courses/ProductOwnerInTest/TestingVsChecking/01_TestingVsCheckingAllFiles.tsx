@@ -9,16 +9,18 @@ const wrap = (C: LazyExoticComponent<ComponentType>) =>
     );
   };
 
+const SoftwareEvolution = lazy(() => import("./SoftwareEvolution"));
 const CheckingReality = lazy(() => import("./CheckingReality"));
 const RequirementIllusion = lazy(() => import("./RequirementIllusion"));
-const HumanEmpiricalTesting = lazy(() => import("./HumanEmpiricalTesting"));
+const HumanTesting = lazy(() => import("./HumanTesting"));
 const DefectEvolution = lazy(() => import("./DefectEvolution"));
 const TestingVsCheckingCheatSheet = lazy(() => import("./TestingVsCheckingCheatSheet"));
 
 export const TestingVsCheckingAllFiles = [
-  wrap(CheckingReality),
+  wrap(SoftwareEvolution),
   wrap(RequirementIllusion),
-  wrap(HumanEmpiricalTesting),
+  wrap(CheckingReality),
+  wrap(HumanTesting),
   wrap(DefectEvolution),
   wrap(TestingVsCheckingCheatSheet),
 ];

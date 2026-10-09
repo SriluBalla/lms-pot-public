@@ -6,97 +6,108 @@ import PrsnUttar from "@components/Course/PrsnUttar";
 import PrintButton from "@components/Button/PrintButton";
 import { memo } from "react";
 
-function SoftwareUniqueCheatSheet() {
+function TestingVsCheckingCheatSheet() {
   return (
     <>
       <PrintButton
-        target="#cheat-software-unique"
-        label="🖨 Software is Unique Cheat Sheet"
+        target="#cheat-testing-checking"
+        label="🖨 Testing vs. Checking Cheat Sheet"
       />
 
-      <article className="pcs-content" id="cheat-software-unique">
+      <article className="pcs-content" id="cheat-testing-checking">
         <Heading
-          heading="Software is Unique: Cheat Sheet"
+          heading="Testing vs. Checking: Cheat Sheet"
           headingLevel="h3"
-          id="illusion-of-repetition"
+          id="illusion-of-verification"
         />
 
-        <CourseContent id="software-unique-summary">
+        <CourseContent id="testing-checking-summary">
           <p>
-            Software is never a stamped widget—it represents pure design and invention every day. Keep these operational realities close to evaluate products against runtime truth rather than paper checklists.
+            Checking verifies whether an anticipated condition was coded on paper; testing investigates how the running system actually behaves across the full stack. Keep these operational realities close to evaluate products against runtime truth rather than ticket checklists.
           </p>
         </CourseContent>
 
         <Table
-          heading="Comparison Matrix: Physical Manufacturing (QC) vs. Software Reality (POT)"
+          heading="Comparative Master Matrix: Checking (Assertion) vs. Testing (Exploration)"
           headingLevel="h3"
-          id="cheatsheet-manufacturing-vs-pot"
+          id="cheatsheet-checking-vs-testing"
           colorClass="blue"
           headers={[
             "Dimension",
-            "Physical Manufacturing (QC)",
-            "Software Reality (POT)",
+            "Checking (Deterministic Assertion)",
+            "Testing (Empirical Exploration)",
           ]}
-          accessors={["dimension", "qc", "pot"]}
+          accessors={["dimension", "checking", "testing"]}
           rows={[
             {
-              dimension: "R&D and Design",
-              qc: "Exhaustive upfront R&D; designs and dies are frozen before mass production begins.",
-              pot: "Continuous invention; application logic and contracts evolve with every sprint and commit.",
+              dimension: "Primary Question",
+              checking: "Does output B match expected value A right now?",
+              testing: "How does it actually work? Can it be improved?",
             },
             {
-              dimension: "Reproduction Cost",
-              qc: "High mechanical cost per unit (sheet metal, machine wear, tooling labor).",
-              pot: "Zero dollars ($0) per unit (instant artifact copy, container spin-up, or cloud deploy).",
+              dimension: "Operating Agency",
+              checking: "Automated runners, machines, and passive script followers.",
+              testing: "Human critical thinking, sensory observation, and technical curiosity.",
             },
             {
-              dimension: "Component Behavior",
-              qc: "Standardized physical parts (10mm bolts) behave identically under static physical laws.",
-              pot: "Reused components mutate dynamically based on browser runtime, network latency, and shared state.",
+              dimension: "Working Scope",
+              checking: "Surface ticket boundary; verifying explicit Acceptance Criteria lines.",
+              testing: "The running system across UI viewports, API contracts, and database tables.",
             },
             {
-              dimension: "Verification Mechanism",
-              qc: "Checklists and calipers measuring tolerance deviations on identical physical units.",
-              pot: "Empirical exploration auditing UI, network payloads, API contracts, and database persistence.",
+              dimension: "Execution Cadence",
+              checking: "Scriptable, mechanical, repetitive, easily plugged into CI/CD pipelines.",
+              testing: "Timeboxed, risk-prioritized, non-linear empirical discovery.",
             },
             {
-              dimension: "Failure Resolution",
-              qc: "Throw defective part into a scrap bin; the assembly line continues rolling uninterrupted.",
-              pot: "Requires architectural demolition—refactoring database schemas, payload contracts, and state engines.",
+              dimension: "View of Defects",
+              checking: "Bounty count to hit quotas; creates perverse incentives to keep bugs high.",
+              testing: "Opportunities to improve; structural signals to harden system architecture.",
+            },
+            {
+              dimension: "Primary Deliverable",
+              checking: "Disposable Pass/Fail logs and closed Jira ticket checkboxes.",
+              testing: "The living Check Case library—the definitive functional blueprint.",
             },
           ]}
         />
 
         <Table
-          heading="The Component Reality: The Unit Pass vs. Runtime Breakdown"
+          heading="The Four Reality Gaps: Paper Criteria vs. Live Runtime Breakdown"
           headingLevel="h3"
-          id="cheatsheet-component-breakdown"
+          id="cheatsheet-four-reality-gaps"
           colorClass="dont"
           headers={[
-            "Reused Component",
-            "Isolated Unit Assertion (Green)",
-            "Integrated Runtime Reality (Breakdown)",
-            "Operational Impact",
+            "Reality Gap",
+            "The Paper Check (Jira AC)",
+            "The Integrated Runtime Breakdown",
+            "Systemic Impact",
           ]}
-          accessors={["component", "isolated", "reality", "impact"]}
+          accessors={["gap", "paperCheck", "breakdown", "impact"]}
           rows={[
             {
-              component: "Date Picker & Localization",
-              isolated: "Asserts input displays formatted date string correctly.",
-              reality: "Emits timezone-naive ISO strings; server offsets midnight to previous day.",
-              impact: "Acceptance criteria pass, but users arrive for bookings 24 hours early.",
+              gap: "Upstream Network Dependencies",
+              paperCheck: "Mock returns 200 OK; welcome SMS marked as sent.",
+              breakdown: "Live carrier gateway latency blocks the UI thread synchronously.",
+              impact: "Acceptance criteria pass, but users stare at an infinite loading spinner.",
             },
             {
-              component: "Debounced Auto-Save Input",
-              isolated: "Waits 500ms and asserts success checkmark renders in DOM.",
-              reality: "Out-of-order asynchronous network packets overwrite fresh edits with stale data.",
-              impact: "UI displays 'Saved', but database records an incomplete or wrong address.",
+              gap: "Data Volume & Memory Limits",
+              paperCheck: "Exports 10 sample records to CSV cleanly within 200ms.",
+              breakdown: "Unpaginated query on 150,000 records exhausts container memory.",
+              impact: "Feature is marked PASS in staging, but crashes the production service instance.",
             },
             {
-              component: "Auth Modal / Session Handler",
-              isolated: "Asserts redirect to login route when session token expires.",
-              reality: "Clears front-end state but leaves HTTP-only cookie active on legacy backend services.",
-              impact: "Next user on shared machine views prior session data, triggering a PII leak.",
+              gap: "Concurrency & Race Conditions",
+              paperCheck: "Applying promo code credits $25 discount to ledger.",
+              breakdown: "Rapid multi-tab clicks bypass uncoordinated locks, crediting $75.",
+              impact: "Single-use promotion is triple-applied without triggering any API validation errors.",
+            },
+            {
+              gap: "Platform & Environmental Drift",
+              paperCheck: "Form container width auto-scales to responsive viewport.",
+              breakdown: "Virtual soft keyboard pushes submit action off-screen with scrolling disabled.",
+              impact: "Automated checks pass, but mobile users are physically blocked from submitting.",
             },
           ]}
         />
@@ -105,44 +116,47 @@ function SoftwareUniqueCheatSheet() {
           <strong>Core Axioms to Remember:</strong>
           <ul style={{ margin: "0.5rem 0 0", paddingLeft: "1.2rem", lineHeight: "1.6" }}>
             <li>
-              <strong>The Settled Threshold:</strong> <em>&quot;You cannot weigh a baby before it is born.&quot;</em> Testing begins when working software is tangible and deployed to an integrated environment. Avoid burning cognitive energy on mid-sprint code churn.
+              <strong>Checking Is Not Testing:</strong> Checking verifies whether an anticipated condition was coded. Automation only checks; only humans test.
             </li>
             <li>
-              <strong>Requirements Are Hypotheses:</strong> A requirement captures business intent, not system reality. A feature can satisfy every Jira Acceptance Criterion while silently failing at the database level.
+              <strong>The Thermostat Trap:</strong> A wall sensor can confirm 72°F while water leaks and the window stands wide open. Checking confirms pre-calculated parameters; it cannot uncover the unknown.
             </li>
             <li>
-              <strong>Reusability Gives Zero Guarantees:</strong> A proven component in a new codebase creates an unproven product. Integration uncovers operational truth; it never confirms assumptions.
+              <strong>The AC = TC Clerical Mirror:</strong> Test cases that simply mirror Jira bullet points create shallow checkboxes. Acceptance criteria document what someone remembered on paper, not live database schemas or API resilience.
             </li>
             <li>
-              <strong>Flaws Live in the Blueprint:</strong> There are no scrap bins in software. A defect requires opening the architecture, migrating data schemas, and rewriting logic under deadline pressure.
+              <strong>Bugs Are Opportunities to Improve:</strong> Measuring QA by bug counts creates a perverse incentive to preserve buggy code. A Product Owner in Test treats bugs as signals to harden architecture with database constraints and idempotency keys.
+            </li>
+            <li>
+              <strong>Check Cases Are the Real Asset:</strong> Bug tickets are disposable artifacts that get closed and forgotten. The enduring output of human testing is the living Check Case library—the permanent blueprint of software truth.
             </li>
           </ul>
         </Callout>
 
         <PrsnUttar
-          heading="Software is Unique"
+          heading="Testing vs. Checking"
           headingLevel="h3"
-          id="cheatsheet-prsn-living-entity"
+          id="cheatsheet-prsn-testing-checking"
           qaPairs={[
             {
-              question: "Why can't an Acceptance Criteria checklist serve as an effective verification blueprint?",
+              question: "Why does verifying 100% of Acceptance Criteria fail to guarantee product quality?",
               answer:
-                "An acceptance checklist only measures what was anticipated on paper before construction began. It cannot evaluate race conditions, network latency drops, database locking deadlocks, or cross-browser rendering flaws. Verifying a checklist is deterministic checking; it is not exploring how the live software actually operates.",
+                "Acceptance Criteria are written on paper weeks before code runs. They document ideal human intent, not runtime reality. A ticket can pass every acceptance check while the UI drops below a mobile soft keyboard, unencrypted tokens leak in query params, or the backend throws a silent 500 Zombie Pass.",
             },
             {
-              question: "If a component library has 100% test coverage, why do checkout flows still fail in production?",
+              question: "How does the POT break the traditional 'bug catcher' incentive trap?",
               answer:
-                "Unit test coverage only proves code works in an isolated sandbox with mocked dependencies. Mocks cannot replicate real network lag, database transaction rollbacks, or state collisions with adjacent scripts. 100% component coverage only proves the part behaves when isolated from the rest of the application.",
+                "By refusing to measure value through defect quotas. Instead of celebrating dozens of petty UI nits to justify headcount, the POT brings full-stack evidence (UI, API payload, DB row) to the team, turning defects into opportunities to harden the architecture and codifying verified truth into permanent Check Cases.",
             },
             {
-              question: "Why is testing mid-sprint code churn considered wasted engineering effort?",
+              question: "Why can't automated test suites perform empirical testing?",
               answer:
-                "Testing unstable local branches burns cognitive energy on transient implementations. Locators change, endpoints shift, and state models get refactored before release. As the axiom states, 'You cannot weigh a baby before it is born'—empirical testing begins once code crosses the Settled Threshold and deploys into a testable lower environment.",
+                "Automation executes deterministic instructions written by humans. It evaluates binary pass/fail assertions with zero critical thinking, context, or sensory empathy. Automation protects settled ground by checking regressions; only humans explore live systems to uncover new truths.",
             },
             {
-              question: "How does a Product Owner in Test (POT) inspect software as a living entity?",
+              question: "What is the relationship between testing and checking in the POT framework?",
               answer:
-                "The POT inspects the running product across the full 360° stack: observing UI presentation, intercepting network payloads and status codes in DevTools, querying database tables directly via SQL, and documenting verified behavior into permanent Check Cases.",
+                "Testing explores settled software, asking 'How does it work?' and 'Can it be improved?' Once runtime behavior is understood, that verified truth is codified into a permanent Check Case and delegated to automated runners like Playwright. Checking holds the line on what is already built so humans can explore what is new.",
             },
           ]}
         />
@@ -151,4 +165,4 @@ function SoftwareUniqueCheatSheet() {
   );
 }
 
-export default memo(SoftwareUniqueCheatSheet);
+export default memo(TestingVsCheckingCheatSheet);

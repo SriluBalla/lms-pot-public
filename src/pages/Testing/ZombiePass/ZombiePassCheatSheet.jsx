@@ -22,10 +22,10 @@ function ZombiePassCheatSheet() {
           id="zombie-pass-cheatsheet"
         >
           <p>
-            A green user interface is only cosmetic proof[cite: 2]. A <strong>Zombie Pass</strong> occurs 
+            A green user interface is only cosmetic proof. A <strong>Zombie Pass</strong> occurs 
             when the screen declares victory while the network, database, or backend services drop, 
-            truncate, or reject the data[cite: 2]. Use this cheat sheet as your operational checklist 
-            to audit software reality across the entire 360° stack[cite: 2].
+            truncate, or reject the data. Use this cheat sheet as your operational checklist 
+            to audit software reality across the entire 360° stack.
           </p>
         </CourseContent>
 
@@ -90,9 +90,9 @@ function ZombiePassCheatSheet() {
         />
 
         <Callout type="tip" title="📌 The POT Cardinal Rule" compact>
-          A green user interface proves nothing on its own[cite: 2]. Software integrity is certified only when 
-          the <strong>UI, the Network, and the Database tell the exact same story</strong>[cite: 2]. If any layer 
-          stumbles, the feature is not ready[cite: 2].
+          A green user interface proves nothing on its own. Software integrity is certified only when 
+          the <strong>UI, the Network, and the Database tell the exact same story</strong>. If any layer 
+          stumbles, the feature is not ready.
         </Callout>
 
         <PrsnUttar
