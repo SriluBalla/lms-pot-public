@@ -2,42 +2,41 @@ import HeroHeading from "@components/Course/Heading";
 import TableOfContents from "@components/LMS/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
-import { ManufacturingHistoryAllFiles } from "./01_ManufacturingHistoryAllFiles";
 import "@styles/main.css";
+import { QAvsSDETvsPOTAllFiles } from "./01_QAvsSDETvsPOTAllFiles";
 
 const STICKY_OFFSET = 88;
 
-const ManufacturingHistory = () => {
+const QAvsSDETvsPOT = () => {
   useScrollRestore(window.location.pathname);
 
   return (
     <Layout
-      title="The Manufacturing History"
-      description="Tracing how physical assembly lines, civil construction, and automotive manufacturing shaped the SDLCand why treating software like stamped steel broke testing."
+      title="QA vs. SDET vs. POT | Product Owner in Test"
+      description="Deconstructing the Quality Triad: Quality Assistant, SDET, and Product Owner in Test. Breaking down why one role cannot do all three, why checking acceptance criteria is not testing, and why structural independence is non-negotiable."
       keywords={[
-        "Manufacturing History",
-        "The Manufacturing Trap",
-        "SDLC Lineage",
-        "Waterfall History",
-        "Lean and Scrum Roots",
-        "Quality Control vs Testing",
+        "QA vs SDET vs POT",
         "Product Owner in Test",
+        "Quality Assistant",
+        "SDET",
+        "Rule of Independence",
+        "Acceptance Criteria Checker",
+        "Quality Triad",
+        "Software Integrity",
       ]}
     >
       <div className="body__outline">
-        {/* Full-width centered Lesson Banner */}
         <div
           className="lesson-top-heading"
           style={{ width: "100%", margin: "1.5rem auto" }}
         >
           <HeroHeading
             align="center"
-            heading="📘 The Manufacturing History"
+            heading="📘 QA vs. SDET vs. POT"
             headingLevel="h1"
           />
         </div>
 
-        {/* 2-Column Sidebar + Reading Content */}
         <div className="course-content-toc">
           <aside className="toc-sidebar" style={{ flex: "0 0 260px" }}>
             <TableOfContents
@@ -52,8 +51,8 @@ const ManufacturingHistory = () => {
             className="course-content"
             style={{ flex: "1 1 0%", minWidth: 0 }}
           >
-            {ManufacturingHistoryAllFiles.map((FileComponent, index) => (
-              <FileComponent key={index} />
+            {QAvsSDETvsPOTAllFiles.map((Group, i) => (
+              <Group key={i} />
             ))}
           </main>
         </div>
@@ -62,4 +61,4 @@ const ManufacturingHistory = () => {
   );
 };
 
-export default ManufacturingHistory;
+export default QAvsSDETvsPOT;

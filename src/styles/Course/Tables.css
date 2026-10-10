@@ -46,18 +46,21 @@
   box-sizing: border-box;
   font-size: 0.935rem;
   line-height: 1.55;
+  table-layout: fixed;
   text-align: left;
   width: 100%;
 }
 
-/* 4. Cell Geometry & Borders */
+/* 4. Cell Geometry & Equal Column Distribution */
 .course-table-section .table__el th,
 .course-table-section .table__el td {
   border-style: solid;
   border-width: 1px;
   box-sizing: border-box;
+  min-width: 0;
   padding: 1rem 1.25rem;
   vertical-align: top;
+  width: auto;
 }
 
 /* Column Header Row */
@@ -71,24 +74,9 @@
   white-space: normal;
 }
 
-/* Column Width Proportions */
 .course-table-section .table__el thead th:first-child,
 .course-table-section .table__el tbody td:first-child {
   font-weight: 700;
-  min-width: 150px;
-  width: 22%;
-}
-
-.course-table-section .table__el thead th:nth-child(2),
-.course-table-section .table__el tbody td:nth-child(2) {
-  min-width: 200px;
-  width: 28%;
-}
-
-.course-table-section .table__el thead th:nth-child(3),
-.course-table-section .table__el tbody td:nth-child(3) {
-  min-width: 260px;
-  width: 50%;
 }
 
 /* 5. Bullet Lists Inside Table Cells */
@@ -128,6 +116,7 @@
   .course-table-section .table__el,
   .course-table-section .table__el tbody {
     display: block;
+    table-layout: auto;
     width: 100%;
   }
 

@@ -41,10 +41,12 @@ import CCData from "@courses/CheckCase/CCData/01_CCData.jsx";
 import CCVisualEvidence from "@courses/CheckCase/CCVisualEvidence/01_CCVisualEvidence.jsx";
 
 // 🏫 Knowledge Blocks > Product Owner in Test
-import ProductOwnerInTest from "@courses/ProductOwnerInTest/POT_KB.jsx";
-import ManufacturingHistory from "@courses/ProductOwnerInTest/ManufacturingHistory/01_ManufacturingHistory.jsx";
-import SoftwareUnique from "@courses/ProductOwnerInTest/SoftwareUnique/01_SoftwareUnique.jsx";
-import TestingVsChecking from "@courses/ProductOwnerInTest/TestingVsChecking/01_TestingVsChecking.jsx";
+import ProductOwnerInTest from "@courses/PotWhy/POT_KB.jsx";
+import ManufacturingHistory from "@courses/PotWhy/ManufacturingHistory/01_ManufacturingHistory.jsx";
+import SoftwareUnique from "@courses/PotWhy/SoftwareUnique/01_SoftwareUnique.jsx";
+import TestingVsChecking from "@courses/PotWhy/TestingVsChecking/01_TestingVsChecking.jsx";
+import QAandSDET from "@/pages/Courses/PotWhy/QAandSDET/01_QAandSDET";
+import TestFrameworks from "@/pages/Courses/PotWhy/TestFrameworks/01_TestFrameworks";
 
 // 🏫 Knowledge Blocks > Testing 360° 
 import ZombiePass from "@pages/Testing/ZombiePass/01_ZombiePass.jsx";
@@ -115,11 +117,16 @@ const routes = [
   { path: "/check-case-data", element: <CCData /> },
   { path: "/check-case-visual-evidence", element: <CCVisualEvidence /> },
 
-  // 🏫 Product Owner in Test Knowledge Block
-  { path: "/kb-product-owner-test", element: <ProductOwnerInTest /> },
+  // 🏫 Product Owner in Test Part -1 Knowledge Block
+  { path: "/kb-pot-why", element: <ProductOwnerInTest /> },
   { path: "/pot-manufacturing-history", element: <ManufacturingHistory /> },
   { path: "/pot-software-unique", element: <SoftwareUnique /> },
   { path: "/pot-testing-vs-checking", element: <TestingVsChecking /> },
+  { path: "/pot-qa-sdet", element: <QAandSDET /> },
+  { path: "/pot-testing-frameworks", element: <TestFrameworks /> },
+
+  // 🏫 Product Owner in Test Part -1 Knowledge Block
+  { path: "/kb-product-owner-test", element: <ProductOwnerInTest /> },
 
   // 🏫 Testing 360° Knowledge Block
   { path: "/testing-zombie-pass", element: <ZombiePass /> },

@@ -1,6 +1,7 @@
 import PrintButton from "@components/Button/PrintButton";
 import Callout from "@components/Course/Callout";
 import CourseContent from "@components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import Table from "@components/Course/Table";
 import PrsnUttar from "@components/Course/PrsnUttar";
 import "@styles/Perm/Print.css";
@@ -15,11 +16,12 @@ function ManufacturingHistoryCheatSheet() {
       />
 
       <article className="pcs-content" id="cheat-manufacturing-history">
-        <CourseContent
-          heading="The Manufacturing History: Why Factory SDLCs Break Software Quality"
+        <Heading
+          heading="The Manufacturing History: Cheat Sheet"
           headingLevel="h2"
           id="manufacturing-history-summary"
-        >
+       / >
+        <CourseContent>
           <p>
             Software is never mass-produced; it is pure design and invention every day. 
             This cheat sheet summarizes sixty years of borrowed industrial modelsfrom 19th-century Taylorism to modern automated pipelinesand 

@@ -132,6 +132,9 @@ const Header = () => {
               <NavLink to="/kb-technical-issue" className="dropdown-link" onClick={closeAllMenus}>
                 🐞 Certified Issue Reporting Professional (CIRP)
               </NavLink>
+              <NavLink to="/kb-pot-why" className="dropdown-link" onClick={closeAllMenus}>
+                💻 Certified Product Owner in Test (Part 1)
+              </NavLink>
               <NavLink to="/kb-product-owner-test" className="dropdown-link" onClick={closeAllMenus}>
                 🎓 Certified Product Owner in Test (CPOT Capstone)
               </NavLink>

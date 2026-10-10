@@ -69,7 +69,6 @@ export default function HeroColumn({
 
         <div
           className={`comparison-columns cols-${columns.length}`}
-          style={{ display: "flex", gap: "2.5rem", marginTop: "2rem" }}
         >
           {columns.map((col, idx) => {
             const isStandard = col.colorClass?.includes("green-c");
