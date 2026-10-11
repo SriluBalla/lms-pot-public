@@ -17,7 +17,7 @@ function ReusabilityFallacy() {
         headingLevel="h3"
         colorClass="lite-blue-r"
         id="reusability-fallacy"
-        imageSrc="images/lms/pot/softwareUnique/Screw.png"
+        imageSrc="images/lms/pot1/softwareUnique/Screw.png"
         imagePosition="right"
         imageAlt="Static mechanical bolt versus dynamic software component mutating across runtimes"
       >

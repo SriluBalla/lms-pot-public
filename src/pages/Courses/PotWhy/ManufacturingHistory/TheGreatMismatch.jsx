@@ -18,7 +18,7 @@ function TheGreatMismatch() {
         headingLevel="h3"
         colorClass="lite-blue-r"
         id="creation-vs-reproduction"
-        imageSrc="images/lms/pot/manufacturing/CreationVsReproduction.png"
+        imageSrc="images/lms/pot1/manufacturing/CreationVsReproduction.png"
         imagePosition="right"
         imageAlt="Physical mass production of stamped parts versus continuous software invention"
       >

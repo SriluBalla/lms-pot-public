@@ -60,7 +60,7 @@ function DefectEvolution() {
       <CourseContent
         id="the-bug-hunter-trap"
         colorClass="lite-blue-r"
-        imageSrc="images/lms/pot/checking/POT-Improve.png"
+        imageSrc="images/lms/pot1/checking/POT-Improve.png"
         imageAlt="Traditional QA bug counting versus opportunities to improve the product"
         imagePosition="right"
       >

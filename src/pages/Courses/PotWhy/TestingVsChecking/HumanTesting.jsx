@@ -60,7 +60,7 @@ function HumanTesting() {
       <CourseContent
         id="walking-the-city"
         colorClass="lite-blue-r"
-        imageSrc="images/lms/pot/checking/POT-Inquiries.png"
+        imageSrc="images/lms/pot1/checking/POT-Inquiries.png"
         imageAlt="The two foundational Inquires of Testing"
         imagePosition="right"
       >

@@ -19,18 +19,24 @@ import PrivacyPolicy from "@pages/Home/Footer/PrivacyPolicy.jsx";
 import TermsConditions from "@pages/Home/Footer/TermsConditions.jsx";
 import FAQ from "@pages/Home/Footer/FAQ.jsx";
 
+// 🏫 Helpers - Copy Paste - SQL, etc.
+import HelperKB from "@courses/Helpers/HelperKB.jsx";
+import APIcurl from "@courses/Helpers/APICurl/01_APIcurl.jsx";
+import BrowserJS from "@courses/Helpers/BrowserJs/01_BrowserJS.jsx";
+import SqlQueries from "@courses/Helpers/SqlQueries/01_SqlQueries.jsx";
+
 // 🏫 Knowledge Blocks > Technical Issue Reporting
 import TechnicalIssueKB from "@courses/TechnicalIssue/TechnicalIssueKB.jsx";
-import DataPreReq from "@courses/TechnicalIssue/DataPreReq/01_DataPreReq.jsx";
+import TestSearch from "@courses/TechnicalIssue/TestSearch/01_TestSearch.jsx";
 import ElementsOfIssue from "@courses/TechnicalIssue/Elements/01_ElementsIssue.jsx";
-import IssueLifeCycle from "@courses/TechnicalIssue/LifeCycle/01_LifeCycle.jsx";
-import AttachLogFiles from "@courses/TechnicalIssue/LogsFiles/01_LogFiles.jsx";
-import IPMatrix from "@courses/TechnicalIssue/PIMatrix/01_IPMatrix.jsx";
-import RetestReport from "@courses/TechnicalIssue/ReTest/01_Retest.jsx";
 import ScreenShot from "@courses/TechnicalIssue/ScreenShots/01_ScreenShots.jsx";
 import ScreenShotAdvanced from "@courses/TechnicalIssue/ScreenShotsAdvanced/01_SSAdvanced.jsx";
-import TestSearch from "@courses/TechnicalIssue/TestSearch/01_TestSearch.jsx";
 import IssueVideos from "@courses/TechnicalIssue/Video/01_IssueVideos.jsx";
+import AttachLogFiles from "@courses/TechnicalIssue/LogsFiles/01_LogFiles.jsx";
+import DataPreReq from "@courses/TechnicalIssue/DataPreReq/01_DataPreReq.jsx";
+import RetestReport from "@courses/TechnicalIssue/ReTest/01_Retest.jsx";
+import IssueLifeCycle from "@courses/TechnicalIssue/LifeCycle/01_LifeCycle.jsx";
+import IPMatrix from "@courses/TechnicalIssue/PIMatrix/01_IPMatrix.jsx";
 
 // 🏫 Knowledge Blocks > Product Based Check Cases
 import CheckCaseKB from "@courses/CheckCase/CheckCaseKB.jsx";
@@ -40,25 +46,23 @@ import CCSteps from "@courses/CheckCase/CCSteps/01_CCSteps.jsx";
 import CCData from "@courses/CheckCase/CCData/01_CCData.jsx";
 import CCVisualEvidence from "@courses/CheckCase/CCVisualEvidence/01_CCVisualEvidence.jsx";
 
-// 🏫 Knowledge Blocks > Product Owner in Test
-import ProductOwnerInTest from "@courses/PotWhy/POT_KB.jsx";
+// 🏫 Knowledge Blocks > Product Owner in Test - Why (Part 1)
+import POT1KB from "@courses/PotWhy/POT1_KB.jsx";
 import ManufacturingHistory from "@courses/PotWhy/ManufacturingHistory/01_ManufacturingHistory.jsx";
 import SoftwareUnique from "@courses/PotWhy/SoftwareUnique/01_SoftwareUnique.jsx";
 import TestingVsChecking from "@courses/PotWhy/TestingVsChecking/01_TestingVsChecking.jsx";
 import QAandSDET from "@/pages/Courses/PotWhy/QAandSDET/01_QAandSDET";
 import TestFrameworks from "@/pages/Courses/PotWhy/TestFrameworks/01_TestFrameworks";
 
-// 🏫 Knowledge Blocks > Testing 360° 
+// 🏫 Knowledge Blocks > Product Owner in Test - Roles and Responsibilities (Part 2)
+import POTKB from "@courses/ProductOwnerInTest/POT_KB.jsx";
+import PotIntro from "@courses/ProductOwnerInTest/PotIntro/01_PotIntro.jsx";
+
+// 🏫 Knowledge Blocks > Testing 360°
 import ZombiePass from "@pages/Testing/ZombiePass/01_ZombiePass.jsx";
 import NetworkSeam from "@pages/Testing/NetworkSeam/01_NetworkSeam.jsx";
 import DatabaseReality from "@pages/Testing/DatabaseReality/01_DatabaseReality.jsx";
 import IdentitySession from "@pages/Testing/IdentitySession/01_IdentitySession.jsx";
-
-// 🏫 Knowledge Blocks > Helpers - Copy Paste - SQL, etc.
-import HelperKB from "@courses/Helpers/HelperKB.jsx";
-import APIcurl from "@courses/Helpers/APICurl/01_APIcurl.jsx";
-import BrowserJS from "@courses/Helpers/BrowserJs/01_BrowserJS.jsx";
-import SqlQueries from "@courses/Helpers/SqlQueries/01_SqlQueries.jsx";
 
 // 💼 Consulting Pages
 import StandardAudit from "@pages/Consulting/StandardAudit.jsx";
@@ -83,7 +87,6 @@ const routes = [
   { path: "/stories-identity-sessions-state", element: <IdentitySessionsState /> },
   { path: "/stories-architecture-integrations-deployments", element: <ArchIntDeplyStories /> },
   { path: "/stories-data-backend-logic", element: <DataBackendStories /> },
-
 
   // Footer Pages
   { path: "/privacy-policy", element: <PrivacyPolicy /> },
@@ -117,16 +120,18 @@ const routes = [
   { path: "/check-case-data", element: <CCData /> },
   { path: "/check-case-visual-evidence", element: <CCVisualEvidence /> },
 
-  // 🏫 Product Owner in Test Part -1 Knowledge Block
-  { path: "/kb-pot-why", element: <ProductOwnerInTest /> },
+  // 🏫 Product Owner in Test Part - 1 Why
+  { path: "/kb-pot-why", element: <POT1KB /> },
   { path: "/pot-manufacturing-history", element: <ManufacturingHistory /> },
   { path: "/pot-software-unique", element: <SoftwareUnique /> },
   { path: "/pot-testing-vs-checking", element: <TestingVsChecking /> },
   { path: "/pot-qa-sdet", element: <QAandSDET /> },
   { path: "/pot-testing-frameworks", element: <TestFrameworks /> },
 
-  // 🏫 Product Owner in Test Part -1 Knowledge Block
-  { path: "/kb-product-owner-test", element: <ProductOwnerInTest /> },
+  // 🏫 Product Owner in Test Part - 2 Roles and Responsibilities
+  { path: "/kb-pot-role", element: <POTKB /> },
+  { path: "/kb-product-owner-test", element: <POTKB /> },
+  { path: "/pot-intro", element: <PotIntro /> },
 
   // 🏫 Testing 360° Knowledge Block
   { path: "/testing-zombie-pass", element: <ZombiePass /> },
@@ -135,12 +140,13 @@ const routes = [
   { path: "/testing-identity-session", element: <IdentitySession /> },
 
   // 💼 Consulting Pages
+  { path: "/consulting/overview", element: <ConsultingOverview /> },
   { path: "/consulting/standard-audit", element: <StandardAudit /> },
   { path: "/consulting/audit-checklist", element: <AuditChecklist /> },
-  { path: "/consulting/overview", element: <ConsultingOverview /> },
   { path: "/consulting/tier-one-single-app", element: <TierOneSingleApp /> },
   { path: "/consulting/tier-two-retainer", element: <TierTwoRetainer /> },
   { path: "/consulting/tier-three-org-transition", element: <TierThreeOrgTransition /> },
+
   // 404 Catch-All
   { path: "/*", element: <NotFound /> },
 ];

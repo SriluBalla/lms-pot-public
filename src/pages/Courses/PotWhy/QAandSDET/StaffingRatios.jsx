@@ -80,7 +80,7 @@ function StaffingRatios() {
 
       <CourseContent
         colorClass="lite-blue-r"
-        imageSrc="images/lms/pot/qa-sdet/QA-Staffing.png"
+        imageSrc="images/lms/pot1/qa-sdet/QA-Staffing.png"
         imagePosition="right"
         imageAlt="Engineering staffing ratios collapsing under downstream testing queues"
       >

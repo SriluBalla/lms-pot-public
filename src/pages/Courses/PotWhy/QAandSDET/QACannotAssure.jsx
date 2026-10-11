@@ -62,7 +62,7 @@ function QACannotAssure() {
 
       <CourseContent
         colorClass="lite-blue-r"
-        imageSrc="images/lms/pot/qa-sdet/QAnotQA.png"
+        imageSrc="images/lms/pot1/qa-sdet/QAnotQA.png"
         imagePosition="right"
         imageAlt="Quality Assurance is not set up to Assure Quality"
       >

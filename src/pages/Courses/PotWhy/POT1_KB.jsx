@@ -1,10 +1,10 @@
 import HeroSimple from "@/components/Course/HeroSimple";
 import Layout from "@components/Layout/Layout";
-import HeroHeading from "@/components/Course/Heading";
+import Heading from "@/components/Course/Heading";
 import Callout from "@components/Course/Callout";
 import { useNavigate } from "react-router-dom";
 
-const POTKB = () => {
+const POT1KB = () => {
   const navigate = useNavigate();
 
   const handleNavigate = (path, disabled = false) => {
@@ -39,13 +39,13 @@ const POTKB = () => {
           role="main"
           aria-labelledby="knowledge-paths"
         >
-          <HeroHeading
+          <Heading
             heading="Part 1: How Existing Options & Evolutions Failed Software Testing"
             id="product-owner-test-kb"
             dataTestId="heading-product-owner-test-kb"
           />
 
-          <Callout variant="tip">
+          <Callout type="tip">
             <strong>The Core Premise:</strong> You cannot fix software quality by repeating the same sixty-year-old assembly-line mistakes. Before exploring the operational blueprint of a Product Owner in Test, we must dismantle the industry dogma that turned testing into a reactive bottleneck.
           </Callout>
 
@@ -54,7 +54,7 @@ const POTKB = () => {
             heading="The Manufacturing History"
             imageHref="/course-manufacturing-history"
             dataTestId="pot-manufacturing-history"
-            imageSrc="images/lms/pot/kb/KB-Manufacturing.png"
+            imageSrc="images/lms/pot1/kb/KB-Manufacturing.png"
             imgAlt="The Manufacturing History"
             colorClass="pot-course"
             onClick={() => handleNavigate("/course-manufacturing-history")}
@@ -69,7 +69,7 @@ const POTKB = () => {
             heading="The Software Is Unique Every Time"
             imageHref="/course-software-unique"
             dataTestId="pot-software-unique"
-            imageSrc="images/lms/pot/kb/KB-SoftwareUnique.png"
+            imageSrc="images/lms/pot1/kb/KB-SoftwareUnique.png"
             imgAlt="The Software Is Unique Every Time"
             colorClass="pot-course"
             onClick={() => handleNavigate("/course-software-unique")}
@@ -84,7 +84,7 @@ const POTKB = () => {
             heading="Checking vs. Testing"
             imageHref="/course-testing-vs-checking"
             dataTestId="pot-testing-vs-checking"
-            imageSrc="images/lms/pot/kb/KB-CheckvsTest.png"
+            imageSrc="images/lms/pot1/kb/KB-CheckvsTest.png"
             imgAlt="Checking vs. Testing"
             colorClass="pot-course"
             onClick={() => handleNavigate("/course-testing-vs-checking")}
@@ -99,7 +99,7 @@ const POTKB = () => {
             heading="Quality Assurance | Software Developer in Test"
             imageHref="/course-qa-sdet"
             dataTestId="pot-qa-sdet"
-            imageSrc="images/lms/pot/kb/KB-QA-SDET.png"
+            imageSrc="images/lms/pot1/kb/KB-QA-SDET.png"
             imgAlt="QA and SDET Staffing Traps"
             colorClass="pot-course"
             onClick={() => handleNavigate("/course-qa-sdet")}
@@ -114,7 +114,7 @@ const POTKB = () => {
             heading="Testing Frameworks"
             imageHref="/course-testing-frameworks"
             dataTestId="pot-testing-frameworks"
-            imageSrc="images/lms/pot/kb/KB-TestFrameworks.png"
+            imageSrc="images/lms/pot1/kb/KB-TestFrameworks.png"
             imgAlt="Testing Frameworks: Shift-Left and TDD"
             colorClass="pot-course"
             onClick={() => handleNavigate("/course-testing-frameworks")}
@@ -129,4 +129,4 @@ const POTKB = () => {
   );
 };
 
-export default POTKB;
+export default POT1KB;

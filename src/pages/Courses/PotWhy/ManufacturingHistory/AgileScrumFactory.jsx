@@ -18,7 +18,7 @@ function AgileScrumFactory() {
         headingLevel="h3"
         colorClass="lite-blue-r"
         id="toyota-lean-origins"
-        imageSrc="images/lms/pot/manufacturing/SDLC-Agile.png"
+        imageSrc="images/lms/pot1/manufacturing/SDLC-Agile.png"
         imagePosition="right"
         imageAlt="The Agile Chimera: disparate tickets passing in isolation while breaking system consistency"
       >

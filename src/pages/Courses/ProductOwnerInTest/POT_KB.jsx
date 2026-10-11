@@ -15,17 +15,17 @@ const POTKB = () => {
 
   return (
     <Layout
-      title="Part 1: The Breakdown — How Existing Models Failed Software Testing | Product Owner in Test"
-      description="A forensic analysis of how manufacturing-era SDLCs, ticket silos, staffing ratio traps, and brittle automation dogma systematically broke software testing."
+      title="Product Owner in Test: Roles & Responsibilities | Academy"
+      description="The operational blueprint for the Product Owner in Test (POT): organizational governance, full-stack exploration, living Check Cases, dual-track demos, and clear role boundaries."
       keywords={[
-        "Software Testing Failures",
-        "Manufacturing Trap",
-        "SDET Misuse",
-        "Staffing Ratios",
-        "Checking vs Testing",
-        "Testing Frameworks",
-        "Shift Left Trap",
         "Product Owner in Test",
+        "POT Roles and Responsibilities",
+        "Introducing POT",
+        "Production Data Sanctity",
+        "Full-Stack 360 Testing",
+        "Check Cases",
+        "Bi-Directional Demo",
+        "What a POT Is NOT",
       ]}
     >
       <div
@@ -40,87 +40,102 @@ const POTKB = () => {
           aria-labelledby="knowledge-paths"
         >
           <HeroHeading
-            heading="Part 1: How Existing Options & Evolutions Failed Software Testing"
+            heading="Product Owner in Test: Roles & Responsibilities"
             id="product-owner-test-kb"
             dataTestId="heading-product-owner-test-kb"
           />
 
           <Callout variant="tip">
-            <strong>The Core Premise:</strong> You cannot fix software quality by repeating the same sixty-year-old assembly-line mistakes. Before exploring the operational blueprint of a Product Owner in Test, we must dismantle the industry dogma that turned testing into a reactive bottleneck.
+            <strong>The Core Mission:</strong> A Product Owner in Test (POT) is an autonomous systems custodian dedicated to discovering, documenting, and demonstrating software truth. Operating parallel to sprint delivery squads, the POT focuses on the whole product as an integrated asset rather than ticking boxes on isolated Jira cards.
           </Callout>
 
-          {/* Module 1: The Manufacturing History */}
+          {/* Module 1: Introducing POT & The Independence Principle */}
           <HeroSimple
-            heading="The Manufacturing History"
-            imageHref="/course-manufacturing-history"
-            dataTestId="pot-manufacturing-history"
-            imageSrc="images/lms/pot/kb/KB-Manufacturing.png"
-            imgAlt="The Manufacturing History"
+            heading="Introducing Product Owner in Test"
+            imageHref="#/pot-intro"
+            dataTestId="pot-introducing-pot"
+            imageSrc="images/why/HappyPots_Blue.png"
+            imgAlt="Introducing Product Owner in Test"
             colorClass="pot-course"
-            onClick={() => handleNavigate("/course-manufacturing-history")}
+            onClick={() => handleNavigate("#/pot-intro")}
           >
             <p>
-              Software delivery borrowed its playbooks directly from 19th-century industrial plants, civil engineering blueprints, and automotive assembly lines. This chapter traces the origins of Waterfall, Agile, SAFe, and CI/CD to expose why treating living digital logic like stamped steel systematically breaks software quality.
+              Step into the operational reality of the Product Owner in Test. Explore the Rule of Independence (exactly one POT per product), why the POT operates outside sprint burndown quotas, and the Settled Threshold principle: testing begins only after working, integrated software is tangible and deployed.
             </p>
           </HeroSimple>
 
-          {/* Module 2: The Software Is Unique Every Time */}
+          {/* Module 2: Organizational-Level Responsibilities */}
           <HeroSimple
-            heading="The Software Is Unique Every Time"
-            imageHref="/course-software-unique"
-            dataTestId="pot-software-unique"
-            imageSrc="images/lms/pot/kb/KB-SoftwareUnique.png"
-            imgAlt="The Software Is Unique Every Time"
+            heading="Organizational-Level Responsibilities"
+            imageHref="#/course-pot-org-responsibilities"
+            dataTestId="pot-org-responsibilities"
+            imageSrc="images/chapter2/pot-ecosystem-boundary.png"
+            imgAlt="Organizational Standards and Data Sanctity"
             colorClass="pot-course"
-            onClick={() => handleNavigate("/course-software-unique")}
+            onClick={() => handleNavigate("#/course-pot-org-responsibilities")}
           >
             <p>
-              Software is never mass-produced; every build, configuration, and runtime environment represents continuous design and invention. We break down the economic divide between physical reproduction and software creation, expose the fallacy of interchangeable components, and establish why verification begins only after software settles.
+              The POT sets foundational engineering standards across teams: enforcing absolute Production Data Sanctity (zero customer PII in lower tiers), standardizing common features (email formats, password rules, auth flows), establishing lower environment tiers, and locking down day-one MVP-1 testability hooks.
             </p>
           </HeroSimple>
 
-          {/* Module 3: Checking vs. Testing */}
+          {/* Module 3: 360° Full-Stack Product Exploration */}
           <HeroSimple
-            heading="Checking vs. Testing"
-            imageHref="/course-testing-vs-checking"
-            dataTestId="pot-testing-vs-checking"
-            imageSrc="images/lms/pot/kb/KB-CheckvsTest.png"
-            imgAlt="Checking vs. Testing"
+            heading="Full-Stack Product Exploration"
+            imageHref="/course-pot-fullstack-exploration"
+            dataTestId="pot-fullstack-exploration"
+            imageSrc="images/chapter2/pot-daily-rhythm.png"
+            imgAlt="Full-Stack 360 Exploration"
             colorClass="pot-course"
-            onClick={() => handleNavigate("/course-testing-vs-checking")}
+            onClick={() => handleNavigate("/course-pot-fullstack-exploration")}
           >
             <p>
-              Testing is human-centric empirical exploration, while checking is deterministic, algorithmic, and binary. This chapter deconstructs the difference between human discovery and machine assertion, exposes why ticket acceptance criteria mask system failure, and reframes unexpected behavior as structural insight.
+              Testing goes far beyond browser clicking. Master 360° software forensics across the UI presentation layer, network/API contracts, and direct database queries. Learn to uncover the insidious "Zombie Pass" where the frontend displays a green success alert while the backend drops the record.
             </p>
           </HeroSimple>
 
-          {/* Module 4: Staffing Ratios & The SDET Trap */}
+          {/* Module 4: Living Artifacts (Check Cases & Data Wikis) */}
           <HeroSimple
-            heading="Quality Assurance | Software Developer in Test"
-            imageHref="/course-qa-sdet"
-            dataTestId="pot-qa-sdet"
-            imageSrc="images/lms/pot/kb/KB-QA-SDET.png"
-            imgAlt="QA and SDET Staffing Traps"
+            heading="Check Cases & Reusable Data Architecture"
+            imageHref="/course-pot-artifacts-data"
+            dataTestId="pot-artifacts-data"
+            imageSrc="images/why/HappyPots_Blue.png"
+            imgAlt="Living Check Cases and SQL Wikis"
             colorClass="pot-course"
-            onClick={() => handleNavigate("/course-qa-sdet")}
+            onClick={() => handleNavigate("/course-pot-artifacts-data")}
           >
             <p>
-              Examine why traditional QA and SDET staffing models struggle to protect modern software. We dismantle the arithmetic illusions of squad staffing ratios (the 1:8 lone failsafe and the 1:2 waiting room), the ticket conveyor trap that creates learned helplessness, and the misuse of SDET engineers as automated garbage collectors scripting fragile UI clickers.
+              The primary deliverable of a POT is the living Check Case library—not a pile of disposable bug tickets. Learn to structure immutable, environment-agnostic blueprints using Type-First syntax, isolate breadcrumb navigation, and build centralized SQL seed wikis that decouple test data from test steps.
             </p>
           </HeroSimple>
 
-          {/* Module 5: Testing Frameworks (Shift-Left & TDD) */}
+          {/* Module 5: Demonstrating the Product & Advisory Release */}
           <HeroSimple
-            heading="Testing Frameworks"
-            imageHref="/course-testing-frameworks"
-            dataTestId="pot-testing-frameworks"
-            imageSrc="images/lms/pot/kb/KB-TestFrameworks.png"
-            imgAlt="Testing Frameworks: Shift-Left and TDD"
+            heading="Product Demos & The Advisory Model"
+            imageHref="/course-pot-demos-governance"
+            dataTestId="pot-demos-governance"
+            imageSrc="images/chapter2/pot-advisory-model.png"
+            imgAlt="Bi-Directional Demos and Advisory Governance"
             colorClass="pot-course"
-            onClick={() => handleNavigate("/course-testing-frameworks")}
+            onClick={() => handleNavigate("/course-pot-demos-governance")}
           >
             <p>
-              Tools only check binary rules; only humans can test software. This module cuts through the industry hype around Shift-Left and TDD to expose the real maintenance bill behind automated suites. Learn why banking on rigid, early specifications punishes code refactoring, and how to build pragmatic Playwright and Vitest component harnesses that assert system truth without becoming technical overhead.
+              Replace release gatekeeping with transparent software demonstration. Master the dual-track demo practice: deep technical data flows for engineers/architects, and live Check Case user journeys for product leadership. The POT illuminates empirical risk so the business makes informed Go/No-Go decisions.
+            </p>
+          </HeroSimple>
+
+          {/* Module 6: The Boundaries (The 7 Non-Responsibilities) */}
+          <HeroSimple
+            heading="What a POT Is NOT: Boundaries & Delegation"
+            imageHref="/course-pot-boundaries"
+            dataTestId="pot-boundaries"
+            imageSrc="images/why/bomb.png"
+            imgAlt="The 7 Non-Responsibilities of a POT"
+            colorClass="pot-course"
+            onClick={() => handleNavigate("/course-pot-boundaries")}
+          >
+            <p>
+              Protect the integrity of the role by understanding its explicit limits. Unpack the 7 non-responsibilities: not a bug hunter, not an acceptance criteria checker, not solely responsible for quality, not a release gatekeeper, not a domain expert, not the product decision maker, and not a people-managing QA manager.
             </p>
           </HeroSimple>
         </div>

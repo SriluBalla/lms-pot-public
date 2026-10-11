@@ -1,23 +1,32 @@
 import HeroSimple from "@/components/Course/HeroSimple";
 import Layout from "@components/Layout/Layout";
 import HeroHeading from "@/components/Course/Heading";
+import Callout from "@components/Course/Callout";
 import { useNavigate } from "react-router-dom";
 
 const CheckCaseKB = () => {
   const navigate = useNavigate();
 
   const handleClick = (path, disabled) => {
-    if (!disabled) {
+    if (!disabled && path) {
       navigate(path);
     }
   };
 
   return (
     <Layout
-      title="Check Case Knowledge Block"
-      heading="Check Case Knowledge Block"
-      description="Browse available courses for Check Case Design and Documentation."
-      keywords={["courses", "learning", "online"]}
+      title="Check Case Design and Documentation | POT™ Academy"
+      heading="Check Case Design and Documentation"
+      description="Learn how to capture real, working software behavior through durable Check Cases, clean navigation breadcrumbs, decoupled test data, and undeniable visual proof."
+      keywords={[
+        "Check Cases",
+        "Product Owner in Test",
+        "Functional Blueprint",
+        "Type-First Actions",
+        "Decoupled Test Data",
+        "Visual Evidence",
+        "Software Integrity",
+      ]}
     >
       <div
         className="body__outline"
@@ -31,79 +40,89 @@ const CheckCaseKB = () => {
           aria-labelledby="knowledge-paths"
         >
           <HeroHeading
-            heading="📚 Check Case Design and Documentation"
+            heading="📐 Check Case Design & Documentation"
             id="check-case-kb"
             dataTestId="heading-check-case-kb"
           />
 
+          <Callout variant="tip">
+            <strong>The Ground Truth:</strong> We don't write check cases to stroke a requirement's ego. Requirements tell you what someone <em>wished</em> would happen; a Check Case documents what the software <em>actually does</em> when you run it. Stop checking boxes on sprint tickets and start authoring the living functional manual of your product.
+          </Callout>
 
+          {/* Module 1: Introducing the Check Case */}
           <HeroSimple
             heading="Introducing the Check Case"
-            imageHref="#/check-case-intro"
+            imageHref="/check-case-intro"
             dataTestId="course-check-case-tc-vs-cc"
-            imageSrc={`images/lms/checkcase/kb/CCIntro.png`}
+            imageSrc="images/lms/checkcase/kb/CCIntro.png"
             imgAlt="Introducing the Check Case"
             colorClass="check-course"
+            onClick={() => handleClick("/check-case-intro")}
           >
-
             <p>
-              To bridge the gap, the POT framework introduces the <strong> Check Case</strong> to capture the dynamic nature of software products.
+              Traditional test cases are written from guesswork before code even exists, then left to rot the moment a sprint ends. A Check Case is born only after you touch working software, observe how it handles data, and see where the seams are. It isn’t a disposable ticket artifact—it is the permanent, living blueprint of how your product operates.
             </p>
-            <p>
-              How do Check Cases differ from traditional Test Cases? While Test Cases are static and tied to fixed requirements, Check Cases are living documents that evolve with the product. They are created based on actual product behavior observed during exploratory testing, ensuring that documentation reflects reality rather than assumptions.
-            </p>
-
           </HeroSimple>
 
+          {/* Module 2: Elements of a Check Case */}
           <HeroSimple
             heading="Elements of a Check Case"
-            imageHref="#/check-case-elements"
+            imageHref="/check-case-elements"
             dataTestId="check-case-elements"
-            imageSrc={`images/lms/checkcase/kb/CCElements.png`}
-            imgAlt="Check Case Elements"
+            imageSrc="images/lms/checkcase/kb/CCElements.png"
+            imgAlt="Elements of a Check Case"
             colorClass="check-course"
-          >
-            <p> There is something deeper. A Check Case isn’t just a list of what to do; it is a Functional Contract of how a feature exists in reality. To be a true Check Case, it must be built with a specific architecture that transforms "testing" into "documented truth.
-            </p>
-          </HeroSimple>
-
-          <HeroSimple
-            heading="Check Case Steps"
-            imageHref="#/check-case-steps"
-            dataTestId="check-case-steps"
-            imageSrc={`images/lms/checkcase/kb/CCSteps.png`}
-            imgAlt="Check Case action steps and navigation steps"
-            colorClass="check-course"
+          onClick={() => handleClick("/check-case-elements")}
           >
             <p>
-              In the POT framework, we transform standard test cases into a Functional Blueprint by strictly separating "Navigation" (the setup noise) from "Actions" (the atomic heart of the test). Every step follows a "Type-First" nomenclature and must end with an integrated result (=&gt;) to establish a definitive cause-and-effect relationship. This technical hierarchy ensures that every check acts as a durable source of truth that verifies the 360° Product Truth across the UI, API, and Database layers.
+              A check case is not a messy to-do list or an internal sticky note. To stand the test of time, it rests on four solid pillars: a clean functional Address for a name, a natural Order of Execution where yesterday’s pass is today’s setup, bulleted Navigation paths, and atomic Actions. If an engineer has to ask you what a step means, your check failed before it even ran.
             </p>
           </HeroSimple>
+
+          {/* Module 3: Check Case Steps */}
           <HeroSimple
-            heading="Data in Check Cases"
-            imageHref="#/check-case-data"
+            heading="Check Case Steps: Navigation vs. Action"
+            imageHref="/check-case-steps"
+            dataTestId="check-case-steps"
+            imageSrc="images/lms/checkcase/kb/CCSteps.png"
+            imgAlt="Check Case action steps and navigation steps"
+            colorClass="check-course"
+            onClick={() => handleClick("/check-case-steps")}
+          >
+            <p>
+              Stop cluttering your tests by numbering every single menu click. We push setup noise into bulleted breadcrumbs so the executor can skim straight to the test point. Once there, we switch to strict Type-First actions paired directly with observable results. If a path breaks on the way, you are Blocked; if the action fails, the product is broken.
+            </p>
+          </HeroSimple>
+
+          {/* Module 4: Data in Check Cases */}
+          <HeroSimple
+            heading="Data & Setup in Check Cases"
+            imageHref="/check-case-data"
             dataTestId="check-case-data"
-            imageSrc={`images/lms/checkcase/kb/CCData.png`}
+            imageSrc="images/lms/checkcase/kb/CCData.png"
             imgAlt="Data in Check Case"
             colorClass="check-course"
+            onClick={() => handleClick("/check-case-data")}
           >
-            <p> Check Cases define the What by documenting functional logic and atomic actions, while Product Data Sheets define the How by centralizing complex operational setups. This modular approach protects checks from documentation rot and ensures every scenario is executable without tribal knowledge. Traditional prerequisites are a lazy "dead end" that waste hours on assumptions; high-quality checks replace them with active state construction.
+            <p>
+              Writing &quot;User must be logged in as an Admin&quot; as a passive prerequisite is a lazy dead end that wastes hours. In our framework, we ditch hardcoded user accounts and disposable data. Logic stays clean inside the check case, while SQL seeds, data criteria, and setup steps live in centralized Product Data Sheets where they can never rot.
             </p>
           </HeroSimple>
 
+          {/* Module 5: Visual Evidence in Check Cases */}
           <HeroSimple
-            heading="Visual Evidence in Check Cases"
-            imageHref="#/check-case-visual-evidence"
+            heading="Visual Evidence: The Golden State Blueprint"
+            imageHref="/check-case-visual-evidence"
             dataTestId="check-case-visual-evidence"
-            imageSrc={`images/lms/checkcase/kb/CCVisualEvidence.png`}
+            imageSrc="images/lms/checkcase/kb/CCVisualEvidence.png"
             imgAlt="Visual Evidence in Check Case"
             colorClass="check-course"
+            onClick={() => handleClick("/check-case-visual-evidence")}
           >
-            <p> 
-              Visual Evidence is the POT framework's method for embedding proof directly into the Check Case. By integrating screenshots, API responses, and database snapshots, we create a multi-dimensional verification system that transcends traditional pass/fail metrics. This approach not only enhances clarity but also ensures that every functional claim is backed by tangible evidence, making the Check Case a robust and reliable source of truth for product behavior.
+            <p>
+              In bug reports, screenshots are evidence of a crime; in Check Cases, they are the architectural blueprints of the building. We don’t take snapshots just to make pages look pretty. We capture the Golden State—clean DevTools 200 OKs, exact UI layouts, and database persistence rows that prove the frontend isn't masking a silent failure underneath.
             </p>
           </HeroSimple>
-
         </div>
       </div>
     </Layout>

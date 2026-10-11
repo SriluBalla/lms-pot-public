@@ -14,7 +14,7 @@ function WaterfallConstruction() {
       <CourseContent
         colorClass="lite-blue-r"
         id="civil-engineering-origin"
-        imageSrc="images/lms/pot/manufacturing/SDLC-Waterfall.png"
+        imageSrc="images/lms/pot1/manufacturing/SDLC-Waterfall.png"
         imagePosition="right"
         imageAlt="Waterfall model downstream bottleneck and late defect discovery"
       >

@@ -16,7 +16,7 @@ function SettledThreshold() {
         headingLevel="h3"
         colorClass="lite-blue-r"
         id="settled-threshold"
-        imageSrc="images/lms/pot/softwareUnique/WeighBaby.png"
+        imageSrc="images/lms/pot1/softwareUnique/WeighBaby.png"
         imagePosition="right"
         imageAlt="Software can be tested only after it is built, containerized, and deployed to a lower environment"
       >

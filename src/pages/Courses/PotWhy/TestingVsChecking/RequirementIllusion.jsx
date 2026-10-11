@@ -76,7 +76,7 @@ function RequirementIllusion() {
       <CourseContent
         id="the-illusion-overview"
         colorClass="lite-blue-r"
-        imageSrc="images/lms/pot/checking/4-RealityGaps.png"
+        imageSrc="images/lms/pot1/checking/4-RealityGaps.png"
         imageAlt="Requirement compliance masking deep software reality failures"
         imagePosition="right"
       >

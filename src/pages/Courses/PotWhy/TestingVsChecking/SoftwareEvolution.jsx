@@ -61,7 +61,7 @@ function SoftwareEvolution() {
             <CourseContent
                 id="sdlc-evolution-reality"
                 colorClass="lite-blue-r"
-                imageSrc="images/lms/pot/checking/QA-in-SDLC.png"
+                imageSrc="images/lms/pot1/checking/QA-in-SDLC.png"
                 imageAlt="Software delivery models constantly evolving while quality assurance expectations remain static"
                 // imagePosition="right"
             >
@@ -85,7 +85,7 @@ function SoftwareEvolution() {
             <CourseContent
                 id="the-ceremony-tax"
                 heading="The Ceremony: Test Cases for Phantom Software"
-                imageSrc="images/lms/pot/checking/TC-tax.png"
+                imageSrc="images/lms/pot1/checking/TC-tax.png"
                 imageAlt="Testers writing test cases for software that does not yet exist"
                 colorClass="lite-blue-r"
                 headingLevel="h3"
@@ -153,7 +153,7 @@ function SoftwareEvolution() {
                 id="shift-left-and-pyramid-fallacy"
                 heading="The 'Shift-Left' Testing Pyramid Mirage"
                 colorClass="lite-blue-r"
-                imageSrc="images/lms/pot/checking/ShiftLeftChecks.png"
+                imageSrc="images/lms/pot1/checking/ShiftLeftChecks.png"
                 imageAlt="Shift-Left Testing Pyramid"
                 headingLevel="h3"
             >
