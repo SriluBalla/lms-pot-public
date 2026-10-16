@@ -3,8 +3,6 @@ import TableOfContents from "@components/LMS/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
 import "@styles/main.css";
-import "@styles/Course/Hero.css";
-import "@styles/Course/TOC.css";
 import { QAandSDETAllFiles } from "./01_QAandSDETAllFiles";
 
 const STICKY_OFFSET = 88;
