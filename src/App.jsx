@@ -2,7 +2,7 @@
 import routes from "@components/Routes";
 import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
-import { Route, HashRouter as Router, Routes, useLocation, useNavigate } from "react-router-dom";
+import { Route, BrowserRouter as Router, Routes, useLocation, useNavigate } from "react-router-dom";
 import { Toaster } from "sonner";
 
 // Debug check to verify your routes are properly loaded
@@ -15,7 +15,7 @@ function HashCleaner() {
   useEffect(() => {
     // 1. Ensure hash starts at root if empty
     if (typeof window !== "undefined" && (!window.location.hash || window.location.hash === "#")) {
-      window.location.hash = "#/";
+      window.location.hash = "/";
     }
 
     // 2. Clean '?section=...' from inside the hash route

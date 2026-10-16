@@ -16,7 +16,7 @@ function ManufacturingHangover() {
         headingLevel="h3"
         colorClass="lite-blue-r"
         id="manufacturing-hangover"
-        imageSrc="images/lms/pot1/softwareUnique/POT-QC.png"
+        imageSrc="images/lms/pot-why/softwareUnique/POT-QC.png"
         imagePosition="right"
         imageAlt="Factory caliper inspection versus exploring dynamic software reality"
       >

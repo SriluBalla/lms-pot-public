@@ -17,7 +17,7 @@ function CreationVsReproduction() {
         headingLevel="h3"
         colorClass="lite-blue-r"
         id="creation-vs-reproduction"
-        imageSrc="images/lms/pot1/softwareUnique/SoftwareCostsZero.png"
+        imageSrc="images/lms/pot-why/softwareUnique/SoftwareCostsZero.png"
         imagePosition="right"
         imageAlt="Industrial mass reproduction versus continuous software invention"
       >

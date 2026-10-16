@@ -60,7 +60,7 @@ function HumanTesting() {
       <CourseContent
         id="walking-the-city"
         colorClass="lite-blue-r"
-        imageSrc="images/lms/pot1/checking/POT-Inquiries.png"
+        imageSrc="images/lms/pot-why/checking/POT-Inquiries.png"
         imageAlt="The two foundational Inquires of Testing"
         imagePosition="right"
       >
@@ -140,7 +140,7 @@ function HumanTesting() {
         columns={explorationVsCheckingColumns}
       />
 
-      <Callout variant="tip">
+      <Callout type="tip">
         <strong>The Check Case Deliverable:</strong> Testing is how product truth is discovered. Once human exploration understands how a feature actually behaves, handles edge boundaries, and persists data, that functional truth is codified into a permanent <strong>Check Case</strong>. The Check Case becomes the living contract that can be handed off to automated tools for routine regression checking.
       </Callout>
 

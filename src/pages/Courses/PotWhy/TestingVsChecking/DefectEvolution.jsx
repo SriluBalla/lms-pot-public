@@ -60,7 +60,7 @@ function DefectEvolution() {
       <CourseContent
         id="the-bug-hunter-trap"
         colorClass="lite-blue-r"
-        imageSrc="images/lms/pot1/checking/POT-Improve.png"
+        imageSrc="images/lms/pot-why/checking/POT-Improve.png"
         imageAlt="Traditional QA bug counting versus opportunities to improve the product"
         imagePosition="right"
       >
@@ -150,7 +150,7 @@ function DefectEvolution() {
         columns={bugMindsetColumns}
       />
 
-      <Callout variant="tip">
+      <Callout type="tip">
         <strong>The Real Deliverable:</strong> Bug tickets get closed and forgotten in Jira. The lasting asset you leave behind is the living Check Case—the permanent record of how the product actually works across the screen, the API, and the database.
       </Callout>
 

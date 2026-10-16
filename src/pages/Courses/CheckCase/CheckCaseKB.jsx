@@ -45,7 +45,7 @@ const CheckCaseKB = () => {
             dataTestId="heading-check-case-kb"
           />
 
-          <Callout variant="tip">
+          <Callout type="tip">
             <strong>The Ground Truth:</strong> We don't write check cases to stroke a requirement's ego. Requirements tell you what someone <em>wished</em> would happen; a Check Case documents what the software <em>actually does</em> when you run it. Stop checking boxes on sprint tickets and start authoring the living functional manual of your product.
           </Callout>
 

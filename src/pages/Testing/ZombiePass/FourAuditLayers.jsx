@@ -69,7 +69,7 @@ function FourAuditLayers() {
 
       <Columns columns={layerColumns} />
 
-      <Callout variant="tip">
+      <Callout type="tip">
         <strong>The 360° Rule:</strong> Never certify an action until you confirm the handshake between Layer 1 (UI), Layer 2 (Network), and Layer 3 (Persistence). If any layer stumbles, the feature is not ready.
       </Callout>
 

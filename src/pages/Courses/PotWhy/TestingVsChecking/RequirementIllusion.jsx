@@ -76,7 +76,7 @@ function RequirementIllusion() {
       <CourseContent
         id="the-illusion-overview"
         colorClass="lite-blue-r"
-        imageSrc="images/lms/pot1/checking/4-RealityGaps.png"
+        imageSrc="images/lms/pot-why/checking/4-RealityGaps.png"
         imageAlt="Requirement compliance masking deep software reality failures"
         imagePosition="right"
       >
@@ -136,7 +136,7 @@ function RequirementIllusion() {
         rows={forensicRows}
       />
 
-      <Callout variant="warning">
+      <Callout type="warning">
         <strong>The Requirement Blindfold:</strong> Every single requirement in the table above was 100% satisfied. Every automated check logged a green PASS. Yet the software remained unreadable, insecure, inaccessible, and prone to silent data loss. Requirements capture early business intent on paper; testing audits runtime reality.
       </Callout>
 

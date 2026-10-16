@@ -52,7 +52,7 @@ function FastStateManipulation() {
 
       <Columns columns={speedColumns} />
 
-      <Callout variant="tip">
+      <Callout type="tip">
         <strong>The Setup Rule:</strong> Never spend 20 minutes clicking through repetitive setup forms if a single SQL update or seed script achieves the exact same state in two seconds. Decouple test setup from UI exploration.
       </Callout>
 

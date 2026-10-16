@@ -61,7 +61,7 @@ function SchemaCascadesTruncation() {
         caption="Common Persistence Failures and Direct Audit Techniques"
       />
 
-      <Callout variant="danger">
+      <Callout type="danger">
         <strong>The Orphan Record Danger:</strong> Never assume deleting a parent entity cleans up child records. Always inspect associated junction and child tables via SQL to verify that deletes either cascade properly or block cleanly with clear user feedback.
       </Callout>
 

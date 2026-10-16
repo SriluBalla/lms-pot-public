@@ -56,7 +56,7 @@ function BrowserFrontDoor() {
 
       <Columns columns={frontDoorColumns} />
 
-      <Callout variant="warning">
+      <Callout type="warning">
         <strong>The Front-Door Illusion:</strong> If your testing checklist starts and ends with "I clicked the button and saw the success message," you are certifying user interface makeup, not working software. Real failures hide right beneath the floorboards.
       </Callout>
 

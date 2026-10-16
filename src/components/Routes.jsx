@@ -56,7 +56,7 @@ import TestFrameworks from "@/pages/Courses/PotWhy/TestFrameworks/01_TestFramewo
 
 // 🏫 Knowledge Blocks > Product Owner in Test - Roles and Responsibilities (Part 2)
 import POTKB from "@courses/ProductOwnerInTest/POT_KB.jsx";
-import PotIntro from "@courses/ProductOwnerInTest/PotIntro/01_PotIntro.jsx";
+import Qualifications from "@courses/ProductOwnerInTest/Qualifications/01_Qualifications.jsx";
 
 // 🏫 Knowledge Blocks > Testing 360°
 import ZombiePass from "@pages/Testing/ZombiePass/01_ZombiePass.jsx";
@@ -95,9 +95,9 @@ const routes = [
 
   // 🏫 Helpers / Reference
   { path: "/kb-helpers", element: <HelperKB /> },
-  { path: "/course-sql-queries", element: <SqlQueries /> },
-  { path: "/course-browser-console", element: <BrowserJS /> },
-  { path: "/course-api-curl", element: <APIcurl /> },
+  { path: "/helper-sql-queries", element: <SqlQueries /> },
+  { path: "/helper-browser-console", element: <BrowserJS /> },
+  { path: "/helper-api-curl", element: <APIcurl /> },
 
   // 🏫 Technical Issue Reporting
   { path: "/kb-technical-issue", element: <TechnicalIssueKB /> },
@@ -129,9 +129,9 @@ const routes = [
   { path: "/pot-testing-frameworks", element: <TestFrameworks /> },
 
   // 🏫 Product Owner in Test Part - 2 Roles and Responsibilities
-  { path: "/kb-pot-role", element: <POTKB /> },
   { path: "/kb-product-owner-test", element: <POTKB /> },
-  { path: "/pot-intro", element: <PotIntro /> },
+  { path: "/pot-qualifications", element: <Qualifications /> },
+  
 
   // 🏫 Testing 360° Knowledge Block
   { path: "/testing-zombie-pass", element: <ZombiePass /> },

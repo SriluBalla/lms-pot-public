@@ -313,7 +313,7 @@ function IssueAssignStage() {
             mark
             <strong> Verified</strong> and note any side effects; if it fails,
             add concise reproduction proof and reopen. See the detailed flow in{" "}
-            <a href="#/issue-retest-report">ReTest &amp; Report</a>.
+            <a href="/issue-retest-report">ReTest &amp; Report</a>.
           </p>
         </section>
       </CourseContent>

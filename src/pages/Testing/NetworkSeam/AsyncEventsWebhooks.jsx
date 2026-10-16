@@ -52,7 +52,7 @@ function AsyncEventsWebhooks() {
 
       <Columns columns={asyncColumns} />
 
-      <Callout variant="warning">
+      <Callout type="warning">
         <strong>The Webhook Blind Spot:</strong> Never assume a background event fired just because the main API call succeeded. Third-party integrations fail on firewall drops, expired HMAC keys, and serialization mismatches that never surface on the user&apos;s screen.
       </Callout>
 

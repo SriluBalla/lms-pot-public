@@ -76,7 +76,7 @@ function SDETMisuse() {
 
       <CourseContent
         colorClass="lite-blue-r"
-        imageSrc="images/lms/pot1/qa-sdet/SDET-misuse.png"
+        imageSrc="images/lms/pot-why/qa-sdet/SDET-misuse.png"
         imagePosition="left"
         imageAlt="The transition of SDETs from systems engineering to UI click scripting"
       >

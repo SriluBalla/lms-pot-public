@@ -61,7 +61,7 @@ function MultiTabBackButton() {
         caption="Session Continuity & Multi-Context Inspection Scenarios"
       />
 
-      <Callout variant="warning">
+      <Callout type="warning">
         <strong>The Cache-Control Mandate:</strong> Preventing the &quot;Zombie Back Button&quot; requires correct HTTP headers from the server. Authenticated endpoints must return <code>Cache-Control: no-store, no-cache, must-revalidate, private</code>. Without these headers, the browser will pull cached HTML and API responses straight out of memory when the user navigates backward.
       </Callout>
 

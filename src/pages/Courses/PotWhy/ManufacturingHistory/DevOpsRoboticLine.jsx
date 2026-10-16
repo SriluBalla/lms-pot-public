@@ -17,7 +17,7 @@ function DevOpsRoboticLine() {
         headingLevel="h3"
         colorClass="lite-blue-r"
         id="industrial-robotics-origins"
-        imageSrc="images/lms/pot1/manufacturing/SDLC-DevOps.png"
+        imageSrc="images/lms/pot-why/manufacturing/SDLC-DevOps.png"
         imagePosition="right"
         imageAlt="Automated robotic testing arms versus deep human system exploration"
       >

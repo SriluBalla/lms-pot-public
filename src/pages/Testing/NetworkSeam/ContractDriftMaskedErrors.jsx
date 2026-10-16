@@ -61,7 +61,7 @@ function ContractDriftMaskedErrors() {
         caption="Dissecting HTTP Status Codes vs. Frontend Representations"
       />
 
-      <Callout variant="danger">
+      <Callout type="danger">
         <strong>The &quot;False 200 OK&quot; Trap:</strong> An HTTP 200 status code only means the web server answered the door. It does not mean your business operation succeeded. Always inspect the response JSON body to confirm the expected entity data returned intact.
       </Callout>
 

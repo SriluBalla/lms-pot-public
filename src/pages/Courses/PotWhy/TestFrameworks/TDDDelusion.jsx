@@ -90,7 +90,7 @@ function TDDDelusion() {
       <CourseContent
         id="tdd-illusion-intro"
         colorClass="lite-blue-r"
-        imageSrc="images/lms/pot1/testFramework/TDD-NotTested.png"
+        imageSrc="images/lms/pot-why/testFramework/TDD-NotTested.png"
         imageAlt="The TDD Comfort Trap showing management confidence versus engineering reality"
       >
         <p>

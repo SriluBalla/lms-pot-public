@@ -57,7 +57,7 @@ function RbacEndpointGating() {
 
             <Columns columns={rbacColumns} />
 
-            <Callout variant="tip">
+            <Callout type="tip">
                 <strong>The Direct-Link Audit:</strong> Whenever you test a multi-role application, copy the deep URL of an Admin-only page (e.g., <code>/settings/billing</code> or <code>/admin/users</code>). Log out, log back in as a Standard Viewer, and paste that URL into the address bar. The system must block access with a 403 Forbidden response or redirect cleanly—never display the protected screen.
             </Callout>
 

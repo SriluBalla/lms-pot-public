@@ -61,7 +61,7 @@ function AnatomyZombiePass() {
         caption="Classic Zombie Pass Scenarios Uncovered in the Field"
       />
 
-      <Callout variant="danger">
+      <Callout type="danger">
         <strong>The Definition of a Zombie Pass:</strong> Any workflow where the user interface declares victory, but the underlying persistence layer, network contract, or message broker dropped, truncated, or rejected the data.
       </Callout>
 

@@ -56,7 +56,7 @@ function TokensCookiesStorage() {
 
       <Columns columns={storageColumns} />
 
-      <Callout variant="danger">
+      <Callout type="danger">
         <strong>The "HttpOnly" Test:</strong> Open your browser console while logged in and run <code>document.cookie</code>. If your primary session token or authorization token prints in plain text, you have found an architectural security defect. Session cookies must be protected by the <code>HttpOnly</code> attribute to prevent Cross-Site Scripting (XSS) token theft.
       </Callout>
 

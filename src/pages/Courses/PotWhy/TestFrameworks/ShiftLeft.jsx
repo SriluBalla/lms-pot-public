@@ -94,7 +94,7 @@ function ShiftLeft() {
       <CourseContent
         id="automation-illusion-intro"
         colorClass="lite-blue-r"
-        imageSrc="images/lms/pot1/testFramework/ShiftLeft.png"
+        imageSrc="images/lms/pot-why/testFramework/ShiftLeft.png"
         imagePosition="right"
         imageAlt="The Testing Pyramid costs to refactor"
       >

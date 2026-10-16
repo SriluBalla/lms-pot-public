@@ -46,7 +46,7 @@ const TechnicalIssueKB = () => {
             dataTestId="heading-technical-issue"
           />
 
-          <Callout variant="tip">
+          <Callout type="tip">
             <strong>The Practitioner Truth:</strong> A bug report is not an emotional complaint or a developer blame card. It is a forensic technical document. If an engineer has to leave their desk to ask you &quot;how do I reproduce this?&quot; or &quot;what data did you use?&quot;, the report failed before anyone touched the code. Document demonstrable reality across UI, API, and Database layers.
           </Callout>
 

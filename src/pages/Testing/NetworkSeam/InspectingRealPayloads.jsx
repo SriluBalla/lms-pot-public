@@ -56,7 +56,7 @@ function InspectingRealPayloads() {
 
       <Columns columns={inspectionColumns} />
 
-      <Callout variant="tip">
+      <Callout type="tip">
         <strong>The cURL Habit:</strong> Whenever an action fails or behaves oddly on screen, right-click the request in your browser&apos;s DevTools Network tab, select <em>Copy as cURL</em>, and paste it into your terminal. Run it directly. If the terminal returns a clean JSON error while the browser showed nothing, the UI is hiding technical truth from you.
       </Callout>
 

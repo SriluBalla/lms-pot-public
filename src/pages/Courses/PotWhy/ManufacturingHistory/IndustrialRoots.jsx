@@ -14,7 +14,7 @@ function IndustrialRoots() {
       <CourseContent
         colorClass="lite-blue-r"
         id="taylorism-division-of-labor"
-        imageSrc="images/lms/pot1/manufacturing/Manufacturing.png"
+        imageSrc="images/lms/pot-why/manufacturing/Manufacturing.png"
         imagePosition="right"
         imageAlt="Frederick Taylor timing industrial workers on the factory floor"
       >

@@ -56,7 +56,7 @@ function DatabaseNeverLies() {
 
       <Columns columns={realityColumns} />
 
-      <Callout variant="warning">
+      <Callout type="warning">
         <strong>The Database Ground Truth Axiom:</strong> The user interface is an interpretation; the database table is the reality. If an action looks successful on screen but leaves no trace in the database, you have certified an illusion.
       </Callout>
 

@@ -17,7 +17,7 @@ function ScaledAgileAssembly() {
         headingLevel="h3"
         colorClass="lite-blue-r"
         id="supply-chain-roots"
-        imageSrc="images/lms/pot1/manufacturing/SDLC-Safe.png"
+        imageSrc="images/lms/pot-why/manufacturing/SDLC-Safe.png"
         imagePosition="right"
         imageAlt="Scaled Agile enterprise complexity and organizational siloing"
       >

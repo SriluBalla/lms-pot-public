@@ -60,7 +60,7 @@ function CheckingReality() {
       <CourseContent
         id="how-testing-starts"
         colorClass="lite-blue-r"
-        imageSrc="images/lms/pot1/checking/QA-illusion.png"
+        imageSrc="images/lms/pot-why/checking/QA-illusion.png"
         imageAlt="The Thermostat Analogy: Checking Cannot Uncover the Unknown"
         imagePosition="right"
       >

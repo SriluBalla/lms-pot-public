@@ -135,7 +135,7 @@ const Header = () => {
               <NavLink to="/kb-pot-why" className="dropdown-link" onClick={closeAllMenus}>
                 💻 Certified Product Owner in Test (Part 1)
               </NavLink>
-              <NavLink to="/kb-pot-role" className="dropdown-link" onClick={closeAllMenus}>
+              <NavLink to="/kb-product-owner-test" className="dropdown-link" onClick={closeAllMenus}>
                 🎓 Certified Product Owner in Test (CPOT Capstone)
               </NavLink>
             </div>

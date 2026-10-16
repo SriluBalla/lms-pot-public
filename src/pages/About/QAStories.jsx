@@ -41,7 +41,7 @@ const QAStories = () => {
 
           <HeroSimple
             heading="SQL Queries"
-            imageHref="#/course-sql-queries"
+            imageHref="/course-sql-queries"
             dataTestId="course-sql-queries"
             imageSrc={`images/lms/issue/kb/SearchIssue.png`}
             imgAlt="Test search Report"
@@ -52,7 +52,7 @@ const QAStories = () => {
 
           <HeroSimple
             heading="Browser Console & JavaScript"
-            imageHref="#/course-browser-console"
+            imageHref="/course-browser-console"
             dataTestId="course-browser-console"
             imageSrc={`images/lms/issue/elements/IssueParts.png`}
             imgAlt="Test search Report"
@@ -63,7 +63,7 @@ const QAStories = () => {
 
           <HeroSimple
             heading="CURL & API / Log Analysis & Debugging"
-            imageHref="#/course-api-curl"
+            imageHref="/course-api-curl"
             dataTestId="course-api-curl"
             imageSrc={`images/lms/issue/screenshot/M-Best.png`}
             imgAlt="Test search Report"

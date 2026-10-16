@@ -43,8 +43,8 @@ const HelperKB = () => {
 
           <HeroSimple
             heading="SQL Queries"
-            imageHref="#/course-sql-queries"
-            dataTestId="course-sql-queries"
+            imageHref="/helper-sql-queries"
+            dataTestId="helper-sql-queries"
             // imageSrc={`images/lms/issue/kb/SearchIssue.png`}
             // imgAlt="Test search Report"
             colorClass="helper-course"
@@ -54,8 +54,8 @@ const HelperKB = () => {
 
           <HeroSimple
             heading="Browser Console & JavaScript"
-            imageHref="#/course-browser-console"
-              dataTestId="course-browser-console"
+            imageHref="/helper-browser-console"
+              dataTestId="helper-browser-console"
             // imageSrc={`images/lms/issue/elements/IssueParts.png`}
             // imgAlt="Test search Report"
             colorClass="helper-course"
@@ -65,8 +65,8 @@ const HelperKB = () => {
 
           <HeroSimple
             heading="CURL & API / Log Analysis & Debugging"
-            imageHref="#/course-api-curl"
-              dataTestId="course-api-curl"
+            imageHref="/helper-api-curl"
+              dataTestId="helper-api-curl"
             // imageSrc={`images/lms/issue/screenshot/M-Best.png`}
             // imgAlt="Test search Report"
             colorClass="helper-course"
