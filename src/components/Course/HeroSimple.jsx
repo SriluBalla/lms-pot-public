@@ -1,5 +1,7 @@
+// src/components/Course/HeroSimple.jsx
 import "@styles/Course/Hero.css";
 import { useId } from "react";
+import { Link } from "react-router-dom";
 
 function toValidHeading(level) {
   const n = parseInt(String(level).replace(/[^\d]/g, ""), 10);
@@ -31,9 +33,9 @@ export default function HeroSimple({
   const Media = (
     <div className="sf-media">
       {imageHref ? (
-        <a href={imageHref} className="sf-media-link" aria-label={imageAlt}>
+        <Link to={imageHref} className="sf-media-link" aria-label={imageAlt}>
           <img src={fullImageSrc} alt={imageAlt} className="sf-img" loading="lazy" />
-        </a>
+        </Link>
       ) : (
         <img src={fullImageSrc} alt={imageAlt} className="sf-img" loading="lazy" />
       )}
@@ -45,10 +47,9 @@ export default function HeroSimple({
       {heading && (
         <HeadingTag id={headingId} className="sf-title">
           {imageHref ? (
-            /* If imageHref exists, make heading a link */
-            <a href={imageHref} className="sf-heading-link">
+            <Link to={imageHref} className="sf-heading-link">
               {heading}
-            </a>
+            </Link>
           ) : (
             heading
           )}
@@ -62,7 +63,7 @@ export default function HeroSimple({
   return (
     <section
       id={sectionId}
-      className={`herosimple ${colorClass} ${className}`.trim()}
+      className={`sf ${colorClass} ${className}`.trim()}
       role={ariaLabel ? "region" : undefined}
       aria-label={ariaLabel}
       aria-labelledby={!ariaLabel && heading ? headingId : undefined}
