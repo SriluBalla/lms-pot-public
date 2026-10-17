@@ -78,6 +78,34 @@ const POTKB = () => {
               A Product Owner in Test requires a minimum of five years in QA or development. The role demands deep technical literacy across software architecture, code reading, and databases. A POT must run live system demos and author living Check Cases and data wikis.               </p>
           </HeroSimple>
 
+          {/* Module 4: Qualifications) */}
+          <HeroSimple
+            heading="Organizational Responsibilities"
+            imageHref="/pot-org-responsibilities"
+            dataTestId="pot-org-responsibilities"
+            imageSrc="images/lms/pot/kb/OrgResponsibilities.png"
+            imgAlt="Product Owner in Test Organizational Responsibilities"
+            colorClass="pot-course"
+            onClick={() => handleNavigate("/pot-org-responsibilities")}
+          >
+            <p>
+              The Product Owner in Test establishes non-negotiable architectural standards across teams: enforcing absolute production data sanctity (zero raw customer PII in lower environments), standardizing recurring features, unifying environment tiers, and locking down release cadence and day-one MVP-1 utilities.
+            </p>
+          </HeroSimple>
+
+          <HeroSimple
+            heading="Product Responsibilities"
+            imageHref="/pot-product-responsibilities"
+            dataTestId="pot-product-responsibilities"
+            imageSrc="images/lms/pot/kb/POT_Explore.png"
+            imgAlt="Product Owner in Test Product Responsibilities"
+            colorClass="pot-course"
+            onClick={() => handleNavigate("/pot-product-responsibilities")}
+          >
+            <p>
+              The primary mandate of the Product Owner in Test centers on whole-product exploration, moving beyond narrow ticket acceptance criteria. This chapter details hands-on 360° stack testing at the Settled Threshold, authoring living Check Cases and decoupled data wikis, reframing system contradictions as opportunities, conducting full-stack live walkthroughs, and guiding the test automation pyramid without becoming a QA manager.            </p>
+          </HeroSimple>
+
         </div>
       </div>
     </Layout>

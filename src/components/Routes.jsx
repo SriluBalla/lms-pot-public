@@ -57,6 +57,8 @@ import TestFrameworks from "@/pages/Courses/PotWhy/TestFrameworks/01_TestFramewo
 // 🏫 Knowledge Blocks > Product Owner in Test - Roles and Responsibilities (Part 2)
 import POTKB from "@courses/ProductOwnerInTest/POT_KB.jsx";
 import Qualifications from "@courses/ProductOwnerInTest/Qualifications/01_Qualifications.jsx";
+import OrgResponsibilities from "@courses/ProductOwnerInTest/OrgResponsibilities/01_OrgResponsibilities.jsx";
+import ProductResponsibilities from "@courses/ProductOwnerInTest/ProductResponsibilities/01_ProductResponsibilities.jsx";
 
 // 🏫 Knowledge Blocks > Testing 360°
 import ZombiePass from "@pages/Testing/ZombiePass/01_ZombiePass.jsx";
@@ -71,6 +73,7 @@ import ConsultingOverview from "@pages/Consulting/ConsultingOverview.jsx";
 import TierOneSingleApp from "@pages/Consulting/TierOneSingleApp.jsx";
 import TierTwoRetainer from "@pages/Consulting/TierTwoRetainer.jsx";
 import TierThreeOrgTransition from "@pages/Consulting/TierThreeOrgTransition.jsx";
+import OrgResponsibilitiesAllFiles from "@/pages/Courses/ProductOwnerInTest/OrgResponsibilities/01_OrgResponsibilitiesAllFiles";
 
 const routes = [
   // 🌐 Public Pages
@@ -131,6 +134,8 @@ const routes = [
   // 🏫 Product Owner in Test Part - 2 Roles and Responsibilities
   { path: "/kb-product-owner-test", element: <POTKB /> },
   { path: "/pot-qualifications", element: <Qualifications /> },
+  { path: "/pot-org-responsibilities", element: <OrgResponsibilities /> },
+  { path: "/pot-product-responsibilities", element: <ProductResponsibilities /> },
   
 
   // 🏫 Testing 360° Knowledge Block
