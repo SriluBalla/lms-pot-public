@@ -9,17 +9,17 @@ const BASE = import.meta.env.BASE_URL;
 function ACExpectedResult() {
   return (
     <>
-      
+
       <Heading
         heading="Expected Results: Action Steps"
         headingLevel="h1"
         id="expected-results-head"
-      / >
+      />
 
-      <CourseContent 
-      imageSrc={`images/lms/checkcase/steps/ExpectedResults.png`}
+      <CourseContent
+        imageSrc="images/lms/checkcase/steps/ExpectedResults.png"
         imageAlt="Advantages of documenting expected results in check cases"
-      id="expected-results">
+        id="expected-results">
         <p>
           Documenting the <strong>Expected Result</strong> is the core of the POT mission.
           While an Issue report uses expected results to highlight a failure, a Check Case

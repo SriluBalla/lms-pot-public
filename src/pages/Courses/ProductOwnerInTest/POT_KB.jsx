@@ -94,6 +94,27 @@ const POTKB = () => {
           </HeroSimple>
 
           <HeroSimple
+            heading="Test Tools Access Deliverables"
+            imageHref="/pot-tools-access-deliverables"
+            dataTestId="pot-tools-access-deliverables"
+            imageSrc="images/lms/pot/kb/POT_Access.png"
+            imgAlt="Product Owner in Test Tools Access Deliverables"
+            colorClass="pot-course"
+            onClick={() => handleNavigate("/pot-tools-access-deliverables")}
+          >
+            <p>
+              An autonomous product evaluator cannot inspect software strictly from the
+              outside. Setting up for POT success demands securing
+              lower-tier operational access upfront: a dedicated runtime environment,
+              direct database read and write authority for state manipulation, source code
+              visibility, an ecosystem service map, and an end-to-end walkthrough with
+              product and engineering leadership. With foundational
+              access established, the POT delivers living assets back to the organization:
+              decoupled test data wikis, deterministic SQL seed scripts, durable Check
+              Cases, and diagnostic full-stack issue telemetry.            </p>
+          </HeroSimple>
+
+          <HeroSimple
             heading="Qualifications"
             imageHref="/pot-qualifications"
             dataTestId="pot-qualifications"
@@ -105,6 +126,8 @@ const POTKB = () => {
             <p>
               A Product Owner in Test requires a minimum of five years in QA or development. The role demands deep technical literacy across software architecture, code reading, and databases. A POT must run live system demos and author living Check Cases and data wikis.               </p>
           </HeroSimple>
+
+
 
         </div>
       </div>
