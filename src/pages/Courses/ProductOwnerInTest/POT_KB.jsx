@@ -50,7 +50,7 @@ const POTKB = () => {
           </Callout>
 
           {/* Module 1: Introducing POT & The Independence Principle */}
-          {/* <HeroSimple
+          <HeroSimple
             heading="Product Owner in Test"
             imageHref="/pot-intro"
             dataTestId="pot-introducing-pot"
@@ -62,7 +62,7 @@ const POTKB = () => {
             <p>
               Introducing Product Owner in Test. Explore the Rule of Independence (exactly one POT per product), why the POT operates outside sprint burndown quotas, and the Settled Threshold principle: testing begins only after working, integrated software is tangible and deployed.
             </p>
-          </HeroSimple> */}
+          </HeroSimple>
 
           {/* Module 4: Qualifications) */}
 
