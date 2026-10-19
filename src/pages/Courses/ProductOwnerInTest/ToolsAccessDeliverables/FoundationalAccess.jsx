@@ -115,13 +115,13 @@ function FoundationalAccess() {
           A software product is never just a collection of web pages or mobile screens. In modern engineering, an application is an interconnected machine composed of relational databases, API gateways, asynchronous background workers, message brokers, and third-party integrations. When testing is restricted to what the user sees and clicks, the inspection only scratches the cosmetic surface while critical architectural failures execute silently underneath.
         </p>
         <p>
-          Across mainstream delivery, testing is widely misunderstood as being limited to the areas an end-user can see and touch on screen. Clicking through buttons and checking off acceptance criteria is not testing at all—it is merely passive verification. A Product Owner in Test approaches software with a fundamentally different purpose: to actively learn how the product runs across every layer and identify continuous opportunities to improve it.
+          Across mainstream delivery, testing is widely misunderstood as being limited to the areas an end-user can see and touch on screen. Clicking through buttons and checking off acceptance criteria is not testing at all it is merely passive verification. A Product Owner in Test approaches software with a fundamentally different purpose: to actively learn how the product runs across every layer and identify continuous opportunities to improve it.
         </p>
         <p>
           A Product Owner in Test should secure access to all related product modules before any testing begins. Evaluating system truth requires unrestricted access across all layers of the stack: stable runtime environments, repository source code, API documentation, and direct read and write access to the database engine.
         </p>
         <p>
-          Direct write access to the database is an indispensable operational superpower. Relying entirely on frontend forms to construct state is slow, fragile, and inefficient. When a practitioner possesses direct write authority, testing accelerates dramatically: test data can be seeded in bulk, relational prerequisites can be injected instantly, and edge conditions—such as expired tokens, suspended billing accounts, or boundary timestamps—can be simulated with a single SQL query rather than hours of manual clicking.
+          Direct write access to the database is an indispensable operational superpower. Relying entirely on frontend forms to construct state is slow, fragile, and inefficient. When a practitioner possesses direct write authority, testing accelerates dramatically: test data can be seeded in bulk, relational prerequisites can be injected instantly, and edge conditions such as expired tokens, suspended billing accounts, or boundary timestamps can be simulated with a single SQL query rather than hours of manual clicking.
         </p>
       </CourseContent>
 
@@ -134,7 +134,7 @@ function FoundationalAccess() {
       />
 
       <Callout type="warning">
-        <strong>The Autonomy Axiom:</strong> An investigator who cannot query tables, mutate database state, or inspect repository pull requests is not testing software—they are merely interacting with an untrusted user interface.
+        <strong>The Autonomy Axiom:</strong> An investigator who cannot query tables, mutate database state, or inspect repository pull requests is not testing software they are merely interacting with an untrusted user interface.
       </Callout>
 
       <Table

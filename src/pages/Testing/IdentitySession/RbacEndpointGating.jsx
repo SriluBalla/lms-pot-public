@@ -58,7 +58,7 @@ function RbacEndpointGating() {
             <Columns columns={rbacColumns} />
 
             <Callout type="tip">
-                <strong>The Direct-Link Audit:</strong> Whenever you test a multi-role application, copy the deep URL of an Admin-only page (e.g., <code>/settings/billing</code> or <code>/admin/users</code>). Log out, log back in as a Standard Viewer, and paste that URL into the address bar. The system must block access with a 403 Forbidden response or redirect cleanly—never display the protected screen.
+                <strong>The Direct-Link Audit:</strong> Whenever you test a multi-role application, copy the deep URL of an Admin-only page (e.g., <code>/settings/billing</code> or <code>/admin/users</code>). Log out, log back in as a Standard Viewer, and paste that URL into the address bar. The system must block access with a 403 Forbidden response or redirect cleanly never display the protected screen.
             </Callout>
 
             <PrsnUttar
@@ -73,7 +73,7 @@ function RbacEndpointGating() {
                     {
                         question: "How do I test role elevation while a user is actively logged in?",
                         answer:
-                            "Log in as an Admin in Browser A. In your database or backend tool, downgrade that user to 'Viewer'. Return to Browser A and click an administrative action. A secure system immediately rejects the action with a 403 or revokes the session—it must not allow the user to continue using stale Admin rights.",
+                            "Log in as an Admin in Browser A. In your database or backend tool, downgrade that user to 'Viewer'. Return to Browser A and click an administrative action. A secure system immediately rejects the action with a 403 or revokes the session it must not allow the user to continue using stale Admin rights.",
                     },
                 ]}
             />

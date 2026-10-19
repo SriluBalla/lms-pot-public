@@ -17,7 +17,7 @@ function ShiftLeft() {
             <strong>Mechanism:</strong> Deterministic assertions running against anticipated, fixed outcomes.
           </p>
           <p>
-            <strong>The Scope:</strong> Evaluates only what an author scripted. If a test asserts <code>response.status === 200</code>, it reports green—even if the returned payload has null fields or corrupted billing records.
+            <strong>The Scope:</strong> Evaluates only what an author scripted. If a test asserts <code>response.status === 200</code>, it reports green even if the returned payload has null fields or corrupted billing records.
           </p>
         </>
       ),

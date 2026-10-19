@@ -22,7 +22,7 @@ function ProductWalkthrough() {
       question:
         "How can AI assist in accelerating product orientation without replacing human collaboration?",
       answer:
-        "Feeding the codebase, schema files, and API contracts into an AI model provides a fast, high-density architectural summary. AI excels at parsing repository syntax, mapping endpoint structures, and explaining domain models within seconds. However, AI only synthesizes the code as written—it cannot know whether that code reflects what the business actually wants. It accelerates initial technical comprehension so walkthroughs with engineering leads can focus on business intent and edge cases.",
+        "Feeding the codebase, schema files, and API contracts into an AI model provides a fast, high-density architectural summary. AI excels at parsing repository syntax, mapping endpoint structures, and explaining domain models within seconds. However, AI only synthesizes the code as written it cannot know whether that code reflects what the business actually wants. It accelerates initial technical comprehension so walkthroughs with engineering leads can focus on business intent and edge cases.",
     },
     {
       question:
@@ -126,10 +126,10 @@ function ProductWalkthrough() {
         colorClass="lite-blue-r"
       >
         <p>
-          A common question is why the POT cannot simply read through existing documentation, specifications, and architecture wikis. The answer is straightforward: reading mounds of stale documentation is extraordinarily time-consuming, and software specifications rot quickly. Static documents capture what someone hoped would happen months ago, not how running binaries behave today. Direct walkthroughs—supplemented by AI codebase analysis—provide high-density context in hours instead of weeks.
+          A common question is why the POT cannot simply read through existing documentation, specifications, and architecture wikis. The answer is straightforward: reading mounds of stale documentation is extraordinarily time-consuming, and software specifications rot quickly. Static documents capture what someone hoped would happen months ago, not how running binaries behave today. Direct walkthroughs supplemented by AI codebase analysis provide high-density context in hours instead of weeks.
         </p>
         <p>
-          In situations where the original authors and product team are no longer around—such as inherited codebases or legacy maintenance—the POT adapts. The practitioner leverages AI to parse the source code and extract functional baselines, explores the running binary across UI, API, and database seams, cross-references observations against whatever historical documentation remains, and systematically confirms whether that behavior represents the desired functionality before locking it into permanent Check Cases.
+          In situations where the original authors and product team are no longer around such as inherited codebases or legacy maintenance the POT adapts. The practitioner leverages AI to parse the source code and extract functional baselines, explores the running binary across UI, API, and database seams, cross-references observations against whatever historical documentation remains, and systematically confirms whether that behavior represents the desired functionality before locking it into permanent Check Cases.
         </p>
       </CourseContent>
 

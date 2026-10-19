@@ -153,7 +153,7 @@ function SDETMisuse() {
           {
             question: "How does the SDET role fit into the broader delivery team without becoming a bottleneck?",
             answer:
-              "By acting as a tooling and infrastructure engineer rather than a test-case scripter. An SDET's job should be building developer tooling, managing ephemeral test environments, providing clean API test utilities, and maintaining lightning-fast CI/CD check runners—leaving open-ended product exploration to human testers.",
+              "By acting as a tooling and infrastructure engineer rather than a test-case scripter. An SDET's job should be building developer tooling, managing ephemeral test environments, providing clean API test utilities, and maintaining lightning-fast CI/CD check runners leaving open-ended product exploration to human testers.",
           },
         ]}
       />

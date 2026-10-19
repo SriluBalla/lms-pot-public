@@ -98,7 +98,7 @@ function DemoTheProduct() {
           Sprint reviews in many organizations have devolved into superficial theater. Teams demonstrate cherry-picked happy paths running on local developer environments, clicking only on approved buttons while avoiding any action that might expose a crash. Stakeholders applaud, the ticket is marked accepted, and the application breaks immediately in staging.
         </p>
         <p>
-          The POT conducts a live, transparent demonstration of the product's operational reality. By executing standardized Check Cases on integrated lower environments, the POT shows the engineering and business teams exactly how the software works inside and out. The POT explains how data is stored, processed, and reused—giving leadership an objective assessment of true product health.
+          The POT conducts a live, transparent demonstration of the product's operational reality. By executing standardized Check Cases on integrated lower environments, the POT shows the engineering and business teams exactly how the software works inside and out. The POT explains how data is stored, processed, and reused giving leadership an objective assessment of true product health.
         </p>
       </CourseContent>
 
@@ -111,7 +111,7 @@ function DemoTheProduct() {
       />
 
       <Callout type="warning">
-        <strong>The Demonstration Mandate:</strong> The purpose of a demo is not to seek validation or flatter the engineering team. It is an empirical walkthrough of software truth—revealing what works reliably, what fails under edge conditions, and how data persists across the stack.
+        <strong>The Demonstration Mandate:</strong> The purpose of a demo is not to seek validation or flatter the engineering team. It is an empirical walkthrough of software truth revealing what works reliably, what fails under edge conditions, and how data persists across the stack.
       </Callout>
 
       <Table

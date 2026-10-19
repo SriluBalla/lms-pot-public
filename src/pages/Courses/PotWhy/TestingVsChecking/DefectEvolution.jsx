@@ -74,7 +74,7 @@ function DefectEvolution() {
           Think about what that incentive actually does to a person.
         </p>
         <p>
-          If your job security depends on finding bugs, you have a direct incentive to keep finding bugs—and <strong>zero incentive to help make the product better</strong>. If developers build clean features, if requirements are clear, and if bugs stop happening, a traditional QA starts worrying about their own job: <em>"If there are no bugs to catch, why do they need me?"</em>
+          If your job security depends on finding bugs, you have a direct incentive to keep finding bugs and <strong>zero incentive to help make the product better</strong>. If developers build clean features, if requirements are clear, and if bugs stop happening, a traditional QA starts worrying about their own job: <em>"If there are no bugs to catch, why do they need me?"</em>
         </p>
         <p>
           This is completely backwards. Measuring testers by bug counts turns quality into a bounty hunt. It creates silly arguments between developers and QA over what is a &quot;bug&quot; versus an &quot;enhancement,&quot; while nobody steps back to make the software simpler or stronger.
@@ -124,14 +124,14 @@ function DefectEvolution() {
           Under the traditional bug-catcher mindset, the QA logs a ticket: <em>&quot;Clicking promo code multiple times gives triple discount. Dev please fix.&quot;</em> The developer rushes a patch by disabling the button after the first click in JavaScript. The ticket gets stamped, the QA counts another bug on their record, and everyone moves on.
         </p>
         <p>
-          That didn&apos;t improve the product—it just slapped a band-aid on the button. A script, a bot, or a bad network retry can still hit the backend API directly and steal discounts all day long.
+          That didn&apos;t improve the product it just slapped a band-aid on the button. A script, a bot, or a bad network retry can still hit the backend API directly and steal discounts all day long.
         </p>
         <p>
           Under the POT framework, we treat that bug as an <strong>opportunity to improve</strong> the system:
         </p>
         <ol>
           <li>
-            <strong>Show the Real Facts:</strong> The POT shows the whole picture—the duplicate API calls and the extra rows sitting in the <code>applied_discounts</code> database table.
+            <strong>Show the Real Facts:</strong> The POT shows the whole picture the duplicate API calls and the extra rows sitting in the <code>applied_discounts</code> database table.
           </li>
           <li>
             <strong>Improve the System:</strong> The team adds an idempotency key to the API and puts a database constraint on the table so duplicate discounts are physically impossible.
@@ -151,7 +151,7 @@ function DefectEvolution() {
       />
 
       <Callout type="tip">
-        <strong>The Real Deliverable:</strong> Bug tickets get closed and forgotten in Jira. The lasting asset you leave behind is the living Check Case—the permanent record of how the product actually works across the screen, the API, and the database.
+        <strong>The Real Deliverable:</strong> Bug tickets get closed and forgotten in Jira. The lasting asset you leave behind is the living Check Case the permanent record of how the product actually works across the screen, the API, and the database.
       </Callout>
 
       <PrsnUttar

@@ -97,7 +97,7 @@ function TDDDelusion() {
           For over two decades, software delivery has treated <strong>Test-Driven Development (TDD)</strong> as an ironclad certification of quality. Management looks at the workflow, sees the word <em>&quot;Test&quot;</em> right at the front, and falls into an organizational comfort trap: <em>&quot;If our engineers write tests before writing code, defects are mathematically eliminated from day one.&quot;</em>
         </p>
         <p>
-          This belief represents a fundamental confusion between code design and empirical testing. <strong>TDD is not a testing methodology—it is a code design technique.</strong> When an engineer follows the &quot;Red-Green-Refactor&quot; loop, they use micro-assertions as an architectural guide to shape modular functions, clean interfaces, and isolated classes.
+          This belief represents a fundamental confusion between code design and empirical testing. <strong>TDD is not a testing methodology it is a code design technique.</strong> When an engineer follows the &quot;Red-Green-Refactor&quot; loop, they use micro-assertions as an architectural guide to shape modular functions, clean interfaces, and isolated classes.
         </p>
         <p>
           The word &quot;test&quot; in TDD is a semantic misnomer. Writing an assertion before writing a function only ensures that the code fulfills the programmer&apos;s own immediate, bounded assumptions. The developer authors both the exam question and the answer key in the exact same sitting. It confirms that the code did what the engineer remembered to instruct it to do. It says nothing about what happens when modules collide across networks, operating systems, and live databases.
@@ -173,7 +173,7 @@ function TDDDelusion() {
           {
             question: "Q: Is TDD a bad practice that developers should stop using?",
             answer:
-              "A: Not at all. TDD is a disciplined engineering design practice. It encourages decoupled code, clean interfaces, and small, testable functions. The failure is not in using TDD—it is management treating TDD as an all-inclusive safety net that replaces hands-on product testing.",
+              "A: Not at all. TDD is a disciplined engineering design practice. It encourages decoupled code, clean interfaces, and small, testable functions. The failure is not in using TDD it is management treating TDD as an all-inclusive safety net that replaces hands-on product testing.",
           },
           {
             question: "Q: Why does the name 'Test-Driven Development' mislead engineering leadership?",

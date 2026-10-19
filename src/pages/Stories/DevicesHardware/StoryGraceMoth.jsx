@@ -64,12 +64,12 @@ function StoryGraceMoth() {
           {
             question: "Is there an agricultural or folklore connection behind that slang?",
             answer:
-              "Yes. Etymologists trace the word back to Middle English terms like 'bugge' or 'bogge'—the same root as 'bogeyman' or 'bugbear'—referring to a hidden, mischievous creature or invisible spirit that creates trouble in the dark. In farming and mill operations, actual crop bugs and pests were notorious for quietly invading granaries or jamming mill gears out of sight. By the time the industrial revolution hit, factory machinists naturally used 'bug' for any baffling, hidden snag.",
+              "Yes. Etymologists trace the word back to Middle English terms like 'bugge' or 'bogge' the same root as 'bogeyman' or 'bugbear' referring to a hidden, mischievous creature or invisible spirit that creates trouble in the dark. In farming and mill operations, actual crop bugs and pests were notorious for quietly invading granaries or jamming mill gears out of sight. By the time the industrial revolution hit, factory machinists naturally used 'bug' for any baffling, hidden snag.",
           },
           {
             question: "What does this tell us about investigating problems in running software today?",
             answer:
-              "It reminds us that glitches rarely announce themselves on paper. Hopper’s team didn't find the defect by re-reading the math equations or checking the punch tape; they had to open the cabinet and look directly into the physical contacts of Relay #70. In modern testing, you can't assume a feature works just because the written ticket looks clean. You have to open the hood and inspect the running system—the network payloads, the database records, and the actual runtime behavior.",
+              "It reminds us that glitches rarely announce themselves on paper. Hopper’s team didn't find the defect by re-reading the math equations or checking the punch tape; they had to open the cabinet and look directly into the physical contacts of Relay #70. In modern testing, you can't assume a feature works just because the written ticket looks clean. You have to open the hood and inspect the running system the network payloads, the database records, and the actual runtime behavior.",
           },
         ]}
       />

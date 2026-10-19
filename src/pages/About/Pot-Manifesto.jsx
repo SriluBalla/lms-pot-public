@@ -18,14 +18,14 @@ const MANIFESTO_PILLARS = [
       "Processes are tools, not goals. They guide steps, but never blind teams to reality.",
       "Rigid sprint rituals that ignore real-world user behavior and system health are discarded.",
       "Working software, observable data, and user experience always trump procedural perfection.",
-      "Process adapts to fit product exploration—never forcing the product into procedural molds.",
+      "Process adapts to fit product exploration never forcing the product into procedural molds.",
       "The true standard is not how faithfully a checklist was ticked, but the integrity of what was built for the user.",
     ],
     truths: [
       "The checklist never felt user friction.",
       "The template never touched the live screen.",
       "Only the running product holds the truth.",
-      "Truth lives in the running system—not in paper specifications.",
+      "Truth lives in the running system not in paper specifications.",
     ],
   },
   {
@@ -38,10 +38,10 @@ const MANIFESTO_PILLARS = [
       </>
     ),
     points: [
-      "Every unexpected behavior is a signal—an opportunity to refine and fortify the system.",
+      "Every unexpected behavior is a signal an opportunity to refine and fortify the system.",
       "Testing never exists merely to assign blame or mark tickets as failed.",
       "Discrepancies where software diverges from intended value become evidence to help engineering harden the architecture.",
-      "The primary mission goes beyond declaring 'something is broken'—it demonstrates actual system behavior across every layer so problems are solved permanently.",
+      "The primary mission goes beyond declaring 'something is broken' it demonstrates actual system behavior across every layer so problems are solved permanently.",
     ],
     truths: [
       "Isolated defects do not need hammer swings.",
@@ -61,7 +61,7 @@ const MANIFESTO_PILLARS = [
       </>
     ),
     points: [
-      "The product is what it is—not what grooming meetings imagined. Exploration uncovers how software behaves under live conditions.",
+      "The product is what it is not what grooming meetings imagined. Exploration uncovers how software behaves under live conditions.",
       "Testing is human exploration and empirical discovery; checking is mechanical, binary pass/fail verification.",
       "Testing 360° audits the user journey, network calls, and database tables to expose silent failures and zombie passes.",
       "A green checkmark on a Jira ticket records what was written. Testing 360° demonstrates what actually happened.",
@@ -106,7 +106,7 @@ const MANIFESTO_PILLARS = [
       </>
     ),
     points: [
-      "Check Cases are authored after Testing 360° on the running product—eliminating test documentation built on speculative assumptions.",
+      "Check Cases are authored after Testing 360° on the running product eliminating test documentation built on speculative assumptions.",
       "Tests written before code settles validate theoretical intent, but miss technical and architectural reality.",
       "Check Cases act as living functional blueprints: explicit navigation, atomic actions, seed queries, and integrated outcomes verified across UI, API, and DB.",
       "Documented truth protects the product through audits, releases, refactoring, and regression cycles.",
@@ -116,7 +116,7 @@ const MANIFESTO_PILLARS = [
       "An accurate map cannot be drawn for an unvisited land.",
       "Check Cases trace living paths rather than invented steps.",
       "Direct queries inspect state rather than guessing at data.",
-      "Check Cases are codified after the journey—never traced from wishful blueprints.",
+      "Check Cases are codified after the journey never traced from wishful blueprints.",
       "True system protection begins only after software behavior is understood.",
     ],
   },
@@ -131,7 +131,7 @@ const GUIDING_PRINCIPLES = [
       <>
         Quality cannot be certified by pass rates or manufactured by paperwork. It is{" "}
         <strong>supported</strong>, <strong>observed</strong>, and <strong>refined</strong> through continuous collaboration. The core role is to{" "}
-        <strong>assist engineering teams</strong> in doing their best work—not by policing processes, but by illuminating product reality.
+        <strong>assist engineering teams</strong> in doing their best work not by policing processes, but by illuminating product reality.
       </>
     ),
   },
@@ -162,7 +162,7 @@ const GUIDING_PRINCIPLES = [
     ],
   },
   {
-    title: "Testing does not 'break' the product—it discovers where it is already broken.",
+    title: "Testing does not 'break' the product it discovers where it is already broken.",
     subtitle: "Testing reveals existing seams.",
     variant: "principle-item--emerald",
     content:

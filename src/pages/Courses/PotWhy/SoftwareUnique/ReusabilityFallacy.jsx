@@ -115,7 +115,7 @@ function ReusabilityFallacy() {
             question:
               "Does software reusability have any real value, or is it entirely an illusion?",
             answer:
-              "Reusability is valuable for developer productivity and visual consistency—it prevents teams from rewriting basic buttons, date formats, and math helpers from scratch. The fallacy lies in assuming that reusing a component guarantees predictable system behavior. The code is reused; the runtime interaction is brand new every single time.",
+              "Reusability is valuable for developer productivity and visual consistency it prevents teams from rewriting basic buttons, date formats, and math helpers from scratch. The fallacy lies in assuming that reusing a component guarantees predictable system behavior. The code is reused; the runtime interaction is brand new every single time.",
           },
           {
             question:

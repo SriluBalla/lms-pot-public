@@ -15,7 +15,7 @@ const POT1KB = () => {
 
   return (
     <Layout
-      title="Part 1: The Breakdown — How Existing Models Failed Software Testing | Product Owner in Test"
+      title="Part 1: The Breakdown   How Existing Models Failed Software Testing | Product Owner in Test"
       description="A forensic analysis of how manufacturing-era SDLCs, ticket silos, staffing ratio traps, and brittle automation dogma systematically broke software testing."
       keywords={[
         "Software Testing Failures",

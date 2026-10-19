@@ -36,7 +36,7 @@ function StoryTwoTabTango() {
         <p>
           A business owner opened Tab 1 to draft a $250,000 commercial equipment line. While waiting for a tax schedule 
           upload, they opened Tab 2 to initiate a separate $50,000 working capital loan under an affiliated entity. 
-          Because the frontend development team hardcoded state persistence to a single, unscoped key—<code>active_loan_draft</code>—Tab 2 
+          Because the frontend development team hardcoded state persistence to a single, unscoped key <code>active_loan_draft</code> Tab 2 
           immediately began overwriting the local storage key on every keystroke.
         </p>
         <p>

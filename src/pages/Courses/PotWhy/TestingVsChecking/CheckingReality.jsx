@@ -147,17 +147,17 @@ function CheckingReality() {
         </p>
         <ol>
           <li>
-            <strong>"How does this actually work?"</strong> — Inspecting the real system across every layer (the UI controls, network calls in DevTools, and tables in the database) to observe what the software actually does, regardless of what was written on a Jira card.
+            <strong>"How does this actually work?"</strong>   Inspecting the real system across every layer (the UI controls, network calls in DevTools, and tables in the database) to observe what the software actually does, regardless of what was written on a Jira card.
           </li>
           <li>
-            <strong>"Can this be improved?"</strong> — Spotting confusing layouts, awkward workflows, missing validations, and performance bottlenecks. There is always room for improvement; finding these gaps gives the team the hard facts they need to build a solid product.
+            <strong>"Can this be improved?"</strong>   Spotting confusing layouts, awkward workflows, missing validations, and performance bottlenecks. There is always room for improvement; finding these gaps gives the team the hard facts they need to build a solid product.
           </li>
         </ol>
         <p>
           Testing relies on experience, pattern recognition, and gut intuition. While you can timebox an exploratory session (like spending 60 minutes poking at session timeouts and network drops), <strong>discovery cannot be stamped on an assembly line schedule</strong>. You cannot put a calendar invite on when you will uncover a race condition that nobody knew existed.
         </p>
         <p>
-          Once human exploration understands how the feature works and resolves its contradictions, that verified truth gets documented into permanent <strong>Check Cases</strong>. The Check Case becomes the living blueprint for automated checks to run against—locking down settled ground so you can move on to explore new features.
+          Once human exploration understands how the feature works and resolves its contradictions, that verified truth gets documented into permanent <strong>Check Cases</strong>. The Check Case becomes the living blueprint for automated checks to run against locking down settled ground so you can move on to explore new features.
         </p>
       </CourseContent>
 
@@ -200,7 +200,7 @@ function CheckingReality() {
     {
       question: "If I explore outside the ticket criteria and don't finish checking off every bullet on time, won't I get blamed for slowing down the sprint?",
       answer:
-        "Checking off five bullets on a Jira card takes fifteen minutes. If that is all you do, you aren't protecting the sprint—you are rubber-stamping paperwork. Real speed comes from preventing production fires. If checking every box on paper takes all day because the steps are manual and repetitive, that is a signal to codify them into a Check Case and automate them with Playwright, freeing your time to investigate the real product.",
+        "Checking off five bullets on a Jira card takes fifteen minutes. If that is all you do, you aren't protecting the sprint you are rubber-stamping paperwork. Real speed comes from preventing production fires. If checking every box on paper takes all day because the steps are manual and repetitive, that is a signal to codify them into a Check Case and automate them with Playwright, freeing your time to investigate the real product.",
     },
     {
       question: "How can I tell in the moment whether I am testing or just checking?",

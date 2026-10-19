@@ -104,7 +104,7 @@ function DocumentOpportunities() {
           Traditional software environments create an adversarial relationship between development and quality assurance. Testers are incentivized to find as many defects as possible to prove their productivity, logging scores of shallow bugs while developers push back defensively. This dynamic breeds friction and fails to improve the underlying product.
         </p>
         <p>
-          The Product Owner in Test documents how the product does not work through a completely different lens. Issues are opportunities for product improvement, not indictments of developer competence. The POT documents defects, functional enhancements, and systemic contradictions—situations where two separate requirements conflict with each other in runtime.
+          The Product Owner in Test documents how the product does not work through a completely different lens. Issues are opportunities for product improvement, not indictments of developer competence. The POT documents defects, functional enhancements, and systemic contradictions situations where two separate requirements conflict with each other in runtime.
         </p>
       </CourseContent>
 

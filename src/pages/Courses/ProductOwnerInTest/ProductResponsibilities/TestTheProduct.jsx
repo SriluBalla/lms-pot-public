@@ -26,7 +26,7 @@ function TestTheProduct() {
       content: (
         <ul>
           <li>Majority of daily time dedicated directly to hands-on exploration of the running system.</li>
-          <li>Evaluating the product holistically—with and independently of written requirements.</li>
+          <li>Evaluating the product holistically with and independently of written requirements.</li>
           <li>Enforcing the Settled Threshold: testing begins once integrated code lands in lower environments.</li>
           <li>360° stack inspection across UI elements, API network calls, and database persistence.</li>
         </ul>
@@ -102,7 +102,7 @@ function TestTheProduct() {
           In traditional delivery structures, testing is reduced to an administrative afterthought: an embedded tester waits for a sprint ticket to move into a QA column, checks whether the feature satisfies five bullet points of Acceptance Criteria, moves the card to Done, and sits idle. That approach evaluates isolated developer tasks while leaving the wider system completely unverified.
         </p>
         <p>
-          The primary responsibility of the Product Owner in Test is to test the product. The POT dedicates the majority of their time to deep, continuous exploration of the running application. Rather than serving as an Acceptance Criteria validator, the POT investigates the integrated ecosystem—auditing UI presentation, API contracts, and database mutations.
+          The primary responsibility of the Product Owner in Test is to test the product. The POT dedicates the majority of their time to deep, continuous exploration of the running application. Rather than serving as an Acceptance Criteria validator, the POT investigates the integrated ecosystem auditing UI presentation, API contracts, and database mutations.
         </p>
       </CourseContent>
 

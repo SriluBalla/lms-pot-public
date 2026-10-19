@@ -88,10 +88,10 @@ function LimitedToTicket() {
         imageAlt="Testers isolated inside downstream sprint ticket queues"
       >
         <p>
-          The modern Scrum board was designed to track developer delivery units, not to protect overall product integrity. Quality Assurance sits trapped at the end of the line—a column labeled &quot;Ready for QA&quot; that exists only to rubber-stamp story points before the sprint closes.
+          The modern Scrum board was designed to track developer delivery units, not to protect overall product integrity. Quality Assurance sits trapped at the end of the line a column labeled &quot;Ready for QA&quot; that exists only to rubber-stamp story points before the sprint closes.
         </p>
         <p>
-          This setup enforces an artificial boundary around the tester. When a QA dares to look beyond the card—noticing design inconsistencies, conflicting user journeys, broken data cascades, or inaccessible layouts—they are immediately warned: <em>&quot;Don&apos;t open that can of worms. Just verify what&apos;s written on the card.&quot;</em>
+          This setup enforces an artificial boundary around the tester. When a QA dares to look beyond the card noticing design inconsistencies, conflicting user journeys, broken data cascades, or inaccessible layouts they are immediately warned: <em>&quot;Don&apos;t open that can of worms. Just verify what&apos;s written on the card.&quot;</em>
         </p>
         <p>
           Over time, this dynamic conditions testers into learned helplessness. Rather than investigating how the application holds together as a cohesive system, QA learns to shut off their critical thinking, follow the text without questioning intent, and check boxes like an assembly-line inspector.

@@ -219,7 +219,7 @@ function SoftwareEvolution() {
                         question:
                             "How does a Product Owner in Test break free from this cycle?",
                         answer:
-                            "A POT steps outside the ticket-checking loop. Instead of spending early sprint days drafting speculative test cases for unbuilt features, the POT prepares foundational assets: database query scripts, seed data, and API collections. Once working software is deployed to a testable environment, the POT conducts deep, open-ended exploration across the full stack—evaluating UI usability, network payloads, and database persistence directly.",
+                            "A POT steps outside the ticket-checking loop. Instead of spending early sprint days drafting speculative test cases for unbuilt features, the POT prepares foundational assets: database query scripts, seed data, and API collections. Once working software is deployed to a testable environment, the POT conducts deep, open-ended exploration across the full stack evaluating UI usability, network payloads, and database persistence directly.",
                     },
                     {
                         question:

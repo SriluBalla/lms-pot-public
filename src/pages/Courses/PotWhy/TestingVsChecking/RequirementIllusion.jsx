@@ -184,12 +184,12 @@ function RequirementIllusion() {
           {
             question: "Who is responsible for checking that the basic ticket requirement was met?",
             answer:
-              "The developer who built the feature. Before declaring code ready, engineering verifies that their implementation meets the stated ticket criteria. Automated unit and component checks back that up. The Product Owner in Test explores what happens beyond those paper boundaries—probing edge behaviors, security seams, and data persistence.",
+              "The developer who built the feature. Before declaring code ready, engineering verifies that their implementation meets the stated ticket criteria. Automated unit and component checks back that up. The Product Owner in Test explores what happens beyond those paper boundaries probing edge behaviors, security seams, and data persistence.",
           },
           {
             question: "How should a tester report an issue when the software did exactly what the ticket asked for, but it clearly damages the product?",
             answer:
-              "Do not log it as a developer coding error—that triggers defensive arguments. Log it as a product risk or architectural gap. Frame it around system reality: 'The ticket AC was met, but it introduces an open security loophole' or 'it triggers an unhandled database transaction lock.' This keeps the focus on product integrity rather than personal blame.",
+              "Do not log it as a developer coding error that triggers defensive arguments. Log it as a product risk or architectural gap. Frame it around system reality: 'The ticket AC was met, but it introduces an open security loophole' or 'it triggers an unhandled database transaction lock.' This keeps the focus on product integrity rather than personal blame.",
           },
         ]}
       />

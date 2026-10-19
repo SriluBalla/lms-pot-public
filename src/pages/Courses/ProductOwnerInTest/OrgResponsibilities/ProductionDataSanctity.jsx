@@ -85,7 +85,7 @@ function ProductionDataSanctity() {
     },
     {
       question: "How does the POT balance the need for edge-case data with the ban on production dumps?",
-      answer: "The POT constructs deterministic SQL seed scripts and shared data wikis. Real system anomalies are isolated to specific data conditions—such as missing tax IDs or null character encodings—which are recreated synthetically rather than importing whole unmasked databases."
+      answer: "The POT constructs deterministic SQL seed scripts and shared data wikis. Real system anomalies are isolated to specific data conditions such as missing tax IDs or null character encodings which are recreated synthetically rather than importing whole unmasked databases."
     }
   ];
 

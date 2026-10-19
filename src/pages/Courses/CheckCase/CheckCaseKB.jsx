@@ -60,7 +60,7 @@ const CheckCaseKB = () => {
             onClick={() => handleClick("/check-case-intro")}
           >
             <p>
-              Traditional test cases are written from guesswork before code even exists, then left to rot the moment a sprint ends. A Check Case is born only after you touch working software, observe how it handles data, and see where the seams are. It isn’t a disposable ticket artifact—it is the permanent, living blueprint of how your product operates.
+              Traditional test cases are written from guesswork before code even exists, then left to rot the moment a sprint ends. A Check Case is born only after you touch working software, observe how it handles data, and see where the seams are. It isn’t a disposable ticket artifact it is the permanent, living blueprint of how your product operates.
             </p>
           </HeroSimple>
 
@@ -120,7 +120,7 @@ const CheckCaseKB = () => {
             onClick={() => handleClick("/check-case-visual-evidence")}
           >
             <p>
-              In bug reports, screenshots are evidence of a crime; in Check Cases, they are the architectural blueprints of the building. We don’t take snapshots just to make pages look pretty. We capture the Golden State—clean DevTools 200 OKs, exact UI layouts, and database persistence rows that prove the frontend isn't masking a silent failure underneath.
+              In bug reports, screenshots are evidence of a crime; in Check Cases, they are the architectural blueprints of the building. We don’t take snapshots just to make pages look pretty. We capture the Golden State clean DevTools 200 OKs, exact UI layouts, and database persistence rows that prove the frontend isn't masking a silent failure underneath.
             </p>
           </HeroSimple>
         </div>

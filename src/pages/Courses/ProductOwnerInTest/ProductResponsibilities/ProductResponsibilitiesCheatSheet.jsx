@@ -75,7 +75,7 @@ function ProductResponsibilitiesCheatSheet() {
     },
     {
       question: "What is the single most critical differentiator between a traditional QA tester and a POT at the product level?",
-      answer: "A traditional QA tester verifies whether a piece of software meets the written Acceptance Criteria of an assigned sprint ticket. A Product Owner in Test takes ownership of the software as a complete, living system—discovering how it actually works, documenting its operational blueprint, and proving its readiness through empirical demonstration.",
+      answer: "A traditional QA tester verifies whether a piece of software meets the written Acceptance Criteria of an assigned sprint ticket. A Product Owner in Test takes ownership of the software as a complete, living system discovering how it actually works, documenting its operational blueprint, and proving its readiness through empirical demonstration.",
     },
   ];
 

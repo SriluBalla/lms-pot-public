@@ -103,7 +103,7 @@ function ZombiePassCheatSheet() {
             {
               question: "What exactly is a Zombie Pass?",
               answer:
-                "A Zombie Pass is a test check that looks completely successful on the surface (green UI toast, passing automation assertion) while the underlying system failed—such as a dropped database record, truncated text, or swallowed 500 API call.",
+                "A Zombie Pass is a test check that looks completely successful on the surface (green UI toast, passing automation assertion) while the underlying system failed such as a dropped database record, truncated text, or swallowed 500 API call.",
             },
             {
               question: "Why do automated tests frequently produce Zombie Passes?",

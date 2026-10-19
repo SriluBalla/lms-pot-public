@@ -98,7 +98,7 @@ function StoryStagingLeak() {
           {
             question: "Q: How should a POT respond when management says 'We don't have time to fix infrastructure'?",
             answer:
-              "A: A POT does not compromise on system integrity. Pointing Staging to Production is not a minor configuration defect—it is an ongoing data breach and an existential business threat. The POT halts the release, presents the live production database logs, and demonstrates that velocity without data boundaries is negligence.",
+              "A: A POT does not compromise on system integrity. Pointing Staging to Production is not a minor configuration defect it is an ongoing data breach and an existential business threat. The POT halts the release, presents the live production database logs, and demonstrates that velocity without data boundaries is negligence.",
           },
         ]}
       />

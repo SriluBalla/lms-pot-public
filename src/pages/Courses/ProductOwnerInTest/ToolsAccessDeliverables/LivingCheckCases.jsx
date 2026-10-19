@@ -54,7 +54,7 @@ function LivingCheckCases() {
         imageAlt="Living Check Cases move with the product to tell a story"
       >
         <p>
-          Testing results are not measured by the number of closed sprint tickets or pass/fail checkboxes. The primary deliverable of a Product Owner in Test is the living Check Case library—the definitive, executable functional blueprint of the entire product.
+          Testing results are not measured by the number of closed sprint tickets or pass/fail checkboxes. The primary deliverable of a Product Owner in Test is the living Check Case library the definitive, executable functional blueprint of the entire product.
         </p>
         <p>
           Traditional test cases rot quickly because they are written before code exists, filled with vague instructions, and tightly coupled to temporary sprint requirements. Once the ticket is closed, the test case is rarely read again, quickly turning into documentation debt.

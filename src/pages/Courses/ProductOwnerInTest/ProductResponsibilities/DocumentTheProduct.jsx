@@ -81,7 +81,7 @@ function DocumentTheProduct() {
     },
     {
       question: "What is the standard of readability for a professional Check Case?",
-      answer: "A Check Case must be structured so that any person who reads English—whether a manual executor, a newly hired developer, or an SDET building an automated Playwright harness—can execute the steps and verify the results across UI and database layers with zero ambiguity.",
+      answer: "A Check Case must be structured so that any person who reads English whether a manual executor, a newly hired developer, or an SDET building an automated Playwright harness can execute the steps and verify the results across UI and database layers with zero ambiguity.",
     },
     {
       question: "Why is product knowledge retention prioritized over personal job security?",

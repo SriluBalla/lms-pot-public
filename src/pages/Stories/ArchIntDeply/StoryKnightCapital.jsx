@@ -28,7 +28,7 @@ function StoryKnightCapital() {
         <p>
           The disaster was triggered by a routine software rollout. Knight was updating its Smart Market Access 
           Routing System (SMARS) to support a new NYSE Retail Liquidity Program. The developer repurposed an 
-          old, dormant configuration flag that originally controlled an algorithm called "Power Peg"—a test harness 
+          old, dormant configuration flag that originally controlled an algorithm called "Power Peg" a test harness 
           routine from 2003 that bought shares at the offer and sold them at the bid without checking market limits.
         </p>
         <p>

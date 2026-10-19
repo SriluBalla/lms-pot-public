@@ -38,7 +38,7 @@ function StorySharedCookieBleed() {
           The tester authenticated into a staging QA account with user ID <code>4102</code> to verify an account 
           statement redesign. In an adjacent tab of the same browser profile, the tester opened 
           <code>app.apexwealth.com</code> to compare the baseline layout. Because the SSO gateway stamped session 
-          cookies with a permissive wildcard parent domain—<code>Domain=.apexwealth.com</code>—the browser sent 
+          cookies with a permissive wildcard parent domain <code>Domain=.apexwealth.com</code> the browser sent 
           the staging session cookie along with the request to the live production server.
         </p>
         <p>

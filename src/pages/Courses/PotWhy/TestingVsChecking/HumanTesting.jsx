@@ -68,7 +68,7 @@ function HumanTesting() {
           Checking off test cases on a ticket feels like administrative data entry: enter string, click button, confirm toast, repeat until five o'clock.
         </p>
         <p>
-          Real testing is hands-on systems investigation—and it is infinitely more engaging.
+          Real testing is hands-on systems investigation and it is infinitely more engaging.
         </p>
         <p>
           Instead of mechanically typing an email address into a field and looking for a green banner, testing investigates the running machine:
@@ -99,10 +99,10 @@ function HumanTesting() {
         </p>
         <ol>
           <li>
-            <strong>"How does this actually work?"</strong> — Stepping past the ticket assumptions to observe how the code really behaves across the full stack. What does the UI do when data is messy? What payload is the browser really sending across the network? What gets committed into the database tables?
+            <strong>"How does this actually work?"</strong>   Stepping past the ticket assumptions to observe how the code really behaves across the full stack. What does the UI do when data is messy? What payload is the browser really sending across the network? What gets committed into the database tables?
           </li>
           <li>
-            <strong>"Can this be improved?"</strong> — Identifying confusing interactions, workflow deadlocks, missing input sanitization, and layout friction. There is always room for improvement; uncovering these gaps provides the delivery team with hard facts to make informed product decisions.
+            <strong>"Can this be improved?"</strong>   Identifying confusing interactions, workflow deadlocks, missing input sanitization, and layout friction. There is always room for improvement; uncovering these gaps provides the delivery team with hard facts to make informed product decisions.
           </li>
         </ol>
       </CourseContent>
@@ -124,7 +124,7 @@ function HumanTesting() {
         </p>
         <ul>
           <li>
-            <strong>Risk Prioritization:</strong> Allocate exploration where failure hurts most—evaluating authentication boundaries, payment workflows, and database transaction commits before worrying about button border-radii.
+            <strong>Risk Prioritization:</strong> Allocate exploration where failure hurts most evaluating authentication boundaries, payment workflows, and database transaction commits before worrying about button border-radii.
           </li>
           <li>
             <strong>Focused Timeboxes:</strong> Run dedicated, uninterrupted windows (for example, a focused 90-minute sweep on session timeouts, multi-tab states, and browser history drops).
@@ -151,7 +151,7 @@ function HumanTesting() {
           {
             question: "If uncovering system behaviors cannot be reliably estimated, how do we plan testing work?",
             answer:
-              "Testing is managed through timeboxes and risk prioritization, not factory assembly-line ticket estimates. Dedicated exploration windows focus on critical system boundaries—like authentication state handoffs, database persistence, and integration seams. You plan the window and the architectural target, but allow empirical discovery to guide what is uncovered.",
+              "Testing is managed through timeboxes and risk prioritization, not factory assembly-line ticket estimates. Dedicated exploration windows focus on critical system boundaries like authentication state handoffs, database persistence, and integration seams. You plan the window and the architectural target, but allow empirical discovery to guide what is uncovered.",
           },
           {
             question: "Why can't automated scripts perform exploratory testing?",
@@ -161,7 +161,7 @@ function HumanTesting() {
           {
             question: "What is the primary deliverable of human testing if not a bug count?",
             answer:
-              "The authoritative Check Case library. Bugs and issues are an inevitable byproduct of thorough exploration. The enduring asset is the living Check Case—the verified, environment-agnostic blueprint of how the system functions across UI, API, and Database layers.",
+              "The authoritative Check Case library. Bugs and issues are an inevitable byproduct of thorough exploration. The enduring asset is the living Check Case the verified, environment-agnostic blueprint of how the system functions across UI, API, and Database layers.",
           },
           {
             question: "What happens to a discovery after human testing uncovers it?",

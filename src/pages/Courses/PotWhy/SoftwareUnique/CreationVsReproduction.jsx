@@ -48,7 +48,7 @@ function CreationVsReproduction() {
         </p>
         <ul>
           <li>
-            <strong>The Defect Lives in the Blueprint:</strong> When testing discovers that a checkout service drops customer order payloads under load, the issue is not a bad physical copy. The defect is baked directly into the blueprint itself—the code, the service contract, or the relational schema.
+            <strong>The Defect Lives in the Blueprint:</strong> When testing discovers that a checkout service drops customer order payloads under load, the issue is not a bad physical copy. The defect is baked directly into the blueprint itself the code, the service contract, or the relational schema.
           </li>
           <li>
             <strong>Architectural Demolition:</strong> A broken build cannot simply be discarded into a dumpster to grab an identical copy from the belt. Fixing the problem requires structural demolition: refactoring relational schemas, rewriting payload contracts, rewriting state machines, and re-migrating live records while release deadlines tick down.
@@ -103,7 +103,7 @@ function CreationVsReproduction() {
       />
 
       <Callout type="warning">
-        <strong>The Blueprint Fallacy:</strong> In a factory, the blueprint is proven and unchanging; only the physical execution might drift. In software, every release is an unproven blueprint deployed to production. Attempting to inspect software at the end of a sprint conveyor belt using a paper checklist assumes the machine is just stamping copies—blinding the team to structural failures across the stack.
+        <strong>The Blueprint Fallacy:</strong> In a factory, the blueprint is proven and unchanging; only the physical execution might drift. In software, every release is an unproven blueprint deployed to production. Attempting to inspect software at the end of a sprint conveyor belt using a paper checklist assumes the machine is just stamping copies blinding the team to structural failures across the stack.
       </Callout>
 
       <PrsnUttar
@@ -118,7 +118,7 @@ function CreationVsReproduction() {
           {
             question: "If copying software costs zero dollars, why does fixing defects late in the release cycle cost so much?",
             answer:
-              "Because a software defect is never an isolated bad copy—it is an error in the design itself. Finding a concurrency failure, an API mismatch, or a data-corruption bug right before release requires opening up the core blueprint, refactoring services, modifying database tables, and re-testing downstream dependencies under intense time pressure.",
+              "Because a software defect is never an isolated bad copy it is an error in the design itself. Finding a concurrency failure, an API mismatch, or a data-corruption bug right before release requires opening up the core blueprint, refactoring services, modifying database tables, and re-testing downstream dependencies under intense time pressure.",
           },
           {
             question: "Why can't automated unit tests prevent the need for exploratory testing across the running product?",
@@ -128,7 +128,7 @@ function CreationVsReproduction() {
           {
             question: "How does the Product Owner in Test (POT) operate within this reality?",
             answer:
-              "The POT recognizes that every deployed build is an unproven experiment. Instead of checking off static acceptance boxes like a line inspector, the POT explores the running application across the full 360° stack—verifying UI presentation, intercepting network payloads, and auditing database persistence to uncover operational truth.",
+              "The POT recognizes that every deployed build is an unproven experiment. Instead of checking off static acceptance boxes like a line inspector, the POT explores the running application across the full 360° stack verifying UI presentation, intercepting network payloads, and auditing database persistence to uncover operational truth.",
           },
         ]}
       />

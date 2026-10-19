@@ -73,7 +73,7 @@ function RecommendDelegate() {
   const qaPairs = [
     {
       question: "Why is the Product Owner in Test not considered a QA Manager when delegating tasks?",
-      answer: "A QA Manager performs administrative human-resource management: approving vacation, assigning daily sprint tasks, conducting appraisals, and reporting vanity bug metrics. The POT delegates work architecturally—identifying which testing discipline is needed and providing living Check Cases to Quality Assistants or SDETs without managing their employment.",
+      answer: "A QA Manager performs administrative human-resource management: approving vacation, assigning daily sprint tasks, conducting appraisals, and reporting vanity bug metrics. The POT delegates work architecturally identifying which testing discipline is needed and providing living Check Cases to Quality Assistants or SDETs without managing their employment.",
     },
     {
       question: "How does the POT prevent the creation of brittle, unmaintainable UI automation suites?",

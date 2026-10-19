@@ -104,7 +104,7 @@ function StandardizingFoundations() {
           Organizations often hire domain business experts who have never built software from scratch. These stakeholders proceed to order visual features without realizing that before raising the framing of a skyscraper, the engineering team must excavate the ground, pour the concrete foundation, and connect the utilities.
         </p>
         <p>
-          When an organization rushes to build features without foundational elements—databases, environments, API contracts, and deployment pipelines—it creates fragile systems destined for failure. The POT intervenes early in the product lifecycle, mandating that critical infrastructure is operational before feature validation begins.
+          When an organization rushes to build features without foundational elements databases, environments, API contracts, and deployment pipelines it creates fragile systems destined for failure. The POT intervenes early in the product lifecycle, mandating that critical infrastructure is operational before feature validation begins.
         </p>
       </CourseContent>
 
@@ -117,7 +117,7 @@ function StandardizingFoundations() {
       />
 
       <Callout type="warning">
-        <strong>The Foundation Rule:</strong> You cannot build a durable skyscraper on sand. Critical foundational elements—database instances, API specifications, environment routing, and automated deployments—must be established early to prevent structural collapse as complexity grows.
+        <strong>The Foundation Rule:</strong> You cannot build a durable skyscraper on sand. Critical foundational elements database instances, API specifications, environment routing, and automated deployments must be established early to prevent structural collapse as complexity grows.
       </Callout>
 
       <Table

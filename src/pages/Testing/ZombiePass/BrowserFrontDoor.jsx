@@ -47,7 +47,7 @@ function BrowserFrontDoor() {
           Most software verification stops at the glass of the computer monitor. A tester fills in four fields, clicks a blue button, watches a green banner pop up, and marks the Jira ticket passed.
         </p>
         <p>
-          That is not testing. That is looking at the front door of a bank, seeing that the brass handle is polished, and declaring that the vault inside is secure. The browser window is only a presentation layer—a thin, untrusted slice of client-side code running inside an unpredictable customer environment.
+          That is not testing. That is looking at the front door of a bank, seeing that the brass handle is polished, and declaring that the vault inside is secure. The browser window is only a presentation layer a thin, untrusted slice of client-side code running inside an unpredictable customer environment.
         </p>
         <p>
           Modern web applications are distributed systems. What you see on your screen is an artistic interpretation of state maintained by JavaScript. The minute you click an action, that state has to travel through network gateways, survive microservice routers, pass database constraints, and trigger background queues. 

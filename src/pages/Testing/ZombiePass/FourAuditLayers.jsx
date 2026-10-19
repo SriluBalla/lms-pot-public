@@ -60,7 +60,7 @@ function FourAuditLayers() {
         imageAlt="The 4 Layers of Audit: UI, Network, Database, and Code"
       >
         <p>
-          To stop Zombie Passes before they hit customers, a POT audits every feature across four distinct architectural layers. You do not need to be a senior backend engineer to do this—you only need curiosity and the right diagnostic access.
+          To stop Zombie Passes before they hit customers, a POT audits every feature across four distinct architectural layers. You do not need to be a senior backend engineer to do this you only need curiosity and the right diagnostic access.
         </p>
         <p>
           By looking through all four layers during exploration, you bridge the gap between business intention and software truth. You see the feature as a whole system rather than an isolated button.

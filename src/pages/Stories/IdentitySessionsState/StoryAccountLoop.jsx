@@ -31,7 +31,7 @@ function StoryZombieAccountLoop() {
           hit ratio jumped to 85%.
         </p>
         <p>
-          On Monday morning, corporate sessions expired—and the login portal collapsed into an infinite redirect loop.
+          On Monday morning, corporate sessions expired and the login portal collapsed into an infinite redirect loop.
         </p>
         <p>
           When an employee whose session expired over the weekend attempted to access <code>/dashboard</code>, the client-side 

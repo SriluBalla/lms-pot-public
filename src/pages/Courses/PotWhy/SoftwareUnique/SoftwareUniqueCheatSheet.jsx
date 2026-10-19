@@ -67,7 +67,7 @@ function TestingVsCheckingCheatSheet() {
             {
               dimension: "Primary Deliverable",
               checking: "Disposable Pass/Fail logs and closed Jira ticket checkboxes.",
-              testing: "The living Check Case library—the definitive functional blueprint.",
+              testing: "The living Check Case library the definitive functional blueprint.",
             },
           ]}
         />
@@ -128,7 +128,7 @@ function TestingVsCheckingCheatSheet() {
               <strong>Bugs Are Opportunities to Improve:</strong> Measuring QA by bug counts creates a perverse incentive to preserve buggy code. A Product Owner in Test treats bugs as signals to harden architecture with database constraints and idempotency keys.
             </li>
             <li>
-              <strong>Check Cases Are the Real Asset:</strong> Bug tickets are disposable artifacts that get closed and forgotten. The enduring output of human testing is the living Check Case library—the permanent blueprint of software truth.
+              <strong>Check Cases Are the Real Asset:</strong> Bug tickets are disposable artifacts that get closed and forgotten. The enduring output of human testing is the living Check Case library the permanent blueprint of software truth.
             </li>
           </ul>
         </Callout>

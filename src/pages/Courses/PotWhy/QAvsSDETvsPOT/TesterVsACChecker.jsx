@@ -121,7 +121,7 @@ function TesterVsACChecker() {
           {
             question: "Why should a tester worry about SQL and password hashing instead of leaving that to backend engineers?",
             answer:
-              "Because systems fail at the seams. If a tester only checks the browser window, they become blind to the zombie pass—where the UI shows a green success toast while the database transaction fails. To evaluate software truth, a tester must look at the whole system.",
+              "Because systems fail at the seams. If a tester only checks the browser window, they become blind to the zombie pass where the UI shows a green success toast while the database transaction fails. To evaluate software truth, a tester must look at the whole system.",
           },
           {
             question: "How does this mindset change how test cases are written?",

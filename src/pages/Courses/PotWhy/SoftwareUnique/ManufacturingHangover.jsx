@@ -59,7 +59,7 @@ function ManufacturingHangover() {
             <b>Checklists Only Check What Someone Guessed Upfront:</b> A checklist tests what was remembered and written down on a ticket three weeks ago. It reveals nothing about unhandled network drops, multi-tab state conflicts, memory leaks, or data corruption across systems.
           </li>
           <li>
-            <b>Blind Compliance Ignores the Human Experience:</b> A feature can satisfy every single requirement on the card and still be miserable to operate—requiring five redundant clicks, placing buttons where users misclick, or failing to give useful error feedback when an external service stumbles.
+            <b>Blind Compliance Ignores the Human Experience:</b> A feature can satisfy every single requirement on the card and still be miserable to operate requiring five redundant clicks, placing buttons where users misclick, or failing to give useful error feedback when an external service stumbles.
           </li>
         </ul>
         <p>
@@ -68,7 +68,7 @@ function ManufacturingHangover() {
       </CourseContent>
 
       <Callout type="warning">
-        <strong>The Factory Illusion:</strong> Quality Control in manufacturing only verifies that a machine pressed a part to specification—it never questions whether the design makes sense to the human using it. Software is not mass reproduction; every build is an unproven experiment. Ticking off Acceptance Criteria at the end of a sprint makes a ticket look complete, but it blinds the team to whether the software actually holds together as a living, usable product.
+        <strong>The Factory Illusion:</strong> Quality Control in manufacturing only verifies that a machine pressed a part to specification it never questions whether the design makes sense to the human using it. Software is not mass reproduction; every build is an unproven experiment. Ticking off Acceptance Criteria at the end of a sprint makes a ticket look complete, but it blinds the team to whether the software actually holds together as a living, usable product.
       </Callout>
 
       <PrsnUttar
@@ -78,12 +78,12 @@ function ManufacturingHangover() {
           {
             question: "Why did software delivery start acting like a factory assembly line?",
             answer:
-              "In the 1960s, programming was brand new, and running mainframe computers was wildly expensive. The executives in charge of budgets came from civil, mechanical, and electrical backgrounds. They understood blueprints, concrete, and factory inspection lines. To give corporate leadership a sense of predictable control, managers simply copied factory terminology—treating requirements like blueprints, coding like assembly, and testing like an inspector at the end of the conveyor belt.",
+              "In the 1960s, programming was brand new, and running mainframe computers was wildly expensive. The executives in charge of budgets came from civil, mechanical, and electrical backgrounds. They understood blueprints, concrete, and factory inspection lines. To give corporate leadership a sense of predictable control, managers simply copied factory terminology treating requirements like blueprints, coding like assembly, and testing like an inspector at the end of the conveyor belt.",
           },
           {
             question: "Is there anything wrong with Quality Control (QC) in physical production?",
             answer:
-              "Not at all. When manufacturing brake pads, medical vials, or steel fasteners, measuring output against static tolerances protects human lives. Physical materials obey unchanging laws of physics; stamped steel does not alter its molecular structure from one shift to the next. The failure is not in applying QC to physical goods—it is pretending that dynamic, evolving software logic can be verified like stamped metal.",
+              "Not at all. When manufacturing brake pads, medical vials, or steel fasteners, measuring output against static tolerances protects human lives. Physical materials obey unchanging laws of physics; stamped steel does not alter its molecular structure from one shift to the next. The failure is not in applying QC to physical goods it is pretending that dynamic, evolving software logic can be verified like stamped metal.",
           },
           {
             question: "Why can't an Acceptance Criteria checklist serve as an effective verification blueprint?",

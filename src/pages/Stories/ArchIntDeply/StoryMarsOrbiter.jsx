@@ -39,7 +39,7 @@ function StoryMarsOrbiter() {
           The ground station software calculated thruster impulse in Imperial units (pound-force seconds). NASA’s navigation 
           system expected the values in Metric SI units (newton-seconds). One pound-force is approximately 4.45 newtons. 
           Over nine months of flight, small trajectory correction maneuvers were undercalculated by a factor of 4.45. 
-          The spacecraft dipped to an altitude of just 57 kilometers—skimming deep into the dense Martian atmosphere, where 
+          The spacecraft dipped to an altitude of just 57 kilometers skimming deep into the dense Martian atmosphere, where 
           friction tore it apart and incinerated it.
         </p>
       </CourseContent>

@@ -60,6 +60,7 @@ import Qualifications from "@courses/ProductOwnerInTest/Qualifications/01_Qualif
 import OrgResponsibilities from "@courses/ProductOwnerInTest/OrgResponsibilities/01_OrgResponsibilities.jsx";
 import ProductResponsibilities from "@courses/ProductOwnerInTest/ProductResponsibilities/01_ProductResponsibilities.jsx";
 import ToolsAccessDeliverables from "@courses/ProductOwnerInTest/ToolsAccessDeliverables/01_ToolsAccessDeliverables.jsx";
+import NotPot from "@courses/ProductOwnerInTest/NotPot/01_NotPot.jsx";
 
 // 🏫 Knowledge Blocks > Testing 360°
 import ZombiePass from "@pages/Testing/ZombiePass/01_ZombiePass.jsx";
@@ -137,6 +138,7 @@ const routes = [
   { path: "/pot-org-responsibilities", element: <OrgResponsibilities /> },
   { path: "/pot-product-responsibilities", element: <ProductResponsibilities /> },
   { path: "/pot-tools-access-deliverables", element: <ToolsAccessDeliverables /> },
+  { path: "/pot-not-pot-responsibilities", element: <NotPot /> },
   
 
   // 🏫 Testing 360° Knowledge Block

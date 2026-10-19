@@ -15,7 +15,7 @@ const ToolsAccessDeliverables = () => {
   return (
     <Layout
       title="Tools, Access & Deliverables | Product Owner in Test"
-      description="The essential organizational enablement required for POT success—environment, database, codebase, and walkthrough—and the concrete artifacts produced: data wikis, living check cases, and diagnostic issue telemetry."
+      description="The essential organizational enablement required for POT success environment, database, codebase, and walkthrough and the concrete artifacts produced: data wikis, living check cases, and diagnostic issue telemetry."
       keywords={[
         "Product Owner in Test",
         "POT Enablement",

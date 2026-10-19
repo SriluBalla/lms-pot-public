@@ -27,7 +27,7 @@ function StoryAriane5() {
         </p>
         <p>
           The culprit was not an unproven, untested piece of cutting-edge hardware. It was a software module 
-          copied verbatim from the older Ariane 4 rocket—a platform with a spotless record of successful launches. 
+          copied verbatim from the older Ariane 4 rocket a platform with a spotless record of successful launches. 
           Because the module had performed flawlessly across dozens of previous missions, the engineering team 
           assumed it was safe, exempting it from live flight-profile simulations.
         </p>

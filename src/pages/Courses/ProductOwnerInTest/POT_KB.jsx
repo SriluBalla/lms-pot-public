@@ -127,6 +127,24 @@ const POTKB = () => {
               A Product Owner in Test requires a minimum of five years in QA or development. The role demands deep technical literacy across software architecture, code reading, and databases. A POT must run live system demos and author living Check Cases and data wikis.               </p>
           </HeroSimple>
 
+          <HeroSimple
+            heading="Not Responsibilities of Product Owner in Test"
+            imageHref="/pot-not-pot-responsibilities"
+            dataTestId="pot-not-pot-responsibilities"
+            imageSrc="images/lms/pot/kb/POT_NotPot.png"
+            imgAlt="Not Product Owner in Test Responsibilities"
+            colorClass="pot-course"
+            onClick={() => handleNavigate("/pot-not-pot-responsibilities")}
+          >
+            <p>
+              Clear boundaries preserve operational autonomy. A Product Owner in Test (POT)
+              is neither an end-of-line bug hunter nor a Scrum ticket-checker. Finding issues is
+              merely an inevitable byproduct of deep exploration, while story validation, release sign-offs,
+              and overall quality remain shared engineering disciplines. Explore the 7 structural
+              non-responsibilities that separate empirical software guardianship from traditional QA traps.
+            </p>
+          </HeroSimple>
+
 
 
         </div>

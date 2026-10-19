@@ -43,7 +43,7 @@ function FastStateManipulation() {
           One of the largest drains on QA time is manual data setup through the frontend. If testing an expired subscription requires signing up, adding a credit card, waiting 30 days, or clicking through 15 modal steps, teams naturally skip edge cases.
         </p>
         <p>
-          A Product Owner in Test uses the database to manipulate system state rapidly. Need an account with 5,000 active projects? Do not click the &quot;New Project&quot; button 5,000 times—execute a parameterized SQL bulk insert. Need to test an expired session or subscription? Run an `UPDATE accounts SET subscription_expires_at = NOW() - INTERVAL '1 day' WHERE id = '...'`.
+          A Product Owner in Test uses the database to manipulate system state rapidly. Need an account with 5,000 active projects? Do not click the &quot;New Project&quot; button 5,000 times execute a parameterized SQL bulk insert. Need to test an expired session or subscription? Run an `UPDATE accounts SET subscription_expires_at = NOW() - INTERVAL '1 day' WHERE id = '...'`.
         </p>
         <p>
           By manipulating backend state directly, you arrive at the edge case instantly. You reserve human exploratory time for testing the critical interaction, not repetitive form filling.

@@ -22,8 +22,8 @@ function StoryAutocompleteStateLeak() {
       >
         <p>
           An enterprise HR platform revamped its profile management screen into an accordion-based layout. 
-          The delivery specification was concise: <em>&quot;Organize employee profile into collapsed sections—Personal 
-          Details, Emergency Contacts, and Banking—to reduce visual clutter.&quot;</em>
+          The delivery specification was concise: <em>&quot;Organize employee profile into collapsed sections Personal 
+          Details, Emergency Contacts, and Banking to reduce visual clutter.&quot;</em>
         </p>
         <p>
           Unit tests verified that each accordion collapsed and expanded on click. Component integration suites 

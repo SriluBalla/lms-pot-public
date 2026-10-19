@@ -39,13 +39,13 @@ function StoryTeslaAutopilot() {
         <p>
           The failure happened when software ran into unfiltered sunlight. The broad, flat side of the 
           white trailer was framed against a washed-out, brightly lit Florida sky. The optical camera’s 
-          contrast detection algorithm couldn't find an edge—the white trailer and the sunlit sky had the 
+          contrast detection algorithm couldn't find an edge the white trailer and the sunlit sky had the 
           exact same high-luminosity pixel values. The vision system concluded the road ahead was wide-open air.
         </p>
         <p>
           Meanwhile, the vehicle's forward radar sensor actually bounced a return off the trailer. But the 
-          radar software heuristics were tuned to discard overhead reflections—like metal highway signs or 
-          overpasses—to prevent false braking panics on empty roads. Because the camera saw clear sky, the 
+          radar software heuristics were tuned to discard overhead reflections like metal highway signs or 
+          overpasses to prevent false braking panics on empty roads. Because the camera saw clear sky, the 
           fusion software assumed the radar return was just an overhead sign and discarded the signal.
         </p>
       </CourseContent>
@@ -111,7 +111,7 @@ function StoryTeslaAutopilot() {
           {
             question: "How does this apply to standard software testing outside of autonomous vehicles?",
             answer:
-              "It is the exact same problem as running automated checks on pristine staging data. If you only test an e-commerce checkout with a clean test credit card and round numbers, you're running a benchmark test. When real users hit the live system with erratic inputs, spotty cellular networks, and competing browser tabs, the software collapses. You cannot verify product truth inside a clean, sterile lab—you have to explore the edges where live systems collide with reality.",
+              "It is the exact same problem as running automated checks on pristine staging data. If you only test an e-commerce checkout with a clean test credit card and round numbers, you're running a benchmark test. When real users hit the live system with erratic inputs, spotty cellular networks, and competing browser tabs, the software collapses. You cannot verify product truth inside a clean, sterile lab you have to explore the edges where live systems collide with reality.",
           },
         ]}
       />

@@ -23,7 +23,7 @@ function StoryTherac25() {
         <p>
           Between 1985 and 1987, the Therac-25 radiation therapy machine administered massive, 
           fatal radiation overdoses to six cancer patients. The software running the machine was considered 
-          flawless and battle-tested—it had been lifted directly from the older Therac-20 model, where it 
+          flawless and battle-tested it had been lifted directly from the older Therac-20 model, where it 
           had run for years without a single accident.
         </p>
         <p>
@@ -40,7 +40,7 @@ function StoryTherac25() {
           triggered.
         </p>
         <p>
-          The software set the beam generator to full-blast 25 MeV—a massive dose meant only for X-ray mode, where a 
+          The software set the beam generator to full-blast 25 MeV a massive dose meant only for X-ray mode, where a 
           heavy tungsten target slides into place to convert and scatter the radiation. But because the operator typed 
           so fast, the software armed the beam before the physical turntable motor finished rotating the electron shield 
           into place. The machine fired an unfiltered, raw 25 MeV beam directly into patients, delivering doses over 
@@ -97,7 +97,7 @@ function StoryTherac25() {
           {
             question: "If the code was identical to the Therac-20, why didn't the older machine hurt anyone?",
             answer:
-              "Because the older Therac-20 had physical microswitches in the hardware. If the turntable was not physically locked into the exact right position, electricity could not physically reach the radiation beam—no matter what the software told it to do. On the Therac-25, management removed those physical safety switches to save money, assuming software logic alone was enough. The software bug was actually always there; the physical switches had just been silently saving lives.",
+              "Because the older Therac-20 had physical microswitches in the hardware. If the turntable was not physically locked into the exact right position, electricity could not physically reach the radiation beam no matter what the software told it to do. On the Therac-25, management removed those physical safety switches to save money, assuming software logic alone was enough. The software bug was actually always there; the physical switches had just been silently saving lives.",
           },
           {
             question: "Why didn't engineers catch this race condition during manual testing or automated checks?",

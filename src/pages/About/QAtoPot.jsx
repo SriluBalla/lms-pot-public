@@ -23,7 +23,7 @@ const QAtoPOT = () => {
             heading="Quality Assurance vs. Product Owner in Test: What’s the Real Difference?"
             description={
               <>
-                Traditional QA came straight out of manufacturing factories—checking widgets at the end of an assembly line. 
+                Traditional QA came straight out of manufacturing factories checking widgets at the end of an assembly line. 
                 Software does not work like that. The <strong>Product Owner in Test (POT)</strong> drops the factory checklist 
                 and uses <strong>Testing 360°</strong> to explore the running application across the interface, network payloads, 
                 and database tables. Here is how the two approaches compare side by side.
@@ -89,7 +89,7 @@ const QAtoPOT = () => {
               {
                 aspect: "Release Role",
                 qa: "Ceremonial gatekeeper blamed whenever something breaks in production.",
-                pot: "Advises leadership with live demos and clear readiness data—without blocking releases.",
+                pot: "Advises leadership with live demos and clear readiness data without blocking releases.",
               },
             ]}
           />
@@ -116,7 +116,7 @@ const QAtoPOT = () => {
                 content: (
                   <p>
                     A POT does not report to sprint velocity quotas. Instead of babysitting individual tickets, 
-                    the POT stays focused on the whole product lifecycle. The goal is not to clear a sprint backlog—it is 
+                    the POT stays focused on the whole product lifecycle. The goal is not to clear a sprint backlog it is 
                     to explore, test, and document how the entire product holds together across the UI, API, and DB.
                   </p>
                 ),

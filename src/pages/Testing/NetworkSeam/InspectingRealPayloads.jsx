@@ -44,7 +44,7 @@ function InspectingRealPayloads() {
         imageAlt="Inspecting raw API network requests and bypassing UI validation"
       >
         <p>
-          Testing exclusively through the user interface means testing the developer&apos;s frontend guardrails rather than the backend&apos;s actual resilience. If a frontend input restricts text to 20 characters, you haven&apos;t verified that the API rejects 21 characters—you have only verified that the browser input field has a `maxlength` attribute.
+          Testing exclusively through the user interface means testing the developer&apos;s frontend guardrails rather than the backend&apos;s actual resilience. If a frontend input restricts text to 20 characters, you haven&apos;t verified that the API rejects 21 characters you have only verified that the browser input field has a `maxlength` attribute.
         </p>
         <p>
           The network layer is the true contract boundary of modern applications. Every button click, form submission, and tab change boils down to an HTTP transaction: a method, an endpoint, a bundle of headers, and a payload body.

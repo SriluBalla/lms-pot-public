@@ -160,7 +160,7 @@ function LeverageAI() {
           Artificial intelligence serves as a significant force multiplier for a
           Product Owner in Test, but only when paired with uncompromising
           engineering skepticism. Models are trained and prompted to eliminate
-          repetitive drafting, scaffold test data, and parse system logs—not to
+          repetitive drafting, scaffold test data, and parse system logs not to
           make product decisions or declare release readiness.
         </p>
         <p>

@@ -55,11 +55,11 @@ function StoryPatriotMissile() {
         </p>
         <p>
           A third of a second does not sound like much when you are browsing a website. But an incoming Scud travels
-          at Mach 5—roughly 1,676 meters every single second. In 0.34 seconds, the missile travels more than
+          at Mach 5 roughly 1,676 meters every single second. In 0.34 seconds, the missile travels more than
           <strong>570 meters</strong> (over a third of a mile).
         </p>
         <p>
-          When the radar saw the Scud, it opened its mathematical "range gate"—the precise slice of sky where it
+          When the radar saw the Scud, it opened its mathematical "range gate" the precise slice of sky where it
           expected the missile to be next. Because the radar’s internal clock was lagging by a third of a second,
           it aimed the tracking gate more than half a kilometer behind the incoming missile. It looked into empty air,
           saw nothing, concluded the initial radar reflection was an anomalous cloud or sensor noise, and discarded the target.
@@ -121,12 +121,12 @@ function StoryPatriotMissile() {
           {
             question: "If the developers knew about the rounding error, why didn't their tests catch it?",
             answer:
-              "Because they tested against short, isolated scenarios. During verification, a test battery was booted, run through a tactical scenario for an hour or two, and shut down. Over two hours, the clock drift is only about 0.007 seconds—well within the radar's tracking gate tolerance. The automated and manual checks passed every single time because the test environment never mirrored the brutal operational reality of wartime uptime.",
+              "Because they tested against short, isolated scenarios. During verification, a test battery was booted, run through a tactical scenario for an hour or two, and shut down. Over two hours, the clock drift is only about 0.007 seconds well within the radar's tracking gate tolerance. The automated and manual checks passed every single time because the test environment never mirrored the brutal operational reality of wartime uptime.",
           },
           {
             question: "Did anyone realize the system drifted before the tragedy occurred?",
             answer:
-              "Yes, Israeli military forces using the exact same Patriot system noticed the drift nearly two weeks earlier. They discovered that running the system for more than 8 hours degraded radar tracking. They warned the US Army project office and instituted a simple operational workaround: reboot the batteries every few hours to clear the accumulated register drift. The software patch was shipped to Dhahran, but arrived on February 26—the day after the Scud hit the barracks.",
+              "Yes, Israeli military forces using the exact same Patriot system noticed the drift nearly two weeks earlier. They discovered that running the system for more than 8 hours degraded radar tracking. They warned the US Army project office and instituted a simple operational workaround: reboot the batteries every few hours to clear the accumulated register drift. The software patch was shipped to Dhahran, but arrived on February 26 the day after the Scud hit the barracks.",
           },
           {
             question: "What is the core lesson here for a tester evaluating live software?",

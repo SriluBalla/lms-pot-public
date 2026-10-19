@@ -100,12 +100,12 @@ function StorySoftDeleteOAuthZombie() {
           {
             question: "How should authentication handlers manage soft-deleted account records during login?",
             answer:
-              "Every authentication pipeline—standard password, magic link, and third-party OAuth callbacks—must query through an active user scope (is_deleted = false). If a soft-deleted record matches, the service must deny token generation, route to a recovery or reactivation flow, or instruct the user to re-register.",
+              "Every authentication pipeline standard password, magic link, and third-party OAuth callbacks must query through an active user scope (is_deleted = false). If a soft-deleted record matches, the service must deny token generation, route to a recovery or reactivation flow, or instruct the user to re-register.",
           },
           {
             question: "How does the POT approach detect zombie account states before release?",
             answer:
-              "A POT treats deletion as a lifecycle transition rather than a terminal event. By testing downstream re-entry scenarios—including federated SSO, social OAuth callbacks, and token refreshes against soft-deleted databases—the POT identifies account integrity failures before they corrupt production data.",
+              "A POT treats deletion as a lifecycle transition rather than a terminal event. By testing downstream re-entry scenarios including federated SSO, social OAuth callbacks, and token refreshes against soft-deleted databases the POT identifies account integrity failures before they corrupt production data.",
           },
         ]}
       />

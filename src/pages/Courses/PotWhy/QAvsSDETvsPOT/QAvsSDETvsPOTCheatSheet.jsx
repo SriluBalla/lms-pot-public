@@ -52,7 +52,7 @@ function QAvsSDETvsPOTCheatSheet() {
             "Entry Timing",
             "During active sprint development on local branches.",
             "Once APIs, contracts, and DOM locators are exposed and stable.",
-            "At the Settled Threshold—when working software is tangible and deployed.",
+            "At the Settled Threshold when working software is tangible and deployed.",
           ],
           [
             "View of Defects",

@@ -55,7 +55,7 @@ function DiagnosticIssues() {
         
       >
         <p>
-          Bugs are not the primary goal of testing—they are the natural byproduct of thorough, disciplined software exploration. When software behaves unexpectedly, it does not mean the application has failed; it reveals an empirical truth about where real runtime conditions diverge from human assumptions.
+          Bugs are not the primary goal of testing they are the natural byproduct of thorough, disciplined software exploration. When software behaves unexpectedly, it does not mean the application has failed; it reveals an empirical truth about where real runtime conditions diverge from human assumptions.
         </p>
         <p>
           In traditional testing, defects often trigger defensive disputes over ticket requirements and developer blame. A Product Owner in Test replaces surface complaints with deep diagnostic telemetry. Issues are logged with complete full-stack evidence: decoupled seed data references, minimal reproduction steps, network cURL payloads, console stack traces, and database record snapshots.
@@ -76,12 +76,12 @@ function DiagnosticIssues() {
       </CourseContent>
 
       <Callout type="tip">
-        <strong>The Diagnostic Standard:</strong> An issue report must never be a vague complaint. It must provide full-stack telemetry—UI steps, network payloads, console traces, and database state—so the root cause is unmistakable before code is touched.
+        <strong>The Diagnostic Standard:</strong> An issue report must never be a vague complaint. It must provide full-stack telemetry UI steps, network payloads, console traces, and database state so the root cause is unmistakable before code is touched.
       </Callout>
 
       <PrsnUttar
         id="diagnostic-issue-logging-qa"
-        heading="Inquiry: Diagnostic Telemetry & Issue Prioritization"
+        heading="Diagnostic Telemetry & Issue Prioritization"
         qaPairs={qaPairs}
       />
     </>

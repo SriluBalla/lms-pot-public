@@ -70,7 +70,7 @@ function QACannotAssure() {
           The title <strong>&quot;Quality Assurance&quot;</strong> is one of the most misleading labels in corporate software delivery. It makes two fundamental promises that no downstream verification discipline can ever keep: it promises to deliver <strong>Quality</strong>, and it promises to provide <strong>Assurance</strong>.
         </p>
         <p>
-          In practice, traditional QA can achieve neither. You cannot inspect quality into software after it is already written. Quality is a structural property established when architects design schemas, developers structure domain logic, and teams establish infrastructure resilience. A downstream verifier observing a running application in a staging environment can only observe symptoms—they cannot inject structural integrity into code they did not design.
+          In practice, traditional QA can achieve neither. You cannot inspect quality into software after it is already written. Quality is a structural property established when architects design schemas, developers structure domain logic, and teams establish infrastructure resilience. A downstream verifier observing a running application in a staging environment can only observe symptoms they cannot inject structural integrity into code they did not design.
         </p>
         <p>
           Worse, the word &quot;Assurance&quot; implies a guarantee. When leadership hears &quot;QA signed off,&quot; they believe the application has been proven stable. But testing cannot prove the absence of errors; it can only demonstrate that the specific scenarios checked did not break. Calling this discipline &quot;Quality Assurance&quot; confuses passive compliance checking with genuine product integrity.

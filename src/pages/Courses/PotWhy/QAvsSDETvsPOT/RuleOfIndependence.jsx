@@ -20,7 +20,7 @@ function RuleOfIndependence() {
         id="why-independence-mandatory"
       >
         <p>
-          A tester embedded inside a Scrum sprint pod faces an unavoidable conflict of interest. The sprint team is measured by delivery velocity—moving tickets across the board before the two-week iteration ends.
+          A tester embedded inside a Scrum sprint pod faces an unavoidable conflict of interest. The sprint team is measured by delivery velocity moving tickets across the board before the two-week iteration ends.
         </p>
         <p>
           When an embedded tester finds an edge-case contradiction or an unhandled database condition on a Thursday afternoon, they are placed under immediate delivery pressure. If they report the issue, the team misses its velocity commitment; if they look the other way, broken software ships to customers.

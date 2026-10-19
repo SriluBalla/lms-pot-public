@@ -67,7 +67,7 @@ function ToolsAccessDeliverablesCheatSheet() {
                         <strong>Author Check Cases as Living Blueprints:</strong> Replace disposable Jira test tickets with permanent Check Cases built with Type-First syntax, breadcrumb navigation, and multi-tier (UI, API, DB) assertions that anyone can execute without guidance.
                     </p>
                     <p>
-                        <strong>Log Issues as Opportunities to Improve:</strong> Reframing defects as opportunities to improve system architecture. Include full-stack telemetry—exact steps, network payloads, console logs, and database records—so the root cause is crystal clear.
+                        <strong>Log Issues as Opportunities to Improve:</strong> Reframing defects as opportunities to improve system architecture. Include full-stack telemetry exact steps, network payloads, console logs, and database records so the root cause is crystal clear.
                     </p>
                 </CourseContent>
 

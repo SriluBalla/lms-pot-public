@@ -93,7 +93,7 @@ function StoryFloatingPenny() {
           {
             question: "Why does 0.1 + 0.2 equal 0.30000000000000004 in modern programming languages?",
             answer:
-              "Computers run on binary (base 2), not decimal (base 10). In binary, fractions like 1/10 cannot be represented cleanly as terminating numbers—just like 1/3 cannot be written as a finite decimal in base 10. When software uses generic floating-point types for currency, it stores approximations that leak tiny fractions during every arithmetic operation.",
+              "Computers run on binary (base 2), not decimal (base 10). In binary, fractions like 1/10 cannot be represented cleanly as terminating numbers just like 1/3 cannot be written as a finite decimal in base 10. When software uses generic floating-point types for currency, it stores approximations that leak tiny fractions during every arithmetic operation.",
           },
           {
             question: "What is the architectural rule for handling currency in reliable software?",

@@ -100,7 +100,7 @@ function StoryWarehouseScanner() {
           {
             question: "Why didn't automated checks catch the missing characters if they were typing the exact same barcode?",
             answer:
-              "Automated scripts simulate human typing or invoke synthetic DOM events with built-in pauses between characters. A physical laser scanner does not type—it dumps an entire stream of characters straight from hardware into the input buffer in two milliseconds, immediately followed by an Enter key. The automated check was green because it moved at an artificial, polite pace that never stressed the frontend debounce logic.",
+              "Automated scripts simulate human typing or invoke synthetic DOM events with built-in pauses between characters. A physical laser scanner does not type it dumps an entire stream of characters straight from hardware into the input buffer in two milliseconds, immediately followed by an Enter key. The automated check was green because it moved at an artificial, polite pace that never stressed the frontend debounce logic.",
           },
           {
             question: "Why did stripping the leading zeros cause such a massive failure in the warehouse?",

@@ -170,7 +170,7 @@ function DivisionOfLabor() {
           {
             question: "Does the POT manage Quality Assurance testers or SDETs?",
             answer:
-              "No. The POT is an individual contributor of product integrity, not an administrative people manager. The POT provides the architectural blueprint—the living Check Cases and test data wikis—which SDETs automate and QA teams use for regression runs.",
+              "No. The POT is an individual contributor of product integrity, not an administrative people manager. The POT provides the architectural blueprint the living Check Cases and test data wikis which SDETs automate and QA teams use for regression runs.",
           },
         ]}
       />

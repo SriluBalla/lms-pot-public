@@ -37,7 +37,7 @@ function SettledThreshold() {
         id="requirements-as-hypotheses"
       >
         <p>
-          A user story or Product Requirements Document (PRD) states business intent—what someone <i>hopes</i> the software will do. It represents a hypothesis, not system reality.
+          A user story or Product Requirements Document (PRD) states business intent what someone <i>hopes</i> the software will do. It represents a hypothesis, not system reality.
         </p>
         <p>
           When delivery teams treat Jira tickets like frozen architectural blueprints, finger-pointing follows. A ticket can satisfy every single Acceptance Criteria checkbox while the underlying system quietly corrupts database records, times out under payload load, or exposes open security holes.

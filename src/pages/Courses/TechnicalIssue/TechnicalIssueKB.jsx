@@ -187,7 +187,7 @@ const TechnicalIssueKB = () => {
             onClick={() => handleClick("/issue-prioritization-guide")}
           >
             <p>
-              The most broken part of defect management is prioritization: where everything is labeled &quot;Urgent&quot; and nothing gets fixed. Master the objective Severity vs. Priority matrix based on actual business risk, architectural blast radius, and workarounds—ensuring the team fixes what truly matters first.
+              The most broken part of defect management is prioritization: where everything is labeled &quot;Urgent&quot; and nothing gets fixed. Master the objective Severity vs. Priority matrix based on actual business risk, architectural blast radius, and workarounds ensuring the team fixes what truly matters first.
             </p>
           </HeroSimple>
         </div>

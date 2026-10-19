@@ -121,7 +121,7 @@ function QAandSDETCheatSheet() {
 
         <Callout type="note" title="QA & SDET Reference">
           <p>
-            A practitioner reference dismantling the failure modes of traditional quality roles—from staffing ratio traps and Jira ticket silos to learned helplessness, semantic contradictions, and the SDET automation tax.
+            A practitioner reference dismantling the failure modes of traditional quality roles from staffing ratio traps and Jira ticket silos to learned helplessness, semantic contradictions, and the SDET automation tax.
           </p>
         </Callout>
 
