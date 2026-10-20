@@ -1,4 +1,4 @@
-import HeroHeading from "@components/Course/Heading";
+import Heading from "@components/Course/Heading";
 import TableOfContents from "@components/LMS/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
@@ -12,7 +12,7 @@ const OrgResponsibilities = () => {
 
   return (
     <Layout
-      title="Organizational Responsibilities | Product Owner in Test"
+      title="Organizational Responsibilities"
       description="How the Product Owner in Test establishes non-negotiable architectural standards across teams: Production Data Sanctity, common feature patterns, environment topologies, release cadence, and MVP-1 foundational utilities."
       keywords={[
         "Organizational Responsibilities",
@@ -27,7 +27,7 @@ const OrgResponsibilities = () => {
     >
       <div className="body__outline">
         <div className="lesson-top-heading" style={{ width: "100%", margin: "1.5rem auto" }}>
-          <HeroHeading
+          <Heading
             align="center"
             heading="📘 Organizational Responsibilities of the POT™"
             headingLevel="h1"

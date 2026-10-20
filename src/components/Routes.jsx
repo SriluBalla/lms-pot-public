@@ -56,6 +56,7 @@ import TestFrameworks from "@/pages/Courses/PotWhy/TestFrameworks/01_TestFramewo
 
 // 🏫 Knowledge Blocks > Product Owner in Test - Roles and Responsibilities (Part 2)
 import POTKB from "@courses/ProductOwnerInTest/POT_KB.jsx";
+import PotIntro from "@courses/ProductOwnerInTest/PotIntro/01_PotIntro.jsx";
 import Qualifications from "@courses/ProductOwnerInTest/Qualifications/01_Qualifications.jsx";
 import OrgResponsibilities from "@courses/ProductOwnerInTest/OrgResponsibilities/01_OrgResponsibilities.jsx";
 import ProductResponsibilities from "@courses/ProductOwnerInTest/ProductResponsibilities/01_ProductResponsibilities.jsx";
@@ -134,6 +135,7 @@ const routes = [
 
   // 🏫 Product Owner in Test Part - 2 Roles and Responsibilities
   { path: "/kb-product-owner-test", element: <POTKB /> },
+  { path: "/pot-intro", element: <PotIntro /> },
   { path: "/pot-qualifications", element: <Qualifications /> },
   { path: "/pot-org-responsibilities", element: <OrgResponsibilities /> },
   { path: "/pot-product-responsibilities", element: <ProductResponsibilities /> },
