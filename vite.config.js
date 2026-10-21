@@ -18,6 +18,7 @@ export default defineConfig({
       "@hero": path.resolve(__dirname, "./src/components/Hero"),
       "@components": path.resolve(__dirname, "./src/components"),
       "@styles": path.resolve(__dirname, "./src/styles"),
+      "@db": path.resolve(__dirname, "./src/db"),
       "@hook": path.resolve(__dirname, "./src/hooks"),
       "@pages": path.resolve(__dirname, "./src/pages"),
       "@courses": path.resolve(__dirname, "./src/pages/Courses"),

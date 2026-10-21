@@ -1,4 +1,4 @@
-import "@styles/main.css";
+import "@styles/Perm/Message.css";
 import { useEffect, useState } from "react";
 
 const PopupMessage = ({ type = "info", message, duration = 10000, onClose }) => {

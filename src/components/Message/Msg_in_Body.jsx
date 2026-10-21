@@ -1,4 +1,4 @@
-import "@styles/Body/Message.css";
+import "@styles/Perm/Message.css";
 import { useEffect, useState } from "react";
 
 // 1. Set the default duration to 10000ms (10 seconds)

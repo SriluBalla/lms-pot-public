@@ -1,5 +1,6 @@
 import React, { useState } from "react";
-import ConfirmMessage from "./Msg_in_Body"; // reuse ConfirmMessage for visual feedback
+import ConfirmMessage from "./Msg_in_Body"; 
+import "@styles/Perm/Message.css";
 
 const ConsoleLog = ({ title = "Console", logs = [] }) => {
   const [visible, setVisible] = useState(false);
