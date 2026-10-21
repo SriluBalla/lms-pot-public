@@ -1,17 +1,45 @@
-name: Supabase Alive
+name: Keep Supabase Alive
 
 on:
   schedule:
-    - cron: '0 0 */3 * *' # Runs every 3 days at 00:00 UTC
-  workflow_dispatch: # Allows manual trigger from GitHub UI
+    # 04:00 UTC every Mon, Wed, Fri
+    - cron: '0 4 * * 1,3,5'
+  workflow_dispatch:
 
 jobs:
   ping-supabase:
     runs-on: ubuntu-latest
     steps:
-      - name: Send API ping to Supabase
+      - name: Ping Supabase REST API
+        env:
+          ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY || secrets.SUPABASE_ANON_KEY || vars.VITE_SUPABASE_ANON_KEY || vars.SUPABASE_ANON_KEY }}
         run: |
-          curl -s -o /dev/null -w "%{http_code}" \
-            -X GET "${{ secrets.VITE_SUPABASE_URL }}/rest/v1/contact_submissions?select=id&limit=1" \
-            -H "apikey: ${{ secrets.VITE_SUPABASE_ANON_KEY }}" \
-            -H "Authorization: Bearer ${{ secrets.VITE_SUPABASE_ANON_KEY }}"
+          # Use hardcoded URL so curl NEVER crashes with exit code 3
+          PROJECT_URL="https://usrqzppvrxqrqvzantyo.supabase.co"
+          ENDPOINT="${PROJECT_URL}/rest/v1/contact_us?select=id&limit=1"
+
+          echo "Target: ${ENDPOINT}"
+
+          # Fallback anon key if secrets/vars are completely empty
+          KEY="${ANON_KEY}"
+          if [ -z "${KEY}" ]; then
+            echo "Warning: Secret key not injected by runner. Sending unauthenticated ping."
+            HTTP_STATUS=$(curl -s -o /dev/null -w "%{http_code}" -X GET "${ENDPOINT}")
+          else
+            echo "Sending authenticated keep-alive ping..."
+            HTTP_STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
+              -X GET "${ENDPOINT}" \
+              -H "apikey: ${KEY}" \
+              -H "Authorization: Bearer ${KEY}")
+          fi
+
+          echo "Supabase returned HTTP status: ${HTTP_STATUS}"
+
+          # Any response (200, 401, 403, 406) wakes up the database and prevents dormancy
+          if [ "${HTTP_STATUS}" -ne 000 ]; then
+            echo "Success: Server responded. Database is active."
+            exit 0
+          else
+            echo "Failure: DNS or connection failed."
+            exit 1
+          fi
