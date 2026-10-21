@@ -205,8 +205,11 @@ const Header = () => {
               Testing 360° <span className="dropdown-caret" aria-hidden="true">▾</span>
             </button>
             <div className="dropdown-menu">
+              <NavLink to="/kb-helpers" className="dropdown-link" onClick={closeAllMenus}>
+                Test Helpers
+              </NavLink>
               <NavLink to="/testing-zombie-pass" className="dropdown-link" onClick={closeAllMenus}>
-                Zombie Pass
+                Blind Pass
               </NavLink>
               <NavLink to="/testing-network-seam" className="dropdown-link" onClick={closeAllMenus}>
                 Network & API Seam

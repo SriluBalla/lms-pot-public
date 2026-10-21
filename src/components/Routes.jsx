@@ -18,6 +18,7 @@ import DataBackendStories from "@pages/Stories/DataBackendLogic/01_DataBackendSt
 import PrivacyPolicy from "@pages/Home/Footer/PrivacyPolicy.jsx";
 import TermsConditions from "@pages/Home/Footer/TermsConditions.jsx";
 import FAQ from "@pages/Home/Footer/FAQ.jsx";
+import ContactUs from "@pages/Home/Footer/ContactUs.jsx";
 
 // 🏫 Helpers - Copy Paste - SQL, etc.
 import HelperKB from "@courses/Helpers/HelperKB.jsx";
@@ -70,12 +71,12 @@ import DatabaseReality from "@pages/Testing/DatabaseReality/01_DatabaseReality.j
 import IdentitySession from "@pages/Testing/IdentitySession/01_IdentitySession.jsx";
 
 // 💼 Consulting Pages
-import StandardAudit from "@pages/Consulting/StandardAudit.jsx";
-import AuditChecklist from "@pages/Consulting/AuditChecklist.jsx";
-import ConsultingOverview from "@pages/Consulting/ConsultingOverview.jsx";
-import TierOneSingleApp from "@pages/Consulting/TierOneSingleApp.jsx";
-import TierTwoRetainer from "@pages/Consulting/TierTwoRetainer.jsx";
-import TierThreeOrgTransition from "@pages/Consulting/TierThreeOrgTransition.jsx";
+// import StandardAudit from "@pages/Consulting/StandardAudit.jsx";
+// import AuditChecklist from "@pages/Consulting/AuditChecklist.jsx";
+import Consulting from "@pages/Consulting/Consulting.jsx";
+// import TierOneSingleApp from "@pages/Consulting/TierOneSingleApp.jsx";
+// import TierTwoRetainer from "@pages/Consulting/TierTwoRetainer.jsx";
+// import TierThreeOrgTransition from "@pages/Consulting/TierThreeOrgTransition.jsx";
 
 const routes = [
   // 🌐 Public Pages
@@ -94,6 +95,7 @@ const routes = [
   { path: "/stories-data-backend-logic", element: <DataBackendStories /> },
 
   // Footer Pages
+  { path: "/contact-us", element: <ContactUs /> },
   { path: "/privacy-policy", element: <PrivacyPolicy /> },
   { path: "/terms-conditions", element: <TermsConditions /> },
   { path: "/faq", element: <FAQ /> },
@@ -150,12 +152,12 @@ const routes = [
   { path: "/testing-identity-session", element: <IdentitySession /> },
 
   // 💼 Consulting Pages
-  { path: "/consulting/overview", element: <ConsultingOverview /> },
-  { path: "/consulting/standard-audit", element: <StandardAudit /> },
-  { path: "/consulting/audit-checklist", element: <AuditChecklist /> },
-  { path: "/consulting/tier-one-single-app", element: <TierOneSingleApp /> },
-  { path: "/consulting/tier-two-retainer", element: <TierTwoRetainer /> },
-  { path: "/consulting/tier-three-org-transition", element: <TierThreeOrgTransition /> },
+  { path: "/consulting/overview", element: <Consulting /> },
+  // { path: "/consulting/standard-audit", element: <StandardAudit /> },
+  // { path: "/consulting/audit-checklist", element: <AuditChecklist /> },
+  // { path: "/consulting/tier-one-single-app", element: <TierOneSingleApp /> },
+  // { path: "/consulting/tier-two-retainer", element: <TierTwoRetainer /> },
+  // { path: "/consulting/tier-three-org-transition", element: <TierThreeOrgTransition /> },
 
   // 404 Catch-All
   { path: "/*", element: <NotFound /> },

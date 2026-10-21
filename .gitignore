@@ -53,7 +53,8 @@ m4/lt~obsolete.m4
 # can automatically generate from config.status script
 # (which is called by configure script))
 Makefile
-node_modules
-node_modules
+node_modules/*
+node_modules*
+node_modules/
 node_modules
 coverage
