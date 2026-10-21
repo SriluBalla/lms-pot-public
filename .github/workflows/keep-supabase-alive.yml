@@ -1,53 +1,17 @@
-name: Keep Supabase Alive
+name: Keep Supabase Database Alive
 
 on:
   schedule:
-    # Runs at 04:00 UTC every Monday, Wednesday, and Friday
-    - cron: '0 4 * * 1,3,5'
-  workflow_dispatch:
+    - cron: '0 0 */3 * *' # Runs every 3 days at 00:00 UTC
+  workflow_dispatch: # Allows manual trigger from GitHub UI
 
 jobs:
   ping-supabase:
     runs-on: ubuntu-latest
     steps:
-      - name: Ping Supabase REST API
-        env:
-          # Reads from secrets or variables, with or without VITE_ prefix
-          SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL || vars.VITE_SUPABASE_URL || secrets.SUPABASE_URL || vars.SUPABASE_URL }}
-          SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY || vars.VITE_SUPABASE_ANON_KEY || secrets.SUPABASE_ANON_KEY || vars.SUPABASE_ANON_KEY }}
+      - name: Send API ping to Supabase
         run: |
-          echo "Validating target connection parameters..."
-          if [ -z "${SUPABASE_URL}" ]; then
-            echo "::error::Target SUPABASE_URL is missing or unpopulated."
-            exit 1
-          fi
-
-          if [ -z "${SUPABASE_ANON_KEY}" ]; then
-            echo "::error::Target SUPABASE_ANON_KEY is missing or unpopulated."
-            exit 1
-          fi
-
-          # Ensure URL has protocol prefix
-          TARGET_URL="${SUPABASE_URL}"
-          if [[ ! "${TARGET_URL}" =~ ^https?:// ]]; then
-            TARGET_URL="https://${TARGET_URL}"
-          fi
-
-          ENDPOINT="${TARGET_URL}/rest/v1/contact_us?select=id&limit=1"
-          echo "Pinging REST endpoint..."
-
-          HTTP_STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
-            -X GET "${ENDPOINT}" \
-            -H "apikey: ${SUPABASE_ANON_KEY}" \
-            -H "Authorization: Bearer ${SUPABASE_ANON_KEY}")
-
-          echo "Response code: ${HTTP_STATUS}"
-
-          # Any non-5xx response indicates an active server accepting traffic
-          if [ "${HTTP_STATUS}" -ge 200 ] && [ "${HTTP_STATUS}" -lt 500 ]; then
-            echo "Keep-alive ping verified. Database active."
-            exit 0
-          else
-            echo "Ping failed with status code ${HTTP_STATUS}."
-            exit 1
-          fi
+          curl -s -o /dev/null -w "%{http_code}" \
+            -X GET "${{ secrets.VITE_SUPABASE_URL }}/rest/v1/contact_submissions?select=id&limit=1" \
+            -H "apikey: ${{ secrets.VITE_SUPABASE_ANON_KEY }}" \
+            -H "Authorization: Bearer ${{ secrets.VITE_SUPABASE_ANON_KEY }}"
