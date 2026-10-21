@@ -12,22 +12,22 @@ jobs:
     steps:
       - name: Ping Supabase REST API
         env:
-          # Supports either secret name
-          SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL || secrets.SUPABASE_URL }}
-          SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY || secrets.SUPABASE_ANON_KEY }}
+          # Reads from secrets or variables, with or without VITE_ prefix
+          SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL || vars.VITE_SUPABASE_URL || secrets.SUPABASE_URL || vars.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY || vars.VITE_SUPABASE_ANON_KEY || secrets.SUPABASE_ANON_KEY || vars.SUPABASE_ANON_KEY }}
         run: |
-          echo "Verifying environment secrets..."
+          echo "Validating target connection parameters..."
           if [ -z "${SUPABASE_URL}" ]; then
-            echo "::error::SUPABASE_URL secret is empty or missing! Check repository settings."
+            echo "::error::Target SUPABASE_URL is missing or unpopulated."
             exit 1
           fi
 
           if [ -z "${SUPABASE_ANON_KEY}" ]; then
-            echo "::error::SUPABASE_ANON_KEY secret is empty or missing! Check repository settings."
+            echo "::error::Target SUPABASE_ANON_KEY is missing or unpopulated."
             exit 1
           fi
 
-          # Ensure URL has protocol
+          # Ensure URL has protocol prefix
           TARGET_URL="${SUPABASE_URL}"
           if [[ ! "${TARGET_URL}" =~ ^https?:// ]]; then
             TARGET_URL="https://${TARGET_URL}"
@@ -41,12 +41,13 @@ jobs:
             -H "apikey: ${SUPABASE_ANON_KEY}" \
             -H "Authorization: Bearer ${SUPABASE_ANON_KEY}")
 
-          echo "Response HTTP Status: ${HTTP_STATUS}"
+          echo "Response code: ${HTTP_STATUS}"
 
+          # Any non-5xx response indicates an active server accepting traffic
           if [ "${HTTP_STATUS}" -ge 200 ] && [ "${HTTP_STATUS}" -lt 500 ]; then
-            echo "Ping successful. Database instance registered active."
+            echo "Keep-alive ping verified. Database active."
             exit 0
           else
-            echo "Ping failed with server error status: ${HTTP_STATUS}"
+            echo "Ping failed with status code ${HTTP_STATUS}."
             exit 1
           fi
