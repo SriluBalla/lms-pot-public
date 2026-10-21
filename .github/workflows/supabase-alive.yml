@@ -1,4 +1,4 @@
-name: Keep Supabase Database Alive
+name: Supabase Alive
 
 on:
   schedule:
