@@ -1,3 +1,11 @@
 {
-    "git.ignoreLimitWarning": true
+    "git.ignoreLimitWarning": true,
+    "workbench.colorTheme": "Solarized Dark",
+    "editor.colorDecoratorsActivatedOn": "hover",
+    "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+    "workbench.preferredDarkColorTheme": "Abyss",
+    "workbench.preferredHighContrastLightColorTheme": "Light 2026",
+    "workbench.preferredHighContrastColorTheme": "Light 2026",
+    "editor.bracketPairColorization.enabled": true,
+    "window.autoDetectColorScheme": true
 }

@@ -72,7 +72,7 @@ const CheckCaseKB = () => {
             imageSrc="images/lms/checkcase/kb/CCElements.png"
             imgAlt="Elements of a Check Case"
             colorClass="check-course"
-          onClick={() => handleClick("/check-case-elements")}
+            onClick={() => handleClick("/check-case-elements")}
           >
             <p>
               A check case is not a messy to-do list or an internal sticky note. To stand the test of time, it rests on four solid pillars: a clean functional Address for a name, a natural Order of Execution where yesterday’s pass is today’s setup, bulleted Navigation paths, and atomic Actions. If an engineer has to ask you what a step means, your check failed before it even ran.
@@ -105,7 +105,7 @@ const CheckCaseKB = () => {
             onClick={() => handleClick("/check-case-data")}
           >
             <p>
-              Writing &quot;User must be logged in as an Admin&quot; as a passive prerequisite is a lazy dead end that wastes hours. In our framework, we ditch hardcoded user accounts and disposable data. Logic stays clean inside the check case, while SQL seeds, data criteria, and setup steps live in centralized Product Data Sheets where they can never rot.
+              Binding test steps to static records turns execution into fragile guesswork the moment databases cycle or credentials rotate. Check Cases replace brittle values with criteria-driven SQL locators, autonomous state construction, and decoupled Product Data Sheets—ensuring functional verifications remain executable across any environment tier without maintenance rot.
             </p>
           </HeroSimple>
 

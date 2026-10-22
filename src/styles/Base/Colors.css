@@ -37,9 +37,17 @@
   border-left: 4px solid #059669;
 }
 
-.check-course,
-.check-list {
-  background-color: #fefce8;
+.check-case {
+  background-color: #ecfdf5;
+  border: 3px solid #10b981;
+  border-radius: 6px;
+  /* margin: 0.5rem 0; */
+  padding: 1rem;
+}
+
+
+.check-course {
+  background-color: #fdfefa;
   border-bottom: 3px solid #ca8a04;
   border-left: 4px solid #eab308;
   border-radius: 6px;
@@ -153,7 +161,7 @@
 
 .green {
   background-color: #ecfdf5;
-  border-left: 4px solid #10b981;
+  border-left: 4px solid #05750c;
 }
 
 .orange {
@@ -193,27 +201,3 @@
   border-left: 4px solid #f59e0b;
 }
 
-/* 4. Column Diagnostic Border Accents (HeroColumn Hooks) */
-.blue-c {
-  border-color: var(--brand-blue, #0a8bb7);
-}
-
-.brown-c {
-  border-color: #78350f;
-}
-
-.green-c {
-  border-color: #10b981;
-}
-
-.purple-c {
-  border-color: #8b5cf6;
-}
-
-.red-c {
-  border-color: #ef4444;
-}
-
-.yellow-c {
-  border-color: #f59e0b;
-}

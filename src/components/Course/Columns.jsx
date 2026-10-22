@@ -3,6 +3,39 @@ import "@styles/Base/Colors.css";
 import "@styles/Course/Column.css";
 import React, { useId } from "react";
 
+// Standard LMS Color Palette mapping
+const PALETTE = {
+  red: { accent: "#ef4444", bg: "#fffcfc", border: "#fecdd3" },
+  green: { accent: "#10b981", bg: "#fafff5", border: "#d3f9d8" },
+  blue: { accent: "#0a8bb7", bg: "#f0f9ff", border: "#bae6fd" },
+  yellow: { accent: "#f59e0b", bg: "#fffbeb", border: "#fde68a" },
+  purple: { accent: "#8b5cf6", bg: "#faf5ff", border: "#e9d5ff" },
+  brown: { accent: "#78350f", bg: "#fefce8", border: "#fde047" },
+};
+
+function resolveColumnTheme(col) {
+  const cls = (col.colorClass || "").toLowerCase();
+  const title = (col.title || "").toLowerCase();
+
+  if (cls.includes("red-c") || title.includes("legacy") || title.includes("avoid")) {
+    return PALETTE.red;
+  }
+  if (cls.includes("green-c") || title.includes("standard") || title.includes("required")) {
+    return PALETTE.green;
+  }
+  if (cls.includes("yellow-c") || cls.includes("amber-c")) {
+    return PALETTE.yellow;
+  }
+  if (cls.includes("purple-c") || cls.includes("violet-c")) {
+    return PALETTE.purple;
+  }
+  if (cls.includes("brown-c")) {
+    return PALETTE.brown;
+  }
+  // Default to system brand blue
+  return PALETTE.blue;
+}
+
 export default function HeroColumn({
   id = "",
   heading,
@@ -22,13 +55,11 @@ export default function HeroColumn({
   const sectionId = id || undefined;
   const headingId = heading ? `${sectionId || generatedId}-heading` : undefined;
 
-  // Title classes sharing typography hierarchy with Heading & HeroTable
   const titleClasses = [
     "hero-heading-title",
     `hero-heading-title--${HeadingTag}`,
   ].join(" ");
 
-  // Helper to render items
   const renderItems = (col) => {
     const { items = [], itemsAs = "ul", marker = "none" } = col;
     if (!items || items.length === 0) return null;
@@ -67,13 +98,10 @@ export default function HeroColumn({
           </HeadingTag>
         )}
 
-        <div
-          className={`comparison-columns cols-${columns.length}`}
-        >
+        <div className={`comparison-columns cols-${columns.length}`}>
           {columns.map((col, idx) => {
-            const isStandard = col.colorClass?.includes("green-c");
-            const isRequired = col.title?.includes("Required");
-
+            const theme = resolveColumnTheme(col);
+            const isStandard = col.colorClass?.includes("green-c") || col.title?.includes("Required");
             const displayContent = col.content ? col.content : renderItems(col);
 
             const cardStyle = {
@@ -83,16 +111,15 @@ export default function HeroColumn({
               padding: "2rem",
               borderRadius: "16px",
               position: "relative",
-              backgroundColor: isStandard || isRequired ? "#fafff5" : "#fffcfc",
-              border: isStandard || isRequired ? "1px solid #d3f9d8" : "1px solid #eef2f6",
-              boxShadow: isStandard || isRequired ? "0 10px 30px -10px rgba(56, 158, 13, 0.15)" : "none",
+              backgroundColor: theme.bg,
+              border: `1px solid ${theme.border}`,
+              boxShadow: isStandard ? "0 10px 30px -10px rgba(16, 185, 129, 0.15)" : "none",
               transition: "transform 0.2s ease",
             };
 
-            const accentColor = isStandard || isRequired ? "#389e0d" : "#4a90e2";
-
             return (
               <div key={idx} className={`column ${col.colorClass || ""}`} style={cardStyle}>
+                {/* Top colored accent indicator */}
                 <div
                   style={{
                     position: "absolute",
@@ -101,14 +128,14 @@ export default function HeroColumn({
                     width: "100%",
                     height: "6px",
                     borderRadius: "16px 16px 0 0",
-                    backgroundColor: accentColor,
+                    backgroundColor: theme.accent,
                   }}
                 />
 
                 {col.title && (
                   <h4
                     style={{
-                      color: accentColor,
+                      color: theme.accent,
                       fontSize: "1.25rem",
                       marginBottom: "1.5rem",
                       fontWeight: "700",
@@ -129,11 +156,11 @@ export default function HeroColumn({
                     textTransform: "uppercase",
                     letterSpacing: "0.05rem",
                     fontWeight: "800",
-                    opacity: 0.5,
-                    color: accentColor,
+                    opacity: 0.6,
+                    color: theme.accent,
                   }}
                 >
-                  {isRequired || isStandard ? "Standard Truth" : "Supporting Element"}
+                  {col.badgeText || (isStandard ? "Standard Truth" : "Supporting Element")}
                 </div>
               </div>
             );

@@ -12,7 +12,7 @@ const CCData = () => {
 
   return (
     <Layout
-      title="Check Case | Data in Check Case"
+      title="Prerequisites & Data in Check Case"
       description="Learn how to create detailed, high-quality Check Case that clearly communicates product truth, helps teams to execute them to understand the features."
       keywords={[
         "Quality Assurance",
@@ -28,7 +28,7 @@ const CCData = () => {
         <div className="lesson-top-heading" style={{ width: "100%", margin: "1.5rem auto" }}>
           <HeroHeading
             align="center"
-            heading="📘 Data in Check Cases"
+            heading="📘 Prerequisites & Data in Check Case"
             headingLevel="h1"
           />
         </div>

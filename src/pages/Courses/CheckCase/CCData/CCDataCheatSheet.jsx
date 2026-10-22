@@ -1,9 +1,11 @@
-import PrintButton from "@components/Button/PrintButton";
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/Table";
-import PrsnUttar from "@/components/Course/PrsnUttar";
+// CCDataCheatSheet.jsx
 import { memo } from "react";
+import PrintButton from "@components/Button/PrintButton";
+import Heading from "@components/Course/Heading";
+import CourseContent from "@components/Course/CourseContent";
+import Callout from "@components/Course/Callout";
+import Table from "@components/Course/Table";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 function CCDataCheatSheet() {
   return (
@@ -18,121 +20,166 @@ function CCDataCheatSheet() {
         id="cheat-data-prereq"
         aria-labelledby="data-prereq-cheat-sheet"
       >
-        <CourseContent
-          colorClass="white"
-          heading="🧭 Data & State Construction  Cheat Sheet"
-          headingLevel="h1"
+        <Heading
+          heading="Data & State Construction: Executive Reference"
+          headingLevel="h2"
           id="data-prereq-cheat-sheet"
-        >
-            <p>
-                In a Check Case, we replace passive assumptions with <strong>Active State Construction</strong>. This cheat sheet ensures the executor is never blocked by a "dead end" prerequisite or stale hard-coded data.
-            </p>
+        />
+
+        <CourseContent
+         id="data-prereq-summary">
+          <p>
+            In a Check Case, passive assumptions are replaced with <strong>Active State Construction</strong> and <strong>Criteria-Driven Locators</strong>. A Check Case carries the responsibility of its own operational truth: every required state is either built through preceding steps, verified via direct database queries, or resolved through the centralized Product Data Sheet.
+          </p>
         </CourseContent>
 
+        {/* SECTION 1: THE THREE PILLARS */}
         <section aria-labelledby="data-pillars">
-          <HeroTable
+          <Table
             heading="1️⃣ The Three Pillars of Data Integrity"
             id="data-pillars"
+            headingLevel="h2"
             colorClass="lite-blue-r"
-            headers={["Pillar", "Strategy", "Strategic Value"]}
-            accessors={["col1", "col2", "col3"]}
+            headers={["Pillar", "Operational Strategy", "Systemic Value"]}
+            accessors={["pillar", "strategy", "value"]}
             rows={[
               {
-                col1: "Criteria Over Values",
-                col2: "Establish 'Why' and 'What' (e.g., Role_ID=1) instead of specific names.",
-                col3: "Eliminates Data Debt; ensures the check remains valid even if specific users are deleted.",
+                pillar: "Criteria Over Values",
+                strategy: "Define 'What' and 'Why' via relational SQL locators (e.g., role_id = 1, is_active = TRUE) instead of static usernames.",
+                value: "Eliminates data debt; ensures checks remain permanent and executable even after staging flushes or account rotations.",
               },
               {
-                col1: "Active Setup",
-                col2: "Include SQL/UI steps to build the required state within the functional flow.",
-                col3: "Eliminates the 'Assumption Gap'; transforms prerequisites into verifiable requirements.",
+                pillar: "Active State Setup",
+                strategy: "Construct and mutate target system states inline using direct SQL update scripts or API seed calls within the journey.",
+                value: "Eliminates the assumption gap; transforms passive preconditions into verified, observable functional requirements.",
               },
               {
-                col1: "Living Data Sheets",
-                col2: "Offload complex setup and POC info to a centralized Product Data Sheet.",
-                col3: "Decouples functional logic from operational maintenance; protects the CC from documentation rot.",
+                pillar: "Living Product Data Sheet",
+                strategy: "Offload complex setups (>5 steps), credential vault secrets, and third-party access coordinates to a central operational manual.",
+                value: "Decouples functional logic from infrastructure churn; updating one central sheet protects dozens of Check Cases from maintenance rot.",
               },
             ]}
           />
         </section>
 
+        {/* SECTION 2: TRANSFORMATION MATRIX */}
         <section aria-labelledby="transformation-guide">
-          <HeroTable
-            heading="2️⃣ Transformation: From 'Assumption' to 'Truth'"
+          <Table
+            heading="2️⃣ Transformation: From Passive Assumption to Observable Truth"
             id="transformation-guide"
+            headingLevel="h2"
             colorClass="lite-blue-r"
-            headers={["Traditional Assumption (Blocker)", "POT Functional Criteria (Success)"]}
-            accessors={["col1", "col2"]}
+            headers={["Passive Assumption (Fragile)", "Check Case Action & Integrated Observable Truth"]}
+            accessors={["assumption", "truth"]}
             rows={[
               {
-                col1: <hl-orange>Prerequisite: User is an Admin.</hl-orange>,
-                col2: <>Heading: <strong>Admin Role Validation</strong>. <br />Step: <hl-blue>Execute SQL to identify a user where role_id = 1.</hl-blue></>,
+                assumption: <hl-orange>Prerequisite: User is an Admin.</hl-orange>,
+                truth: (
+                  <>
+                    Step: <code>SELECT email FROM users WHERE role_id = 1 AND is_active = TRUE LIMIT 1;</code>
+                    <br />
+                    Expected: Returns qualifying record. Retrieve password from <strong>Product Data Sheet &gt; Admin Vault</strong>.
+                  </>
+                ),
               },
               {
-                col1: <hl-orange>Prerequisite: Account is Past Due.</hl-orange>,
-                col2: <>Heading: <strong>Delinquent State Setup</strong>. <br />Step: <hl-green>Update billing_status to 'Overdue' via API/DB.</hl-green></>,
+                assumption: <hl-orange>Prerequisite: Password is expired (&gt;90 days).</hl-orange>,
+                truth: (
+                  <>
+                    Step: <code>UPDATE users SET password_expiry = DATE_SUB(NOW(), INTERVAL 1 DAY) WHERE username = [user];</code>
+                    <br />
+                    Expected: Next login attempt immediately renders the mandatory reset credential prompt.
+                  </>
+                ),
               },
               {
-                col1: <hl-orange>Prerequisite: Cart has 10 items.</hl-orange>,
-                col2: <>Heading: <strong>Bulk Session State</strong>. <br />Step: <hl-green>Add 10 unique SKUs to the cart via UI navigation.</hl-green></>,
+                assumption: <hl-orange>Prerequisite: Account is Past Due.</hl-orange>,
+                truth: (
+                  <>
+                    Step: Mutate billing state via mock webhook API or query <code>users WHERE billing_status = &apos;PAST_DUE&apos; LIMIT 1;</code>.
+                    <br />
+                    Expected: UI renders past-due alert banner; checkout buttons transition to disabled state.
+                  </>
+                ),
+              },
+              {
+                assumption: <hl-orange>Prerequisite: Customer Lead exists in Salesforce.</hl-orange>,
+                truth: (
+                  <>
+                    Step: Check <strong>Product Data Sheet &gt; Salesforce Sandbox</strong> for current batch Lead ID.
+                    <br />
+                    Expected: If expired, contact SalesOps POC (#salesforce-support) using the documented request template.
+                  </>
+                ),
               },
             ]}
           />
         </section>
 
+        {/* SECTION 3: CORE OPERATIONAL RULES */}
         <CourseContent
           colorClass="course-color"
-          heading="📋 POT Data Quality Checklist"
-          headingLevel="h3"
+          heading="📋 POT Data & Infrastructure Standards"
+          headingLevel="h2"
           id="data-final-checklist"
         >
-          <section aria-labelledby="data-final-checklist">
-            <ul>
-              <li>
-                ✅ <strong>Zero Passive Prereqs:</strong> Are all starting conditions built or verified via active steps?
-              </li>
-              <li>
-                ✅ <strong>Criteria Defined:</strong> Does the check explain <em>why</em> the data satisfies the functional path?
-              </li>
-              <li>
-                ✅ <strong>SQL Identification:</strong> Does the check show the system's DB connection to locate criteria-matching data?
-              </li>
-              <li>
-                ✅ <strong>Hybrid Logic:</strong> Is DB used for validation while the Data Sheet provides preset passwords?
-              </li>
-              <li>
-                ✅ <strong>Decoupled Setup:</strong> Are setups &gt; 10 steps linked to the <strong>Product Data Sheet</strong>?
-              </li>
-            </ul>
-          </section>
+          <ul>
+            <li>
+              <strong>Zero Hardcoded Credentials:</strong> Never bake personal emails, fixed IDs, or plaintext passwords directly into action steps.
+            </li>
+            <li>
+              <strong>The 'Robot' Execution Standard:</strong> Write instructions with zero ambiguity. The executor must be able to run every step without relying on tribal knowledge, guessing database hostnames, or asking on Slack.
+            </li>
+            <li>
+              <strong>Environments Page as Root:</strong> Every data sheet repository starts with the Environments Page detailing base URLs, database connection endpoints, VM credentials, and team POCs.
+            </li>
+            <li>
+              <strong>The 5-Step Boundary Threshold:</strong> Setups under 5 atomic steps stay inline. Setups taking more than 5 steps, involving bulk SQL scripts, or crossing third-party consoles belong in the Product Data Sheet.
+            </li>
+            <li>
+              <strong>The Database Connection Principle:</strong> Upfront SQL checks prove the application is wired to the correct tables, stopping testers from chasing UI bugs when the underlying environment is simply unseeded.
+            </li>
+          </ul>
         </CourseContent>
 
-        <Callout type="tip" title="⚡ POT Golden Rule" compact>
-          If an executor has to ask "How do I set this up?" or "Where is the data?", the Check Case has failed. Document the <strong>Truth</strong>, not the assumption.
+        <Callout type="tip" title="⚡ The POT Golden Rule on Data" compact>
+          If an executor has to stop and ask &ldquo;Where is the data?&rdquo; or &ldquo;How do I configure this?&rdquo;, the Check Case has failed. Document the <strong>operational truth</strong>, provide the SQL locator, or link directly to the living Product Data Sheet.
         </Callout>
 
+        {/* SECTION 4: INQUIRY DIALOGUE */}
         <PrsnUttar
-          heading="PrsnUttar: Data Sheets & State"
+          heading="PrsnUttar: Data Sheets, State & Infrastructure"
           id="qa-data-cheat-sheet"
+          headingLevel="h2"
           qaPairs={[
             {
-              question: "Why should I link to a Data Sheet instead of writing steps in the CC?",
+              question: "Why should environment hostnames and passwords never appear inside Check Cases?",
               answer:
-                "To prevent 'Check Case Debt.' If you have 50 checks for a system and the login URL changes, you only update the Data Sheet once, not 50 checks."
+                "Because hardcoding infrastructure ties a functional test to a single temporary environment. When staging flushes or servers migrate, every hardcoded check breaks. Storing hostnames and credentials in the Product Data Sheet lets the same Check Case run seamlessly across QA, Staging, and Production.",
             },
             {
-              question: "Is it okay to mark setup as 'Unknown' on the cheat sheet?",
+              question: "Why verify the database state upfront if the login form will fail anyway?",
               answer:
-                "It is a valid starting point for investigation, but it is the POT's duty to replace 'Unknown' with the documented Truth as soon as it is discovered."
+                "An upfront SQL query isolates the root cause in seconds. If the query returns zero rows, the issue is an unseeded database. Without that query, the tester wastes half an hour debugging network calls, authentication microservices, or frontend code for a simple data omission.",
             },
             {
-              question: "How do I handle third-party systems like Salesforce?",
+              question: "How should an executor handle systems lacking direct database access, like Salesforce or Stripe?",
               answer:
-                "Provide an 'Info Block' with a clear Point of Contact (POC) and link to the Master Data document. Never leave the executor at a dead end."
-            }
+                "Provide an Info Block in the step explicitly stating restricted access, link to the Product Data Sheet for active batch IDs, and provide the designated Point of Contact (role and channel) with a pre-formatted intake template.",
+            },
+            {
+              question: "Is it an operational failure to mark a data setup as 'Unknown'?",
+              answer:
+                "Marking 'Data Setup Unknown' is an honest engineering marker during discovery. It becomes a failure only if left uninvestigated. The POT investigates database schemas, PR diffs, and backend services until the exact data pipeline is mapped and proven.",
+            },
+            {
+              question: "Why is mutating state via SQL preferred over setting it up manually through the UI?",
+              answer:
+                "Speed and deterministic reliability. Navigating through multi-page onboarding wizards or waiting 90 days for account expiration wastes hours of human exploratory time. Executing a pre-vetted SQL update script constructs the exact edge condition in milliseconds.",
+            },
           ]}
         />
-      </article >
+      </article>
     </>
   );
 }

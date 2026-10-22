@@ -23,7 +23,7 @@ const Header = () => {
 
   // Handle outside click & Escape key dismissal
   useEffect(() => {
-    const handleOutsideClick = (event) => {
+    const handleOutsideClick = (event) => { 
       if (navRef.current && !navRef.current.contains(event.target)) {
         closeAllMenus();
       }
