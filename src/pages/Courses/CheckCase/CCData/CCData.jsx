@@ -6,7 +6,7 @@ import Callout from "@components/Course/Callout";
 import Columns from "@components/Course/Columns";
 import Table from "@components/Course/Table";
 import PrsnUttar from "@components/Course/PrsnUttar";
-import CheckCaseTemplate from "@components/lms/CheckCaseTemplate"; // Adjust import to your component path
+import CheckCaseTemplate from "@components/LMS/CheckCaseTemplate"; // Adjust import to your component path
 
 function CCData() {
     const contrastColumns = [
