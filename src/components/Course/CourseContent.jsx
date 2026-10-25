@@ -12,7 +12,7 @@ export default function CourseContent({
   imageSrc = "",
   imageAlt = "",
   imagePosition = "right",
-  colorClass = "course-color",
+  colorClass = "lite-blue",
   heading = "",
   headingLevel = "h3",
   children,

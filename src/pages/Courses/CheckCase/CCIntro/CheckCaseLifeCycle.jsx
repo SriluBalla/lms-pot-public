@@ -1,220 +1,211 @@
-import CourseContent from "@/components/Course/CourseContent";
+import { memo } from "react";
 import Heading from "@/components/Course/Heading";
+import CourseContent from "@/components/Course/CourseContent";
 import Callout from "@/components/Course/Callout";
 import PrsnUttar from "@/components/Course/PrsnUttar";
-import { memo } from "react";
 
 function CheckCaseLifeCycle() {
-    return (
-        <>
-            <Heading
-                heading="The Check Case Life Cycle"
-                id="cc-lifecycle-heading"
-                headingLevel="h1"
-            / > 
+  const prsnUttarPairs = [
+    {
+      question: "Why must empirical exploration precede Check Case authoring?",
+      answer:
+        "Checking is deterministic assertion, whereas testing is empirical human exploration. Codifying verification steps before observing running software results in authoring wishful requirement tickets rather than verifiable product reality. Exploration establishes the Settled Threshold where software behavior becomes tangible and stable.",
+    },
+    {
+      question:
+        "Is the Revise phase necessary if product features remain unchanged?",
+      answer:
+        "Active revision is routine gardening. As suites expand, adjacent Check Cases can be consolidated into optimized diagnostic sequences, redundant setup paths pruned, and obsolete verifications removed. Without active gardening, documentation debt accumulates as Zombie Check Cases.",
+    },
+    {
+      question:
+        "Why avoid drafting Check Cases during active sprint development?",
+      answer:
+        "Testing cannot weigh a baby before it is born. Drafting verifications during active code churn wastes engineering effort rewriting steps against transient states. Verifications are codified only after code integrates and settles in an environment.",
+    },
+    {
+      question:
+        "Why enforce explicit data setup criteria and seed queries instead of assuming test data?",
+      answer:
+        "Assuming pre-existing accounts or records creates execution blockers the moment environments refresh or databases reset. Specifying dynamic SQL locators or referencing centralized Product Data Sheets ensures checks remain autonomous and repeatable across any test cycle.",
+    },
+    {
+      question:
+        "How is the Product Map maintained when an existing feature is deprecated?",
+      answer:
+        "When an underlying feature is decommissioned, its corresponding Check Case is removed immediately. A product map reflecting non-existent paths creates false security and distorts diagnostic coordinates.",
+    },
+  ];
 
-            <CourseContent
-                imageSrc={`images/lms/checkcase/intro/CCLifeCycle.png`}
-                imageAlt="The 5 Stages of the Check Case Life Cycle"
-                id="check-case-lifecycle-section"
-            >
-                <p>
-                    The life cycle transitions a feature from a state of development
-                    volatility to a state of architectural permanence. By following this
-                    loop, we ensure that documentation is never a "guess" and always a
-                    reflection of the live system.
-                </p>
-            </CourseContent>
+  return (
+    <>
+      <Heading
+        heading="The Check Case Life Cycle"
+        id="cc-lifecycle-heading"
+        headingLevel="h2"
+      />
 
-            <CourseContent
-                heading="Explore: The Discovery"
-                id="lifecycle-explore"
-            >
-                <p>
-                    Before a single line of documentation is authored, the product is{" "}
-                    <strong>inhabited</strong>. The POT investigates the code, interfaces,
-                    databases, and environments to understand how the feature actually
-                    behaves, rather than how it was intended to behave.
-                </p>
-                <ul>
-                    <li>
-                        <strong>The Goal:</strong> To identify the{" "}
-                        <strong>Settled Threshold</strong>. This is the point where
-                        development shifts end and behavior becomes the standard.
-                    </li>
-                    <li>
-                        <strong>The Action:</strong> Testing is used as a tool for
-                        discovery. We uncover the quirks, the API responses, and the
-                        database triggers.
-                    </li>
-                </ul>
-                <Callout type="warning" title="The Standard" compact>
-                    We do not weigh the baby before it is born. Codifying a Check Case
-                    before the Settled Threshold is reached is a waste of engineering
-                    effort.
-                </Callout>
-            </CourseContent>
+      <CourseContent
+        imageSrc="images/lms/checkcase/intro/CCLifeCycle.png"
+        imageAlt="The 5 Stages of the Check Case Life Cycle"
+        id="check-case-lifecycle-section"
+      >
+        <p>
+          The Check Case Life Cycle transitions a feature from development
+          volatility to verified architectural documentation. Following this
+          continuous loop ensures documentation reflects the live, integrated
+          software binary rather than speculative requirement tickets.
+        </p>
+      </CourseContent>
 
-            <CourseContent
-                heading="Design: The Architecture"
-                id="lifecycle-design"
-            >
-                <p>
-                    Once the behavior is settled, the Check Case is architected. This is
-                    not the creation of a simple "to-do" list; it is the creation of a
-                    structural asset.
-                </p>
-                <ul>
-                    <li>
-                        <strong>The Goal:</strong> <strong>Structural Integrity.</strong> You
-                        are deciding where this new piece of the product fits into the total
-                        map.
-                    </li>
-                    <li>
-                        <strong>The Action:</strong> The CC is assigned a precise, objective
-                        name and placed within a logical product hierarchy (e.g.,{" "}
-                        <em>Finance &gt; Payments &gt; Gateways &gt; Stripe</em>).
-                    </li>
-                </ul>
-                <Callout type="info" title="The Standard" compact>
-                    A Check Case must have a "home." If you cannot find a logical place
-                    for it in the existing hierarchy, your product map is incomplete.
-                </Callout>
-            </CourseContent>
+      <CourseContent
+        heading="Explore: Empirical Discovery"
+        id="lifecycle-explore"
+      >
+        <p>
+          Before authoring a single verification step, the feature is explored
+          hands-on within a deployed environment. Code execution paths,
+          interfaces, network payloads, and database records are investigated to
+          determine actual system behavior rather than assumed intent.
+        </p>
+        <ul>
+          <li>
+            <strong>The Objective:</strong> Reach the Settled Threshold—the
+            point where code churn ceases, features integrate into a running
+            binary, and functional behavior stabilizes.
+          </li>
+          <li>
+            <strong>The Execution:</strong> Exploration uncovers interface
+            quirks, API responses, status codes, and database triggers that
+            formal requirement tickets fail to document.
+          </li>
+        </ul>
+        <Callout type="warning" title="The Standard" compact>
+          A baby cannot be weighed before it is born. Authoring a Check Case
+          before reaching the Settled Threshold wastes engineering cycles on
+          transient code states.
+        </Callout>
+      </CourseContent>
 
-            <CourseContent
-                heading="Integrate: The Grounding"
-                id="lifecycle-integrate"
-            >
-                <p>
-                    An architectural drawing is useless if it isn't grounded in the site.
-                    Integration moves the CC from a theoretical instruction to a{" "}
-                    <strong>repeatable technical manual</strong>.
-                </p>
-                <ul>
-                    <li>
-                        <strong>The Goal:</strong> <strong>Absolute Repeatability.</strong>{" "}
-                        The CC must be executable by any human or machine at any time.
-                    </li>
-                    <li>
-                        <strong>The Action:</strong> The CC is grounded with specific test
-                        data and justified environment info. Every prerequisite is backed by{" "}
-                        <strong>Setup Queries</strong> (SQL or API) that explain exactly why
-                        that data is required.
-                    </li>
-                </ul>
-                <Callout type="danger" title="The Standard" compact>
-                    No "magic" data. We do not assume a "user exists"; we provide the
-                    query to find or create that user.
-                </Callout>
-            </CourseContent>
+      <CourseContent
+        heading="Design: Architectural Codification"
+        id="lifecycle-design"
+      >
+        <p>
+          Once runtime behavior is settled, the Check Case is constructed. This
+          is not a casual task checklist; it is an authoritative, living
+          functional blueprint of the system.
+        </p>
+        <ul>
+          <li>
+            <strong>The Objective:</strong> Establish an environment-agnostic,
+            repeatable specification of product truth.
+          </li>
+          <li>
+            <strong>The Execution:</strong> The Check Case is assigned a
+            standard hierarchical address (e.g.,{" "}
+            <code>Product: Module / Feature: Scenario: Verification</code>)
+            stripped of transient variables like browser names or Jira ticket
+            keys.
+          </li>
+        </ul>
+        <Callout type="info" title="The Standard" compact>
+          Every Check Case must have a precise functional home in the product
+          hierarchy. If no logical place exists, the product map itself is
+          incomplete.
+        </Callout>
+      </CourseContent>
 
-            <CourseContent
-                heading="Revise & Map: The Refinement & Visualization"
-                id="lifecycle-revise-map"
-            >
+      <CourseContent
+        heading="Integrate: Data Grounding & 360° Verification"
+        id="lifecycle-integrate"
+      >
+        <p>
+          An abstract test step without defined system state is unusable.
+          Integration grounds the Check Case with explicit data criteria and
+          environment context to ensure autonomous execution.
+        </p>
+        <ul>
+          <li>
+            <strong>The Objective:</strong> Absolute repeatability across all
+            environments without reliance on tribal knowledge.
+          </li>
+          <li>
+            <strong>The Execution:</strong> Static inputs are decoupled from
+            test steps into centralized Product Data Sheets, while dynamic state
+            criteria are grounded via explicit SQL seed queries or API
+            payloads.
+          </li>
+        </ul>
+        <Callout type="danger" title="The Standard" compact>
+          No magic data. Passive prerequisite statements like &quot;User is an
+          Admin&quot; are replaced with runnable queries or centralized data
+          sheet references that actively construct or locate required state.
+        </Callout>
+      </CourseContent>
 
-                <p>
-                    Software is living; therefore, documentation must breathe. This is the{" "}
-                    <strong>"Gardening" phase</strong>, where the suite is protected from
-                    Documentation Debt.
-                </p>
-                <ul>
-                    <li>
-                        <strong>The Goal:</strong> <strong>Maintenance of Truth.</strong> To
-                        keep the suite lean, honest, and high-speed.
-                    </li>
-                    <li>
-                        <strong>The Action:</strong> The application is constantly reviewed
-                        to update, merge, or prune cases. If a feature is removed from the
-                        product, the CC is deleted.
-                    </li>
-                </ul>
-                <Callout type="tip" title="The Standard" compact>
-                    If you aren't pruning, you are growing a forest of "Zombie TCs." We
-                    garden to ensure the suite represents 100% of the live productno
-                    more, no less.
-                </Callout>
-            </CourseContent>
+      <CourseContent
+        heading="Revise: Suite Gardening & Maintenance"
+        id="lifecycle-revise"
+      >
+        <p>
+          Software evolves continuously; static documentation rots. The Revise
+          stage represents deliberate suite gardening to eliminate documentation
+          debt and keep execution high-speed.
+        </p>
+        <ul>
+          <li>
+            <strong>The Objective:</strong> Preserve an accurate, lean suite of
+            high-value functional verifications.
+          </li>
+          <li>
+            <strong>The Execution:</strong> Check Case suites are evaluated to
+            merge fragmented steps, update path changes, and prune obsolete
+            checks. When a feature is decommissioned, its Check Case is deleted.
+          </li>
+        </ul>
+        <Callout type="tip" title="The Standard" compact>
+          Without continuous gardening, suites accumulate Zombie Check Cases.
+          Regular pruning ensures the repository reflects exactly 100% of the
+          deployed product surface area.
+        </Callout>
+      </CourseContent>
 
-            <CourseContent
-                heading="Map: The Visualization"
-                id="lifecycle-map"
-            >
-                <p>
-                    The final stage is the transition from individual artifacts to a{" "}
-                    <strong>Bird’s-Eye View</strong>.
-                </p>
-                <ul>
-                    <li>
-                        <strong>The Goal:</strong> <strong>Total Transparency.</strong>{" "}
-                        Providing the diagnostic power to identify health at a glance.
-                    </li>
-                    <li>
-                        <strong>The Action:</strong> The hierarchy of pages, elements,
-                        flows, and functions is visualized. This coordinate-based system
-                        allows any stakeholder to see exactly what is protected.
-                    </li>
-                </ul>
-                <Callout type="info" title="The Standard" compact>
-                    The Map is the dashboard of the product. It is the final evidence that
-                    the knowledge has been successfully preserved.
-                </Callout>
-            </CourseContent>
+      <CourseContent
+        heading="MAP: Surface Coverage & Diagnostic Visibility"
+        id="lifecycle-map"
+      >
+        <p>
+          The final stage aggregates individual checks into a structured,
+          high-resolution diagnostic dashboard representing total product
+          coverage.
+        </p>
+        <ul>
+          <li>
+            <strong>The Objective:</strong> Provide immediate visibility into
+            verified surface area and expose unverified dark spots.
+          </li>
+          <li>
+            <strong>The Execution:</strong> The application is structured into a
+            traceable coordinate hierarchy: Pages &gt; Elements &gt; Flows &gt;
+            Functions &gt; Features. Failures pinpoint exact functional
+            coordinates for rapid engineering triage.
+          </li>
+        </ul>
+        <Callout type="info" title="The Standard" compact>
+          The Map serves as the operational dashboard of software health. It
+          shifts conversations from &quot;Are tickets checked?&quot; to &quot;What
+          coordinates of product surface area are protected?&quot;
+        </Callout>
+      </CourseContent>
 
-            <PrsnUttar
-                heading="Expert Insights: The Life Cycle"
-                id="lifecycle-qa"
-                qaPairs={[
-                    {
-                        question: <>Why is 'Inhabiting' the feature so important?</>,
-                        answer: (
-                            <>
-                                Because checking is binary, but exploring is human. You can't
-                                write a high-precision protocol for a system you haven't lived
-                                in yet. You are looking for where the volatility ends and the
-                                reality begins.
-                            </>
-                        ),
-                    },
-                    {
-                        question: <>Is the 'Revise' stage really necessary if the feature doesn't change?</>,
-                        answer: (
-                            <>
-                                Yes. Revise is about <strong>'Gardening.'</strong> As the product grows, you might find that three separate Check Cases can be merged into one high-efficiency diagnostic flow. If you don't garden, you grow a forest of redundant documentation debt.
-                            </>
-                        ),
-                    },
-                    {
-                        question: <>Why can't I just write my Check Cases during development to save time?</>,
-                        answer: (
-                            <>
-                                Because engineering effort is expensive. If you write early, you spend 50% of your career fixing your own documentation instead of refining the product truth. We wait for the <strong>Settled Threshold</strong> because we don't document versions of features that might not survive the week.
-                            </>
-                        ),
-                    },
-                    {
-                        question: <>Isn't writing 'Justified Data' queries overkill for every case?</>,
-                        answer: (
-                            <>
-                                It's the only way to ensure <strong>Autonomy</strong>. Without a query like 'SELECT id FROM users...', you are guessing that the environment is ready. A POT doesn't guess; they prove the environment is suitable before the first interaction.
-                            </>
-                        ),
-                    },
-                    {
-                        question: <>What happens to the 'Map' when a feature is deleted?</>,
-                        answer: (
-                            <>
-                                In the POT world, if the feature is dead, the Check Case is
-                                dead. A Map that shows roads that no longer exist is dangerous.
-                                Total transparency means a 100% reflection of the live app.
-                            </>
-                        ),
-                    },
-                ]}
-            />
-        </>
-    );
+      <PrsnUttar
+        heading="The Check Case Life Cycle"
+        id="lifecycle-qa"
+        qaPairs={prsnUttarPairs}
+      />
+    </>
+  );
 }
 
 export default memo(CheckCaseLifeCycle);

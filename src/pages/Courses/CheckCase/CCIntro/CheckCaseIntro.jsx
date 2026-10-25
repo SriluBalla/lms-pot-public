@@ -1,234 +1,272 @@
-import CourseContent from "@/components/Course/CourseContent";
-import Callout from "@/components/Course/Callout";
-import HeroTable from "@/components/Course/Table";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
+import Heading from "@components/Course/Heading";
+import CourseContent from "@components/Course/CourseContent";
+import Callout from "@components/Course/Callout";
+import Table from "@components/Course/Table";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 function CheckCaseIntro() {
-    return (
-        <>
-            {/* 1. The Philosophical Foundation */}
-            <CourseContent
-                imageSrc={`images/lms/checkcase/intro/CheckvsTest.png`}
-                imageAlt="Checking vs Testing"
-                heading="The Philosophy: Testing vs. Checking"
-                id="testing-vs-checking"
-            >
-                <p>
-                    In the POT methodology, we define a strict boundary between two activities:
-                    <strong> Anything scripted is a check; only humans can TEST.</strong>
-                </p>
+  return (
+    <>
+      {/* 1. Module Anchor Heading */}
+      <Heading
+        id="check-case-intro-title"
+        heading="Introducing Check Cases"
+        headingLevel="h2"
+      />
 
-                <p>
-                    <strong>Testing</strong> is a human-centric investigation into <em>how</em> a system works.
-                    It requires intuition and the ability to "inhabit" a feature to uncover real-world behavior.
-                    Only a human can challenge assumptions and navigate the "Settled Threshold" to discover how a system truly functions.
-                </p>
+      {/* 2. Narrative Anchor with Visual Asset */}
+      <CourseContent
+        id="testing-vs-checking"
+        imageSrc="images/lms/checkcase/intro/CheckvsTest.png"
+        imageAlt="Checking contrasted with human exploratory testing"
+        imagePosition="right"
+        colorClass="lite-blue-r"
+      >
+        <p>
+          In the POT methodology, a strict boundary separates two distinct activities:
+          <strong> Anything scripted is a check; only humans can TEST.</strong>
+        </p>
 
-                <p>
-                    Once the human has mapped the system's reality, they identify the most
-                    <strong> efficient way to CHECK</strong> that function's state. This is where
-                    investigation ends and <strong>preservation</strong> begins.
-                </p>
+        <p>
+          <strong>Testing</strong> is a human-centric investigation into <em>how</em> a system works.
+          It requires intuition, technical empathy, and the ability to evaluate a feature under real-world runtime conditions.
+          Challenging unstated assumptions and navigating the Settled Threshold to discover actual system behavior is an exclusively human capability.
+        </p>
 
-                <Callout type="info" title="Why it's called a 'Check Case'" compact>
-                    We move away from "Test Cases" because the <em>test</em> (discovery) has already happened.
-                    A <strong>Check Case</strong> is the high-precision artifact left behind to verify that the matured reality remains intact.
-                </Callout>
+        <p>
+          Once human testing has uncovered and mapped system reality, the most
+          <strong> efficient way to CHECK</strong> that state is established. At that boundary,
+          investigation concludes and <strong>preservation</strong> begins.
+        </p>
+      </CourseContent>
 
-                <Callout type="tip" title="Real-World Application" compact>
-                    If you are following a script, you are a "checker." If you are breaking boundaries to
-                    define that script, you are a <strong>Tester</strong>.
-                </Callout>
-            </CourseContent>
+      <Callout type="info" id="why-check-case-callout">
+        <strong>The Origin of the Term:</strong> The term &quot;Test Case&quot; is discarded because the discovery phase has already concluded.
+        A <strong>Check Case</strong> is the high-precision artifact engineered to verify that matured, discovered product reality remains intact.
+      </Callout>
 
-            {/* 2. Defining the Artifact */}
-            <CourseContent
-                heading="The High-Standard Artifact"
-                id="check-case-definition"
-            >
-                <p>
-                    While the industry uses "Test Case" as a generic catch-all, that term lacks the resolution
-                    required for modern engineering. The POT methodology utilizes the <strong>Check Case (CC)</strong>.
-                </p>
+      <Callout type="tip" id="real-world-application-callout">
+        <strong>Operational Divide:</strong> Stepping through a pre-calculated script constitutes checking. Exploring system boundaries, questioning architectural seams, and establishing that script constitutes <strong>Testing</strong>.
+      </Callout>
 
-                <p>
-                    A Check Case is the <strong>preservation of matured system knowledge</strong>. It
-                    represents the "As-Built" state of the productthe definitive technical manual
-                    for how the software actually behaves in the wild.
-                </p>
+      {/* 3. Defining the Artifact */}
+      <CourseContent
+        id="check-case-definition"
+        heading="The High-Standard Artifact"
+        colorClass="lite-blue-r"
+      >
+        <p>
+          While delivery teams frequently use &quot;Test Case&quot; as a generic label, that term lacks the technical precision
+          required for modern systems engineering. The POT methodology implements the <strong>Check Case (CC)</strong>.
+        </p>
 
-                <Callout type="info" title="Precision Over Volume" compact>
-                    Check Cases are <strong>not</strong> interchangeable with Test Cases. One is for discovery;
-                    the other is for <strong>permanence</strong>.
-                </Callout>
-            </CourseContent>
+        <p>
+          A Check Case represents the <strong>preservation of matured system knowledge</strong>. It
+          documents the &quot;As-Built&quot; state of the product—the definitive technical manual
+          detailing how software actually behaves in execution across the interface, network payloads, and database records.
+        </p>
+      </CourseContent>
 
-            <CourseContent
-                heading="The Three Pillars of Check Case"
-                id="three-pillars-check-case"
-            >
-                <p>
-                    In the POT methodology, we do not settle for "good enough" documentation.
-                    A Check Case must meet a rigorous architectural standard. These are the
-                    <strong> Three Pillars of Truth</strong>the non-negotiable requirements
-                    that separate a Check Case from a standard test script.
-                </p>
+      <Callout type="info" id="precision-over-volume-callout">
+        <strong>Precision Over Volume:</strong> Check Cases and Test Cases are fundamentally distinct. One serves open exploration;
+        the other serves permanent, repeatable verification.
+      </Callout>
 
-                <p>
-                    This pillar represents the most significant shift in mindset. We are moving
-                    from being <strong>Project workers</strong> (who clear tickets) to
-                    <strong>Product governors</strong> (who maintain the system blueprint).
-                </p>
-            </CourseContent>
-            {/* 3. The Comparison Table */}
-            <HeroTable
-                colorClass="course-color"
-                heading="Evolution of Efficiency: Traditional TC vs. POT Life Cycle"
-                id="lifecycle-comparison-table"
-                headers={["Phase", "Traditional TC Approach", "POT Life Cycle Approach"]}
-                accessors={["phase", "traditional", "pot"]}
-                data-testid="hero-table--lifecycle-comparison"
-                rows={[
-                    {
-                        phase: <strong>Start</strong>,
-                        traditional: "Writing from a Jira ticketdocumenting a theoretical 'wish list' before the code even exists.",
-                        pot: "Exploring live, settled codedocumenting the 'As-Built' reality after the Settled Threshold is reached."
-                    },
-                    {
-                        phase: <strong>Structure</strong>,
-                        traditional: "A flat, unorganized list of 'tests' that becomes difficult to navigate as the project grows.",
-                        pot: "Designing a categorized architecture where every CC has a logical home within the product hierarchy."
-                    },
-                    {
-                        phase: <strong>Data</strong>,
-                        traditional: "'User exists' (Assumption). Relies on 'magic' data being present in the environment.",
-                        pot: "Integrating justified setup logic. Every prerequisite is grounded with specific queries and explanations."
-                    },
-                    {
-                        phase: <strong>Maintenance</strong>,
-                        traditional: "'If it's not broke, don't touch it.' Results in massive documentation debt and outdated scripts.",
-                        pot: "Continuous Gardening. Revising, merging, and pruning to keep the suite lean, honest, and high-speed."
-                    },
-                    {
-                        phase: <strong>Result</strong>,
-                        traditional: "A simple Pass/Fail report that tells you what broke, but rarely explains 'why' or 'where' it fits.",
-                        pot: "A high-resolution Map of the entire product with immediate diagnostic power for any regression issue."
-                    }
-                ]}
-            />
+      {/* 4. The Three Pillars */}
+      <CourseContent
+        id="three-pillars-check-case"
+        heading="The Three Pillars of Check Case Architecture"
+        colorClass="lite-blue-r"
+      >
+        <p>
+          Superficial documentation creates technical liability.
+          A Check Case adheres to strict structural standards governed by the
+          <strong> Three Pillars of Truth</strong>—the non-negotiable architectural requirements
+          that distinguish a Check Case from disposable sprint scripts:
+        </p>
 
-            {/* 4. The Critique (Consolidated) */}
-            <CourseContent
-                imageSrc={`images/lms/checkcase/intro/CCIntro.png`}
-                imageAlt="Test Case vs Check Case"
-                heading="The Critique: Why Traditional TCs Fail"
-                colorClass="drawback"
-                id="critique-section"
-            >
-                <p>
-                    In most environments, <strong>Test Cases (TCs)</strong> are treated as disposable artifactsborn in a ticket,
-                    living for a sprint, and eventually left to rot in a "Regression Suite" that no one trusts.
-                    This creates <strong>Documentation Debt</strong>.
-                </p>
+        <ul>
+          <li>
+            <strong>Product Belonging Over Ticket Association:</strong> Check Cases reside in a permanent functional hierarchy mapped to application architecture, not ephemeral Jira sprint cards.
+          </li>
+          <li>
+            <strong>Empirical As-Built Truth:</strong> Content records verified runtime behavior across UI, API, and DB layers, completely divorced from speculative paper requirements.
+          </li>
+          <li>
+            <strong>Robot-Proof Determinism:</strong> Steps use standardized Type-First syntax and decoupled state criteria so any third party or automated engine executes without ambiguity.
+          </li>
+        </ul>
 
-                <h3>The Requirement Trap</h3>
-                <p>
-                    Documentation authored against a PRD or Figma file <em>before</em> code exists is a record of
-                    <strong> intent</strong>, not reality. When development pivots mid-sprint, legacy documentation
-                    becomes an immediate inaccuracy. You end up testing "ghosts."
-                </p>
-                <Callout type="tip" title="The POT Standard" compact>
-                    We do not document intentions. A Check Case is only codified once the software has reached its actual state.
-                </Callout>
+        <p>
+          This represents a decisive shift in operational focus: transitioning from
+          <strong> project workers</strong> clearing sprint tickets to
+          <strong> product governors</strong> maintaining the definitive functional blueprint of the software.
+        </p>
+      </CourseContent>
 
-                <h3>The Release Expiry & "Zombie TCs"</h3>
-                <p>
-                    Traditional TCs are transactional and tied to a release version. Once deployed, the documentation is
-                    considered "done." But features evolve; transactional cases quickly become <strong>"Zombie TCs"</strong>scripts
-                    that pass but no longer reflect the current truth of the product.
-                </p>
-                <Callout type="tip" title="The POT Standard" compact>
-                    Documentation is a permanent asset. If a feature exists in the product, a corresponding Check Case
-                    must exist in the suite.
-                </Callout>
+      {/* 5. The Comparison Table */}
+      <Table
+        id="lifecycle-comparison-table"
+        heading="Evolution of Efficiency: Traditional TC vs. POT Life Cycle"
+        headingLevel="h3"
+        colorClass="lite-blue"
+        headers={["Phase", "Traditional TC Approach", "POT Life Cycle Approach"]}
+        accessors={["phase", "traditional", "pot"]}
+        rows={[
+          {
+            phase: <strong>Start</strong>,
+            traditional:
+              "Authored from a Jira ticket—documenting a speculative wishlist before working code exists.",
+            pot: "Authored after exploring settled software—documenting the 'As-Built' reality after crossing the Settled Threshold.",
+          },
+          {
+            phase: <strong>Structure</strong>,
+            traditional:
+              "A flat, disorganised collection of procedural steps that becomes unmanageable as the repository grows.",
+            pot: "A structured, functional hierarchy where every Check Case holds an address within the product architecture.",
+          },
+          {
+            phase: <strong>Data</strong>,
+            traditional:
+              "Relies on passive assumptions ('User is logged in') and hardcoded staging IDs that rot quickly.",
+            pot: "Integrates deterministic setup logic; prerequisites link to decoupled Master Data queries and verified database states.",
+          },
+          {
+            phase: <strong>Maintenance</strong>,
+            traditional:
+              "Neglected post-release, resulting in massive documentation debt and suites filled with obsolete checks.",
+            pot: "Continuous gardening; pruning, refactoring, and updating cases alongside running software changes.",
+          },
+          {
+            phase: <strong>Result</strong>,
+            traditional:
+              "A superficial Pass/Fail status that confirms ticket wording while remaining blind to architectural health.",
+            pot: "A high-resolution living manual of the entire product with immediate diagnostic clarity during regressions.",
+          },
+        ]}
+      />
 
-                <h3>The Gatekeeper Burden</h3>
-                <p>
-                    Traditional QA is often a "gate," creating a binary Pass/Fail mentality that offers zero insight into overall health.
-                    The POT provides <strong>Visibility</strong>. We move from being a hurdle to clear to being providers
-                    of a high-resolution map.
-                </p>
+      {/* 6. The Critique */}
+      <CourseContent
+        id="critique-section"
+        heading="The Critique: Why Traditional TCs Fail"
+        imageSrc="images/lms/checkcase/intro/CheckvsTest2.png"
+        imageAlt="Deconstructing traditional test case failure modes"
+        imagePosition="right"
+        colorClass="lite-blue-r"
+      >
+        <p>
+          In typical delivery environments, <strong>Test Cases (TCs)</strong> are treated as disposable sprint artifacts—drafted against a ticket, executed once or twice, and abandoned in unmaintained suites.
+          This process creates chronic <strong>Documentation Debt</strong>.
+        </p>
 
-                <Callout type="danger" title="The Result: Documentation Debt">
-                    When documentation is born from a "wish list" and expires at release, it becomes a liability.
-                    In POT, documentation is a <strong>continuous loop of knowledge management</strong> to keep the suite lean and honest.
-                </Callout>
-            </CourseContent>
+        <h3>The Requirement Trap</h3>
+        <p>
+          Documentation authored against a PRD or design mock <em>prior</em> to working code records
+          <strong> intent</strong>, not reality. When code pivots mid-sprint, pre-authored documentation
+          becomes instant technical debt, forcing practitioners to evaluate software against phantom expectations.
+        </p>
 
-            <HeroTable
-                colorClass="course-color"
-                heading="The Requirement Trap vs. The Product Belonging Solution"
-                id="requirement-trap-vs-solution"
-                headers={["Feature", 'The "Requirement" Trap (TC)', "The Product Belonging Solution (CC)"]}
-                accessors={["feature", "trap", "solution"]}
-                rows={[
-                    {
-                        feature: <strong>Focus</strong>,
-                        trap: "Documenting Intent: Based on PRDs/Figma. Pivots lead to immediate inaccuracy.",
-                        solution: "Documenting Reality: Based on observation. Only what actually landed is recorded."
-                    },
-                    {
-                        feature: <strong>Lifespan</strong>,
-                        trap: "Release Expiry: Tied to a sprint. Documentation drifts as soon as the release is out.",
-                        solution: "Living Lifecycle: Tied to the product. Merged and pruned to maintain an honest state."
-                    },
-                    {
-                        feature: <strong>Ownership</strong>,
-                        trap: "Transactional: Focus is purely on clearing a hurdle (Pass/Fail) for a short-term goal.",
-                        solution: "Architectural: Focus is on maintaining the 'As-Built' blueprint as a permanent knowledge asset."
-                    }
-                ]}
-            />
+        <h3>The Release Expiry &amp; &quot;Zombie TCs&quot;</h3>
+        <p>
+          Traditional test cases operate on a transactional model tied strictly to sprint releases. Once deployed, the test artifacts are considered complete. As features evolve, static scripts transform into <strong>&quot;Zombie TCs&quot;</strong>—cases that continue to log green passes while no longer reflecting how the feature actually operates in production.
+        </p>
 
-            {/* 5. Expert Insights */}
-            <PrsnUttar
-                heading="Expert Insights: The Reality Check"
-                id="critique-qa"
-                qaPairs={[
-                    {
-                        question: <>If a script can't 'test,' why do we automate so much?</>,
-                        answer: (
-                            <>
-                                We automate <strong>checks</strong> to free up humans to <strong>test</strong>.
-                                A machine is perfect for verifying that 1+1 still equals 2. A human is required
-                                to find out if 1+1 is what the user actually needs.
-                            </>
-                        ),
-                    },
-                    {
-                        question: <>If I don't write tests against requirements, how do I find bugs?</>,
-                        answer: (
-                            <>
-                                Use requirements to challenge the build during the <strong>Exploration Phase</strong>.
-                                But don't <em>codify</em> the Check Case until behavior is settled.
-                                We document the landing, not the flight plan.
-                            </>
-                        ),
-                    },
-                    {
-                        question: <>Why 'Zombie TCs'? If they passed once, aren't they still valid?</>,
-                        answer: (
-                            <>
-                                A 'Pass' is a snapshot, but code is a river. Many scripts pass for versions of
-                                features that no longer exist; they look alive but are dead to the actual product state.
-                            </>
-                        ),
-                    }
-                ]}
-            />
-        </>
-    );
+        <h3>The Gatekeeper Burden</h3>
+        <p>
+          Traditional verification functions as a ceremonial release gate, imposing a binary Pass/Fail mindset that provides zero insight into underlying system health. Quality engineering demands <strong>visibility</strong>: transitioning from an operational bottleneck into the provider of an authoritative, full-stack product map.
+        </p>
+      </CourseContent>
+
+      <Callout type="tip" id="pot-standard-intent-callout">
+        <strong>The POT Standard:</strong> Specifications describe intent; running binaries dictate empirical truth. A Check Case is codified only after behavior has reached the Settled Threshold.
+      </Callout>
+
+      <Callout type="tip" id="pot-standard-asset-callout">
+        <strong>Asset Integrity:</strong> Product documentation is an enduring asset. If a workflow exists in running software, a corresponding Check Case must persist within the suite.
+      </Callout>
+
+      <Callout type="warning" id="documentation-debt-callout">
+        <strong>Documentation Debt:</strong> When test artifacts originate from speculative wishlists and expire at release, they become operational liabilities. Quality governance requires a continuous lifecycle of knowledge preservation to keep verification suites lean, precise, and authoritative.
+      </Callout>
+
+      {/* 7. Comparison Table: Requirement Trap vs Solution */}
+      <Table
+        id="requirement-trap-vs-solution"
+        heading="The Requirement Trap vs. The Product Belonging Solution"
+        headingLevel="h3"
+        colorClass="lite-blue"
+        headers={["Feature", 'The "Requirement" Trap (TC)', "The Product Belonging Solution (CC)"]}
+        accessors={["feature", "trap", "solution"]}
+        rows={[
+          {
+            feature: <strong>Focus</strong>,
+            trap: "Documenting Intent: Authored against PRDs or mocks; mid-sprint pivots produce instant inaccuracies.",
+            solution: "Documenting Reality: Authored through empirical observation of running software; records verified runtime state.",
+          },
+          {
+            feature: <strong>Lifespan</strong>,
+            trap: "Release Expiry: Bound to a sprint ticket; documentation drifts the moment delivery concludes.",
+            solution: "Living Lifecycle: Bound to the product architecture; continuously maintained to mirror running software.",
+          },
+          {
+            feature: <strong>Ownership</strong>,
+            trap: "Transactional: Focused on clearing immediate sprint hurdles and ticket checkboxes.",
+            solution: "Architectural: Focused on maintaining the 'As-Built' blueprint as a permanent knowledge base.",
+          },
+        ]}
+      />
+
+      {/* 8. Seeker-to-Expert Dialogue */}
+      <PrsnUttar
+        id="critique-qa"
+        heading="Introduction to Check Cases"
+        qaPairs={[
+          {
+            question: "If automated scripts cannot test, why is test automation prioritized so heavily across the industry?",
+            answer:
+              "Automation executes checks to liberate human practitioners for genuine testing. Scripted runners verify deterministic logic—such as confirming that a computation evaluates correctly. Human investigation is required to discover whether that computation satisfies real-world user intent and handles system failures cleanly.",
+          },
+          {
+            question: "If test cases are not authored against requirements upfront, how are bugs identified during development?",
+            answer:
+              "Requirements serve as hypotheses to challenge during exploratory testing, not as pre-written test scripts. Check Cases are codified only after behavior crosses the Settled Threshold. Verification records the actual landing, not the speculative flight plan.",
+          },
+          {
+            question: "Why are passing scripts categorized as 'Zombie TCs' if they execute successfully?",
+            answer:
+              "A pass verifies only that a specific assertion was satisfied, but software continuously evolves. Legacy test cases frequently pass against obsolete assertions while adjacent database constraints, API schemas, or UI states have drifted entirely away from the original implementation.",
+          },
+          {
+            question: "What transforms a Check Case into a durable asset compared to a ticket test case?",
+            answer:
+              "A Check Case is decoupled from sprint lifecycles and mapped directly into the product hierarchy. Rather than being archived when a card closes, the Check Case is continuously gardened to reflect updates across the user interface, API endpoints, and persistent records, remaining valid across long product lifecycles.",
+          },
+          {
+            question: "How does the Settled Threshold protect quality engineering bandwidth?",
+            answer:
+              "Authoring structured verification artifacts while code churn is active mid-sprint wastes time on temporary implementations. Waiting for integration builds to settle eliminates documentation churn, focusing engineering effort strictly on durable, verifiable behaviors.",
+          },
+          {
+            question: "Why does verifying only happy-path acceptance criteria create a false sense of security?",
+            answer:
+              "Acceptance criteria define what was remembered during backlog refinement. Real-world failures stem from what was omitted: race conditions, unhandled network dropped packets, caching inconsistencies, and database deadlocks. Exploring beyond the happy path reveals the operational resilience of the system.",
+          },
+          {
+            question: "What role does the 360° stack play during Check Case verification?",
+            answer:
+              "A UI confirmation message does not guarantee data integrity. Full verification inspects the front-end feedback, confirms the HTTP payload status code, and validates that database tables wrote correct values to persistent storage.",
+          },
+          {
+            question: "How does Product Belonging resolve test repository bloat?",
+            answer:
+              "By assigning every Check Case a permanent address within the application hierarchy rather than generating disposable scripts per sprint ticket. When a feature is updated, the existing Check Case is edited or pruned in place, preventing redundant duplicates from accumulating.",
+          },
+        ]}
+      />
+    </>
+  );
 }
 
 export default memo(CheckCaseIntro);

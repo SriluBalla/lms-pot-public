@@ -1,117 +1,148 @@
+import { memo } from "react";
 import CourseContent from "@/components/Course/CourseContent";
 import Heading from "@/components/Course/Heading";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import Callout from "@/components/Course/Callout";
-import { memo } from "react";
 
 function PillarProductBelonging() {
+    const prsnUttarPairs = [
+        {
+            question:
+                "If acceptance criteria and user stories aren't the final source of truth, what prevents testing from simply accepting whatever the developer wrote, even when the build is broken?",
+            answer:
+                "Requirements and user stories serve as the flight plan during initial exploration. When code lands, differences between the initial flight plan and actual software behavior are where defects get surfaced and challenged. But authoring a permanent Check Case happens only after those design collisions get sorted out and the behavior stabilizes. A Check Case maps the real territory that landed, not the wish list drawn up weeks earlier in sprint planning.",
+        },
+        {
+            question:
+                "Schedules often push for test cases to be written and approved before the sprint even starts. How is holding off until code lands justified?",
+            answer:
+                "The cost of rework eats up delivery schedules. When test scripts are written against unsettled requirements or Figma mockups, half the sprint gets burned rewriting steps every time a developer tweaks an API payload or changes a button workflow mid-sprint. Exploring while the code churns and locking down the Check Case once functionality settles leaves behind a permanent product asset instead of disposable ticket paperwork.",
+        },
+        {
+            question:
+                "If a test script passed in the previous release, why would anyone question whether it is still valid?",
+            answer:
+                "Passing runs can easily turn into Blind Passes. Software changes constantly—APIs get refactored, validation rules adjust, and workflows shift. If a script passes simply because the selector exists, while the underlying business logic it was meant to guard has completely evolved, that test provides false confidence. Without active gardening, suites collect Blind Cases that pass every morning without guarding live functionality.",
+        },
+        {
+            question:
+                "What happens when a legacy feature gets deprecated or completely removed from the product?",
+            answer:
+                "The corresponding Check Case gets deleted immediately. Keeping old test cases around for features that no longer exist clutters the suite, wastes maintenance time, and confuses incoming engineers. If a feature is dead in the code, its documentation must die with it.",
+        },
+        {
+            question:
+                "What is the practical difference between a project-owned test case and a product-owned check case?",
+            answer:
+                "A project-owned test case is created for a ticket, lives inside a sprint task, and usually gets abandoned the moment the story moves to 'Done.' A product-owned Check Case belongs to the living application architecture. It gets filed under the exact functional module in the Product Map and stays maintained for as long as that feature runs in production.",
+        },
+    ];
+
     return (
         <>
-
             <Heading
-                heading="Pillar 1: Product Belonging (The When & Where)"
-                headingLevel="h1"
-                id="pillar-one-product-belonging-heading"
-            / >
+                heading="Pillar: Product Belonging"
+                headingLevel="h2"
+                id="product-belonging-heading"
+            />
 
-            {/* Pillar 1 Detail Section */}
             <CourseContent
-                imageSrc={`images/lms/checkcase/intro/Pillar1.png`}
-                imageAlt="Pillar 1: Product Belonging"
-                id="pillar-one-product-belonging"
+                imageSrc="images/lms/checkcase/intro/Pillar1.png"
+                imageAlt="Product Belonging: Living Product Blueprints"
+                colorClass="lite-blue-r"
+                id="product-belonging-section"
             >
                 <p>
-                    In the POT methodology, a Check Case is an artifact of the <strong>Product</strong>, not the Project.
-                    It belongs to the permanent "As-Built" blueprint of the software, rather than a temporary Jira ticket.
+                    A Check Case belongs to the running <strong>Product</strong>, not an
+                    ephemeral Jira ticket. It serves as a permanent, as-built blueprint of
+                    the live software rather than disposable documentation that expires
+                    the minute a release goes out the door.
                 </p>
 
-                <h3>The Philosophical Shift: From "Wish" to "Fact"</h3>
+                <h3>From Theoretical Wish to Verified Reality</h3>
                 <p>
-                    Traditional documentation is born from a theoretical "wish list"the PRD or Figma file describing how software <em>should</em> behave.
-                    In the POT world, we recognize that what is planned and what survives the build process are often two different things.
+                    Conventional test plans start from a theoretical wish list—Figma
+                    mockups, user stories, and acceptance criteria describing how software
+                    ought to behave. But during active builds, initial intentions run into
+                    database realities, third-party limits, and architecture constraints.
+                    What gets planned and what actually survives the build process are
+                    rarely identical.
                 </p>
 
-                <Callout type="warning" title="The Reality" compact>
-                    Requirements are often outdated by the time code is merged. If you write documentation based on a requirement, you are essentially documenting a <strong>"ghost."</strong>
+                <Callout type="warning" title="The Specification Trap" compact>
+                    Requirements go stale fast. Authoring documentation against a ticket
+                    before the code runs creates checks against nonexistent systems.
+                    Testing must document the living build, not an imagined one.
                 </Callout>
 
                 <p>
-                    <strong>The Action:</strong> We document the "As-Built" reality. A Check Case is an asset of the software itself.
-                    It remains as long as the feature exists in the product, documenting the truth of the live system.
+                    Check Cases document the as-built reality. When a feature runs in the
+                    live environment, the Check Case records that ground truth and stays
+                    active as long as the feature remains in production.
                 </p>
 
-                <h3>The "Post-Observation" Rule</h3>
+                <h3>The Settled Threshold</h3>
                 <p>
-                    <strong>You cannot weigh a baby before it is born.</strong> In the POT methodology, you do not "predict" the software;
-                    you codify its reality. Documentation begins only after the <strong>Settled Threshold</strong> is reachedthe
-                    point where volatility ends and behavior becomes the standard.
+                    A baby cannot be weighed before birth. Testing does not guess how
+                    code will behave before it exists. Real documentation begins only after
+                    reaching the <strong>Settled Threshold</strong>—the point where code
+                    churn stops, components integrate, and functionality settles into a
+                    reliable baseline.
+                </p>
+                <p>
+                    During exploration, the full stack gets examined: interface controls,
+                    API payloads, and database records. Engineering effort stays focused
+                    on discovering how the system behaves, avoiding wasted cycles
+                    rewriting steps for transient branches that might get scrapped by
+                    tomorrow morning.
                 </p>
 
+                <h3>Keeping the Suite Lean Through Gardening</h3>
                 <p>
-                    <strong>The Action:</strong> The POT explores the product in its real environmentinvestigating code, databases,
-                    and UI quirksto understand exactly <em>how</em> a feature works.
-                </p>
-
-                <p>
-                    <strong>The Efficiency:</strong> We do not waste engineering effort on a version of a feature that might not survive the week.
-                    By waiting for the Settled Threshold, we eliminate the need to constantly rewrite documentation during development pivots.
-                </p>
-
-                <h3>Reality-Based Documentation (The Living Blueprint)</h3>
-                <p>
-                    A Check Case is a living entity. To maintain Product Belonging, the documentation must follow the same life cycle
-                    as the software itself through two core practices:
+                    Software changes continuously; static documentation rots. Keeping
+                    documentation tied to the live product requires steady maintenance:
                 </p>
                 <ul>
-                    <li><strong>Gardening:</strong> If the "Product Truth" changes, the CC is updated. If a feature is removed from the product, the CC is deleted.</li>
-                    <li><strong>The Source of Truth:</strong> Instead of hunting through old Jira tickets for legacy logic, stakeholders consult <strong>The Map</strong>the only place where software behavior is codified with 100% accuracy.</li>
+                    <li>
+                        <strong>Gardening:</strong> When product behaviors change, Check
+                        Cases get updated, consolidated, or retired. If a feature gets
+                        pulled from production, its Check Case is deleted on the spot.
+                    </li>
+                    <li>
+                        <strong>The Living Map:</strong> Instead of digging through closed
+                        sprint tickets to figure out how legacy logic behaves, teams
+                        consult the Product Map—the single definitive record of live
+                        software behavior.
+                    </li>
                 </ul>
 
-                <Callout type="info" title="The POT Standard" compact>
-                    "If a feature exists in the product, it must have a home in the documentation."
+                <Callout type="info" title="The Standard" compact>
+                    Every live production feature needs an explicit home in the Product
+                    Map. When a feature cannot find a clear coordinate, the product map
+                    itself is incomplete.
                 </Callout>
             </CourseContent>
 
-            <CourseContent
-                heading="The POT Axiom"
-                id="the-pot-axiom"
-            >
-                <blockquote>
-                    "We don't document ghosts; we document the land as it stands."
-                </blockquote>
-
+            <CourseContent heading="The Core Axiom" id="the-belonging-axiom"
+            colorClass="lite-blue">
                 <p>
-                    This transforms documentation from a chore into a strategic asset that explains exactly how the gears of the product turn.
-                    When your documentation is grounded in reality rather than intent, you don't just "report" on the productyou own the knowledge of it.
+                    Documentation captures software as it runs on bare metal, not as
+                    sketched in sprint backlogs. Grounding verifications in empirical
+                    reality turns documentation into an authoritative manual that teams can
+                    rely on without second-guessing.
                 </p>
-
-                <p>
-                    In the POT methodology, documentation is treated as a <strong>Technical Manual</strong>, not a list of assumptions.
-                    If the first pillar defines <em>when</em> a Check Case is born, the Pillar of Autonomy defines how it is built to ensure it stands entirely on its own.
-                </p>
-
-                <Callout type="tip" title="The Goal: Zero Dependency" compact>
-                    The objective is the elimination of dependency: every Check Case carries the burden of its own truth.
+                <Callout type="tip" title="Self-Sustaining Standard" compact>
+                    Every Check Case stands entirely on its own operational footing,
+                    carrying its own verification criteria without leaning on adjacent
+                    tests.
                 </Callout>
-            </CourseContent >
+            </CourseContent>
 
             <PrsnUttar
-                heading="Expert Insights: Pillar 1"
-                id="pillar-1-expert-qacontent"
-                qaPairs={[
-                    {
-                        question: "If I'm not using the requirements as my source of truth, aren't I just testing whatever the developer built, even if it's wrong?",
-                        answer: "You use the PRD to challenge the build during the exploration phasethat’s where you find bugs! But you don't codify a Check Case until the conflict is resolved. A Check Case is a map of the territory, not a drawing of what we hope the territory looks like."
-                    },
-                    {
-                        question: "My manager expects to see a list of Test Cases in Jira before the sprint starts. How do I explain the delay?",
-                        answer: "Explain the cost of rework. Traditional TCs have a high decay rate because requirements shift. Tell them: 'I am using the sprint to explore and stabilize. Once we reach the Settled Threshold, I will deliver a high-precision blueprint that is a permanent asset, not a disposable ticket.'"
-                    },
-                    {
-                        question: "Why 'Zombie TCs'? If they passed once, aren't they still valid?",
-                        answer: "A 'Pass' is a snapshot, but code is a river. People run tests written for versions of features that no longer exist. They look alive because the script passes, but they are dead to the actual product state. A Check Case must be 'Gardened' or it becomes a liability."
-                    }
-                ]}
+                id="product-belonging-prsn"
+                heading="Product Belonging"
+                headingLevel="h3"
+                qaPairs={prsnUttarPairs}
             />
         </>
     );

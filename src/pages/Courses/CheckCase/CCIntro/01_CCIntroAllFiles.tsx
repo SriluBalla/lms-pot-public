@@ -11,6 +11,7 @@ const wrap = (
 };
 
 
+const QATestCase = lazy(() => import("./QATestCase"));
 const CheckCaseIntro = lazy(() => import("./CheckCaseIntro"));
 const CheckCaseLifeCycle = lazy(() => import("./CheckCaseLifeCycle"));
 const PillarProductBelonging = lazy(() => import("./Pillar_ProductBelonging"));
@@ -21,6 +22,7 @@ const CCCheatSheet = lazy(() => import("./CCCheatSheet"));
 
 export const CCIntroAllFiles = [
   
+  wrap(QATestCase), 
   wrap(CheckCaseIntro), 
   wrap(CheckCaseLifeCycle),
   wrap(PillarProductBelonging),
