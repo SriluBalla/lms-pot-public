@@ -3,7 +3,7 @@ import Layout from "@components/Layout/Layout";
 import Msg_in_Body from "@components/Message/Msg_in_Body";
 import { supabase } from "@db/supabaseClient";
 import "@styles/main.css";
-import "@styles/public/ContactUs.css";
+import "@styles/Public/ContactUs.css";
 
 const INQUIRY_CATEGORIES = [
     {
