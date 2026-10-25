@@ -4,7 +4,7 @@ import Layout from "@components/Layout/Layout";
 import Callout from "@components/Course/Callout";
 import PrsnUttar from "@components/Course/PrsnUttar";
 import "@styles/main.css";
-import "@styles/public/Consulting.css";
+import "@styles/Public/Consulting.css";
 
 function Consulting() {
     const scrollToSection = (id) => {
