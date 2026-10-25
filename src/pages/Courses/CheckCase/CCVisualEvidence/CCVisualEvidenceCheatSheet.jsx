@@ -1,22 +1,154 @@
-import PrintButton from "@components/Button/PrintButton";
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import HeroColumn from "@/components/Course/Columns";
-import HeroTable from "@/components/Course/Table";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
+import PrintButton from "@components/Button/PrintButton";
+import Heading from "@components/Course/Heading";
+import CourseContent from "@components/Course/CourseContent";
+import Columns from "@components/Course/Columns";
+import Table from "@components/Course/Table";
+import Callout from "@components/Course/Callout";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 /**
  * CCVisualEvidenceCheatSheet.jsx
- * The definitive high-fidelity reference for Check Case Visual Evidence.
- * Designed to elevate the tester to a Product Owner in Test (POT) mindset.
+ * High-density executive reference for Check Case Visual Evidence.
+ * Codifies verification layers, annotation tokens, canonical naming, and readiness gating.
  */
 function CCVisualEvidenceCheatSheet() {
+  const verificationLayersHeaders = [
+    "Verification Layer",
+    "Diagnostic Objective",
+    "Observable Evidence Standard",
+  ];
+  const verificationLayersAccessors = ["layer", "objective", "standard"];
+  const verificationLayersRows = [
+    {
+      layer: <strong>Page / UI Only</strong>,
+      objective: "Asserts visual layout, component styling, and viewport adaptation.",
+      standard:
+        "Tokens for color hex, typography, margin alignment, and responsive breakpoints (375px to 1440px).",
+    },
+    {
+      layer: <strong>DevTools Telemetry</strong>,
+      objective: "Surfaces hidden client execution signals and API contracts.",
+      standard:
+        "Clean console logs (zero uncaught exceptions) and Network payload verification (HTTP 200/201).",
+    },
+    {
+      layer: <strong>Multi-App / System Parity</strong>,
+      objective: "Validates synchronization across distinct entry portals.",
+      standard:
+        "Side-by-side verification: Admin configuration toggle vs. resulting end-user permission state.",
+    },
+    {
+      layer: <strong>Data Persistence</strong>,
+      objective: "Confirms presentation transactions committed to backend storage.",
+      standard:
+        "Targeted SQL query results displaying inserted or mutated database table rows.",
+    },
+  ];
+
+  const highlightingColumns = [
+    {
+      title: "Instructional Movement (How)",
+      colorClass: "lite-blue",
+      content: (
+        <ul>
+          <li>
+            <strong>Blue Bounding Boxes / Arrows (#2563EB):</strong> Isolates the exact element undergoing physical interaction (Click, Type, Toggle).
+          </li>
+          <li>
+            <strong>Sequential Step Numbers (1, 2, 3):</strong> Maps visual elements 1:1 to the numbered action steps in the Check Case.
+          </li>
+          <li>
+            <strong>Spatial Anchors:</strong> Retains visible breadcrumbs, headers, and relative DOM positions for orientation.
+          </li>
+        </ul>
+      ),
+    },
+    {
+      title: "Product Truth (What)",
+      colorClass: "green-c",
+      content: (
+        <ul>
+          <li>
+            <strong>Green Bounding Boxes (#16A34A):</strong> Directs visual focus to the exact field, banner, or total asserting successful completion.
+          </li>
+          <li>
+            <strong>Perimeter Text Labels:</strong> Concise 2–5 word markers placed outside element boundaries to prevent text occlusion.
+          </li>
+          <li>
+            <strong>Prohibition of Red:</strong> Red is strictly reserved for defect tickets; Check Cases model only the pristine Golden State.
+          </li>
+        </ul>
+      ),
+    },
+  ];
+
+  const namingReferenceHeaders = [
+    "Coordinate Token",
+    "Operational Requirement",
+    "Canonical Specification Example",
+  ];
+  const namingReferenceAccessors = ["token", "requirement", "example"];
+  const namingReferenceRows = [
+    {
+      token: <code>App_Module</code>,
+      requirement: "Identifies application system and functional boundary.",
+      example: <code>Retail_Checkout</code>,
+    },
+    {
+      token: <code>TestID</code>,
+      requirement: "Binds asset directly to canonical Check Case coordinate.",
+      example: <code>CC105</code>,
+    },
+    {
+      token: <code>Step#</code>,
+      requirement: "Preserves exact chronological sequence in the journey.",
+      example: <code>Step02</code>,
+    },
+    {
+      token: <code>Description</code>,
+      requirement: "States observable state delta or action target.",
+      example: <code>VerifyTaxRecalculation</code>,
+    },
+    {
+      token: <code>Locale</code>,
+      requirement: "Specifies I18n/L10n canary group or language tag.",
+      example: <code>DE-DE (or EN-US, AR-SA)</code>,
+    },
+  ];
+
+  const qaPairs = [
+    {
+      question:
+        "Why must Check Case visual evidence strictly exclude red annotations?",
+      answer:
+        "Red is reserved exclusively for defect tickets to highlight failure states. Check Cases establish the authoritative Golden State of working software. Using Blue for interaction movement and Green for expected truth prevents cognitive ambiguity during architectural audits.",
+    },
+    {
+      question:
+        "How does visual evidence eliminate the occurrence of a 'Blind Pass'?",
+      answer:
+        "A Blind Pass occurs when the UI renders a green success toast while underlying API calls fail with HTTP 500 errors or database transactions roll back. Integrating DevTools and SQL snapshots validates full-stack integrity, ensuring frontend displays are confirmed by persistent backend reality.",
+    },
+    {
+      question:
+        "Why is canonical asset naming required for Playwright automation teams?",
+      answer:
+        "The App_Module_TestID_Step#_Description_Locale pattern functions as a deterministic visual API. When automated Playwright suites execute visual regression assertions, failures map directly to baseline Golden State images without manual asset searches.",
+    },
+    {
+      question:
+        "What is the operational standard for surgical redaction in visual evidence?",
+      answer:
+        "PII, passwords, and authorization tokens must be masked using solid black fill boxes. Redaction must be surgical: dynamic personal values are masked while column headers, field borders, and adjacent layout landmarks remain completely intact.",
+    },
+  ];
+
   return (
     <>
       <PrintButton
         target="#cheat-visual-evidence"
-        label="🖨 Print Visual Evidence Cheat Sheet"
+        label="Print Visual Evidence Cheat Sheet"
       />
 
       <article
@@ -24,185 +156,96 @@ function CCVisualEvidenceCheatSheet() {
         id="cheat-visual-evidence"
         aria-labelledby="visual-evidence-cheat-sheet"
       >
-        <CourseContent
-          colorClass="white"
-          heading="🧭 Visual Evidence in Check Cases  Cheat Sheet"
-          headingLevel="h1"
+        <Heading
+          heading="Visual Evidence in Check Cases Cheat Sheet"
+          headingLevel="h2"
           id="visual-evidence-cheat-sheet"
+        />
+
+        <CourseContent
+          colorClass="lite-blue-r"
+          id="visual-evidence-overview"
         >
           <p>
-            Visual evidence in Check Cases is a <strong>Functional Blueprint</strong>. 
-            Unlike reactive issue evidence, these visuals define the <strong>"Golden State"</strong> 
-            of the application, ensuring zero ambiguity for stakeholders and acting as the primary 
-            technical resource for automation engineers.
+            Visual evidence in Check Cases constitutes an immutable{" "}
+            <strong>Functional Blueprint</strong>. Unlike reactive defect
+            screenshots, these assets define the <strong>Golden State</strong> of
+            the system. They eliminate ambiguity across distributed teams and
+            serve as direct locator and assertion specifications for Playwright
+            automation engineers.
           </p>
         </CourseContent>
 
-        <section aria-labelledby="visual-categories">
-          
-          <HeroTable
-            heading="1️⃣ Verification Layers: Choosing the Right Lens"
-            id="visual-categories"
-            colorClass="lite-blue-r"
-            headers={["Layer Type", "Strategic Purpose", "The POT Standard Elements"]}
-            accessors={["col1", "col2", "col3"]}
-            rows={[
-              {
-                col1: "Page/UI Only",
-                col2: "Defines visual/layout standards and responsive breakpoints.",
-                col3: (
-                  <ul>
-                    <li>Component alignment & color tokens</li>
-                    <li>Responsive views (Mobile to Desktop)</li>
-                    <li>Accessibility & non-color cues</li>
-                  </ul>
-                ),
-              },
-              {
-                col1: "DevTools",
-                col2: "Turns invisible front-end health into actionable evidence.",
-                col3: (
-                  <ul>
-                    <li>Console (Clean state/No errors)</li>
-                    <li>Network (200 OK & Response Payloads)</li>
-                    <li>CSS specificity & computed rules</li>
-                  </ul>
-                ),
-              },
-              {
-                col1: "Multi-App / System",
-                col2: "Validates parity and handshakes across different systems.",
-                col3: (
-                  <ul>
-                    <li>Admin Portal vs. End-User UI</li>
-                    <li>Browser engine rendering (Safari vs Chrome)</li>
-                    <li>Cross-device sync logic</li>
-                  </ul>
-                ),
-              },
-              {
-                col1: "Data Persistence",
-                col2: "The definitive proof that UI actions reached the system-of-record.",
-                col3: (
-                  <ul>
-                    <li>SQL query result rows</li>
-                    <li>API JSON request/response bodies</li>
-                    <li>Audit logs & permission updates</li>
-                  </ul>
-                ),
-              },
-            ]}
-          />
-        </section>
-
-        <section aria-labelledby="visual-legend">
-          
-          <HeroColumn
-            heading="2️⃣ Mandatory Highlighting Legend"
+        <section aria-labelledby="visual-categories-title">
+          <Table
+            heading="Verification Layers: Multi-Tier Inspection"
+            headingLevel="h3"
+            id="visual-categories-table"
             colorClass="lite-blue"
-            notes="Consistency drives technical velocity. Use these colors to separate the 'How' from the 'Truth'."
-            columns={[
-              {
-                title: "The 'How' (Instructional)",
-                colorClass: "blue-c",
-                content: (
-                  <ul>
-                    <li><strong>Blue Boxes/Arrows:</strong> Points to the exact element to click or interact with.</li>
-                    <li><strong>Step Numbers:</strong> Maps the visual directly to the numbered Check Case step.</li>
-                    <li><strong>Navigation Anchors:</strong> Breadcrumbs or URLs to orient the tester.</li>
-                  </ul>
-                ),
-              },
-              {
-                title: "The 'Truth' (Verification)",
-                colorClass: "green-c",
-                content: (
-                  <ul>
-                    <li><strong>Green Boxes:</strong> Highlights the area that MUST be verified to pass the test.</li>
-                    <li><strong>Short Labels:</strong> 2–5 word context placed outside the UI to prevent clutter.</li>
-                    <li><strong>Golden State:</strong> Proof of the approved, high-fidelity UI.</li>
-                  </ul>
-                ),
-              },
-            ]}
+            headers={verificationLayersHeaders}
+            accessors={verificationLayersAccessors}
+            rows={verificationLayersRows}
           />
         </section>
 
-        <section aria-labelledby="naming-pattern">
-          <HeroTable
-            heading="3️⃣ The Functional Address: Naming Standards"
-            id="naming-pattern"
+        <section aria-labelledby="visual-legend-title" className="mt-8">
+          <Columns
+            heading="Mandatory Highlighting Legend: Movement vs. Truth"
+            headingLevel="h3"
+            id="visual-legend-columns"
+            colorClass="lite-blue"
+            columns={highlightingColumns}
+          />
+        </section>
+
+        <section aria-labelledby="naming-pattern-title" className="mt-8">
+          <Table
+            heading="Canonical Naming Architecture: The Functional Coordinate"
+            headingLevel="h3"
+            id="naming-pattern-table"
             colorClass="lite-blue-r"
-            headers={["Standard Pattern", "Strategic Value", "The POT Gold Standard"]}
-            accessors={["col1", "col2", "col3"]}
-            rows={[
-              {
-                col1: <code>App_Module_TestID_Step#_Desc_Locale</code>,
-                col2: "Enables a 'Visual API' for automation engineers and auditors.",
-                col3: <code>Retail_Cart_TC105_Step02_VerifyTax_FR-CA.png</code>,
-              },
-            ]}
+            headers={namingReferenceHeaders}
+            accessors={namingReferenceAccessors}
+            rows={namingReferenceRows}
           />
         </section>
 
         <CourseContent
-          colorClass="course-color"
-          heading="📋 Final Readiness Audit Checklist"
+          colorClass="lite-blue-r"
+          heading="Final Readiness Audit Checklist"
           headingLevel="h3"
           id="visual-final-checklist"
         >
-          <section aria-labelledby="visual-final-checklist">
-            <p>Before finalizing, ensure your evidence functions as a standalone knowledge asset:</p>
-            <ul>
-              <li>
-                ✅ <strong>Highlighting:</strong> Blue for movement; Green for Truth. No Red (reserved for bugs).
-              </li>
-              <li>
-                ✅ <strong>Identity:</strong> Are Entity IDs (Order IDs, User IDs) visible for log correlation?
-              </li>
-              <li>
-                ✅ <strong>Environment:</strong> Are URL bars, environment labels, and timestamps visible?
-              </li>
-              <li>
-                ✅ <strong>Redaction:</strong> Have PII and tokens been surgically redacted while keeping UI markers?
-              </li>
-              <li>
-                ✅ <strong>Stability:</strong> Is the zoom level and theme (Light/Dark) consistent across the flow?
-              </li>
-            </ul>
-          </section>
+          <ul>
+            <li>
+              <strong>Highlighting Standards:</strong> Blue (#2563EB) applied strictly for user actions; Green (#16A34A) applied strictly for verified truth. Red is prohibited.
+            </li>
+            <li>
+              <strong>Identity Correlation:</strong> Concrete Entity IDs (Order ID, UUID) are visible to support direct server log tracing.
+            </li>
+            <li>
+              <strong>Environmental Anchors:</strong> Address bar URL, host environment badge (DEV, QA, STG), and system landmarks are preserved without over-cropping.
+            </li>
+            <li>
+              <strong>Surgical Redaction:</strong> PII and bearer tokens are obscured with solid black fills while surrounding UI labels and grid structures remain visible.
+            </li>
+            <li>
+              <strong>Global Wiki Alignment:</strong> Localized views match approved baseline benchmarks for text expansion (German) and bidirectional mirroring (Arabic).
+            </li>
+            <li>
+              <strong>Full-Stack Evidence:</strong> DevTools network status (200/201) and SQL query snapshots accompany all truth-critical transaction steps.
+            </li>
+          </ul>
         </CourseContent>
 
-        <Callout type="tip" title="⚡ POT Golden Rule" compact>
-          A Check Case is a <strong>Functional Blueprint</strong>. If a person with zero product knowledge 
-          can execute the test and verify the truth using ONLY your visuals, it is POT Ready.
+        <Callout type="tip">
+          <strong>The Golden State Axiom:</strong> A Check Case is an authoritative functional contract. If an engineer with zero prior feature familiarity can execute the journey and verify multi-tier truth using only the visual blueprints, the case is certified POT Ready.
         </Callout>
 
         <PrsnUttar
-          heading="Expert Insights: Visual Evidence FAQ"
+          heading="Visual Evidence in Check Cases"
           id="qa-visual-standards"
-          qaPairs={[
-            {
-              question: "Why is numbering every screenshot mandatory?",
-              answer:
-                "Numbering maps the visual directly to the 'Atomic Actions' in your script. It prevents narrative drift and ensures auditors can follow the logical progression of the test."
-            },
-            {
-              question: "What is a 'Zombie Pass' and how do we prevent it?",
-              answer:
-                "A 'Zombie Pass' occurs when the UI looks correct but the backend failed. Including 'DevTools' or 'Data Persistence' evidence ensures the system is healthy under the surface, not just in the pixels."
-            },
-            {
-              question: "How do Visual Wikis reduce 'False Failures'?",
-              answer:
-                "By defining the 'Golden State' for L10n (e.g., German text expansion), the Wiki helps testers distinguish between a known layout limitation and a new regression."
-            },
-            {
-              question: "How does this structure support Automation Engineering?",
-              answer:
-                "It separates 'Navigation' (how to get there) from 'Truth' (what to assert), mirroring modern Page Object Model (POM) frameworks."
-            }
-          ]}
+          qaPairs={qaPairs}
         />
       </article>
     </>

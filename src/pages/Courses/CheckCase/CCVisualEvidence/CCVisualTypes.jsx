@@ -1,162 +1,231 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import Heading from "@/components/Course/Heading";
-import HeroColumn from "@/components/Course/Columns";
-import HeroTable from "@/components/Course/Table";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
+import Heading from "@components/Course/Heading";
+import CourseContent from "@components/Course/CourseContent";
+import Columns from "@components/Course/Columns";
+import Table from "@components/Course/Table";
+import Callout from "@components/Course/Callout";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 /**
  * CCVisualTypes.jsx
- * Defines the specific categories of visual evidence used in Check Cases.
- * Bridges the gap between UI layout, technical signals, and backend data integrity.
+ * Defines the diagnostic categories of visual evidence used in Check Cases.
+ * Bridges presentation layouts, frontend network telemetry, and persistent database integrity.
  */
 function CCVisualTypes() {
+  const visualPillarsHeaders = [
+    "Evidence Type",
+    "Diagnostic Objective",
+    "Empirical Verification Criteria",
+  ];
+  const visualPillarsAccessors = ["type", "purpose", "elements"];
+  const visualPillarsRows = [
+    {
+      type: <strong>Page / UI Only</strong>,
+      purpose:
+        "Establishes the visual Golden State baseline for layout, spacing, typography, and accessibility.",
+      elements: (
+        <ul>
+          <li>
+            <strong>Layout &amp; Spacing:</strong> Validating element alignment, margin tokens, and zero text overlap or clipping.
+          </li>
+          <li>
+            <strong>Design System Parity:</strong> Confirming rendered DOM elements adhere to design tokens (color hex values, font weights, SVG icons).
+          </li>
+          <li>
+            <strong>Responsive Viewports:</strong> Documenting behavior across standard breakpoints (375px mobile, 768px tablet, 1440px desktop).
+          </li>
+          <li>
+            <strong>Accessibility Indicators:</strong> Verifying visual focus rings, non-color status cues, and text contrast compliance.
+          </li>
+        </ul>
+      ),
+    },
+    {
+      type: <strong>DevTools Telemetry</strong>,
+      purpose:
+        "Transforms hidden browser execution signals into concrete technical verification.",
+      elements: (
+        <ul>
+          <li>
+            <strong>Network Handshake:</strong> Confirming UI actions trigger the expected API requests with HTTP 200/201 status codes.
+          </li>
+          <li>
+            <strong>Console Cleanliness:</strong> Verifying zero unhandled exceptions, runtime warnings, or CORS rejection logs.
+          </li>
+          <li>
+            <strong>Computed CSS &amp; DOM State:</strong> Inspecting the Elements panel to verify active classes, aria attributes, or style overrides.
+          </li>
+          <li>
+            <strong>Resource Integrity:</strong> Auditing asset waterfalls to prevent broken CDN links, font drops, or 404 images.
+          </li>
+        </ul>
+      ),
+    },
+    {
+      type: <strong>Multi-App / System Parity</strong>,
+      purpose:
+        "Validates systemic data consistency and state synchronization across decoupled entry points.",
+      elements: (
+        <ul>
+          <li>
+            <strong>Role Configuration Parity:</strong> Side-by-side verification of administrative toggles versus end-user permissions.
+          </li>
+          <li>
+            <strong>Cross-Engine Rendering:</strong> Comparing WebKit (Safari), Chromium (Chrome/Edge), and Gecko (Firefox) layout engines.
+          </li>
+          <li>
+            <strong>Asynchronous Synchronization:</strong> Verifying that mutations initiated on mobile clients propagate to web portals.
+          </li>
+        </ul>
+      ),
+    },
+    {
+      type: <strong>Data Persistence</strong>,
+      purpose:
+        "Empirical proof that client interactions successfully commit to backend datastores.",
+      elements: (
+        <ul>
+          <li>
+            <strong>SQL Query Results:</strong> Database record extracts confirming primary keys, foreign keys, and expected column mutations.
+          </li>
+          <li>
+            <strong>Payload Verification:</strong> Synchronized JSON request/response bodies correlating with displayed UI entity IDs.
+          </li>
+          <li>
+            <strong>Audit &amp; Event Streams:</strong> Verification of ledger entries, transactional timestamps, and downstream message queues.
+          </li>
+        </ul>
+      ),
+    },
+  ];
+
+  const workflowColumns = [
+    {
+      title: "Static State Snapshots",
+      colorClass: "lite-blue",
+      content: (
+        <ul>
+          <li>
+            <strong>Destination Focus:</strong> Captures the terminal, settled state of an interface or modal.
+          </li>
+          <li>
+            <strong>Visual Layout:</strong> Evaluates typographic hierarchy, element alignment, and design tokens at a discrete point in time.
+          </li>
+          <li>
+            <strong>Passive States:</strong> Validates empty states, persistent error banners, and static component mounts.
+          </li>
+        </ul>
+      ),
+    },
+    {
+      title: "Workflow Sequence Collages",
+      colorClass: "green-c",
+      content: (
+        <ul>
+          <li>
+            <strong>Operational Journey:</strong> Captures state progression (State A &rarr; State B &rarr; State C) across user journeys.
+          </li>
+          <li>
+            <strong>Causal Verification:</strong> Visually correlates an administrative configuration action to its runtime downstream effect.
+          </li>
+          <li>
+            <strong>Entity Continuity:</strong> Traces unique entity markers (e.g., Order ID, Customer UUID) through sequential multi-system views.
+          </li>
+        </ul>
+      ),
+    },
+  ];
+
+  const qaPairs = [
+    {
+      question:
+        "Why is Multi-App verification classified as an architectural evidence type rather than a test run setting?",
+      answer:
+        "Modern enterprise architectures rely on distributed microservices and separated portals. An administrative mutation performed in a back-office portal must propagate cleanly to consumer-facing applications. Multi-app evidence captures this cross-system handshake, proving integrated system health rather than isolated component functionality.",
+    },
+    {
+      question:
+        "Is database persistence evidence required for every individual Check Case?",
+      answer:
+        "Persistence evidence is mandatory for truth-critical checkpoints—including financial ledger transactions, user permission updates, order checkouts, and state changes governed by relational constraints. Cosmetic UI verifications rely on Page/UI snapshots, reserving database evidence for operations involving backend mutations.",
+    },
+    {
+      question:
+        "How does DevTools telemetry eliminate the risk of a 'Blind Pass'?",
+      answer:
+        "A Blind Pass occurs when an interface renders a green 'Success' notification while underlying network calls fail with HTTP 500 errors or unhandled script rejections. Capturing DevTools network payloads and console logs alongside the UI proves full-stack stability, confirming that the front-end display is supported by a healthy backend response.",
+    },
+    {
+      question:
+        "How does categorizing visual evidence accelerate automated checking in Playwright?",
+      answer:
+        "Categorization separates locator identification from assertion mapping. Automation engineers reference Page/UI snapshots to extract stable selectors and DOM hierarchy, while using DevTools and Data Persistence artifacts to script deterministic API response assertions and database queries.",
+    },
+  ];
+
   return (
     <>
       <Heading
         heading="The Verification Layers: Choosing the Right Lens"
-        headingLevel="h1"
+        headingLevel="h2"
         id="cc-visual-types-header"
       />
 
       <CourseContent
-        imageSrc={`images/lms/checkcase/visual/visualTypes.png`}
-        imageAlt="Categories of test case visual evidence"
-        heading="Verifying More Than Just Pixels"
+        imageSrc="images/lms/checkcase/visual/visualTypes.png"
+        imageAlt="Categories of Check Case visual evidence across technical verification layers"
+        imagePosition="right"
+        colorClass="lite-blue-r"
+        heading="Diagnostic Depth Beyond Pixel Layouts"
+        headingLevel="h3"
         id="visual-categories-intro"
       >
-        <section aria-labelledby="visual-categories-intro">
-          <p>
-            In the <strong>Product Owner in Test (POT)</strong> framework, we do not treat screenshots as generic attachments. Instead, we categorize them based on the <strong>verification layer</strong> they represent. 
-          </p>
-          <p>
-            A newbie might take a screenshot to show a button exists; a POT takes a screenshot to prove that the button's action was technically sound, the data was persisted, and the layout remains compliant across devices. By selecting the correct category, you ensure that developers, architects, and product owners can navigate directly to the evidence relevant to their specific domain.
-          </p>
+        <p>
+          In the POT architectural framework, visual artifacts are never
+          treated as generic attachments. Instead, every visual asset is
+          classified by the specific <strong>verification layer</strong> it
+          empirically evaluates.
+        </p>
+        <p>
+          Superficial verification captures a button simply to confirm its
+          existence on the screen. The Product Owner in Test documents visual
+          evidence to prove that the button interaction triggered a healthy
+          network contract, executed backend mutations, and maintained design
+          compliance across target viewports. Choosing the appropriate evidence
+          layer ensures engineering teams audit root causes directly within
+          their technical domain.
+        </p>
 
-          
-
-          <Callout type="info" title="Why Categorization Matters" compact>
-            Categorization prevents "Signal Noise." It separates visual styling concerns (UI) from technical backend health (DevTools/Persistence), allowing for faster triage and cleaner audits.
-          </Callout>
-        </section>
+        <Callout type="info">
+          <strong>Signal Isolation:</strong> Structural categorization separates
+          cosmetic presentation concerns (UI) from network telemetry (DevTools)
+          and datastore integrity (Persistence), eliminating noise and accelerating
+          defect triage.
+        </Callout>
       </CourseContent>
 
-      <HeroTable
+      <Table
         colorClass="course-color"
-        heading="The Four Pillars of Visual Evidence  Expanded"
+        heading="The Four Pillars of Visual Evidence"
+        headingLevel="h3"
         id="visual-types-table-expanded"
-        headers={["Evidence Type", "The Strategic 'Why'", "What 'Good' Looks Like (Newbie to Expert)"]}
-        accessors={["type", "purpose", "elements"]}
-        rows={[
-          {
-            type: <strong>Page/UI Only</strong>,
-            purpose: "Defines the 'Golden State' for visual layout and accessibility standards.",
-            elements: (
-              <ul>
-                <li><strong>Layout & Spacing:</strong> Verifying component alignment and ensuring no text-bleed or overlapping elements.</li>
-                <li><strong>Design Parity:</strong> Ensuring the rendered UI matches approved Figma mock-ups for font, color tokens, and icons.</li>
-                <li><strong>Responsive Logic:</strong> Capturing at specific breakpoints (Mobile, Tablet, Desktop) to prove the UI adapts correctly.</li>
-                <li><strong>Non-Color Cues:</strong> Using simulated views to verify accessibility (e.g., error icons instead of just red text).</li>
-              </ul>
-            ),
-          },
-          {
-            type: <strong>DevTools</strong>,
-            purpose: "Turns invisible front-end mechanics into actionable technical evidence.",
-            elements: (
-              <ul>
-                <li><strong>Network Status:</strong> Proving a UI action was backed by a 200 OK API response with correct headers.</li>
-                <li><strong>Console Health:</strong> Capturing a clean state (no red text) or expanded exceptions that isolate front-end logic.</li>
-                <li><strong>CSS Specificity:</strong> Showing the 'Elements' panel to prove why a style is being applied or overridden.</li>
-                <li><strong>Resource Loading:</strong> Identifying 404s for images or broken CDN links that ruin the user experience.</li>
-              </ul>
-            ),
-          },
-          {
-            type: <strong>Multi-App / System</strong>,
-            purpose: "Validates the 'System-of-Systems' narrative across different entry points.",
-            elements: (
-              <ul>
-                <li><strong>Role Parity:</strong> Side-by-side shots of an Admin configuration vs. the resulting End-User experience.</li>
-                <li><strong>Browser Parity:</strong> Comparing Safari (macOS) vs. Chrome (Windows) to identify engine-specific rendering bugs.</li>
-                <li><strong>Sync Logic:</strong> Documenting an offline edit on Mobile correctly updating the Web Portal after reconnecting.</li>
-              </ul>
-            ),
-          },
-          {
-            type: <strong>Data Persistence</strong>,
-            purpose: "The definitive proof that a UI action successfully reached the System-of-Record.",
-            elements: (
-              <ul>
-                <li><strong>SQL Verification:</strong> Exact database query result rows showing correctly persisted primary keys and data values.</li>
-                <li><strong>API Payloads:</strong> JSON request/response bodies that correlate directly to the entity IDs visible in the UI.</li>
-                <li><strong>Audit Trails:</strong> Snapshots of logs confirming that sensitive changes (permissions/taxes) were recorded system-wide.</li>
-              </ul>
-            ),
-          },
-        ]}
+        headers={visualPillarsHeaders}
+        accessors={visualPillarsAccessors}
+        rows={visualPillarsRows}
       />
 
-      <HeroColumn
-        heading="Workflow Evidence vs. Static Verification"
+      <Columns
+        heading="Static Snapshots vs. Workflow Sequences"
+        headingLevel="h3"
+        id="workflow-vs-static"
         colorClass="lite-blue"
-        notes="A POT must decide when a 'Snapshot' is enough or when a 'Story' is required."
-        columns={[
-          {
-            title: "Static Snapshots focus on:",
-            colorClass: "red-c",
-            content: (
-              <ul>
-                <li><strong>The Destination:</strong> The final expected state of an element.</li>
-                <li><strong>Layout:</strong> Specific UI/UX alignment at one point in time.</li>
-                <li><strong>Visual Specs:</strong> Verifying font, color, and spacing tokens.</li>
-                <li><strong>Static Errors:</strong> Capturing a persistent error toast or banner.</li>
-              </ul>
-            ),
-          },
-          {
-            title: "Workflow Collages focus on:",
-            colorClass: "green-c",
-            content: (
-              <ul>
-                <li><strong>The Journey:</strong> A sequence showing Step A → B → C in one frame.</li>
-                <li><strong>State Transitions:</strong> Proving how data changes across multi-app systems.</li>
-                <li><strong>Entity Identity:</strong> Ensuring IDs (Order_ID) remain consistent across screens.</li>
-                <li><strong>Causality:</strong> Visually connecting the 'Cause' (Admin Setting) to the 'Effect' (UI Change).</li>
-              </ul>
-            ),
-          },
-        ]}
+        columns={workflowColumns}
       />
-
-      
 
       <PrsnUttar
-        heading="Evidence Selection FAQ"
+        heading="Visual Evidence Selection"
         id="visual-types-qa"
-        qaPairs={[
-          {
-            question: "Why is 'Multi-App' considered a verification layer?",
-            answer:
-              "Because modern products are rarely single-platform. A bug might only appear when an Admin changes a setting in one app that fails to propagate to the User's app. Multi-app evidence captures that 'handshake' between systems."
-          },
-          {
-            question: "Is it overkill to include SQL screenshots for every test?",
-            answer:
-              "Not for every test, but it is mandatory for 'Truth-critical' tests (e.g., checkout, tax calculation, user permissions). The UI can show a success message while the database remains empty; only Data Persistence evidence proves the system is truly healthy."
-          },
-          {
-            question: "What is a 'Zombie Pass' and how do these categories prevent it?",
-            answer:
-              "A 'Zombie Pass' occurs when the UI looks perfect but the backend has failed. By including DevTools or Network evidence, you 'kill the zombie' by surfacing technical failures that are hidden behind a pretty interface."
-          },
-          {
-            question: "How do these categories help an Automation Engineer?",
-            answer:
-              "They separate 'What to check' from 'How to check it.' An engineer uses Page/UI shots to identify selectors and Persistence/DevTools shots to identify which API or DB assertions to write in the script."
-          }
-        ]}
+        qaPairs={qaPairs}
       />
     </>
   );

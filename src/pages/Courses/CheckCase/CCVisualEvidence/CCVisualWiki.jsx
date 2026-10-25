@@ -1,131 +1,230 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import HeroColumn from "@/components/Course/Columns";
-import Heading from "@/components/Course/Heading";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
+import Heading from "@components/Course/Heading";
+import CourseContent from "@components/Course/CourseContent";
+import Columns from "@components/Course/Columns";
+import Table from "@components/Course/Table";
+import Callout from "@components/Course/Callout";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 /**
  * CCVisualWiki.jsx
- * Comprehensive guide on maintaining Visual Wikis for I18n and L10n.
- * Explains the "Aha!" moments of layout shifts, character expansion, and RTL mirroring.
+ * Comprehensive guide on maintaining Visual Wikis for Internationalization (I18n) and Localization (L10n).
+ * Covers text expansion dynamics, bidirectional layout mirroring (RTL), and typographic rendering baselines.
  */
 function CCVisualWiki() {
+  const wikiColumns = [
+    {
+      title: "Character Limits & String Expansion",
+      colorClass: "lite-blue",
+      content: (
+        <ul>
+          <li>
+            <strong>Text Truncation &amp; Ellipsis Drops:</strong> Detecting where German or French expansion pushes text past fixed container boundaries into ellipsis clipping (<code>...</code>).
+          </li>
+          <li>
+            <strong>Layout Reflow &amp; Container Collision:</strong> Identifying multi-line wrapping that displaces sticky footers, drops action buttons below the fold, or overlaps adjacent fields.
+          </li>
+          <li>
+            <strong>Font Glyphs &amp; Fallbacks:</strong> Validating that complex scripts (such as Hindi or Japanese) render cleanly without empty rectangular replacement glyphs (&quot;tofu&quot; characters).
+          </li>
+        </ul>
+      ),
+    },
+    {
+      title: "Bidirectional Mirroring & Cultural Semantics",
+      colorClass: "green-c",
+      content: (
+        <ul>
+          <li>
+            <strong>Layout Inversion (RTL):</strong> Ensuring logos, sidebar menus, navigation chevrons, and input icons mirror cleanly for Arabic and Hebrew locales.
+          </li>
+          <li>
+            <strong>Iconographic Reversal:</strong> Confirming directional icons flip (e.g., back arrows) while non-directional icons (e.g., search magnifying glass, document icons) preserve orientation.
+          </li>
+          <li>
+            <strong>Action Target Anchors:</strong> Providing annotated screenshots mapping functional buttons (e.g., <strong>Save</strong> vs. <strong>Cancel</strong>) in unfamiliar scripts for non-fluent executors.
+          </li>
+        </ul>
+      ),
+    },
+  ];
+
+  const localeMatrixHeaders = [
+    "Locale & Script Group",
+    "Failure Mode Risk",
+    "Concrete Failure Example",
+    "POT Visual Blueprint Anchor",
+  ];
+  const localeMatrixAccessors = ["group", "risk", "example", "anchor"];
+  const localeMatrixRows = [
+    {
+      group: <strong>High Expansion (e.g., German, French)</strong>,
+      risk: "Horizontal string growth exceeding button and header bounds.",
+      example:
+        "English string 'Save' expands to 'Speichern'; 'Submit Payment' expands to 'Zahlungspflichtig bestellen' (40%+ character expansion), collapsing flexbox containers.",
+      anchor:
+        "Capture button containers at minimum component width; annotate permissible wrap vs. forbidden ellipsis clipping.",
+    },
+    {
+      group: <strong>Bidirectional / RTL (e.g., Arabic, Hebrew)</strong>,
+      risk: "Partial DOM mirroring where CSS flex-direction or margins fail to invert.",
+      example:
+        "Breadcrumbs flow Left-to-Right while text reads Right-to-Left; form input icons remain on the right edge, overlapping typed localized inputs.",
+      anchor:
+        "Full-page layout snapshot capturing mirrored sidebar on right, input field text alignment, and flipped progress indicators.",
+    },
+    {
+      group: <strong>Complex Scripts (e.g., Japanese, Chinese, Hindi)</strong>,
+      risk: "Font rendering failures, line-height clipping, and missing glyphs.",
+      example:
+        "Devanagari conjuncts or CJK kanji clip top/bottom accents due to tight CSS line-height values; missing web fonts trigger unreadable 'tofu' boxes.",
+      anchor:
+        "Annotated high-DPI snippet confirming baseline text clearance, diacritic marks, and active computed system font stack.",
+    },
+    {
+      group: <strong>Locale Formatting (e.g., Numeric, Currency, Date)</strong>,
+      risk: "Client-side formatting engines using incorrect delimiters or symbols.",
+      example:
+        "EUR pricing rendered as $1.250,50 instead of 1.250,50 €; timestamps misinterpreting DD/MM/YYYY as MM/DD/YYYY.",
+      anchor:
+        "Split view highlighting numerical summary cards with green bounding boxes around decimal separators and currency token placement.",
+    },
+  ];
+
+  const qaPairs = [
+    {
+      question:
+        "How can a practitioner verify layout integrity in a language they cannot read?",
+      answer:
+        "Verification relies on pattern recognition rather than linguistic translation. The Visual Wiki serves as the approved blueprint. Practitioners compare the rendered layout against the Golden Image to identify structural abnormalities: broken flexbox lines, unexpected text clipping, improper alignment, or unmirrored directional icons.",
+    },
+    {
+      question:
+        "Why is maintaining a full 50-language visual archive considered an anti-pattern?",
+      answer:
+        "Archiving every supported locale creates unmanageable maintenance overhead. The POT architecture maintains representative canary locales: one standard LTR benchmark (English), one high-expansion benchmark (German), one complex script benchmark (Japanese/Hindi), and one bidirectional RTL benchmark (Arabic). These archetypes expose 95% of layout and font-rendering defects.",
+    },
+    {
+      question:
+        "How does a Visual Wiki distinguish intentional design compromises from genuine software bugs?",
+      answer:
+        "When product leadership and design approve a calculated compromise—such as allowing a smaller font size or allowing specific hyphenation in German—the decision is codified directly in the Visual Wiki. When an execution occurs, the practitioner verifies the running binary against that documented exception, preventing redundant bug logging.",
+    },
+    {
+      question:
+        "How should dynamic data (such as user names and live balances) be recorded in a Localization Wiki?",
+      answer:
+        "Dynamic content is captured using normalized seed data from the central Master Data Sheet. Visual annotations use green focus boxes around placeholder boundaries, noting the maximum permissible character threshold and formatting rules for currency symbols and date formats.",
+    },
+  ];
+
   return (
     <>
       <Heading
         heading="Localization & I18n Wikis: The Global Source of Truth"
-        headingLevel="h1"
+        headingLevel="h2"
         id="cc-visual-wiki-header"
       />
 
       <CourseContent
-        imageSrc={`images/lms/checkcase/visual/CCWiki-L10n.png`}
-        imageAlt="Localization Wiki showing language-specific UI variations"
-        heading="Why Text Alone Fails the Global User"
+        imageSrc="images/lms/checkcase/visual/CCWiki-L10n.png"
+        imageAlt="Localization Wiki displaying language-specific layout and bidirectional UI variations"
+        colorClass="lite-blue-r"
         id="visual-wiki-intro"
       >
-        <section aria-labelledby="visual-wiki-intro">
-          <p>
-            For global applications, a "Pass" in one region does not guarantee a "Pass" in another. 
-            Internationalization <strong>(I18n)</strong> and Localization <strong>(L10n)</strong> introduce 
-            invisible variablescharacter expansion, font-rendering quirks, and cultural contextthat 
-            text-based descriptions cannot capture.
-          </p>
+        <p>
+          In global applications, verification that passes in one locale provides
+          zero guarantee of stability in another. Internationalization (
+          <strong>I18n</strong>) and Localization (<strong>L10n</strong>)
+          introduce complex presentation variables—character length expansion,
+          bidirectional layout inversions, and font glyph rendering—that
+          text-based specifications cannot convey.
+        </p>
 
-          <p>
-            As a <strong>Product Owner in Test (POT)</strong>, you maintain a <strong>Visual Wiki</strong> 
-            to define the "Golden State" for every supported locale. This ensures that even if 
-            a tester does not speak a specific language, they can visually verify if the UI has "broken" 
-            under the weight of new content.
-          </p>
+        <p>
+          The Product Owner in Test maintains a centralized{" "}
+          <strong>Visual Wiki</strong> to define the empirical Golden State for
+          supported cultural and linguistic benchmarks. This repository enables
+          any engineering team member to evaluate layout integrity across
+          internationalized builds, regardless of whether they speak the local
+          language.
+        </p>
 
-          
-
-          <Callout type="warning" title="The Expansion & Mirroring Trap" compact>
-            A common "Aha!" moment: English text often expands by <strong>30–50%</strong> when translated into 
-            German or French, causing buttons to break or labels to overlap. Meanwhile, Right-to-Left (RTL) 
-            languages like Arabic require the <em>entire UI</em> to mirrornot just the text.
-          </Callout>
-        </section>
+        <Callout type="warning">
+          <strong>The Expansion and Mirroring Trap:</strong> English text expands
+          by <strong>30% to 50%</strong> when translated into German or French,
+          frequently breaking layout grids or overflowing action buttons.
+          Conversely, Right-to-Left (RTL) languages such as Arabic require the
+          entire spatial hierarchy—navigation drawers, breadcrumbs, icons, and
+          action triggers—to invert symmetrically.
+        </Callout>
       </CourseContent>
 
-      <HeroColumn
-        heading="The Strategic Value of the Visual Wiki"
+      <Columns
+        heading="The Strategic Scope of the Visual Wiki"
+
+        id="wiki-scope-columns"
         colorClass="lite-blue"
-        notes="A Wiki is not a archive; it is a live blueprint used to prevent 'false failures' and layout regressions."
-        columns={[
-          {
-            title: "Verifying Character Limits & Expansion",
-            colorClass: "blue-c",
-            content: (
-              <ul>
-                <li><strong>Text Truncation:</strong> Identifying where long strings (e.g., German) get cut off with ellipses (...).</li>
-                <li><strong>Layout Shifting:</strong> Spotting when expanded text pushes buttons off-screen or breaks container alignment.</li>
-                <li><strong>Font Rendering:</strong> Checking that specific scripts (e.g., Chinese, Hindi) render correctly without 'tofu' (empty boxes).</li>
-              </ul>
-            ),
-          },
-          {
-            title: "Verifying RTL & Cultural Logic",
-            colorClass: "green-c",
-            content: (
-              <ul>
-                <li><strong>Mirroring Logic:</strong> Ensuring the logo, back buttons, and navigation menus flip correctly for Arabic or Hebrew.</li>
-                <li><strong>Cultural Imagery:</strong> Verifying that icons or images used in the Wiki are culturally appropriate for the target region.</li>
-                <li><strong>Action Anchors:</strong> Using screenshots to map which button is 'Save' in a foreign script.</li>
-              </ul>
-            ),
-          },
-        ]}
+        columns={wikiColumns}
       />
 
-      
+      <Table
+        heading="Global Verification Seams: Failure Modes & Visual Anchors"
 
-      <CourseContent id="wiki-best-practices" heading="POT Wiki Maintenance Standards" headingLevel="h2">
-        <section aria-labelledby="wiki-best-practices">
-          <p>
-            A Visual Wiki is only as good as its last update. To maintain high-fidelity evidence, follow these 
-            POT-level standards:
-          </p>
-          
-          <ul>
-            <li><strong>Representative Locales:</strong> You don't need a shot for all 50 languages. Maintain 'Golden State' shots for <strong>LTR (English)</strong>, <strong>RTL (Arabic)</strong>, and <strong>High-Expansion (German)</strong> to cover the most common layout risks.</li>
-            <li><strong>Hard-Rule Updates:</strong> Update the Wiki immediately whenever a UI change is approved. Testers must treat the Wiki as the <em>only</em> source of truth for 'Correct Layout'.</li>
-            <li><strong>Element Mapping:</strong> Use screenshots to map elements across versions. If a button is on the top-right in English, it should be top-left in Arabic; the Wiki makes this parity undeniable.</li>
-          </ul>
+        id="locale-failure-matrix"
+        headers={localeMatrixHeaders}
+        accessors={localeMatrixAccessors}
+        rows={localeMatrixRows}
+      />
 
-          <Callout type="tip" title="The POT 'Aha!' Moment" compact>
-            If a tester logs a bug saying "The text is too long for the button in German," and the Wiki shows that same truncation, it is a <strong>known limitation</strong>, not a bug. This saves hours of triage time.
-          </Callout>
-        </section>
+      <CourseContent
+        colorClass="lite-blue"
+        heading="POT Wiki Governance Standards"
+        id="wiki-best-practices"
+      >
+        <p>
+          A Visual Wiki functions as a living architectural asset. To ensure
+          traceability and eliminate documentation drift, the following
+          governance standards apply:
+        </p>
+
+        <ul>
+          <li>
+            <strong>Canary Locales:</strong> Avoid capturing screenshots for
+            dozens of dialects. Maintain high-resolution Golden State baselines
+            for structural archetypes: <strong>LTR Standard</strong> (English),{" "}
+            <strong>RTL Bidirectional</strong> (Arabic/Hebrew), and{" "}
+            <strong>High Expansion</strong> (German/French).
+          </li>
+          <li>
+            <strong>Synchronized Updates:</strong> Update the Visual Wiki
+            immediately when design tokens, viewport breakpoints, or component
+            layouts are modified in the running binary. The Wiki remains the
+            sole source of truth for layout compliance.
+          </li>
+          <li>
+            <strong>Functional Control Mapping:</strong> Pair unfamiliar
+            language views with explicit action step coordinates. If a primary
+            action sits top-right in an English LTR layout, it must render
+            top-left in an RTL Arabic layout; the Visual Wiki documents this
+            spatial parity explicitly.
+          </li>
+        </ul>
+
+        <Callout type="tip">
+          <strong>Preempting False Positives:</strong> If an executor flags a
+          German checkout button for aggressive text wrapping, but the Visual
+          Wiki documents that specific wrap as an approved layout constraint,
+          the behavior is a <strong>known design limitation</strong>, not a
+          regression. This practice eliminates triage churn across global
+          engineering teams.
+        </Callout>
       </CourseContent>
 
       <PrsnUttar
-        heading="Deep Dive: Localization Wiki FAQ"
+        heading="Localization & I18n Wiki"
         id="visual-wiki-qa"
-        qaPairs={[
-          {
-            question: "Why should a tester check the Wiki if they don't understand the language?",
-            answer:
-              "The Wiki allows for 'Pattern Verification.' By comparing the live UI to the Golden Image, a tester can spot layout breaks, missing icons, or unmirrored components without needing to read a single word of the local script."
-          },
-          {
-            question: "What is the biggest risk of not having a Visual Wiki for I18n?",
-            answer:
-              "The biggest risk is 'False Confidence.' You might assume the app works globally because it works in English, only to find that your French users cannot complete a checkout because a critical button is hidden behind a text block."
-          },
-          {
-            question: "How do I handle dynamic content (like user names) in a Wiki?",
-            answer:
-              "Capture the 'Template State' using placeholders. Use Green Boxes to highlight where dynamic data is injected, and add notes about locale-specific formatting like currency symbols or date formats."
-          },
-          {
-            question: "How does a Visual Wiki help with 'Zero-Bug' releases?",
-            answer:
-              "It separates intentional design compromises from true defects. If the product owner approved a slightly smaller font for German to avoid truncation, the Wiki records that decision so the engineering team doesn't waste time 'fixing' a design choice."
-          }
-        ]}
+        qaPairs={qaPairs}
       />
     </>
   );

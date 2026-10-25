@@ -5,7 +5,7 @@ import React, { useId } from "react";
 export default function HeroTable({
   id = "",
   heading = "",
-  headingLevel = "h2",
+  headingLevel = "h3",
   headers = [],
   rows = [],
   accessors,

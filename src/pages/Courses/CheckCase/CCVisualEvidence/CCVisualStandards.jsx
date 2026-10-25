@@ -1,146 +1,226 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import Heading from "@/components/Course/Heading";
-import HeroTable from "@/components/Course/Table";
-import PrsnUttar from "@/components/Course/PrsnUttar";
-import PrintButton from "@components/Button/PrintButton";
 import { memo } from "react";
+import Heading from "@components/Course/Heading";
+import CourseContent from "@components/Course/CourseContent";
+import Table from "@components/Course/Table";
+import Callout from "@components/Course/Callout";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 /**
  * CCVisualStandards.jsx
- * Outlines the mandatory highlighting legends and naming conventions 
+ * Outlines mandatory highlighting legends, redaction protocols, and naming conventions
  * required for all Check Case visual evidence.
- * Explains the "Aha!" moment of why consistency drives technical velocity.
  */
 function CCVisualStandards() {
+  const highlightingHeaders = [
+    "Visual Token / Annotation",
+    "POT Semantic Meaning",
+    "Operational Rule & Boundary",
+  ];
+  const highlightingAccessors = ["token", "meaning", "rule"];
+  const highlightingRows = [
+    {
+      token: (
+        <span style={{ color: "#2563EB", fontWeight: "bold" }}>
+          Blue Boxes / Arrows (#2563EB)
+        </span>
+      ),
+      meaning: "Action / Instructional Context",
+      rule: "Directs the executor's eye to the exact DOM element being interacted with (e.g., Click, Type, Select). Defines the physical movement.",
+    },
+    {
+      token: (
+        <span style={{ color: "#16A34A", fontWeight: "bold" }}>
+          Green Boxes (#16A34A)
+        </span>
+      ),
+      meaning: "Product Truth / Verification State",
+      rule: "Bounds the exact data value, layout container, toast message, or state flag that satisfies the functional assertion.",
+    },
+    {
+      token: <strong>Sequential Step Tokens (1, 2, 3)</strong>,
+      meaning: "Atomic Order Mapping",
+      rule: "Maps visual elements 1:1 to the numbered action steps in the Check Case, maintaining deterministic chronological execution.",
+    },
+    {
+      token: <strong>Perimeter Text Labels (2–5 words)</strong>,
+      meaning: "Spatial Context Anchor",
+      rule: "Positioned strictly outside the bounding box perimeter. Explains functional purpose without masking underlying typography or layout boundaries.",
+    },
+    {
+      token: <strong>Solid Black Fill Masks</strong>,
+      meaning: "Surgical Data Redaction",
+      rule: "Obscures PII, auth headers, and customer tokens. Preserves surrounding element boundaries, table headers, and layout structure intact.",
+    },
+  ];
+
+  const namingSyntaxHeaders = [
+    "Address Token",
+    "Structural Purpose",
+    "Canonical Specification Example",
+  ];
+  const namingSyntaxAccessors = ["token", "purpose", "example"];
+  const namingSyntaxRows = [
+    {
+      token: <code>App_Module</code>,
+      purpose: "Declares application domain and feature subsystem boundary.",
+      example: <code>Retail_Checkout</code>,
+    },
+    {
+      token: <code>TestID</code>,
+      purpose: "Binds the asset to the canonical functional Check Case coordinate.",
+      example: <code>CC042</code>,
+    },
+    {
+      token: <code>Step#</code>,
+      purpose: "Identifies precise atomic step sequence within the journey.",
+      example: <code>Step03</code>,
+    },
+    {
+      token: <code>Description</code>,
+      purpose: "Summarizes the specific functional state delta being asserted.",
+      example: <code>TaxRecalculation</code>,
+    },
+    {
+      token: <code>Locale</code>,
+      purpose: "Designates I18n/L10n cultural group or language canary target.",
+      example: <code>DE-DE (or EN-US, AR-SA)</code>,
+    },
+  ];
+
+  const qaPairs = [
+    {
+      question:
+        "Why are red bounding boxes and callout arrows strictly prohibited in Check Case visuals?",
+      answer:
+        "In POT visual typography, Red is reserved exclusively for defect reporting to denote functional breakage and system failure. Check Cases document the verified Golden State of software truth. Utilizing Blue (Action) and Green (Truth) reinforces the architectural baseline standard, preventing cognitive confusion during audit reviews.",
+    },
+    {
+      question:
+        "What is the surgical redaction protocol for sensitive customer information and auth tokens?",
+      answer:
+        "Sensitive customer records, passwords, and bearer tokens must be redacted using solid black bounding masks prior to annotation. Redaction must be surgical: mask dynamic user values while strictly preserving column headers, adjacent form labels, and layout alignments so architectural context remains auditable.",
+    },
+    {
+      question:
+        "Why is text annotation inside visual evidence constrained to concise 2-to-5 word perimeter labels?",
+      answer:
+        "Long narrative annotations obscure visual evidence and duplicate step descriptions. Concise perimeter labels (e.g., 'Assert Subtotal', 'Select Active Role') direct visual focus instantly without concealing CSS padding, font styling, or neighboring DOM elements.",
+    },
+    {
+      question:
+        "How does the canonical naming convention accelerate automated checking with Playwright?",
+      answer:
+        "The standard App_Module_TestID_Step#_Description_Locale syntax acts as a deterministic visual API. When automated Playwright test runs capture visual snapshots or fail assertion checkpoints, CI reporting pipelines automatically map execution failures directly to the baseline Golden State image without manual lookups.",
+    },
+  ];
+
   return (
     <>
       <Heading
         heading="Visual Standards: Highlighting & Naming"
-        headingLevel="h1"
+        headingLevel="h2"
         id="cc-visual-standards-header"
       />
 
       <CourseContent
-        imageSrc={`images/lms/checkcase/visual/CCStandards.png`}
-        imageAlt="Standardized highlighting and naming for test evidence"
-        heading="Standardization: The Language of Traceability"
+        imageSrc="images/lms/checkcase/visual/CCStandards.png"
+        imageAlt="Standardized highlighting legend and canonical naming conventions for Check Case evidence"
+        colorClass="lite-blue-r"
         id="standards-intro"
       >
-        <section aria-labelledby="standards-intro">
-          <p>
-            In a high-velocity engineering team, ambiguity is the primary cause of delay. To maintain a 
-            professional and searchable test library, all Check Case visuals must adhere to strict 
-            <strong> Highlighting</strong> and <strong>Naming</strong> standards. 
-          </p>
-          <p>
-            As a <strong>Product Owner in Test (POT)</strong>, your goal is to ensure that anyonefrom a 
-            manual tester to an automation scriptcan interpret the evidence without additional verbal 
-            explanation. Consistency signals professionalism and ensures that pattern 
-            recognition works in the reviewer's favor.
-          </p>
+        <p>
+          In high-velocity engineering teams, visual ambiguity generates
+          operational drag. When screenshots lack standardized markings or
+          consistent file naming, team members waste hours interpreting
+          informal annotations.
+        </p>
+        <p>
+          To maintain an enterprise-grade functional repository, all Check Case
+          visual assets adhere to strict <strong>Highlighting</strong>,{" "}
+          <strong>Redaction</strong>, and <strong>Naming</strong> standards.
+          Standardized visual evidence functions as a universal language: manual
+          practitioners, developers, and automated Playwright runners evaluate
+          the system baseline without verbal clarification.
+        </p>
 
-          
-
-          <Callout type="danger" title="The Traceability Breach" compact>
-            Evidence that is not properly named or highlighted is not "evidence"it is noise. Poorly 
-            standardized visuals reduce the reliability of the test suite and significantly slow down 
-            the audit and triage process.
-          </Callout>
-        </section>
+        <Callout type="danger">
+          <strong>The Traceability Breach:</strong> Visual evidence that lacks
+          structured highlighting and canonical naming is unsearchable noise.
+          Inconsistent visual documentation degrades the reliability of the
+          functional repository and delays defect triage.
+        </Callout>
       </CourseContent>
 
-      <HeroTable
-        colorClass="course-color"
-        heading="Mandatory Highlighting Legend: Defining the Action & The Truth"
+      <Table
+        colorClass="lite-blue"
+        heading="Mandatory Highlighting Legend: Action vs. Product Truth"
+
         id="highlighting-legend-table"
-        headers={["Visual Element", "The POT Meaning", "Strategic Usage in Check Cases"]}
-        accessors={["element", "meaning", "usage"]}
-        rows={[
-          {
-            element: <span style={{ color: "blue", fontWeight: "bold" }}>Blue Boxes / Arrows</span>,
-            meaning: "Instructional Context",
-            usage: "Points to the exact element a tester must click or interact with. It defines the 'How' of the test."
-          },
-          {
-            element: <span style={{ color: "green", fontWeight: "bold" }}>Green Boxes</span>,
-            meaning: "Product Truth",
-            usage: "Highlights the specific area that must be verified for the test to pass. It defines the 'What' of the test."
-          },
-          {
-            element: <strong>Step Numbers (1, 2, 3)</strong>,
-            meaning: "Narrative Sequence",
-            usage: "Maps the visual directly to the corresponding test case step numbers, preserving the order of operations."
-          },
-          {
-            element: <strong>Short Labels (2–5 words)</strong>,
-            meaning: "Clarity without Clutter",
-            usage: "Placed outside the box edge to provide context (e.g., 'Correct Total') without obscuring critical UI details."
-          }
-        ]}
+        headers={highlightingHeaders}
+        accessors={highlightingAccessors}
+        rows={highlightingRows}
       />
 
       <CourseContent
-        heading="Descriptive Naming: The 'Functional Address'"
-        headingLevel="h2"
+        heading="Descriptive Naming: The Machine-Readable Coordinate"
+
         id="naming-pattern"
-        colorClass="color-course"
+        colorClass="lite-blue-r"
       >
-        <section aria-labelledby="naming-pattern">
-          <p>
-            A screenshot must remain self-explanatory even if it is downloaded, emailed, or archived 
-            outside of the test management tool. Use the following canonical pattern to 
-            create a searchable "Functional Address" for every piece of evidence.
-          </p>
+        <p>
+          Visual evidence must remain self-describing even when exported from
+          test management tooling, emailed across departments, or cataloged
+          within CI/CD pipelines. Every asset uses an explicit, machine-parsable
+          naming convention.
+        </p>
 
-          <Callout type="info" title="Canonical Naming Pattern" compact>
-            <code>App_Module_TestID_Step#_Description_Locale.ext</code>
-          </Callout>
+        <Callout type="info">
+          <strong>Canonical File Pattern:</strong>
+          <br />
+          <code>App_Module_TestID_Step#_Description_Locale.ext</code>
+          <br />
+          <em className="text-sm">
+            Example: <code>Retail_Checkout_CC042_Step03_TaxRecalculation_DE-DE.png</code>
+          </em>
+        </Callout>
 
-          <p><strong>Example:</strong> <code>Retail_Checkout_TC105_Step02_VerifyTax_FR-CA.png</code></p>
-          
-          <ul>
-            <li><strong>App_Module:</strong> Identifies the product and functional area (e.g., Retail_Checkout).</li>
-            <li><strong>TestID:</strong> Links the evidence directly to the specific Check Case in your tracker.</li>
-            <li><strong>Step#:</strong> Preserves the narrative order, ensuring reviewers don't misinterpret the flow.</li>
-            <li><strong>Description:</strong> High-level symptom or state (e.g., VerifyTax, PromoApplied).</li>
-            <li><strong>Locale:</strong> Mandatory for I18n/L10n tracking (e.g., EN-US, AR-SA).</li>
-          </ul>
-
-          <Callout type="warning" title="Avoid 'System-Generated' Filenames" compact>
-            Generic names like <code>Screenshot_001.png</code> are meaningless. They force reviewers 
-            to open every file to find context, slowing triage and making evidence unsearchable.
-          </Callout>
-        </section>
+        <p>
+          This convention provides an immutable functional address. Reviewers
+          and automated scripts evaluate the application domain, check identity,
+          step sequence, and localization group directly from the asset name
+          without opening secondary databases.
+        </p>
       </CourseContent>
 
-      
+      <Table
+        colorClass="lite-blue"
+        heading="File Name Architecture"
+
+        id="naming-syntax-table"
+        headers={namingSyntaxHeaders}
+        accessors={namingSyntaxAccessors}
+        rows={namingSyntaxRows}
+      />
+
+      <CourseContent
+        heading="Eliminating Fragile Asset Nomenclature"
+
+        id="naming-antipatterns"
+        colorClass="lite-blue-r"
+      >
+        <Callout type="warning">
+          <strong>Fragile Asset Anti-Patterns:</strong> Generic machine-generated
+          filenames—such as <code>Screenshot_2026-10-25.png</code> or{" "}
+          <code>temp_bug_fix.png</code>—obscure test traceability. These files
+          cannot be indexed, organized across CI/CD artifacts, or mapped to
+          automated Playwright suites.
+        </Callout>
+      </CourseContent>
 
       <PrsnUttar
-        heading="Deep Dive: Standards & Consistency FAQ"
+        heading="Visual Standards Architectural"
         id="standards-qa"
-        qaPairs={[
-          {
-            question: "Why is it forbidden to use red boxes in Check Cases?",
-            answer:
-              "In our visual language, Red is reserved strictly for Issue Evidence (problems). Using Blue and Green in Check Cases reinforces a 'standard-setting' mindset, signaling to the team that this image represents the approved baseline, not a defect."
-          },
-          {
-            question: "How do I handle sensitive data while maintaining these standards?",
-            answer:
-              "Always redact PII, secrets, and tokens (using a black box or blur) before applying your Blue or Green highlights. Preserve the structural markers (field names, column headers) so the verification remains valid without leaking sensitive data."
-          },
-          {
-            question: "Is it okay to use long sentences as annotation labels?",
-            answer:
-              "No. Annotations should be 2–5 words. Long sentences clutter the image and hide the signal. Detailed reasoning belongs in the test case description; labels should only direct the eye."
-          },
-          {
-            question: "How does this naming convention help with Automation?",
-            answer:
-              "It creates a 'Visual API' for the automation team. By matching the Step# and Description in the filename to the code structure, engineers can quickly locate the visual reference for a failing script without searching through hundreds of attachments."
-          }
-        ]}
+        qaPairs={qaPairs}
       />
     </>
   );
