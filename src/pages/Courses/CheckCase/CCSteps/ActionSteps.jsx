@@ -1,284 +1,220 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
-const BASE = import.meta.env.BASE_URL;
+import Heading from "@components/Course/Heading";
+import CourseContent from "@components/Course/CourseContent";
+import Callout from "@components/Course/Callout";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 function ActionSteps() {
+  const qaPairs = [
+    {
+      question: "What is the structural difference between Navigation breadcrumbs and Action steps?",
+      answer:
+        "Navigation steps are skimmable setup breadcrumbs (formatted with bullets) designed to position the executor at the test point quickly. Action steps represent the atomic core of the check (formatted with numbers), executing discrete interactions where product logic and system truth are asserted directly."
+    },
+    {
+      question: "Why is 'If/Else' branch logic strictly prohibited in Check Case action steps?",
+      answer:
+        "Check Cases are deterministic functional contracts, not exploratory session notes. A contract must remain linear and predictable. When a feature supports divergent paths—such as a Guest checkout versus an Authenticated Member checkout—each pathway demands its own dedicated Check Case to prevent ambiguity during execution."
+    },
+    {
+      question: "What constitutes an 'Atomic' action step in the POT framework?",
+      answer:
+        "An atomic step executes a single, indivisible movement—one click, one keystroke entry, or one dropdown selection. Atomic isolation ensures that failures pinpoint the exact DOM element, API call, or database mutation that broke, providing an unambiguous blueprint for automated Playwright scripts."
+    },
+    {
+      question: "How do explicit UI component names eliminate reliance on tribal knowledge?",
+      answer:
+        "Generic phrases like 'Submit the form' force executors to guess which element triggers the action. Prepending the component type and exact visible label—such as 'Click button Save'—ensures that any engineer or automated runner executes the step with zero prior exposure to the application."
+    },
+    {
+      question: "Why is Type-First nomenclature mandatory when authoring action steps?",
+      answer:
+        "Leading with the element type—such as 'button', 'field', 'ddl', or 'radio button'—identifies the control type before declaring its label. This syntax mirrors modern automation primitives like Playwright locators, eliminating translation friction between manual documentation and automated test harnesses."
+    },
+    {
+      question: "Why must every single action step declare an immediate expected result?",
+      answer:
+        "Traditional test management treats expected results as a passive summary at the end of a long narrative. In the POT architecture, every atomic action causes an immediate state delta across the UI, API, or database layers. If an action does not declare an observable consequence, it is noise rather than verification."
+    },
+    {
+      question: "Where should complex, multi-step environment setups live if action steps must remain concise?",
+      answer:
+        "If a prerequisite state requires fewer than five atomic steps, it remains directly inline. If the setup demands multi-tier data seeding, third-party provisioning, or administrative database mutations, the instructions are decoupled into the centralized Product Data Sheet to protect the Check Case from maintenance debt."
+    }
+  ];
+
   return (
     <>
+      <Heading
+        id="action-steps-heading"
+        heading="Action Steps & Expected Results"
+        headingLevel="h2"
+      />
+
       <CourseContent
-        heading="The POT Hierarchy of Steps"
         id="steps-hierarchy"
+        colorClass="lite-blue-r"
+        imageSrc="images/lms/checkcase/steps/ActionSteps.png"
+        imageAlt="Steps involved in executing a check case"
+        imagePosition="right"
       >
-        <section>
-          <p>
-            To keep Check Cases "lite" and executable, we distinguish between
-            <strong> Navigation</strong> and <strong>Actions</strong>.
-          </p>
-          <ul>
-            <li>
-              <strong>Navigation :</strong> Skimmable breadcrumbs to reach
-              the test point.
-              <br /><em>Example: • Navigate to Settings &gt; Profile =&gt; Page loads.</em>
-            </li>
-            <li>
-              <strong>Actions :</strong> The atomic heart of the test where
-              the logic is validated.
-              <br /><em>Example: 1. Click button Update =&gt; DB Record persists.</em>
-            </li>
-          </ul>
-        </section>
+        <p>
+          To keep Check Cases maintainable and executable, the architecture enforces a strict division between <strong>Navigation</strong> and <strong>Actions</strong>.
+        </p>
+        <ul>
+          <li>
+            <strong>Navigation:</strong> Lightweight breadcrumbs designed to move the executor to the target view quickly.
+            <br />
+            <em>Example: • Navigate to Settings &gt; Profile =&gt; Page Profile Settings loads.</em>
+          </li>
+          <li>
+            <strong>Actions:</strong> Numbered, atomic movements where core product logic is exercised and verified.
+            <br />
+            <em>Example: 1. Click button Update =&gt; Database record persists with status = 1.</em>
+          </li>
+        </ul>
       </CourseContent>
 
       <CourseContent
-        heading="👣 Action Steps & Expected Results"
-        headingLevel="h1"
-        colorClass="white"
         id="integrated-steps-head"
-      > 
+        heading="Atomic Movements as Functional Contracts"
+        colorClass="lite-blue"
+      >
         <p>
-          In the POT framework, we move away from "to-do lists" and toward
-          <strong> Functional Contracts</strong>. Action Steps and Expected Results
-          are the heartbeat of a Check Casethey are inseparable. Every action must
-          trigger an observable system response. If an action has no result, it is noise.
+          In the POT framework, software verification abandons informal to-do lists in favor of <strong>Functional Contracts</strong>. Action Steps and Expected Results are inseparable. Every discrete movement triggers an immediate, observable system response. If an interaction does not produce an observable result across the UI, the network, or the database, it represents execution noise.
         </p>
       </CourseContent>
 
       <CourseContent
-        heading="Action Steps"
-        imageSrc={`images/lms/checkcase/steps/ActionSteps.png`}
-        imageAlt="Steps involved in executing a check case"
         id="check-steps"
+        heading="Best Practices for Authoring Action Steps"
+        colorClass="lite-blue-r"
+        imagePosition="right"
       >
-        <section>
-          <p>
-            A clear name defines the identity of a check case, but the <strong> Action Steps </strong>
-            define the executable path. These steps act as the definitive guide for anyonehuman
-            or machineto execute a check case. Clear, concise steps
-            ensure that the product is measured against a consistent yardstick every time.
-          </p>
+        <p>
+          While the canonical name provides the address of a check, the <strong>Action Steps</strong> construct its executable vector. These steps establish a deterministic path for human practitioners and automated runners alike, measuring software behavior against an objective standard.
+        </p>
 
-          <h3>Best Practices for Writing Action Steps</h3>
-          <ul>
-            <li>
-              <strong>Keep steps atomic and precise:</strong> describe each
-              action exactly as it appears on the screen, using the actual
-              labels for buttons, links, or fields.
-            </li>
-            <li>
-              <strong>Avoid vague language:</strong> replace generic instructions
-              like "Submit the form" with specific actions: “Click the <strong>button</strong> <strong>Save</strong>.”
-            </li>
-            <li>
-              <strong>Eliminate Tribal Knowledge:</strong> use exact names for
-              interface elements so a person who has never seen the page can
-              follow the path successfully.
-            </li>
-            <li>
-              <strong>Focus on the "What" and "How":</strong> Describe the
-              user's movement through the product logic, not the technical
-              implementation.
-            </li>
-          </ul>
+        <ul>
+          <li>
+            <strong>Keep Steps Atomic and Precise:</strong> Document each interaction exactly as presented by the interface, referencing literal labels for buttons, inputs, links, and selections.
+          </li>
+          <li>
+            <strong>Eliminate Ambiguous Phrasing:</strong> Replace subjective summaries such as <em>&quot;Submit the form&quot;</em> with explicit binary commands: <em>&quot;Click button Save.&quot;</em>
+          </li>
+          <li>
+            <strong>Eradicate Tribal Knowledge:</strong> Identify interface elements by exact component type and label so that third parties execute without verbal onboarding.
+          </li>
+          <li>
+            <strong>Focus on State Transitions:</strong> Document the actor&apos;s progression through functional product logic rather than subjective implementation details.
+          </li>
+        </ul>
 
-          <Callout type="tip" title="Single Action Focus" compact>
-            Each step should represent a single interaction. This makes the
-            Check Case easier to debug, easier to automate, and easier for
-            the team to follow during a walkthrough.
-          </Callout>
-        </section>
+        <Callout type="tip">
+          <strong>Single-Action Focus:</strong> Every numbered step represents a single atomic interaction. Isolating actions makes failures straightforward to triage, speeds up Playwright automation, and keeps walkthroughs focused on unambiguous system behavior.
+        </Callout>
       </CourseContent>
 
       <CourseContent
-        heading="🚫 Examples of Poor Action Steps"
         id="bad-check-steps"
+        heading="Examples of Fragile Action Steps"
         colorClass="red"
       >
-        <section>
-          <p>
-            Poorly written action steps lead to inconsistent results and "flaky"
-            manual execution. Here are common examples of what to avoid:
-          </p>
-          <ol>
-            <li>
-              Check the application numbers area and make sure they are correct.
-            </li>
-            <li>
-              Go to the board and verify the icon rendering.
-            </li>
-            <li>Test the search bar for special characters.</li>
-            <li>
-              Try using URLs with spaces.
-            </li>
-            <li>
-              Test the password change feature with old passwords.
-            </li>
-            <li>
-              Remove a user's access and check their group status.
-            </li>
-            <li>
-              Verify that the portal sync job is working.
-            </li>
-            <li>
-              Verify that frequencies are submitted correctly for schedules.
-            </li>
-            <li>
-              Ensure configuration attributes can be added to the system.
-            </li>
-            <li>
-              Filter the departments and look for results.
-            </li>
-          </ol>
-          <p>
-            These are <strong>intentions</strong>, not <strong>actions</strong>.
-            Without clear, repeatable steps, the "Source of Truth" remains
-            trapped in the reporter's head.
-          </p>
-        </section>
+        <p>
+          Weakly specified action steps generate flaky execution, cognitive fatigue, and unreliable results. Common anti-patterns include:
+        </p>
+        <ol>
+          <li>Check the application numbers area and make sure they are correct.</li>
+          <li>Go to the board and verify the icon rendering.</li>
+          <li>Test the search bar for special characters.</li>
+          <li>Try using URLs with spaces.</li>
+          <li>Test the password change feature with old passwords.</li>
+          <li>Remove a user&apos;s access and check their group status.</li>
+          <li>Verify that the portal sync job is working.</li>
+          <li>Verify that frequencies are submitted correctly for schedules.</li>
+          <li>Ensure configuration attributes can be added to the system.</li>
+          <li>Filter the departments and look for results.</li>
+        </ol>
+        <p>
+          These examples represent <strong>unverified intentions</strong> rather than <strong>executable movements</strong>. Without explicit, repeatable interactions, functional truth remains locked inside tribal assumptions.
+        </p>
       </CourseContent>
 
       <CourseContent
-        heading="The Foundation of Product Knowledge"
-        headingLevel="h3"
         id="foundation-action-steps"
+        heading="The Foundation of Product Knowledge"
+        colorClass="lite-blue-r"
+        imagePosition="right"
       >
         <p>
-          As a <strong>Product Owner in Test</strong>, your action steps are
-          the foundation of product mastery. While writing detailed steps may
-          seem redundant during active development, they are critical for
-          long-term maintenance.
+          Structured action steps preserve system knowledge over time. While drafting explicit interactions demands discipline during development, it prevents documentation debt across multi-year product lifecycles.
         </p>
-
         <p>
-          In a complex ecosystem with multiple products and moving parts,
-          relying on memory is a risk. Detailed steps allow you to pivot
-          between different product modules without losing time "re-learning"
-          how a feature works.
+          In complex enterprise architectures spanning distributed services, relying on human memory introduces operational risk. Detailed, standardized steps allow practitioners to transition between disparate modules without relearning fundamental workflows.
         </p>
-
         <p>
-          Furthermore, well-written action steps are the <strong>blueprint for
-            automation</strong>. An automation engineer should be able to take
-          your Check Case and write a Playwright or Selenium script without
-          asking a single clarifying question.
+          Furthermore, precise action steps serve as direct blueprints for Playwright automation. An automation engineer can convert standardized Type-First steps into deterministic locators and assertions without scheduling clarification meetings.
         </p>
       </CourseContent>
 
       <CourseContent
-        colorClass="green"
-        heading="✅ Recommended Action Steps"
         id="recommended-check-steps"
+        heading="Recommended Action Step Patterns"
+        colorClass="green"
       >
-        <section id="check-steps-guidance">
-          <h3>Steps  Make Them Executable</h3>
+        <p>
+          <strong>
+            When drafting a Check Case, specify the exact interactions required to reach the verification boundary.
+          </strong>{" "}
+          Execution vectors must remain linear, deterministic, and free of speculative logic.
+        </p>
 
-          <p>
-            <strong>
-              When documenting a Check Case, provide the exact actions taken
-              to reach the verification point.
-            </strong>{" "}
-            The logic should be simple, linear, and devoid of guesswork.
-          </p>
+        <p>
+          <strong>Standard Formatting:</strong> Action steps link the input movement directly to its immediate observable consequence (<code>=&gt;</code>), establishing a verifiable cause-and-effect contract across the full stack.
+        </p>
 
-          <p>
-            <strong>Standard Formatting:</strong> A Check Case typically
-            separates the "Action" from the "Expected Result." This creates a
-            clear "Cause and Effect" relationship that is easy to audit.
-          </p>
+        <p><strong>Executable Linear Vector:</strong></p>
+        <ol>
+          <li>Go to <em>page</em> <strong>Profile</strong></li>
+          <li>Type in <em>field</em> <strong>First Name</strong> = <code>&quot;Srilu&quot;</code></li>
+          <li>Click <em>button</em> <strong>Save</strong></li>
+          <li>Select from <em>ddl</em> <strong>Month</strong> = <em>option</em> <strong>January</strong></li>
+          <li>From section On/OFF, select <em>radio button</em> <strong>OFF</strong></li>
+        </ol>
 
-          <h4>Example (Executable Path)</h4>
-          <ol>
-            <li>
-              Go to <em>page</em> <strong>Profile</strong>
-            </li>
-            <li>
-              Type in <em>field</em> <strong>First Name</strong> = <code>"Srilu"</code>.
-            </li>
-            <li>
-              Click <em>button</em> <strong>Save</strong>.
-            </li>
-            <li>
-              Select from <em>ddl</em> <strong>Month</strong> = <em>option</em> <strong>January</strong>
-            </li>
-            <li>
-              From section On/OFF, select <em>radio button</em> <strong>OFF</strong>
-            </li>
-          </ol>
-        </section>
+        <ul>
+          <li>
+            <strong>Use Precise Labels:</strong> Reference controls by exact visible typography (e.g., <strong>button Submit Data</strong>).
+          </li>
+          <li>
+            <strong>Declare the Persona:</strong> Explicitly state required access tiers (e.g., <code>Admin</code>, <code>Auditor</code>, or <code>Guest</code>).
+          </li>
+          <li>
+            <strong>Define Entry State:</strong> Document necessary runtime preconditions (e.g., <em>&quot;Authenticated session with empty cart&quot;</em>).
+          </li>
+          <li>
+            <strong>Manage Test Data Boundaries:</strong> Inline lightweight inputs directly; reference complex schemas from the centralized Product Data Sheet.
+          </li>
+        </ul>
 
-        <section>
+        <Callout type="tip">
           <ul>
-            <li>
-              <strong>Use Precise Labels:</strong> Refer to UI elements by their
-              exact display names (e.g., <strong>button</strong> <strong>Submit Data</strong>).
-            </li>
-            <li>
-              <strong>Identify the Actor:</strong> Specify if the steps must
-              be performed by an <code>Admin</code>, <code>Agent</code>, or <code>Guest</code>.
-            </li>
-            <li>
-              <strong>Define the State:</strong> If a step requires the user to
-              be in a specific state (e.g., "Logged in with empty cart"),
-              state it clearly.
-            </li>
-            <li>
-              <strong>Keep Data Inline:</strong> Small data points (IDs, names)
-              should be part of the step; complex data should be linked.
-            </li>
+            <li>Provide SQL locators in the setup criteria so prerequisites are proven before execution begins.</li>
+            <li>Use bulleted breadcrumbs for navigation to separate routing checks from feature logic.</li>
+            <li>Avoid arbitrary time delays; write explicit assertions such as <em>&quot;Wait until element is visible.&quot;</em></li>
           </ul>
+        </Callout>
 
-          <Callout
-            type="tip"
-            title="POT Pro Tip"
-            compact
-            listItems={[
-              "🧰 Provide SQL queries in the 'Setup' section so the environment is ready.",
-              "🧭 Use Breadcrumbs for navigation (e.g., Settings → Users → Permissions).",
-              "⏱️ Avoid 'Wait' steps; instead, use 'Wait until [Element] is visible'.",
-            ]}
-          />
-
-          <Callout type="note" title="Linear Logic ✅" compact>
-            Action steps should follow the "Happy Path" or a specific "Failure Path."
-            Avoid "If/Else" logic in your steps; if there are two paths, create
-            two Check Cases.
-          </Callout>
-        </section>
+        <Callout type="warning">
+          <strong>Linear Logic Rule:</strong> Action steps must follow a single path—either a defined happy path or an explicit error condition. Avoid conditional branching (<em>&quot;If / Else&quot;</em>) inside steps; if a workflow diverges, author two distinct Check Cases.
+        </Callout>
       </CourseContent>
 
       <PrsnUttar
-        heading="Action Steps & Hierarchy FAQ"
         id="qa-action-steps"
-        qaPairs={[
-          {
-            question: "What is the difference between Navigation and Action steps?",
-            answer:
-              "Navigation steps are skimmable 'setup noise' (bulleted breadcrumbs) used to reach the test point. Action steps are the 'atomic heart' of the test (numbered interactions) where the actual product logic and truth are validated."
-          },
-          {
-            question: "Why should I avoid 'If/Else' logic in my action steps?",
-            answer:
-              "Check Cases are functional contracts, not exploration logs. A contract must be linear and predictable. If a feature has two different paths (e.g., Guest vs. Registered User), you should create two separate Check Cases."
-          },
-          {
-            question: "What does it mean for a step to be 'Atomic'?",
-            answer:
-              "An atomic step represents a single interactionone click, one type, or one selection. This makes the check easier to debug, more precise for automation engineers to script, and eliminates any ambiguity for the executor."
-          },
-          {
-            question: "How do well-written action steps eliminate 'Tribal Knowledge'?",
-            answer:
-              "By using exact UI labels (e.g., 'Click button Save') instead of generic instructions (e.g., 'Submit the form'), you ensure that anyoneeven a person who has never seen the applicationcan execute the check with 100% accuracy."
-          },
-          {
-            question: "Why do we use the 'Type-First' nomenclature in steps?",
-            answer:
-              "Leading with the element type (e.g., 'button', 'ddl', 'radio button') identifies the 'What' before the 'Label'. This structure acts as a direct blueprint for automation, identifying the Page Object type immediately."
-          }
-        ]}
+        heading="Action Steps & Expected Results"
+        qaPairs={qaPairs}
       />
-
     </>
   );
 }

@@ -1,138 +1,278 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import Heading from "@/components/Course/Heading";
-import HeroTable from "@/components/Course/Table";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
+import Heading from "@components/Course/Heading";
+import CourseContent from "@components/Course/CourseContent";
+import Table from "@components/Course/Table";
+import Callout from "@components/Course/Callout";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 function NCExpCombined() {
-    return (
-        <>
+  const contextHeaders = [
+    "Dimension",
+    "Product Truth (Functional Check Case)",
+    "Execution Context (Transitory Run)",
+  ];
+  const contextAccessors = ["dimension", "functional", "execution"];
+  const contextRows = [
+    {
+      dimension: <strong>Scope & Identity</strong>,
+      functional:
+        "Canonical business logic, UI interaction patterns, API status contracts, and database row commits.",
+      execution:
+        "Ephemeral runtime lenses: operating systems, browser engines, physical viewport dimensions, and device hardware.",
+    },
+    {
+      dimension: <strong>Naming Address</strong>,
+      functional:
+        "Environment-agnostic address: Product: Module / Feature: Scenario: Verification.",
+      execution:
+        "Run tags and matrix attributes (e.g., Chromium / Ubuntu, WebKit / iOS 17, Pixel 8).",
+    },
+    {
+      dimension: <strong>Failure Classification</strong>,
+      functional:
+        "Defective functional contract: invalid state deltas, silent API errors, or uncommitted database records.",
+      execution:
+        "Compatibility or environmental defect: CSS layout collisions, engine quirks, network timeouts, or OS memory purging.",
+    },
+    {
+      dimension: <strong>Asset Lifespan</strong>,
+      functional:
+        "Immortal: persists as the permanent functional blueprint as long as the feature exists in the running binary.",
+      execution:
+        "Transitory: discarded or archived when test cycles, staging builds, or sprint runs conclude.",
+    },
+  ];
 
-            <Heading
-                heading="The Separation of Product Truth and Execution Context"
-                headingLevel="h1"
-                id="product-vs-platform-logic-heading"
-            / >   
+  const templateBlueprintHeaders = [
+    "Template Layer",
+    "Structural Pattern",
+    "Operational Rule",
+  ];
+  const templateBlueprintAccessors = ["layer", "pattern", "rule"];
+  const templateBlueprintRows = [
+    {
+      layer: <strong>Decoupled Setup</strong>,
+      pattern: "[Master_Data: URL], [Master_Data: User_Role], [SQL: State_Criteria]",
+      rule: "Eliminate passive prerequisites. Reference decoupled seed queries and credentials from centralized data sheets.",
+    },
+    {
+      layer: <strong>Breadcrumb Navigation</strong>,
+      pattern: "• Menu > Submenu > View => [Observable Landing State]",
+      rule: "Isolate pathing noise. Verify landing bounds with '=>' so routing breaks are triaged as Blocked rather than Failed.",
+    },
+    {
+      layer: <strong>Type-First Actions</strong>,
+      pattern: "1. [Action] [element_type] [Element Label] = [Value] => [Observable Outcome]",
+      rule: "Standardize interaction order (button, field, ddl). Provide Playwright locators directly without ambiguous prose.",
+    },
+    {
+      layer: <strong>360° Expected Result</strong>,
+      pattern: "=> UI Banner / Modal + HTTP Status Code + DB Row Commit",
+      rule: "Integrate expectations into every atomic movement. Verify across presentation, network, and database layers.",
+    },
+  ];
 
-            <CourseContent
-                imageSrc={`images/lms/checkcase/steps/ExecutionContext.png`}
-                imageAlt="Why navigation is written differently in check cases"
-                id="product-vs-platform-logic"
-            >
-                <section>
-                    <p>
-                        In the POT framework, Check Case names are strictly focused on <strong>functionality</strong>.
-                        Unlike Issue reports, Check Cases do not carry the device or platform in their names.
-                        This is because platforms and devices are non-functional variablesthey are swappable,
-                        updatable, and will shift as technology evolves.
-                    </p>
+  const qaPairs = [
+    {
+      question:
+        "Why are browsers, operating systems, and devices strictly excluded from Check Case names?",
+      answer:
+        "Hardware devices and browser engines represent non-functional execution contexts that evolve and rotate. The functional contract—how data is processed, validated, and persisted—remains stable regardless of whether the execution occurs on Chromium, WebKit, or an Android tablet. Keeping names environment-agnostic preserves the Check Case as an enduring asset.",
+    },
+    {
+      question:
+        "How does embedding 'Run on Chrome, Firefox, and Safari' inside a single check distort release metrics?",
+      answer:
+        "Bundling multiple execution contexts into one check creates bloated steps and unresolvable reporting ambiguity. If a check passes on Chrome and Firefox but fails due to a Safari rendering bug, marking the Check Case as Failed incorrectly reports the core business logic as broken. Context belongs to the execution run, ensuring failures are attributed to compatibility rather than core functionality.",
+    },
+    {
+      question:
+        "What is the operational purpose of an Integrated Expected Result on every atomic step?",
+      answer:
+        "Traditional testing relegates expectations to a passive summary at the end of a narrative, forcing executors and automation engineers to guess which action triggered which state delta. POT mandates cause-and-effect determinism: every interaction states its immediate observable outcome across the UI, API, or database.",
+    },
+    {
+      question:
+        "How does Type-First syntax directly accelerate automated checking in Playwright?",
+      answer:
+        "Type-First nomenclature (e.g., 'button Save', 'field Email') defines the interactive control pattern prior to the visual label. This syntax aligns 1:1 with locator strategies and page-object mechanics, enabling automation engineers to author deterministic Playwright scripts without requiring exploratory clarification sessions.",
+    },
+  ];
 
-                    <ul className="bullet-no">
-                        <li>
-                            <strong>Focus on Functionality:</strong> Validating a requirement is not our final goal.
-                            Our goal is to document the <strong> product truth</strong> at the moment of documentation.
-                            The core logichow the application processes data or handles a user stateis the
-                            stable heart of the check.
-                        </li>
-                        <li>
-                            <strong>Cycles Handle Context: </strong> Do not fear missing out on non-functional details.
-                            These are covered during execution cycles. Whether a check is run on
-                            <em>Chrome/Windows</em> or <em>iOS/Safari</em> is a detail of the <strong>execution</strong>,
-                            not a detail of the functionality itself.
-                        </li>
-                    </ul>
+  return (
+    <>
+      <Heading
+        heading="Separation of Product Truth and Execution Context"
+        headingLevel="h2"
+        id="product-vs-platform-logic-heading"
+      />
 
-                    <Callout type="warning" title="Avoid Bloated Steps" compact>
-                        Including instructions like "Run these steps on all browsers" inside a single
-                        Check Case makes the documentation bloated and fundamentally inaccurate.
-                    </Callout>
+      <CourseContent
+        imageSrc="images/lms/checkcase/steps/ExecutionContext.png"
+        imageAlt="Separation of core product truth from execution context"
+        colorClass="lite-blue-r"
+        id="product-vs-platform-logic"
+      >
+        <p>
+          In the POT architecture, Check Case identifiers and steps focus
+          strictly on <strong>functional contracts</strong>. Unlike defect
+          reports that document a failure on a specific machine configuration,
+          Check Cases document how features are designed to behave in running
+          software. Platforms, operating systems, and screen viewports represent
+          transitory, swappable execution variables.
+        </p>
 
-                    <p>
-                        If a check passes on two browsers but fails on one specific device, a single
-                        "Pass/Fail" status on a bloated Check Case cannot accurately represent the state
-                        of the product. By keeping the Check Case focused strictly on
-                        <strong> Functionality</strong>, you ensure that failures are recorded exactly
-                        where they occurredin the execution record. This preserves the Check Case as a
-                        clean, durable "Source of Truth" for how the product is designed to behave.
-                    </p>
-                </section>
-            </CourseContent>
+        <ul>
+          <li>
+            <strong>Focus on Functional Truth:</strong> Requirements tickets
+            express intent; running binaries dictate truth. The functional
+            engine—data validation rules, transactional state transitions, and
+            backend persistence—forms the permanent core of the check.
+          </li>
+          <li>
+            <strong>Cycles Govern Context:</strong> Device matrix coverage is
+            managed through execution test runs. Whether an execution cycle
+            evaluates <em>Chrome on Windows 11</em> or <em>Mobile Safari on iOS</em>,
+            the underlying functional contract remains identical.
+          </li>
+        </ul>
 
-            <CourseContent
-                imageSrc={`images/lms/checkcase/steps/CheckTemplate.png`}
-                imageAlt="Example Check Case template showing Integrated Expected Results"
-                colorClass="yellow"
-                heading="📝 The Functional Blueprint Template"
-                id="check-case-template"
-            >
-                <section>
-                    <p>
-                        A consistent template transforms a "test case" into a <strong>Functional Contract</strong>.
-                        By integrating the Expected Result into every step, you establish a definitive
-                        cause-and-effect relationship that serves as a blueprint for both manual and automated execution.
-                    </p>
+        <Callout type="warning">
+          <strong>The Bloat Trap:</strong> Embedding instructions such as
+          &quot;Execute these steps across all supported mobile devices&quot;
+          inside a Check Case inflates step counts, obscures root-cause triage,
+          and distorts pass/fail reporting metrics.
+        </Callout>
 
-                    <h3>Standard Template Structure</h3>
-                    <ul>
-                        <li>
-                            <strong>Setup:</strong> [Master_Data: URL], [Master_Data: User_Role], [SQL: Database_State]
-                        </li>
-                        <li>
-                            <strong>Navigation:</strong> <em>Breadcrumbs</em> &gt; <em>to</em> &gt; <strong>[Landing Page]</strong>
-                            <code> =&gt; </code> [Integrated Path Result]
-                        </li>
-                        <li>
-                            <strong>Step 1:</strong> Interact with <strong>[Type]</strong> <strong>[Label]</strong>
-                            <code> =&gt; </code> [Observable Product Truth]
-                        </li>
-                        <li>
-                            <strong>Step 2:</strong> Input <code>[Value]</code> into <strong>[Type]</strong> <strong>[Label]</strong>
-                            <code> =&gt; </code> [UI/API/DB Confirmation]
-                        </li>
-                    </ul>
+        <p>
+          When an execution fails on a single browser engine due to a CSS layout
+          collision while the core API and database transactions succeed, the
+          defect belongs to that specific execution run. Isolating functional
+          truth from execution context prevents infrastructure and rendering
+          quirks from invalidating functional product documentation.
+        </p>
+      </CourseContent>
 
-                    <hr className="my-6" />
+      <Table
+        heading="Architectural Separation: Product Truth vs. Execution Context"
+        headingLevel="h3"
+        id="truth-vs-context-table"
+        colorClass="lite-blue"
+        headers={contextHeaders}
+        accessors={contextAccessors}
+        rows={contextRows}
+      />
 
-                    <div className="grid-2 gap-4">
-                        <section className="bg-lite-blue-r p-4 rounded">
-                            <h4>Real Life Example 1: Auth & User Profile</h4>
-                            <p className="text-sm italic">App: Portal / Profile: Update Name: Success</p>
-                            <ul className="list-none pl-0">
-                                <li><strong>Setup:</strong> [Base_URL], [Role: Admin], [DB: User exists]</li>
-                                <li><strong>Nav:</strong> Dashboard &gt; Profile &gt; Settings <code>=&gt;</code> <strong>Edit Profile</strong> modal is visible.</li>
-                                <li><strong>1.</strong> Type in <em>field</em> <strong>First Name</strong> = <code>"Srilu"</code> <code>=&gt;</code> Value <strong>"Srilu"</strong> is accepted.</li>
-                                <li><strong>2.</strong> Click <em>button</em> <strong>Save Changes</strong> <code>=&gt;</code> <em>banner</em> <strong>"Success"</strong> appears; <em>DB record</em> updated for <code>user_id</code>.</li>
-                            </ul>
-                        </section>
+      <CourseContent
+        imageSrc="images/lms/checkcase/steps/CheckTemplate.png"
+        imageAlt="Standard Check Case functional template structure"
+        imagePosition="right"
+        colorClass="lite-blue-r"
+        heading="The Standard Functional Blueprint Template"
+        headingLevel="h3"
+        id="check-case-template"
+      >
+        <p>
+          Standardized scaffolding converts narrative test cases into
+          deterministic <strong>Functional Contracts</strong>. By integrating
+          observable expectations into every atomic interaction, the Check Case
+          establishes an unambiguous specification for manual verification and
+          automated test authoring alike.
+        </p>
+      </CourseContent>
 
-                        <section className="bg-lite-blue-r p-4 rounded">
-                            <h4>Real Life Example 2: E-Commerce Checkout</h4>
-                            <p className="text-sm italic">Retail: Cart / Checkout: Promo Code: Apply Discount</p>
-                            <ul className="list-none pl-0">
-                                <li><strong>Setup:</strong> [Cart_URL], [Role: Guest], [Data: Active_Promo]</li>
-                                <li><strong>Nav:</strong> Home &gt; Cart <code>=&gt;</code> Checkout summary displays <strong>Total</strong>.</li>
-                                <li><strong>1.</strong> Type in <em>field</em> <strong>Promo Code</strong> = <code>"SAVE20"</code> <code>=&gt;</code> Field accepts string.</li>
-                                <li><strong>2.</strong> Click <em>button</em> <strong>Apply</strong> <code>=&gt;</code> <em>label</em> <strong>"20% Applied"</strong> displays; Total reduces; <em>API</em> returns 200 OK.</li>
-                            </ul>
-                        </section>
-                    </div>
+      <Table
+        heading="Standard Check Case Structural Blueprint"
+        headingLevel="h3"
+        id="check-case-blueprint-table"
+        colorClass="lite-blue"
+        headers={templateBlueprintHeaders}
+        accessors={templateBlueprintAccessors}
+        rows={templateBlueprintRows}
+      />
 
-                    <Callout
-                        type="tip"
-                        title="The POT Validation"
-                        compact
-                        listItems={[
-                            "✅ Does every step have an integrated Result (=>)?",
-                            "✅ Is the nomenclature 'Type-First' (e.g., button Save)?",
-                            "✅ Is the 'Setup' environment-agnostic via Master Data?",
-                            "✅ Does the verification include 360° Truth (UI, API, or DB)?"
-                        ]}
-                    />
-                </section>
-            </CourseContent>
-        </>
-    );
+      <CourseContent
+        colorClass="lite-blue-r"
+        heading="Standard Blueprint Implementations"
+        headingLevel="h3"
+        id="check-case-blueprint-examples"
+      >
+        <div className="grid-2 gap-4">
+          <section className="bg-lite-blue-r p-4 rounded">
+            <h4>Example 1: Authentication &amp; Profile Mutation</h4>
+            <p className="text-sm font-mono text-slate-600 mb-2">
+              Portal: Profile / Identity: Update Name: persists modified attributes
+            </p>
+            <ul className="list-none pl-0 space-y-1">
+              <li>
+                <strong>Setup:</strong> [Base_URL], [Role: Admin], [SQL:{" "}
+                <code>SELECT user_id FROM users WHERE status = &apos;ACTIVE&apos; LIMIT 1;</code>]
+              </li>
+              <li>
+                <strong>Nav:</strong> Dashboard &gt; Profile &gt; Settings{" "}
+                <code>=&gt;</code> <em>modal</em> <strong>Edit Profile</strong> mounts and is visible.
+              </li>
+              <li>
+                <strong>1.</strong> Type in <em>field</em> <strong>First Name</strong> ={" "}
+                <code>&quot;Srilu&quot;</code> <code>=&gt;</code> Value{" "}
+                <strong>&quot;Srilu&quot;</strong> populates input cleanly.
+              </li>
+              <li>
+                <strong>2.</strong> Click <em>button</em> <strong>Save Changes</strong>{" "}
+                <code>=&gt;</code> <em>banner</em> <strong>&quot;Settings Saved&quot;</strong> displays;{" "}
+                <em>table</em> <code>users</code> updates row record for <code>user_id</code>.
+              </li>
+            </ul>
+          </section>
+
+          <section className="bg-lite-blue-r p-4 rounded">
+            <h4>Example 2: Commerce Checkout &amp; Promo Application</h4>
+            <p className="text-sm font-mono text-slate-600 mb-2">
+              Retail: Checkout / Promotion: Promo Code: recalculates order totals
+            </p>
+            <ul className="list-none pl-0 space-y-1">
+              <li>
+                <strong>Setup:</strong> [Cart_URL], [Role: Guest], [Data: Active Promo Code{" "}
+                <code>SAVE20</code>]
+              </li>
+              <li>
+                <strong>Nav:</strong> Home &gt; Shopping Cart <code>=&gt;</code>{" "}
+                Order summary panel renders with line-item totals.
+              </li>
+              <li>
+                <strong>1.</strong> Type in <em>field</em> <strong>Promo Code</strong> ={" "}
+                <code>&quot;SAVE20&quot;</code> <code>=&gt;</code> Input accepts string value.
+              </li>
+              <li>
+                <strong>2.</strong> Click <em>button</em> <strong>Apply</strong>{" "}
+                <code>=&gt;</code> <em>snackbar</em> <strong>&quot;20% Discount Applied&quot;</strong> mounts;{" "}
+                API <code>POST /api/cart/apply-promo</code> returns HTTP 200 OK; <em>label</em>{" "}
+                <strong>Total</strong> recalculates down by 20%.
+              </li>
+            </ul>
+          </section>
+        </div>
+
+        <Callout
+          type="tip"
+          title="The Check Case Verification Criteria"
+          compact
+          listItems={[
+            "Does every atomic navigation and action step terminate with an integrated result (=>)?",
+            "Are interactive UI controls authored in Type-First nomenclature (e.g., button Save, field Email)?",
+            "Are environment URLs, user credentials, and PII abstracted to centralized Product Data Sheets?",
+            "Do verification assertions audit 360° Product Truth across presentation, network, and database layers?",
+          ]}
+        />
+      </CourseContent>
+
+      <PrsnUttar
+        heading="Separation of Truth & Execution Context"
+        id="qa-product-vs-platform-logic"
+        qaPairs={qaPairs}
+      />
+    </>
+  );
 }
 
 export default memo(NCExpCombined);

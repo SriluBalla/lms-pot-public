@@ -1,293 +1,220 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import Heading from "@/components/Course/Heading";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
+import Heading from "@components/Course/Heading";
+import CourseContent from "@components/Course/CourseContent";
+import Callout from "@components/Course/Callout";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 const BASE = import.meta.env.BASE_URL;
 
 function ACExpectedResult() {
+  const qaPairs = [
+    {
+      question: "What distinguishes an Expected Result in a Check Case from an Expected Result on a defect ticket?",
+      answer:
+        "On an issue ticket, an expected result simply contrasts an isolated deviation against a broken behavior. In a Check Case, the Expected Result serves as an immutable architectural contract. It defines the permanent, 360° product truth across the presentation layer, network response payloads, and database records."
+    },
+    {
+      question: "Why is verifying surface UI feedback insufficient for a reliable Expected Result?",
+      answer:
+        "Relying solely on green banners or toast notifications creates Blind Passes. A front-end framework can display a visual success confirmation even when background API calls fail with HTTP 500 errors or database transactions rollback. True Expected Results assert observable proof across all three tiers: UI confirmation, HTTP 200/201 network status, and persistent database commits."
+    },
+    {
+      question: "How does Type-First syntax eliminate ambiguity in verification steps?",
+      answer:
+        "Leading with the interface component type (e.g., button, link, field, dialog) immediately informs human executors and automated Playwright runners what element locator to target before reading the label. This eliminates confusion when screens contain links and action buttons sharing identical text strings."
+    },
+    {
+      question: "Where should the Expected Result physically reside in the Check Case layout?",
+      answer:
+        "Every atomic action step must be coupled immediately with an inline expected result using the arrow indicator (=>). Deferring verification to an unlinked list at the end of an execution chain hides where failures originate and prevents deterministic step-by-step triage."
+    },
+    {
+      question: "What is the rule when handling asynchronous background tasks like email dispatch or webhook delivery?",
+      answer:
+        "Expected Results must declare objective, verifiable criteria with explicit boundary windows (e.g., 'Worker queues task and dispatches webhook within 30 seconds'). When asynchronous latency cannot be asserted synchronously on the interface, the result points to message broker events or database queue state tables."
+    },
+    {
+      question: "How do explicit Expected Results accelerate root-cause triage when automated suites fail?",
+      answer:
+        "When an automated check fails against a step stating 'Network POST /api/v1/orders returns 201 AND orders table persists row', triage teams immediately recognize whether the failure is a presentation routing glitch, an API schema contract break, or a persistence failure, bypassing speculative back-and-forth debugging."
+    }
+  ];
+
   return (
     <>
-
       <Heading
-        heading="Expected Results: Action Steps"
-        headingLevel="h1"
         id="expected-results-head"
+        heading="Expected Results: Action Steps"
+        headingLevel="h2"
       />
 
       <CourseContent
-        imageSrc="images/lms/checkcase/steps/ExpectedResults.png"
+        id="expected-results-overview"
+        colorClass="lite-blue-r"
+        imageSrc={`${BASE}images/lms/checkcase/steps/ExpectedResults.png`}
         imageAlt="Advantages of documenting expected results in check cases"
-        id="expected-results">
+        imagePosition="right"
+      >
         <p>
-          Documenting the <strong>Expected Result</strong> is the core of the POT mission.
-          While an Issue report uses expected results to highlight a failure, a Check Case
-          uses them to define the <strong>Product Truth</strong>. It provides the definitive
-          standard that anyonefrom a new developer to a stakeholdercan use to understand
-          how the functionality is designed to behave.
+          Documenting the <strong>Expected Result</strong> is the central operational mandate of the Check Case architecture. While an issue report documents an expected result merely to highlight an isolated defect, a Check Case uses it to establish the definitive <strong>Product Truth</strong>. It provides an empirical standard that allows developers, release managers, and automation engineers to understand how the system is designed to behave under explicit conditions.
         </p>
 
         <p>
-          Clear expectations act as the application's manual. They remove assumptions and
-          provide a precise checkpoint for functionality. When the product behavior is
-          undocumented or unclear, the POT uses the Expected Result to establish a
-          baseline, allowing subject-matter experts to refine and confirm the "Source of Truth."
+          Clear expectations serve as the executable specification of the software. They remove assumptions and establish an objective boundary for functionality. When application behavior is undocumented or contradictory, the Expected Result establishes an authoritative baseline, requiring engineering stakeholders to confirm or refine the verified source of truth.
         </p>
 
         <p>
-          Without a well-defined expected result, the team is forced to guess what "correct"
-          looks like. This leads to subjective testing and inconsistent automation.
-          Clear, testable expectations ensure that the product is always measured against
-          a stable, observable outcome.
-        </p>
-
-        <p>
-          In short: the <strong>Expected Result</strong> is the yardstick of functionality.
-          It must be concise, specific, and measurable, serving as the definitive record
-          of the product's intended state.
+          Without unambiguous expected outcomes, delivery teams guess at operational correctness. This leads to subjective verification and flaky automation suites. High-precision expected results guarantee that software behavior is continuously evaluated against stable, observable outcomes.
         </p>
       </CourseContent>
 
       <CourseContent
-        heading="Why Expected Results Matter"
         id="why-expected-results-matter"
-      >
-        <section>
-          <h3>Benefits of Defining the Product Truth</h3>
-          <ul>
-            <li>
-              <strong>Establishes the Standard:</strong> Define exactly how a
-              feature functions, team jargons.
-            </li>
-            <li>
-              <strong>Eliminates Ambiguity:</strong> Remove the "I think it works like this"
-              conversations between Dev and QA.
-            </li>
-            <li>
-              <strong>Blueprints for Automation:</strong> Provide the exact assertion
-              logic needed for automated check scripts.
-            </li>
-            <li>
-              <strong>Refines Product Knowledge:</strong> Force the team to
-              confront and resolve unclear logic during the documentation phase.
-            </li>
-            <li>
-              <strong>Accelerates Onboarding:</strong> Allow new team members
-              to learn the product by reading the "Source of Truth" rather than
-              guessing.
-            </li>
-            <li>
-              <strong>Durable Reference:</strong> Create a historical record of
-              functionality that survives team rotations and project shifts.
-            </li>
-          </ul>
-
-          <Callout type="note" title="Inline Expected Results ✍️" compact>
-            In modern Check Case design, we often use inline checkpoints to show progress.
-            Example: <strong>Click <strong>Login</strong> =&gt; Dashboard loads;
-              Username displays in header</strong>.
-          </Callout>
-        </section>
-      </CourseContent>
-
-      <CourseContent
-        colorClass="drawback"
-        heading="Common Pitfalls in Documenting Expectations"
-        id="drawbacks-expected-results"
-      >
-        <section aria-labelledby="drawbacks-expected-results">
-          <p>
-            Avoid vague or subjective language. If the result isn't observable,
-            it isn't a "Truth." Here are weak statements versus POT standards.
-          </p>
-
-          <ul>
-            <li>
-              <strong>“Functions as expected”</strong>
-              <ul>
-                <li>
-                  <strong className="anno-red">Why it’s weak:</strong> It defines
-                  nothing. "Expected" is subjective and changes between people.
-                </li>
-                <li>
-                  <strong className="anno-green">POT Truth:</strong> “After login,
-                  the dashboard displays the User Profile, Account Balance, and
-                  recent transaction history.”
-                </li>
-              </ul>
-            </li>
-
-            <li>
-              <strong>“Page loads”</strong>
-              <ul>
-                <li>
-                  <strong className="anno-red">Why it’s weak:</strong> A blank page
-                  technically "loads." It lacks content and performance criteria.
-                </li>
-                <li>
-                  <strong className="anno-green">POT Truth:</strong> “The Reports
-                  page renders within 2 seconds, displaying the Date Range filter
-                  and the Results table.”
-                </li>
-              </ul>
-            </li>
-
-            <li>
-              <strong>“Search works”</strong>
-              <ul>
-                <li>
-                  <strong className="anno-red">Why it’s weak:</strong> Does it
-                  work for partial matches? Is it case-sensitive?
-                </li>
-                <li>
-                  <strong className="anno-green">POT Truth:</strong> “Searching for
-                  'Invoice' returns all records where the title contains the
-                  string, with the term highlighted in bold.”
-                </li>
-              </ul>
-            </li>
-
-            <li>
-              <strong>“Notification is sent”</strong>
-              <ul>
-                <li>
-                  <strong className="anno-red">Why it’s weak:</strong> Missing
-                  the channel, the timing, and the content.
-                </li>
-                <li>
-                  <strong className="anno-green">POT Truth:</strong> “A push
-                  notification 'Payment Received' is delivered to the mobile app
-                  within 60 seconds of the transaction.”
-                </li>
-              </ul>
-            </li>
-          </ul>
-        </section>
-      </CourseContent>
-
-      <CourseContent
-        colorClass="course-color"
-        heading="Recommended Examples of Expected Results"
-        id="expected-results-examples"
-      >
-        <section>
-          <p>
-            In a Check Case, we describe the <strong>Product Truth</strong> using a "Type First"
-            approach. This prepares the executor (or the automation script) for the nature of
-            the element before they identify its label.
-          </p>
-
-          <ol>
-            <li>
-              Lands on <em>URL Path</em> = <strong>/payment-portal</strong>.
-            </li>
-            <li>
-              The <em>Document title</em> = <strong>Payment Portal</strong>.
-            </li>
-            <li>
-              The <em>Heading</em> reads <strong>Payments</strong>.
-            </li>
-            <li>
-              The <em>button</em> <strong> Submit</strong> is inactive / not clickable.
-            </li>
-            <li>
-              The <em>button</em> <strong> Submit</strong> is active.
-            </li>
-            <li>
-              The <em>radio buttons</em> <strong>Email</strong> and <strong>SMS</strong> are selectable.
-            </li>
-            <li>
-              Below the <em>input field</em>, an error message displays in RED: <strong>"Field is required"</strong>.
-            </li>
-            <li>
-              The <em>button</em> reads <strong>Confirm Purchase</strong>.
-            </li>
-            <li>
-              The <em>link</em> <strong>Continue</strong> appears below the <strong>Terms and Conditions</strong> section.
-            </li>
-            <li>
-              The <em>page content</em> renders with <strong>UTF-8</strong> characters correctly.
-            </li>
-            <li>
-              The <em>Search results</em> display sorted by <strong>Newest First</strong> by default.
-            </li>
-            <li>
-              The <em>application window</em> displays no vertical scroll bar on a 1920x1080 resolution.
-            </li>
-            <li>
-              The <em>Database record</em> exists for the submitted entry.
-            </li>
-            <li>
-              A <em>confirmation banner</em> reads <strong>"Settings Updated"</strong> for 3 seconds then fades out.
-            </li>
-            <li>
-              The <em>URL</em> begins with the secure <strong>https://</strong> protocol.
-            </li>
-            <li>
-              The <em>File download</em> initiates with the name <strong>Report_Export.csv</strong>.
-            </li>
-            <li>
-              The <em>Dashboard header</em> displays the current date in <strong>MM/DD/YYYY</strong> format.
-            </li>
-          </ol>
-
-
-
-          <Callout
-            type="info"
-            title="The 'Type First' Logic"
-            compact
-            listItems={[
-              "Type Identifiers: Always lead with the element type (e.g., button, link, field).",
-              "Visual Cues: Mention colors or states (e.g., RED, active, disabled) when they define the truth.",
-              "Precision: Use exact strings found in the UI inside <strong>tags</strong>.",
-              "Placement: Use relative positions (e.g., 'below the section') to guide the eye."
-            ]}
-          />
-        </section>
-      </CourseContent>
-
-      <CourseContent
-        colorClass="course-color"
-        heading="🔑 Conclusion"
-        id="expected-result-conclusion"
+        heading="Benefits of Defining Product Truth"
+        headingLevel="h3"
+        colorClass="lite-blue"
       >
         <p>
-          In the POT framework, the Expected Result is not a guess  it is the documented reality of the product. By providing specific, measurable, and observable outcomes, you create a durable "Source of Truth" that stabilizes the product's functionality for the entire team.
+          Codifying observable outcomes across the functional hierarchy delivers systemic advantages:
+        </p>
+        <ul>
+          <li>
+            <strong>Establishes the Standard:</strong> Defines exactly how a feature operates, eliminating speculative team debates.
+          </li>
+          <li>
+            <strong>Eliminates Ambiguity:</strong> Replaces conversational assumptions between development and test practitioners with empirical proof.
+          </li>
+          <li>
+            <strong>Provides Blueprints for Automation:</strong> Formulates the exact assertion criteria and locators required for automated Playwright test scripts.
+          </li>
+          <li>
+            <strong>Refines Architectural Knowledge:</strong> Forces engineering teams to confront unhandled edge conditions and contradictory business rules during active exploration.
+          </li>
+          <li>
+            <strong>Accelerates Team Onboarding:</strong> Enables new engineers to understand system behavior by auditing documented truth rather than deciphering tribal folklore.
+          </li>
+          <li>
+            <strong>Preserves Historical System Integrity:</strong> Produces a durable operational record of functionality that survives team turnover, platform migrations, and sprint cycles.
+          </li>
+        </ul>
+
+        <Callout type="note" title="Inline Expected Results">
+          Check Case architecture requires inline checkpoints to demonstrate cause and effect.
+          <br />
+          <em>Example:</em> <strong>Click button Login =&gt; Dashboard loads; Header UserBadge displays active username.</strong>
+        </Callout>
+      </CourseContent>
+
+      <CourseContent
+        id="drawbacks-expected-results"
+        heading="Common Pitfalls in Documenting Expectations"
+        headingLevel="h3"
+        colorClass="lite-blue-r"
+        imagePosition="right"
+      >
+        <p>
+          Subjective or passive language undermines verification. If an outcome cannot be observed and evaluated by an independent third party, it cannot function as product truth:
+        </p>
+
+        <ul>
+          <li>
+            <strong>&ldquo;Functions as expected&rdquo;</strong>
+            <ul>
+              <li>
+                <strong className="anno-red">Why it fails:</strong> Defines zero measurable criteria. Expectations vary across individuals.
+              </li>
+              <li>
+                <strong className="anno-green">POT Standard:</strong> &ldquo;Dashboard renders the User Profile card, Account Balance widget, and the latest 10 ledger entries.&rdquo;
+              </li>
+            </ul>
+          </li>
+
+          <li>
+            <strong>&ldquo;Page loads&rdquo;</strong>
+            <ul>
+              <li>
+                <strong className="anno-red">Why it fails:</strong> A blank white canvas with a broken bundle technically loads. It lacks layout, data, and performance criteria.
+              </li>
+              <li>
+                <strong className="anno-green">POT Standard:</strong> &ldquo;Reports view mounts within 2 seconds, displaying the Date Range dropdown and the Transactions data grid.&rdquo;
+              </li>
+            </ul>
+          </li>
+
+          <li>
+            <strong>&ldquo;Search works&rdquo;</strong>
+            <ul>
+              <li>
+                <strong className="anno-red">Why it fails:</strong> Fails to define match parameters, case sensitivity, pagination, or blank state handling.
+              </li>
+              <li>
+                <strong className="anno-green">POT Standard:</strong> &ldquo;Searching for &apos;Invoice&apos; returns matching records with target substrings highlighted in bold; non-matching records are excluded.&rdquo;
+              </li>
+            </ul>
+          </li>
+
+          <li>
+            <strong>&ldquo;Notification is sent&rdquo;</strong>
+            <ul>
+              <li>
+                <strong className="anno-red">Why it fails:</strong> Omits the transport channel, payload structure, delivery SLA, and target recipient.
+              </li>
+              <li>
+                <strong className="anno-green">POT Standard:</strong> &ldquo;Push notification &apos;Payment Received&apos; delivers to the registered device within 60 seconds of invoice payment.&rdquo;
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </CourseContent>
+
+      <CourseContent
+        id="expected-results-examples"
+        heading="Recommended Examples of Observable Truth"
+        headingLevel="h3"
+        colorClass="lite-blue"
+      >
+        <p>
+          In the POT framework, system truth is declared using <strong>Type-First</strong> nomenclature. Specifying the component type prepares the executor or automated script for the locator structure before identifying the element label:
+        </p>
+
+        <ol>
+          <li>Lands on <em>URL Path</em> = <strong>/payment-portal</strong>.</li>
+          <li>Document title displays <strong>Payment Portal</strong>.</li>
+          <li>Heading level 1 displays <strong>Payments</strong>.</li>
+          <li>The <em>button</em> <strong>Submit</strong> is disabled / inactive.</li>
+          <li>The <em>button</em> <strong>Submit</strong> is enabled / active.</li>
+          <li>The <em>radio buttons</em> <strong>Email</strong> and <strong>SMS</strong> are selectable.</li>
+          <li>Below the input field, validation text renders in red: <strong>&ldquo;Field is required&rdquo;</strong>.</li>
+          <li>The <em>button</em> label reads <strong>Confirm Purchase</strong>.</li>
+          <li>The <em>link</em> <strong>Continue</strong> appears below the <strong>Terms and Conditions</strong> container.</li>
+          <li>Page body renders UTF-8 characters without encoding artifacts.</li>
+          <li>Search grid records render sorted by <strong>Newest First</strong> by default.</li>
+          <li>Viewport presents no horizontal scrollbars at 1920x1080 resolution.</li>
+          <li>Database table <code>orders</code> contains a newly committed record with <code>status = &apos;processed&apos;</code>.</li>
+          <li>Confirmation banner displays <strong>&ldquo;Settings Updated&rdquo;</strong> for 3 seconds before unmounting.</li>
+          <li>Current session URL enforces the secure <strong>https://</strong> protocol.</li>
+          <li>File stream triggers a download named <strong>Report_Export.csv</strong>.</li>
+          <li>Dashboard header displays the current system timestamp in <strong>MM/DD/YYYY</strong> format.</li>
+        </ol>
+
+        <Callout type="info" title="The 'Type-First' Specification Rules">
+          <ul>
+            <li><strong>Type Identifiers:</strong> Always lead with the structural control type (e.g., <code>button</code>, <code>link</code>, <code>field</code>, <code>modal</code>).</li>
+            <li><strong>State & Visual Indicators:</strong> Declare functional visual states (e.g., active, disabled, hidden) whenever they define behavioral truth.</li>
+            <li><strong>Literal String Matching:</strong> Wrap literal UI strings in bold tags to distinguish displayed labels from descriptive text.</li>
+            <li><strong>Relative Spatial Anchors:</strong> Reference spatial coordinates (e.g., &ldquo;below the Terms container&rdquo;) to remove DOM scanning ambiguity.</li>
+          </ul>
+        </Callout>
+
+        <p>
+          In modern software systems, the Expected Result is not a guess—it is the documented reality of the software build. Providing concise, measurable, and observable outcomes transforms the Check Case into an immortal operational blueprint.
         </p>
       </CourseContent>
 
       <PrsnUttar
-        heading="Expected Results"
         id="qa-expected-results"
-        qaPairs={[
-          {
-            question: "What is the primary goal of an Expected Result in a Check Case?",
-            answer:
-              "The goal is to document the 'Product Truth.' It provides a stable, measurable standard for how functionality actually behaves, serving as a reference for the entire team."
-          },
-          {
-            question: "How does this differ from just 'testing a requirement'?",
-            answer:
-              "Testing a requirement is reactive and often limited by the original ticket. Documenting functionality is proactiveit captures the current state of the product, including nuances that may not have been in the original requirement."
-          },
-          {
-            question: "Why should I avoid vague phrases like 'works as intended'?",
-            answer:
-              "Subjectivity is the enemy of quality. What is 'intended' by one person might be a bug to another. Precise descriptions remove this ambiguity."
-          },
-          {
-            question: "Where is the best place to put the Expected Result?",
-            answer:
-              "It should be clearly linked to the Action Step. Using inline checkpoints (=>) is excellent for workflow state, while a final Expected Result defines the ultimate success of the check."
-          },
-          {
-            question: "How do Expected Results help Automation Engineers?",
-            answer:
-              "They provide the exact assertion logic. An engineer knows exactly what text to look for or what DB state to verify without needing to ask the POT for clarification."
-          }
-        ]}
+        heading="Expected Results: Action Steps"
+        qaPairs={qaPairs}
       />
     </>
   );

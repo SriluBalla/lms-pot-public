@@ -1,180 +1,323 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import Heading from "@/components/Course/Heading";
-import HeroTable from "@/components/Course/Table";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
+import Heading from "@components/Course/Heading";
+import CourseContent from "@components/Course/CourseContent";
+import Table from "@components/Course/Table";
+import Callout from "@components/Course/Callout";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 function NavigationSteps() {
-    return (
+  const comparisonHeaders = [
+    "Feature",
+    "POT Standard (Empirical Contract)",
+    "Intent Trap (Speculative Noise)",
+  ];
+  const comparisonAccessors = ["feature", "do", "dont"];
+  const comparisonRows = [
+    {
+      feature: "Hierarchy",
+      do: "Isolate navigation as lightweight routing movement.",
+      dont: "Mix environmental navigation clicks with core functional actions.",
+    },
+    {
+      feature: "Syntax",
+      do: "Use breadcrumb landmarks (Menu > Submenu) for scannability.",
+      dont: "Write narrative directions (e.g., 'Go to the profile area').",
+    },
+    {
+      feature: "Verification",
+      do: "End the path with an Integrated Result (=>) asserting the landing state.",
+      dont: "Assume the destination view mounted correctly without an explicit assertion.",
+    },
+    {
+      feature: "Data Decoupling",
+      do: "Reference Master Data sheets for environment URLs and personas.",
+      dont: "Hardcode staging URLs, hostnames, or credentials directly into steps.",
+    },
+    {
+      feature: "Failure Triage",
+      do: "Flag navigation breakdowns as Blocked (environmental/routing failure).",
+      dont: "Fail the functional feature when access paths are broken.",
+    },
+  ];
+
+  const exampleHeaders = [
+    "Navigation Path (Atomic Movement)",
+    "Landing Verification (Observable Truth)",
+  ];
+  const exampleAccessors = ["path", "landing"];
+  const exampleRows = [
+    {
+      path: (
         <>
-            <Heading
-                heading="Navigation: The Validated Path"
-                headingLevel="h1"
-                id="nav-steps-head"
-           / >
-
-
-            <CourseContent
-                imageSrc={`images/lms/checkcase/steps/NavSteps.png`}
-                imageAlt="Why navigation is written differently in check cases"
-                heading="Why Navigation is Written Differently" 
-                id="nav-philosophy">
-                <p className="lead-text">
-                    Navigation is the bridge to the <strong>Product Truth</strong>. In the POT architecture,
-                    we separate the <em>movement</em> (the path) from the <em>action</em> (the contract)
-                    to ensure speed, clarity, and precise failure reporting.
-                </p>
-                <p>
-                    Traditional testing often creates "Step Bloat" by treating every click as a critical test point.
-                    The POT approach treats navigation as <strong>setup noise</strong>essential movement that
-                    needs validation but shouldn't distract from the core functional logic.
-                </p>
-
-                <section className="grid-2">
-                    <div>
-                        <h4>The Strategy of 'Blocked' vs. 'Failed'</h4>
-                        <ul>
-                            <li><strong>Blocked:</strong> If navigation fails, the environment or path is unstable. The feature itself hasn't failed; we simply couldn't reach it.</li>
-                            <li><strong>Failed:</strong> If an Action step fails, the functional logic of the featurethe Product Truthis broken.</li>
-                        </ul>
-                    </div>
-                </section>
-            </CourseContent>
-
-            <HeroTable
-                heading="Navigation Dos and Don'ts"
-                id="nav-dos-donts"
-                colorClass="lite-blue-r"
-                headers={["Feature", "✅ Do (The POT Standard)", "❌ Don't (The Intent Trap)"]}
-                accessors={["feature", "do", "dont"]}
-                rows={[
-                    {
-                        feature: "Hierarchy",
-                        do: "Identify navigation as setup/background movement.",
-                        dont: "Mix simple clicks with critical functional actions.",
-                    },
-                    {
-                        feature: "Syntax",
-                        do: "Use Breadcrumbs (Menu > Sub-menu) for speed.",
-                        dont: "Use vague directions ('Go to the profile area').",
-                    },
-                    {
-                        feature: "Verification",
-                        do: "Include an Integrated Result (=>) for the landing.",
-                        dont: "Assume the page loaded without a visual check.",
-                    },
-                    {
-                        feature: "Data",
-                        do: "Reference Master Data for URLs and Logins.",
-                        dont: "Hardcode environment-specific URLs in the path.",
-                    },
-                ]}
-            />
-
-            <CourseContent
-                colorClass="course-color"
-                heading="10 Examples: The Validated Path"
-                id="nav-examples"
-            >
-                <p>
-                    Regardless of your chosen format, every navigation path must end with a
-                    <strong> verification of the Test Point</strong> using the <code>=&gt;</code> symbol.
-                </p>
-
-                <Callout type="tip" title="The Landing Rule" compact>
-                    A navigation sequence is incomplete until you verify the landing. Always end your path
-                    with a result (<strong>=&gt;</strong>) that confirms the application is in the correct
-                    state to begin the <strong>Action Steps</strong>.
-                </Callout>
-            </CourseContent>
-
-
-            <HeroTable
-                heading="10 Examples: Navigation Paths with Landings"
-                id="nav-examples-table"
-                colorClass="course-color"
-                headers={["#", "Navigation Path (The Movement)", "Landing Verification (The Result)"]}
-                accessors={["id", "path", "landing"]}
-                rows={[
-                    {
-                        id: (1),
-                        path: (<>Login as <strong>Admin</strong> &gt; <strong>Sidebar</strong> &gt; <strong>Users</strong> &gt;<strong>User List</strong></>),
-                        landing: (<>Page loads; <strong>Search</strong> field and <strong>User Table</strong> are visible.</>),
-                    },
-                    {
-                        id: (2),
-                        path: (<>From <strong>Dashboard</strong> &gt; <strong>Account Settings</strong> &gt; <strong>Billing & Invoices</strong></>),
-                        landing: (<>Page loads; <strong>Current Plan</strong> details render; <strong>Edit Billing</strong> button is active.</>),
-                    },
-                    {
-                        id: (3),
-                        path: (<>Navigate to <strong>Control Panel</strong> &gt; <strong>Security</strong> &gt; <strong>Role Permissions</strong></>),
-                        landing: (<>Page loads; <strong>Permission Matrix</strong> loads for the <strong>Super Admin</strong> role.</>),
-                    },
-                    {
-                        id: (4),
-                        path: (<>From <strong>Home</strong> &gt; <strong>Categories</strong> &gt; <strong>Electronics</strong> &gt; <strong>Laptops</strong></>),
-                        landing: (<>Page loads; <strong>Filter Sidebar</strong> appears; <strong>Results count</strong> &gt; 0.</>),
-                    },
-                    {
-                        id: (5),
-                        path: (<>Login as <strong>Employee</strong> &gt; <strong>Time Off</strong> &gt; <strong>Request History</strong></>),
-                        landing: (<>Page loads; <strong>Leave Balance</strong> widget displays current accruals.</>),
-                    },
-                    {
-                        id: (6),
-                        path: (<>Navigate to <strong>Developer Tools</strong> &gt; <strong>Webhooks</strong> &gt; <strong>Outgoing Logs</strong></>),
-                        landing: (<>Page loads; <strong>Success/Failure Log</strong> table renders within 2 seconds.</>),
-                    },
-                    {
-                        id: (7),
-                        path: (<>From <strong>Workspaces</strong> &gt; Select <strong>Project: Phoenix</strong> &gt; <strong>Sprint Board</strong></>),
-                        landing: (<>Page loads; <strong>Kanban Columns</strong> (To Do, Doing, Done) are visible.</>),
-                    },
-                    {
-                        id: (8),
-                        path: (<>Navigate to <strong>Support Desk</strong> &gt; <strong>Open Tickets</strong> &gt; <strong>Priority: High</strong></>),
-                        landing: (<>Page loads; List filters to show only <strong>Urgent</strong> status records.</>),
-                    },
-                    {
-                        id: (9),
-                        path: (<>From <strong>Warehouse</strong> &gt; <strong>Stock Levels</strong> &gt; <strong>Low Stock Alert</strong></>),
-                        landing: (<>Page loads; <strong>SKU List</strong> renders with items highlighted in <strong>Yellow</strong>.</>),
-                    },
-                    {
-                        id: (10),
-                        path: (<>Login as <strong>Developer</strong> &gt; <strong>Profile</strong> &gt; <strong>API Access</strong> &gt; <strong>Tokens</strong></>),
-                        landing: (<>Page loads; <strong>Generate New Token</strong> modal is accessible.</>),
-                    },
-
-                ]}
-            />
-
-            <PrsnUttar
-                heading="Navigation FAQ"
-                id="qa-navigation-steps"
-                qaPairs={[
-                    {
-                        question: "Why differentiate between Navigation and Action steps?",
-                        answer: "It creates a functional hierarchy. Navigation is the 'how to get there' (setup), while Actions are the 'what we are checking' (contract). This helps automation engineers separate Page Objects from Assertions."
-                    },
-                    {
-                        question: "What is the 'Blocked' vs. 'Failed' distinction?",
-                        answer: "If you cannot reach the feature, the test is 'Blocked' (Environment/Path issue). If you reach the feature but it behaves incorrectly, the test is 'Failed' (Logic/Truth issue)."
-                    },
-                    {
-                        question: "How much detail should a breadcrumb include?",
-                        answer: "Provide a clear 'Functional Address' (e.g., Settings > Users > Permissions). Avoid describing mouse movements like 'Hover' or 'Scroll'focus on the landmarks found in the UI."
-                    },
-                    {
-                        question: "Should I include login steps in every check?",
-                        answer: "Yes, if the login is part of the navigation path. If you follow Path Optimization (Order of Execution), you can assume the session is active from the previous check. Otherwise, start with the specific Role needed to reach the Test Point."
-                    }
-                ]}
-            />
+          Login as <strong>Admin</strong> &gt; <strong>Sidebar</strong> &gt;{" "}
+          <strong>Users</strong> &gt; <strong>User List</strong>
         </>
-    );
+      ),
+      landing: (
+        <>
+          View mounts; <em>field</em> <strong>Search</strong> and <em>table</em>{" "}
+          <strong>User List</strong> are visible.
+        </>
+      ),
+    },
+    {
+      path: (
+        <>
+          From <strong>Dashboard</strong> &gt; <strong>Account Settings</strong>{" "}
+          &gt; <strong>Billing &amp; Invoices</strong>
+        </>
+      ),
+      landing: (
+        <>
+          View mounts; <em>panel</em> <strong>Current Plan</strong> renders;{" "}
+          <em>button</em> <strong>Edit Billing</strong> is active.
+        </>
+      ),
+    },
+    {
+      path: (
+        <>
+          Navigate to <strong>Control Panel</strong> &gt;{" "}
+          <strong>Security</strong> &gt; <strong>Role Permissions</strong>
+        </>
+      ),
+      landing: (
+        <>
+          View mounts; <em>grid</em> <strong>Permission Matrix</strong> renders
+          for persona <strong>Super Admin</strong>.
+        </>
+      ),
+    },
+    {
+      path: (
+        <>
+          From <strong>Home</strong> &gt; <strong>Categories</strong> &gt;{" "}
+          <strong>Electronics</strong> &gt; <strong>Laptops</strong>
+        </>
+      ),
+      landing: (
+        <>
+          Catalog mounts; <em>sidebar</em> <strong>Filter</strong> renders;{" "}
+          <em>badge</em> <strong>Results Count</strong> displays a value &gt; 0.
+        </>
+      ),
+    },
+    {
+      path: (
+        <>
+          Login as <strong>Employee</strong> &gt; <strong>Time Off</strong> &gt;{" "}
+          <strong>Request History</strong>
+        </>
+      ),
+      landing: (
+        <>
+          View mounts; <em>widget</em> <strong>Leave Balance</strong> renders
+          accrual totals.
+        </>
+      ),
+    },
+    {
+      path: (
+        <>
+          Navigate to <strong>Developer Tools</strong> &gt;{" "}
+          <strong>Webhooks</strong> &gt; <strong>Outgoing Logs</strong>
+        </>
+      ),
+      landing: (
+        <>
+          View mounts; <em>table</em> <strong>Log History</strong> displays
+          HTTP status records.
+        </>
+      ),
+    },
+    {
+      path: (
+        <>
+          From <strong>Workspaces</strong> &gt; Select{" "}
+          <strong>Project: Phoenix</strong> &gt; <strong>Sprint Board</strong>
+        </>
+      ),
+      landing: (
+        <>
+          Board mounts; <em>columns</em> <strong>To Do</strong>,{" "}
+          <strong>In Progress</strong>, and <strong>Done</strong> render.
+        </>
+      ),
+    },
+    {
+      path: (
+        <>
+          Navigate to <strong>Support Desk</strong> &gt;{" "}
+          <strong>Open Tickets</strong> &gt; <strong>Priority: High</strong>
+        </>
+      ),
+      landing: (
+        <>
+          Queue mounts; ticket table filters to records with <em>tag</em>{" "}
+          <strong>Urgent</strong>.
+        </>
+      ),
+    },
+    {
+      path: (
+        <>
+          From <strong>Warehouse</strong> &gt; <strong>Stock Levels</strong>{" "}
+          &gt; <strong>Low Stock Alert</strong>
+        </>
+      ),
+      landing: (
+        <>
+          View mounts; <em>table</em> <strong>SKU Inventory</strong> renders
+          with warning highlight styles.
+        </>
+      ),
+    },
+    {
+      path: (
+        <>
+          Login as <strong>Developer</strong> &gt; <strong>Profile</strong> &gt;{" "}
+          <strong>API Access</strong> &gt; <strong>Tokens</strong>
+        </>
+      ),
+      landing: (
+        <>
+          View mounts; <em>modal trigger</em>{" "}
+          <strong>Generate New Token</strong> is visible and enabled.
+        </>
+      ),
+    },
+  ];
+
+  const qaPairs = [
+    {
+      question:
+        "What is the operational purpose of separating Navigation from Action steps?",
+      answer:
+        "Navigation represents setup movement used to position the executor at the target test point. Action steps form the atomic core where feature logic is exercised and multi-tier system assertions occur. Separating them prevents step bloat and maps directly to Page Object setups versus assertions in Playwright.",
+    },
+    {
+      question:
+        "How does the 'Blocked' versus 'Failed' distinction improve triage efficiency?",
+      answer:
+        "If navigation cannot complete due to a routing break, broken menu item, or unreachable lower environment, the check status is Blocked. If the executor arrives at the target view and the business logic misbehaves, the check status is Failed. This prevents infrastructure instability from being misreported as product defects.",
+    },
+    {
+      question:
+        "How granular should navigation breadcrumbs be?",
+      answer:
+        "Breadcrumbs identify structural landmarks (e.g., Settings > Users > Permissions). Narrative mechanics such as hover delays, drawer expansions, and scroll coordinates are omitted unless the navigation component itself is the functional target under check.",
+    },
+    {
+      question:
+        "Must every Check Case begin with explicit authentication and login steps?",
+      answer:
+        "No. Check Cases leverage Path Optimization where yesterday's pass forms today's setup. When checks execute in sequence, authenticated session states are assumed. If a check executes in isolation, the navigation line declares the required persona reference from the decoupled Master Data sheet.",
+    },
+    {
+      question:
+        "Why must navigation sequences enforce the Landing Rule?",
+      answer:
+        "A path without a landing assertion leaves the initial execution state unverified. Ending the breadcrumb path with an Integrated Result (=>) confirms that the application mounted the expected DOM view before any atomic action steps begin.",
+    },
+  ];
+
+  return (
+    <>
+      <Heading
+        heading="Navigation: The Validated Path"
+        headingLevel="h2"
+        id="nav-steps-head"
+      />
+
+      <CourseContent
+        imageSrc="images/lms/checkcase/steps/NavSteps.png"
+        imageAlt="Separation of navigation routing and functional action steps"
+        imagePosition="right"
+        heading="Separating Path Routing from Functional Logic"
+        headingLevel="h3"
+        colorClass="lite-blue-r"
+        id="nav-philosophy"
+      >
+        <p>
+          Navigation provides the stable bridge to the{" "}
+          <strong>Product Truth</strong>. In the POT architecture, movement
+          through the application is decoupled from the functional contract.
+          Treating routine clicks as test points inflates documentation and
+          obscures failure causes.
+        </p>
+        <p>
+          Navigation steps are structured as lightweight breadcrumbs. They
+          establish the prerequisite interface state without cluttering the
+          atomic verification steps that follow.
+        </p>
+
+        <section className="grid-2">
+          <div>
+            <h4>Failure Classification: Blocked vs. Failed</h4>
+            <ul>
+              <li>
+                <strong>Blocked:</strong> If navigation cannot reach the
+                destination, the environment, routing layer, or gateway is
+                unstable. The feature under evaluation is unreachable, not
+                necessarily defective.
+              </li>
+              <li>
+                <strong>Failed:</strong> If the destination is reached and an
+                Action step produces an incorrect state delta across the UI,
+                API, or database, the functional contract is broken.
+              </li>
+            </ul>
+          </div>
+        </section>
+      </CourseContent>
+
+      <Table
+        heading="Navigation Standards: Empirical vs. Speculative"
+        headingLevel="h3"
+        id="nav-dos-donts"
+        colorClass="lite-blue"
+        headers={comparisonHeaders}
+        accessors={comparisonAccessors}
+        rows={comparisonRows}
+      />
+
+      <CourseContent
+        colorClass="lite-blue-r"
+        imagePosition="right"
+        heading="The Landing Verification Standard"
+        headingLevel="h3"
+        id="nav-examples"
+      >
+        <p>
+          Navigation paths must terminate with an explicit verification of the
+          destination boundary using the <code>=&gt;</code> symbol.
+        </p>
+
+        <Callout type="tip" title="The Landing Rule" compact>
+          A navigation sequence is incomplete until the landing view is
+          asserted. Terminating the breadcrumb with an observable result (
+          <strong>=&gt;</strong>) guarantees that the interface is stable before
+          initiating atomic Action Steps.
+        </Callout>
+      </CourseContent>
+
+      <Table
+        heading="Navigation Paths with Verified Landings"
+        headingLevel="h3"
+        id="nav-examples-table"
+        colorClass="course-color"
+        headers={exampleHeaders}
+        accessors={exampleAccessors}
+        rows={exampleRows}
+      />
+
+      <PrsnUttar
+        heading="Navigation Steps Master Inquiries"
+        id="qa-navigation-steps"
+        qaPairs={qaPairs}
+      />
+    </>
+  );
 }
 
 export default memo(NavigationSteps);
