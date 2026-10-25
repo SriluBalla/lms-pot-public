@@ -1,172 +1,198 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import HeroHeading from "@/components/Course/Heading";
-import HeroTable from "@/components/Course/Table";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
-
-const BASE = import.meta.env.BASE_URL;
+import Heading from "@components/Course/Heading";
+import CourseContent from "@components/Course/CourseContent";
+import Table from "@components/Course/Table";
+import Callout from "@components/Course/Callout";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 function OrderOfExecution() {
-    return (
-        <>
-            
-            <HeroHeading
-                heading="The Order of Execution"
-                headingLevel="h1"
-                id="order-of-execution-head"
-            />
+  const sortingStrategyRows = [
+    {
+      dos: "Mirror the chronological user journey (e.g., Register > Login > Profile).",
+      avoids: "Default alphabetical sorting, which fragments linked functional domains.",
+    },
+    {
+      dos: "Use hierarchical numbered prefixes (001, 002) for deterministic sequencing.",
+      avoids: "Placing teardown, archive, or delete actions before usage and mutation flows.",
+    },
+    {
+      dos: "Sequence by state dependency: construct data once, then exercise dependent features.",
+      avoids: "Hardcoding ephemeral environment hostnames or credentials into the functional sequence.",
+    },
+    {
+      dos: "Group sequentially by functional module to preserve contextual execution momentum.",
+      avoids: "Scattering check cases across random sprint buckets, forcing constant context switching.",
+    },
+  ];
 
-            <CourseContent
-                imageSrc={`images/lms/checkcase/elements/OrderOfExecution.png`}
-                imageAlt="Order of Execution"
-                heading="The Strategy of Path Optimization"
-                id="sorting-strategy-head"
-            >
-                <p>
-                    In a <strong>Product Owner in Test</strong> framework, the Order of Execution is not an administrative suggestionit is a <strong>Core Element</strong>. It transforms a collection of isolated checks into a <strong>Functional Journey</strong>. By defining the sequence, you ensure the application moves through its lifecycle logically, where the success of one check establishes the <strong>Product Truth</strong> for the next.
-                </p>
-                <p>
-                    This strategy is known as <strong>Path Optimization</strong>. The goal is to mirror actual user behavior, maximizing coverage while eliminating "Test Bloat" by leveraging existing states rather than re-verifying redundant setups.
-                </p>
-            </CourseContent>
+  const sortingWorkaroundRows = [
+    {
+      alt: "The Centralized Wiki / Map",
+      how: "Maintain an authoritative execution matrix in Confluence or Notion; use test tracking tools solely for status recording.",
+    },
+    {
+      alt: "Hierarchical Numbered Addresses",
+      how: "Structure titles using decimal indices (e.g., Module: 01.10) to permit inline insertions without massive renumbering.",
+    },
+    {
+      alt: "Product Data Sheet Chaining",
+      how: "The Product Data Sheet explicitly catalogs check cases in sequence alongside their state transitions and data artifacts.",
+    },
+  ];
 
-            <CourseContent
-                heading="The Purpose: Creating a Functional Narrative"
-                headingLevel="h3"
-                id="functional-narrative"
-            >
-                <p>
-                    Organizing Check Cases chronologically creates a "Functional Narrative" with two major benefits:
-                </p>
+  const qaPairs = [
+    {
+      question: "Why is the Order of Execution classified as a mandatory Core Element rather than a clerical detail?",
+      answer:
+        "Order establishes the application's runtime state machine. Executing checks in a disconnected sequence forces teams to run costly, repetitive setup steps before every check. Sequencing cases along natural customer journeys turns yesterday's verified pass into today's setup, maintaining transactional data continuity across the entire suite.",
+    },
+    {
+      question: "How does chronological ordering accelerate Playwright test automation suites?",
+      answer:
+        "Automated scripts that mirror realistic user journeys eliminate redundant browser restarts, logins, and synthetic database resets. Upstream checks verify and generate persistent data records that downstream tests immediately consume, dramatically reducing test execution runtime in CI/CD pipelines.",
+    },
+    {
+      question: "What is the recommended fallback when a test tracking tool only supports alphabetical sorting?",
+      answer:
+        "Pad titles with numerical prefixes (e.g., 010_Auth, 020_Dashboard, 030_Billing). Using increments of ten permits inserting new edge cases between established checks without requiring a complete overhaul of the suite's naming structure.",
+    },
+    {
+      question: "How does execution sequencing protect the Product Data Sheet from data rot?",
+      answer:
+        "Sequencing documents exactly when records, tokens, and entities are generated, modified, and purged. The Data Sheet mirrors this progression, ensuring that dependent checks consume verified, fresh entity IDs rather than stale, hardcoded mock records.",
+    },
+    {
+      question: "If checks are sequenced chronologically, doesn't a failure in step one cause a cascade of false alarms?",
+      answer:
+        "A failure in step one halts downstream execution because the prerequisite state does not exist in reality. This is an accurate reflection of system behavior: if user registration breaks in production, subsequent profile settings cannot function. It pinpoints the exact failure gate immediately, preventing wasted compute time on invalid states.",
+    },
+    {
+      question: "How can a Check Case be sequenced for full regression runs while still supporting standalone hotfix verification?",
+      answer:
+        "By enforcing Path Optimization. In full suite runs, cases execute sequentially along the user journey. For isolated hotfix runs, the check's supporting criteria specify a direct SQL query or API locator that finds or creates a qualifying record instantly, bypassing the preceding UI journey.",
+    },
+    {
+      question: "Why should destructive or teardown actions always be placed at the very end of an execution chain?",
+      answer:
+        "Deleting, archiving, or deactivating accounts early terminates the state machine. Placing destructive actions at the end ensures all read, update, and configuration workflows exhaust the active record before verifying soft-delete or purge mechanics.",
+    },
+    {
+      question: "What distinguishes Path Optimization from traditional end-to-end test chaining?",
+      answer:
+        "Traditional chaining creates brittle scripts with vague dependencies and untraced failures. Path Optimization pairs autonomous, atomic Check Cases with deliberate state progression. Each check retains its own 360° assertions across UI, API, and DB layers, making every state transition verifiable and transparent.",
+    },
+  ];
 
-                <ul className="bullet-no">
-                    <li>
-                        <strong>Reduced Cognitive Load:</strong> The executor (human or machine) follows a logical flow without the friction of "jumping" between unrelated modules.
-                    </li>
-                    <li>
-                        <strong>Built-in Data Continuity:</strong> When sorted correctly, the "Expected Result" of Case 01 (e.g., User Created) serves as the "Pre-requisite" for Case 02 (e.g., User Login), minimizing fresh data setup requirements.
-                    </li>
-                </ul>
-            </CourseContent>
+  return (
+    <>
+      <Heading
+        id="order-of-execution-head"
+        heading="The Order of Execution"
+        headingLevel="h2"
+      />
 
+      <CourseContent
+        id="sorting-strategy-head"
+        colorClass="lite-blue-r"
+        imageSrc="images/lms/checkcase/elements/OrderOfExecution.png"
+        imageAlt="Order of Execution functional journey diagram"
+        imagePosition="right"
+      >
+        <p>
+          In the Product Owner in Test framework, the Order of Execution is not an administrative suggestion—it is a <strong>Core Element</strong>. It transforms an ad-hoc collection of isolated checks into a <strong>Functional Journey</strong>. Defining the execution sequence ensures software progresses through its lifecycle logically, where the verified outcome of one check establishes the <strong>Product Truth</strong> for the next.
+        </p>
+        <p>
+          This operational discipline is known as <strong>Path Optimization</strong>. The objective is to mirror production user behavior, maximizing functional coverage while eradicating test bloat by leveraging existing runtime states rather than executing redundant setups.
+        </p>
+      </CourseContent>
 
+      <CourseContent
+        id="functional-narrative"
+        heading="The Purpose: Creating a Functional Narrative"
+        headingLevel="h3"
+        colorClass="lite-blue"
+      >
+        <p>
+          Organizing Check Cases chronologically creates a coherent functional narrative that delivers two decisive operational advantages:
+        </p>
+        <ul>
+          <li>
+            <strong>Reduced Cognitive Load:</strong> The executor—whether human practitioner or automated runner—moves through a logical flow without the constant friction of switching context between disconnected modules.
+          </li>
+          <li>
+            <strong>Built-In Data Continuity:</strong> When sorted chronologically, the verified expected result of an upstream check (such as a committed tenant registration) serves as the starting state for downstream checks (such as tenant onboarding), drastically cutting data provisioning overhead.
+          </li>
+        </ul>
+      </CourseContent>
 
-            <HeroTable
-                heading="Sorting Strategy: Dos and Avoids"
-                id="sorting-dos-avoids"
-                colorClass="lite-blue-r"
-                headers={["The Goal (Dos)", "The Chaos (Avoids)"]}
-                accessors={["dos", "avoids"]}
-                rows={[
-                    {
-                        dos: "Mirror the User Journey (e.g., Register > Login > Profile).",
-                        avoids: "Default Alphabetical Sorting (separates linked features).",
-                    },
-                    {
-                        dos: "Use Numbered Prefixes (001, 002) for stable sequencing.",
-                        avoids: "Placing 'Cleanup' or 'Delete' actions before 'Usage' actions.",
-                    },
-                    {
-                        dos: "Sort by State Dependency (Build the data, then use it).",
-                        avoids: "Hard-coding environment-specific needs into the functional sort.",
-                    },
-                    {
-                        dos: "Group by Module to maintain executor context.",
-                        avoids: "Fragmented logic that requires frequent context-switching.",
-                    },
-                ]}
-            />
+      <Table
+        id="sorting-dos-avoids"
+        heading="Sorting Strategy: Standards vs. Anti-Patterns"
+        headingLevel="h3"
+        colorClass="lite-blue-r"
+        headers={["The Goal (Standards)", "The Anti-Pattern (Avoid)"]}
+        accessors={["dos", "avoids"]}
+        rows={sortingStrategyRows}
+      />
 
-            <CourseContent
-                heading="Sorting Mechanisms & Workarounds"
-                id="sorting-mechanisms"
-            >
-                <p>
-                    When a Learning Management System (LMS) lacks native sorting tools, the POT must implement a manual convention to maintain the <strong>Source of Truth</strong>. This can be achieved through internal naming conventions or external mapping in a Confluence table.
-                </p>
-            </CourseContent>
+      <CourseContent
+        id="sorting-mechanisms"
+        heading="Sorting Mechanisms & Workarounds"
+        headingLevel="h3"
+        colorClass="lite-blue"
+      >
+        <p>
+          When a management tool or repository lacks native sequence sorting, practitioners establish deliberate conventions to preserve the <strong>Source of Truth</strong>. This is handled through structured naming conventions, explicit Product Data Sheet sequencing, or centralized product mapping tables.
+        </p>
+      </CourseContent>
 
-            <HeroTable
-                heading="Execution Sorting Workarounds"
-                id="sorting-workarounds-table"
-                colorClass="course-color"
-                headers={["Alternative", "How it Works"]}
-                accessors={["alt", "how"]}
-                rows={[
-                    {
-                        alt: "The Confluence Map",
-                        how: "Maintain a Master Table in Wiki/Confluence. Use the LMS only to mark status.",
-                    },
-                    {
-                        alt: "Hierarchical Numbering",
-                        how: "Use 'Module: 01.01'. This allows for inserting new checks without massive re-numbering.",
-                    },
-                    {
-                        alt: "The Master Data Link",
-                        how: "The Master Data Document explicitly lists cases in their required execution order.",
-                    },
-                ]}
-            />
+      <Table
+        id="sorting-workarounds-table"
+        heading="Execution Sorting Workarounds"
+        headingLevel="h3"
+        colorClass="lite-blue-r"
+        headers={["Alternative", "Implementation Strategy"]}
+        accessors={["alt", "how"]}
+        rows={sortingWorkaroundRows}
+      />
 
-            <CourseContent
-                heading="The Exceptions: When the Order Breaks"
-                id="sorting-exceptions"
-            >
-                <p>
-                    While a logical flow is the standard for <strong>Max Coverage</strong>, every Check Case must still support <strong>Standalone Execution</strong> for specific scenarios:
-                </p>
+      <CourseContent
+        id="sorting-exceptions"
+        heading="The Exceptions: When the Sequence Breaks"
+        headingLevel="h3"
+        colorClass="lite-blue"
+      >
+        <p>
+          While chronological sequencing is the standard for <strong>Comprehensive Coverage</strong>, every Check Case must remain capable of <strong>Standalone Execution</strong> when isolated verification is demanded:
+        </p>
+        <ul>
+          <li>
+            <strong>Hotfix Verification:</strong> Targeting isolated business logic directly on a release branch to verify a patch without running the full suite.
+          </li>
+          <li>
+            <strong>Smoke Test Suites:</strong> Executing high-priority sanity checks across core product boundaries to confirm basic deployment health.
+          </li>
+          <li>
+            <strong>Parallel Automation:</strong> In distributed CI/CD pipelines, isolated checks execute concurrently using independent SQL seed locators or dedicated mock personas.
+          </li>
+        </ul>
 
-                <ul>
-                    <li>
-                        <strong>Hotfix Verification:</strong> Jumping straight to specific logic to verify a fix immediately.
-                    </li>
-                    <li>
-                        <strong>Smoke Test Suites:</strong> A "Greatest Hits" list for rapid, high-level feedback across modules.
-                    </li>
-                    <li>
-                        <strong>Parallel Automation:</strong> In automated cycles, tests must be 100% independent with dedicated SQL setups.
-                    </li>
-                </ul>
-                <Callout type="warning" title="Pro-Tip for Path Optimization" compact>
-                    Always architect your sorting so that "Yesterday's Pass" becomes "Today's Setup." This is the key to maintaining a high-speed execution cycle.
-                </Callout>
-            </CourseContent>
+        <Callout type="warning">
+          <strong>Pro-Tip for Path Optimization:</strong> Structure execution sequencing so that "Yesterday's Pass" becomes "Today's Setup." This is the foundational mechanic for sustaining high-speed execution cycles and maintaining pristine data continuity.
+        </Callout>
 
-            <CourseContent
-                colorClass="course-color"
-                heading="🔑 Conclusion"
-                id="order-conclusion"
-            >
-                <p>
-                    Sorting is not a clerical task; it is a <strong>Path Optimization</strong> strategy. By elevating the Order of Execution to a Core Element, you validate the product through its natural lifecyclemaximizing coverage while minimizing the burden of redundant setup.
-                </p>
-            </CourseContent>
+        <p>
+          Sorting is never a clerical task; it is an architectural <strong>Path Optimization</strong> strategy. Elevating the Order of Execution to a Core Element validates the product across its authentic lifecycle, maximizing coverage while eliminating the tax of repetitive environment setup.
+        </p>
+      </CourseContent>
 
-            <PrsnUttar
-                heading="Order of Execution Q&A"
-                id="qa-order-execution"
-                qaPairs={[
-                    {
-                        question: "Why is the Order considered a 'Core Element'?",
-                        answer: "Because it defines the System State. Without the order, executors waste time on setup. With it, 'Yesterday's Pass' is 'Today's Setup'."
-                    },
-                    {
-                        question: "Does sorting help with Automation?",
-                        answer: "Yes. It provides the exact blueprint for execution logic and defines the dependencies between scripts."
-                    },
-                    {
-                        question: "What if the alphabetical sort is the only option?",
-                        answer: "Use Numbered Prefixes in the title (e.g., 01_Login, 02_Dashboard) to force the system to respect your functional journey."
-                    },
-                    {
-                        question: "How does sorting impact the Master Data Document?",
-                        answer: "The order tells the POT when specific data is created, allowing the Master Data to stay 'Fresh' for every dependent check."
-                    }
-                ]}
-            />
-        </>
-    );
+      <PrsnUttar
+        id="qa-order-execution"
+        heading="The Order of Execution"
+        qaPairs={qaPairs}
+      />
+    </>
+  );
 }
 
 export default memo(OrderOfExecution);

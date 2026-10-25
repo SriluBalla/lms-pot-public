@@ -7,34 +7,55 @@ import { memo } from "react";
 const BASE = import.meta.env.BASE_URL;
 
 function CheckCaseName() {
+  const qaPairs = [
+    {
+      question: "Why must a Check Case name lead with the product or application domain?",
+      answer: "Leading with the product name establishes an immediate, immutable coordinate in the software ecosystem. In shared repositories spanning multiple microservices or applications, flat test runner logs and reporting dashboards immediately identify where the functional requirement lives without requiring the file to be opened."
+    },
+    {
+      question: "Why avoid using action verbs like 'Verify', 'Check', or 'Test' in the title?",
+      answer: "Every Check Case is an authoritative verification artifact by definition. Prefixes like 'Check if...' or 'Verify that...' add visual noise, consume string width in log consoles, and read like conversational to-do lists rather than structured functional addresses."
+    },
+    {
+      question: "Why should target devices or browsers like 'Android Tablet' or 'Chrome' be excluded from the name?",
+      answer: "Device, browser, and OS matrices are ephemeral run execution parameters, not core functional definitions. The functional behavior of 'Cart Quantity Update' remains constant regardless of the viewport. Coupling execution environments to names causes documentation sprawl and breaks suite searchability."
+    },
+    {
+      question: "Why is referencing Jira ticket keys or bug IDs considered an anti-pattern in Check Case naming?",
+      answer: "Tickets, PRs, and bug numbers are temporary sprint records that expire the moment software deploys. Check Cases model the permanent, living capability of the product. Naming a check after a bug ticket forces the entire team to look up obsolete tracking systems to understand what the test actually validates."
+    },
+    {
+      question: "How does canonical colon-and-slash hierarchy support modern Playwright automation harnesses?",
+      answer: "Standardized hierarchical separators allow test runners, CLI reporters, and CI/CD pipelines to parse the title string automatically. This allows automated test engines to filter, group, and run targeted suites by product domain, module, or scenario using simple string or regex matchers."
+    },
+    {
+      question: "What is the standard procedure when a product feature is officially renamed?",
+      answer: "Because Check Case names mirror the architectural product map, the module or feature token is updated across the repository. This keeps the functional inventory synchronized with the live product rather than leaving outdated legacy terminology in the test suite."
+    }
+  ];
   return (
     <>
-      
 
       <HeroHeading
         heading="Name, Title, Summary"
-        headingLevel="h1"
+        headingLevel="h2"
         id="name-title-head"
         data-testid="name-title-head"
       />
 
-      <CourseContent id="name-title-summary" data-testid="name-title-summary">
-        <section aria-labelledby="name-title-head">
-          <p>
-            A name gives identitywhether to a person, place, or thing. For a
-            Check Case, it’s the primary identifier that sets the stage for
-            functional verification. A well-chosen name acts as the headline,
-            clearly signaling the feature being validated and making the check
-            an accessible, reliable source of truth for the whole team.
-          </p>
-        </section>
-      </CourseContent>
+      <Callout
+        id="name-title-summary"
+        type="info"
+        title="The Address of the Check"
+      >
+        A name establishes identity. For a Check Case, it serves as the primary functional address that anchors verification within the application hierarchy. A standardized name signals the exact feature boundary being evaluated, turning the repository into an accessible, searchable source of truth for engineering, product, and automation teams.
+      </Callout>
 
       <CourseContent
         imageSrc={`images/lms/checkcase/elements/BadCheckName.png`}
         imageAlt="Impact of poorly written check case titles"
         heading="🚫 Examples of Poor Check Case Names"
-        colorClass="red"
+        colorClass="red-r"
         id="bad-check-names"
         data-testid="bad-check-names"
       >
@@ -130,10 +151,10 @@ function CheckCaseName() {
       </CourseContent>
 
       <CourseContent
-      colorClass="best-practices"
-        imageSrc={`images/lms/checkcase/elements/CheckCaseParts.png`}
+        colorClass="lite-blue-r"
+        imageSrc="images/lms/checkcase/elements/CheckCaseParts.png"
         imageAlt="Parts that form a precise Check Case title"
-        heading="Recommended Check Case Names with Parts"
+        heading="Check Case Name has Parts"
         id="parts-of-a-check-name"
         data-testid="parts-of-a-check-name"
       >
@@ -216,48 +237,35 @@ function CheckCaseName() {
       </CourseContent>
 
       <CourseContent
-        colorClass="green"
-        heading="Recommended Check Case Names"
         id="recommended-check-names"
-        data-testid="recommended-check-names"
+        heading="Recommended Check Case Names"
+        headingLevel="h3"
+        colorClass="green-r"
       >
-        <section aria-labelledby="recommended-check-names">
-          <ol aria-label="Recommended check case name patterns">
-            <li>
-              App: Module / Feature: State: Verification
-            </li>
-            <li>
-              Product: Component: Sub-Feature: (User Role) (Data Type): Expected Result
-            </li>
-            <li>
-              Retail: Registration: Field Validation: First/Last Name: accept special characters
-            </li>
-            <li>Com: Assessment: Edit Flow: Save Action: persist changes to DB</li>
-            <li>
-              EU: Profile: Email Display: mask address for non-admin users
-            </li>
-            <li>Search: DE: Header: Nav Links: highlights on hover</li>
-            <li>Retail: Cart: Quantity Update: Multi-item: calculates total accurately</li>
-            <li>
-              Retail: Product Page: Add to Cart: Guest User: redirects to sign-in
-            </li>
-            <li>Calc: Addition: Negative Numbers: returns correct sum</li>
-            <li>PPT: Assessment: Sync: uploads offline data to server</li>
-            <li>XLS: Account: Profile Image: resizes high-res uploads to 800px</li>
-            <li>
-              Retail: Auth: Session: Log Out: clears local storage and tokens
-            </li>
-          </ol>
+        <p>
+          Applying canonical hierarchy transforms ambiguous to-do notes into clear, searchable operational blueprints:
+        </p>
 
-          <p>
-            A well-structured Check Case name is address to the product and its features. It begins
-            with the <strong> Product</strong>, moves through the <strong> Area</strong> and
-            <strong> Feature</strong>, and concludes with the <strong> Scenario</strong>
-            and <strong>  Verification</strong>. This structure ensures that every
-            check is a precise, measurable standard.
-          </p>
-        </section>
+        <ol>
+          <li><code>App: Module / Feature: State: Verification</code></li>
+          <li><code>Product: Component: Sub-Feature: (User Role) (Data Type): Expected Result</code></li>
+          <li><code>Retail: Registration / Name Fields: Special Characters: Persist to DB</code></li>
+          <li><code>Portal: Assessment / Edit Flow: Save Action: Persist Changes to DB</code></li>
+          <li><code>EU: Profile / Email Display: Non-Admin Role: Mask Email Address</code></li>
+          <li><code>Search: Global Header / Nav Links: Hover State: Visual Highlight Triggered</code></li>
+          <li><code>Retail: Cart / Quantity Mutation: Multi-Item Array: Total Price Recalculation</code></li>
+          <li><code>Retail: Product View / Add to Cart: Guest Session: Redirect to Sign-In</code></li>
+          <li><code>Calc: Engine / Core Addition: Negative Integers: Accurate Sum Verification</code></li>
+          <li><code>MobileSync: Offline Engine / Sync Job: Reconnected State: Upload Queue Commits to Server</code></li>
+          <li><code>Media: Profile / Avatar Upload: 4K Image Payload: Resize to 800px Container</code></li>
+          <li><code>Retail: Auth / Session Invalidation: Explicit Log Out: Clear LocalStorage and Revoke Tokens</code></li>
+        </ol>
+
+        <p>
+          A well-structured Check Case name represents an absolute coordinate within the software portfolio. It opens with the <strong>Product</strong>, narrows through the <strong>Module</strong> and <strong>Feature</strong>, and concludes with the <strong>Scenario</strong> and <strong>Verification</strong>. This structure ensures every check serves as an unambiguous, measurable specification.
+        </p>
       </CourseContent>
+
 
       <CourseContent
         heading="Why the Check Case Name Matters"
@@ -292,13 +300,7 @@ function CheckCaseName() {
             </li>
           </ul>
         </section>
-      </CourseContent>
 
-      <CourseContent
-        heading="🔑 Conclusion"
-        id="check-names-conclusion"
-        data-testid="check-names-conclusion"
-      >
         <section aria-labelledby="check-names-conclusion">
           <p>
             The Check Case name is the <strong>Anchor</strong> of the functional requirement.
@@ -310,38 +312,9 @@ function CheckCaseName() {
       </CourseContent>
 
       <PrsnUttar
-        heading="Check Case Name"
         id="check-case-name-qa"
-        data-testid="check-case-name-qa"
-        qaPairs={[
-          {
-            question: "Why should the Check Case name start with the product name?",
-            answer:
-              "It establishes an immediate 'address.' It ensures that stakeholders, developers, and testers know exactly which application the functional requirement belongs to without opening the file.",
-          },
-          {
-            question:
-              "Isn’t the product name obvious if the folder is named after the product?",
-            answer:
-              "Folders can be moved or renamed, and files are often viewed in flat lists (like in search results or test runners). Including the product name in the title ensures the context is never lost, regardless of where the file is viewed.",
-          },
-          {
-            question:
-              "How does this naming support the Product Owner in Test role?",
-            answer:
-              "It turns the test repository into a searchable functional specification. The POT uses these names to communicate coverage and progress to business stakeholders using their language.",
-          },
-          {
-            question: "Does it help with automation?",
-            answer:
-              "Yes. Most test runners allow you to filter tests by name. A structured name allows you to run all cases for a specific product or feature with a simple keyword filter.",
-          },
-          {
-            question: "How does this practice future-proof the project?",
-            answer:
-              "It prevents the 'test debt' that occurs when legacy cases become unidentifiable. New teams can immediately understand the purpose of a check based solely on its name.",
-          },
-        ]}
+        heading="Check Case Name Standard"
+        qaPairs={qaPairs}
       />
     </>
   );

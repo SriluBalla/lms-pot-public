@@ -1,204 +1,185 @@
-import PrintButton from "@components/Button/PrintButton";
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import HeroColumn from "@/components/Course/Columns";
-import HeroTable from "@/components/Course/Table";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
+import PrintButton from "@components/Button/PrintButton";
+import Heading from "@components/Course/Heading";
+import CourseContent from "@components/Course/CourseContent";
+import Callout from "@components/Course/Callout";
+import Table from "@components/Course/Table";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 function ElementsCheatSheet() {
+  const coreElementsRows = [
+    {
+      element: "1. Name (Address)",
+      syntax: "Product: Module / Feature: Scenario: Verification",
+      purpose: "Environment-agnostic functional coordinate. Omits browsers, devices, and sprint tickets.",
+    },
+    {
+      element: "2. Order (Sequence)",
+      syntax: "Chronological pipeline index (001, 002, 003...)",
+      purpose: "Establishes system state progression. Yesterday's verified pass becomes today's setup.",
+    },
+    {
+      element: "3. Navigation (Path)",
+      syntax: "• Path > SubPath => Landing State",
+      purpose: "Bulleted breadcrumbs with intermediate checkpoints. Isolates routing blocks from feature bugs.",
+    },
+    {
+      element: "4. Action (Truth)",
+      syntax: "1. Action Target => 360° Observable Truth",
+      purpose: "Numbered Type-First interactions asserting immediate UI, API, and database persistence.",
+    },
+  ];
+
+  const namingReferenceRows = [
+    {
+      pattern: <code>Product: Module / Feature: Scenario: Verification</code>,
+      standard: "Retail: Cart / Quantity Mutation: Increase Item: Persist Total to DB",
+      avoid: "Check if cart quantity button works properly",
+    },
+    {
+      pattern: <code>Product: Component / Feature: State: Verification</code>,
+      standard: "LMS: Auth / Session Access: Valid Admin: Redirect to Dashboard",
+      avoid: "Verify login area for sprint 45",
+    },
+    {
+      pattern: <code>Product: Service / Boundary: Payload: Observable Result</code>,
+      standard: "Billing: Invoicing / PDF Export: Paid Status: Stream Document Payload",
+      avoid: "Test PDF download button on Android Chrome",
+    },
+  ];
+
+  const orderStrategyRows = [
+    {
+      dos: "Mirror the chronological user lifecycle (e.g., Register > Login > Profile > Checkout).",
+      avoids: "Default alphabetical sorting, which fragments linked user journeys.",
+    },
+    {
+      dos: "Pad numbered prefixes (010, 020, 030) to allow inline check insertion without renumbering.",
+      avoids: "Placing teardown, archive, or delete checks before data-dependent usage checks.",
+    },
+    {
+      dos: "Chain state dependencies so entity creation cleanly provisions downstream test steps.",
+      avoids: "Fragmented execution forcing redundant browser restarts and repetitive logins.",
+    },
+  ];
+
+  const qaPairs = [
+    {
+      question: "Why is the Order of Execution classified as a Core Element?",
+      answer:
+        "Order establishes the application's runtime state machine. Chronological sequencing allows yesterday's verified pass to serve as today's prerequisite setup, eliminating redundant configuration time and preserving data continuity across the suite.",
+    },
+    {
+      question: "What is an Integrated Expected Result?",
+      answer:
+        "It is the immediate cause-and-effect contract denoted by the arrow indicator. In the POT architecture, verification is not deferred to a summary section at the end; every single navigation and action step states its observable truth across UI, API, and database layers.",
+    },
+    {
+      question: "Why are Navigation steps bulleted while Action steps are numbered?",
+      answer:
+        "Navigation represents setup pathing to reach the target view quickly. Bulleted breadcrumbs enable rapid scanning. Numbering is reserved strictly for atomic action steps where the core feature logic and product truth are asserted.",
+    },
+    {
+      question: "How does this structure directly support Playwright test automation?",
+      answer:
+        "It separates application routing from functional assertions. Bulleted navigation maps cleanly to reusable Page Object models, while numbered Type-First actions and integrated results translate into deterministic Playwright action directives and assertions.",
+    },
+    {
+      question: "Why must test data, credentials, and hostnames remain decoupled from the Check Case?",
+      answer:
+        "Hardcoding ephemeral URLs, passwords, or seed IDs binds checks to volatile infrastructure. Decoupling data into a centralized Product Data Sheet keeps the functional Check Case permanent while environment configurations update in a single central document.",
+    },
+  ];
+
   return (
     <>
       <PrintButton
         target="#cheat-elements-check"
-        label="🖨 Print 'Core Elements of a Check Case'"
+        label="🖨 Print Elements of a Check Case Cheat Sheet"
       />
 
       <article
         className="pcs-content"
         id="cheat-elements-check"
-        aria-labelledby="check-core-cheat-sheet"
+        aria-labelledby="elements-cheatsheet-title"
       >
-        <CourseContent
-          colorClass="white"
-          heading="🧭 Elements of a Check Case  Cheat Sheet"
-          headingLevel="h1"
-          id="check-core-cheat-sheet"
-        >
-            <p>
-                A Check Case is a <strong>Functional Contract</strong>. These elements ensure the Product Truth is documented with zero ambiguity, serving as a blueprint for both stakeholders and automation engineers.
-            </p>
+        <Heading
+          id="elements-cheatsheet-title"
+          heading="Elements of a Check Case: Executive Reference"
+          headingLevel="h2"
+        />
+
+        <CourseContent id="elements-cheatsheet-intro" colorClass="lite-blue-r">
+          <p>
+            A Check Case is an authoritative <strong>Functional Contract</strong>. These foundational elements ensure the <strong>Product Truth</strong> is codified with zero ambiguity, serving as a durable technical blueprint for manual executors, automation engineers, and product stakeholders alike.
+          </p>
         </CourseContent>
 
-        <section aria-labelledby="check-overview">
-          <HeroTable
-            heading="1️⃣ The Core Four Pillars"
-            id="check-overview"
-            colorClass="lite-blue-r"
-            headers={["Pillar", "Definition", "POT Strategic Value"]}
-            accessors={["col1", "col2", "col3"]}
-            rows={[
-              {
-                col1: "1. Name (Identity)",
-                col2: "Product: Area / Feature: Scenario: Verification",
-                col3: "The 'Address'instantly identifies functional scope and environment-agnostic context.",
-              },
-              {
-                col1: "2. Order (Sequence)",
-                col2: "Logical chronological sorting (e.g., 001, 002...)",
-                col3: "Establishes System State; enables Data Continuity (Yesterday's Pass = Today's Setup).",
-              },
-              {
-                col1: "3. Navigation (Path)",
-                col2: "Bulleted breadcrumbs + integrated results",
-                col3: "Separates pathing 'Blocks' from actual feature 'Failures'.",
-              },
-              {
-                col1: "4. Action (Truth)",
-                col2: "Numbered atomic movements + integrated results",
-                col3: "The definitive blueprint for automation; documents the 360-degree Truth (UI, API, DB).",
-              },
-            ]}
-          />
-        </section>
-
-        <section aria-labelledby="check-name">
-          <HeroTable
-            heading="2️⃣ Naming Patterns  The 'Functional Address'"
-            id="check-name"
-            colorClass="lite-blue-r"
-            headers={["Pattern Type", "POT Gold Standard Example", "Vague (Avoid)"]}
-            accessors={["col1", "col2", "col3"]}
-            rows={[
-              {
-                col1: (
-                  <code>
-                    App: Module / Feature: Scenario: Verification
-                  </code>
-                ),
-                col2: (
-                  <>
-                    <strong>LMS: Auth / Login:</strong> Valid Admin: redirects to Dashboard
-                  </>
-                ),
-                col3: "Check if login works",
-              },
-              {
-                col1: (
-                  <code>
-                    App: Component: Function: Action: Persisted Truth
-                  </code>
-                ),
-                col2: (
-                  <>
-                    <strong>Retail: Cart: Quantity:</strong> Increase Item: persists total to DB
-                  </>
-                ),
-                col3: "Verify the quantity button",
-              },
-              {
-                col1: (
-                  <><strong>POT Naming Tip</strong></>
-                ),
-                col2: (
-                  <>
-                    Always lead with the <strong>Product Name</strong>. Use colons or slashes to create a machine-readable hierarchy.
-                  </>
-                ),
-                col3: (
-                  <>
-                    Never include "Android", "Chrome", or Ticket Numbers (e.g., #405) in the name.
-                  </>
-                )
-              }
-            ]}
-          />
-        </section>
-
-        <section aria-labelledby="check-order">
-          <HeroTable
-            heading="3️⃣ Order of Execution  Path Optimization"
-            id="check-order"
-            colorClass="lite-blue-r"
-            headers={["Dos (Path Optimization)", "Avoids (Alphabetical Chaos)"]}
-            accessors={["col1", "col2"]}
-            rows={[
-              {
-                col1: "Sort by User Journey: Register > Login > Profile.",
-                col2: "Default Alphabetical Sorting (separates linked features).",
-              },
-              {
-                col1: "Use Numbered Prefixes (01, 02) to force sequence logic.",
-                col2: "Placing 'Cleanup' or 'Delete' actions before 'Usage' actions.",
-              },
-              {
-                col1: "Establish State Dependency: Case 01 outcome creates Case 02 setup.",
-                col2: "Fragmented logic that requires frequent context-switching or redundant logins.",
-              },
-            ]}
-          />
-        </section>
-
-        <CourseContent
-          colorClass="course-color"
-          heading="📋 The Core Four Pillars Checklist"
+        <Table
+          id="cheat-core-elements-table"
+          heading="The Core Four Elements"
           headingLevel="h3"
-          id="check-final-checklist"
+          colorClass="lite-blue"
+          headers={["Core Element", "Syntax Standard", "Operational Purpose"]}
+          accessors={["element", "syntax", "purpose"]}
+          rows={coreElementsRows}
+        />
+
+        <Table
+          id="cheat-naming-table"
+          heading="Naming Standards: Hierarchical Addresses vs. Sentential Prose"
+          headingLevel="h3"
+          colorClass="lite-blue-r"
+          headers={["Coordinate Pattern", "POT Standard Coordinate", "Fragile Sentential Title (Avoid)"]}
+          accessors={["pattern", "standard", "avoid"]}
+          rows={namingReferenceRows}
+        />
+
+        <Table
+          id="cheat-order-table"
+          heading="Order of Execution: Path Optimization vs. Alphabetical Fragmentation"
+          headingLevel="h3"
+          colorClass="lite-blue"
+          headers={["Path Optimization (Standards)", "Execution Fragmentation (Avoid)"]}
+          accessors={["dos", "avoids"]}
+          rows={orderStrategyRows}
+        />
+
+        <CourseContent
+          id="check-case-governance-checklist"
+          heading="Core Elements Architectural Checklist"
+          headingLevel="h3"
+          colorClass="lite-blue-r"
         >
-          <section aria-labelledby="check-final-checklist">
-            <ul>
-              <li>
-                ✅ <strong>Name:</strong> Is it an environment-agnostic, functional address starting with the Product?
-              </li>
-              <li>
-                ✅ <strong>Order:</strong> Does the sequence mirror the logical Product Journey?
-              </li>
-              <li>
-                ✅ <strong>Navigation:</strong> Are breadcrumbs used to reach the Test Point safely?
-              </li>
-              <li>
-                ✅ <strong>Action:</strong> Is a measurable Expected Result integrated into <em>every</em> numbered movement?
-              </li>
-              <li>
-                ✅ <strong>Master Data:</strong> Are specific inputs (URLs, PII, IDs) decoupled from the steps?
-              </li>
-            </ul>
-          </section>
+          <ul>
+            <li>
+              <strong>Functional Address:</strong> Does the name lead with the Product name and follow the canonical hierarchy without devices, browsers, or Jira keys?
+            </li>
+            <li>
+              <strong>Path Optimization:</strong> Is the check sequenced chronologically so yesterday&apos;s verified pass establishes today&apos;s prerequisite data?
+            </li>
+            <li>
+              <strong>Validated Breadcrumbs:</strong> Are navigation steps formatted as bulleted breadcrumbs that isolate routing blocks from feature defects?
+            </li>
+            <li>
+              <strong>Atomic Type-First Actions:</strong> Does every numbered action use Type-First syntax paired immediately with an integrated observable truth (<code>=&gt;</code>)?
+            </li>
+            <li>
+              <strong>Decoupled Product Data:</strong> Are ephemeral URLs, accounts, vault keys, and SQL locators referenced from the centralized Product Data Sheet?
+            </li>
+          </ul>
         </CourseContent>
 
-        <Callout type="tip" title="⚡ POT Golden Rule" compact>
-          A Check Case is a <strong>Functional Blueprint</strong>. Write it so an
-          Automation Engineer can author a script from it without asking a
-          single clarifying question.
+        <Callout type="tip">
+          <strong>The No-Ask Standard:</strong> A Check Case is an authoritative functional blueprint. Author it so an automation engineer can build a Playwright script directly from the steps without asking a single clarifying question.
         </Callout>
 
         <PrsnUttar
-          heading="Core Elements FAQ"
-          id="qa-elements-of-check"
-          qaPairs={[
-            {
-              question: "Why is 'Order' considered a Core Element?",
-              answer:
-                "Because it defines the System State. Proper sequencing allows 'Yesterday's Pass' to become 'Today's Setup,' eliminating redundant configuration time."
-            },
-            {
-              question: "What is 'Integrated Expected Result'?",
-              answer:
-                "It is the cause-and-effect contract. We do not wait until the end of a script to check success; we verify the Truth at every atomic interaction."
-            },
-            {
-              question: "Why use bullet points for Navigation instead of numbers?",
-              answer:
-                "Navigation is 'setup noise.' Bullet points allow for quick scanning to reach the Test Point. We reserve numbering for the critical 'Atomic Actions' that define the feature."
-            },
-            {
-              question: "Does this structure support Automation?",
-              answer:
-                "Perfectly. It separates the 'Pathing/Page Objects' (Navigation) from the 'Assertions and Truth' (Actions + Results), mirroring modern framework architecture."
-            }
-          ]}
+          id="qa-elements-cheatsheet"
+          heading="Elements of a Check Case: Executive Reference"
+          qaPairs={qaPairs}
         />
-      </article >
+      </article>
     </>
   );
 }
