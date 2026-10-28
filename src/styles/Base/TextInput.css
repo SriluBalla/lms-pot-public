@@ -1,0 +1,28 @@
+/* ======== INPUT / TEXT FIELD ============ */
+
+.text-input {
+  width: 90%;
+  padding: 8px;
+  font-size: 1.1rem;
+  border: 1px solid #073c53;
+}
+
+
+/* ======== SELECT  / DDL ============ */
+
+select,
+.combo-box,
+.ddl-select,
+.date-field {
+  font-size: 1.1rem;
+  height: auto;
+  padding: 10px;
+}
+
+/* ====== TEXT BOXES ======= */
+.text-area {
+  width: 95%;
+  height: 5rem;
+  background-color: white;
+  font-size: 1rem;
+}

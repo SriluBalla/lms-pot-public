@@ -12,6 +12,7 @@
 @import "./Base/Button.css";
 @import "./Base/Image.css";
 @import "./Base/List.css";
+@import "./Base/TextInput.css";
 
 /* 2. Permanent Frame */
 @import "./Perm/Header.css";

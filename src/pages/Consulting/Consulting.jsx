@@ -22,99 +22,107 @@ function Consulting() {
         },
         {
             id: "tier-1-anveshana",
-            title: "Tier 1: Product Foundational Audit & Advice (Anveṣaṇa)",
+            title: "Anveṣaṇa: Product Foundational Audit & Advice",
             idx: "02",
         },
         {
             id: "tier-2-anupalana",
-            title: "Tier 2: The Product Integrity Retainer (Anupālana)",
+            title: "Anupālana: The Product Integrity Retainer",
             idx: "03",
+        },
+        {
+            id: "fit-diagnostic",
+            title: "Find Your Match: Architectural Assessment",
+            idx: "04",
         },
         {
             id: "ground-rules",
             title: "Ground Rules: Observation Buffer & Zero Hoarding",
-            idx: "04",
+            idx: "05",
         },
         {
             id: "access-contract",
             title: "What We Need to Succeed (The Access Contract)",
-            idx: "05",
+            idx: "06",
         },
         {
             id: "consulting-dialogue",
             title: "Frequently Discussed Realities (PrsnUttar)",
-            idx: "06",
+            idx: "07",
         },
     ];
 
-   const intakeQuestions = [
-    {
-      question:
-        "Why do you refuse to promise a fixed count of test cases or bug tickets upfront?",
-      answer:
-        "Because promising numbers before touching the running build is pure guesswork. During Week 1, the POT gets into your staging environment, reviews code, inspects database tables, and traces core journeys. Only after that initial observation period do we provide a grounded estimate of living Check Cases and test data wikis based on actual product shape.",
-    },
-    {
-      question:
-        "Are you going to act as a gatekeeper and block our team from releasing?",
-      answer:
-        "No. You and your engineering leadership own the ship date. The POT is here to run the system, trace payloads down to disk, and show you empirical truth during weekly live demos. You get verifiable facts so your team can make informed risk decisions.",
-    },
-    {
-      question:
-        "How is bringing in a POT different from hiring an embedded QA contractor or SDET?",
-      answer:
-        "An embedded tester usually sits in your sprint meetings, verifies acceptance criteria on Jira cards, or debugs flaky UI scripts. A POT stays out of ceremony drag, looks at the whole product as it runs, checks whether different features conflict with each other, and builds permanent, reusable Check Cases and test data recipes your team keeps forever.",
-    },
-    {
-      question:
-        "Why is write access to our lower-environment database required?",
-      answer:
-        "True testing cannot happen just through the browser UI. The POT needs to verify that whatever gets entered actually persists properly to disk, check relational integrity, and set up repeatable test datasets. That work requires direct read and write access in a dedicated staging or sandbox database.",
-    },
-    {
-      question:
-        "How does the commercial engagement work on paper?",
-      answer:
-        "Engagements are billed as an all-inclusive, corporate business-to-business agreement with Product Owner in Test Society, LLC. You get senior systems advisory on a single invoice without payroll taxes, benefits overhead, or recruiting fees. All commercial liability, professional technology E&O, and cyber protections are managed directly by our desk.",
-    },
-    {
-      question:
-        "Why does the POT wait for deployed builds instead of testing early during sprint development?",
-      answer:
-        "Because you cannot weigh a baby before it is born. Testing code on local branches that change every two hours wastes hours verifying temporary logic that gets thrown away by lunchtime. Waiting until integrated code lands in a real test environment ensures feedback is grounded in tangible software where APIs answer, tables accept writes, and complete workflows run end-to-end.",
-    },
-    {
-      question:
-        "Can a single POT really evaluate our entire platform without slowing down developer velocity?",
-      answer:
-        "Yes, because a POT doesn't get pulled into daily sprint ceremonies, backlog groomings, or Jira card shuffling. While developers build, the POT explores the running application across the full stack, traces data persistence, and isolates root causes down to network status codes and database columns before raising them with the tech lead.",
-    },
-    {
-      question:
-        "What happens if our features or product requirements change mid-engagement?",
-      answer:
-        "Requirements tickets reflect human expectations, but working software shows empirical behavior. If the product team pivots a workflow or rewrites a feature, the POT doesn't debate the Jira card—we inspect the newly deployed build, map how the live software changed, and update the Check Case library so your documentation always matches runtime reality.",
-    },
-    {
-      question:
-        "Do you write automated tests in Playwright or only manual Check Cases?",
-      answer:
-        "Check Cases are the permanent functional blueprints of how your product operates, written in unambiguous Type-First syntax that anyone—human or runner—can execute. Automation is applied strategically to high-value, repetitive regression paths so tests don't rot into bloated, brittle suites that developers end up disabling six months later.",
-    },
-    {
-      question:
-        "How do you ensure our customer data stays protected during lower-environment testing?",
-      answer:
-        "The POT adheres to strict production data sanctity. We champion synthetic test datasets, structured SQL seeding recipes, and irreversible PII scrubbing protocols when database snapshots are brought into lower tiers, ensuring no real customer credentials or sensitive records are ever exposed.",
-    },
-    {
-      question:
-        "Why can't our team just read your final report instead of attending the weekly live demos?",
-      answer:
-        "Static reports and slide decks hide software reality behind green percentages and bullet points. During the weekly live demo, the POT executes actual workflows live—tracing inputs from the UI, through API payloads, down to exact table rows. It puts product managers, engineering leads, and stakeholders on the same page looking at real software truth.",
-    },
-  ];
+    const intakeQuestions = [
+        {
+            question:
+                "How is bringing in a POT different from hiring an embedded QA contractor or SDET?",
+            answer:
+                "An embedded QA usually sits in your sprint meetings, verifies acceptance criteria on Jira cards, or debugs flaky UI scripts. A POT stays out of ceremony drag, looks at the whole product as it runs, checks whether different features conflict with each other, and builds permanent, reusable Check Cases and test data recipes your team keeps forever.",
+        },
+        {
+            question:
+                "Can a single POT really evaluate our entire platform without slowing down developer velocity?",
+            answer:
+                "Yes, because a POT doesn't get pulled into daily sprint ceremonies, backlog groomings, or Jira card shuffling. While developers build, the POT explores the running application across the full stack, traces data persistence, and isolates root causes down to network status codes and database columns before raising them with the tech lead.",
+        },
+
+        {
+            question:
+                "Are you going to act as a gatekeeper and block our team from releasing?",
+            answer:
+                "No. You and your engineering leadership own the ship date. The POT is here to run the system, trace payloads down to disk, and show you empirical truth during weekly live demos. You get verifiable facts so your team can make informed risk decisions.",
+        },
+
+        {
+            question:
+                "Why is write access to our lower-environment database required?",
+            answer:
+                "True testing cannot happen just through the browser UI. The POT needs to verify that whatever gets entered actually persists properly to disk, check relational integrity, and set up repeatable test datasets. That work requires direct read and write access in a dedicated staging or sandbox database.",
+        },
+        {
+            question:
+                "How does the commercial engagement work on paper?",
+            answer:
+                "Engagements are billed as an all-inclusive, corporate business-to-business agreement with Product Owner in Test Society, LLC. You get senior systems advisory on a single invoice without payroll taxes, benefits overhead, or recruiting fees. All commercial liability, professional technology E&O, and cyber protections are managed directly by our desk.",
+        },
+        {
+            question:
+                "Why does the POT wait for deployed builds instead of testing early during sprint development?",
+            answer:
+                "Because you cannot weigh a baby before it is born. Testing code on local branches that change every two hours wastes hours verifying temporary logic that gets thrown away by lunchtime. Waiting until integrated code lands in a real test environment ensures feedback is grounded in tangible software where APIs answer, tables accept writes, and complete workflows run end-to-end.",
+        },
+
+        {
+            question:
+                "What happens if our features or product requirements change mid-engagement?",
+            answer:
+                "Requirements tickets reflect human expectations, but working software shows empirical behavior. If the product team pivots a workflow or rewrites a feature, the POT doesn't debate the Jira card—we inspect the newly deployed build, map how the live software changed, and update the Check Case library so your documentation always matches runtime reality.",
+        },
+        {
+            question:
+                "Do you write automated tests in Playwright or only manual Check Cases?",
+            answer:
+                "Check Cases are the permanent functional blueprints of how your product operates, written in unambiguous Type-First syntax that anyone—human or runner—can execute. Automation is applied strategically to high-value, repetitive regression paths so tests don't rot into bloated, brittle suites that developers end up disabling six months later.",
+        },
+        {
+            question:
+                "How do you ensure our customer data stays protected during lower-environment testing?",
+            answer:
+                "The POT adheres to strict production data sanctity. We champion synthetic test datasets, structured SQL seeding recipes, and irreversible PII scrubbing protocols when database snapshots are brought into lower tiers, ensuring no real customer credentials or sensitive records are ever exposed.",
+        },
+        {
+            question:
+                "Why do you refuse to promise a fixed count of test cases or bug tickets upfront?",
+            answer:
+                "Because promising numbers before touching the running build is pure guesswork. During Week 1, the POT gets into your staging environment, reviews code, inspects database tables, and traces core journeys. Only after that initial observation period do we provide a grounded estimate of living Check Cases and test data wikis based on actual product shape.",
+        },
+        {
+            question:
+                "Why can't our team just read your final report instead of attending the weekly live demos?",
+            answer:
+                "Static reports and slide decks hide software reality behind green percentages and bullet points. During the weekly live demo, the POT executes actual workflows live—tracing inputs from the UI, through API payloads, down to exact table rows. It puts product managers, engineering leads, and stakeholders on the same page looking at real software truth.",
+        },
+    ];
 
     return (
         <Layout
@@ -150,8 +158,6 @@ function Consulting() {
                             to get hands-on with your running builds, APIs, and databases. We discover how your
                             application actually functions, where features collide, and what needs protection before you ship.
                         </p>
-
-
 
                         {/* Bookmark Index (Manifesto Layout) */}
                         <div className="consulting-bookmark-container">
@@ -263,7 +269,7 @@ function Consulting() {
                         <header className="consulting-section-header">
                             <span className="consulting-hero-tag">Operational Scope</span>
                             <h2 id="tiers-title" className="consulting-section-title">
-                                Advisory Engagement Tiers
+                                Advisory Engagement Plans
                             </h2>
                             <p className="consulting-section-subtitle">
                                 Two clear options depending on whether you need a fast diagnostic sprint or sustained product stewardship.
@@ -275,7 +281,7 @@ function Consulting() {
                             {/* TIER 1: ANVESHANA */}
                             <article className="consulting-card consulting-card--featured" id="tier-1-anveshana">
                                 <div className="tier-card-meta">
-                                    <span className="tier-badge">Tier 1 • Focused Evaluation</span>
+                                    <span className="tier-badge">Focused Evaluation</span>
                                     <span className="tier-duration">4-Week Sprint</span>
                                 </div>
                                 <h3 className="tier-heading">
@@ -323,18 +329,13 @@ function Consulting() {
                                     </div>
                                 </div>
 
-                                <a
-                                    href="mailto:advisory@productownerintest.com?subject=Tier%201%20Anveshana%20Audit%20Intake"
-                                    className="tier-action-button"
-                                >
-                                    Schedule Tier 1 Intake Walkthrough &rarr;
-                                </a>
+
                             </article>
 
                             {/* TIER 2: ANUPALANA */}
                             <article className="consulting-card consulting-card--featured" id="tier-2-anupalana">
                                 <div className="tier-card-meta">
-                                    <span className="tier-badge">Tier 2 • Systems Retainer</span>
+                                    <span className="tier-badge">Systems Retainer</span>
                                     <span className="tier-duration">3–6 Month Retainer</span>
                                 </div>
                                 <h3 className="tier-heading">
@@ -382,18 +383,45 @@ function Consulting() {
                                     </div>
                                 </div>
 
-                                <a
-                                    href="mailto:advisory@productownerintest.com?subject=Tier%202%20Anupalana%20Retainer%20Intake"
-                                    className="tier-action-button"
-                                >
-                                    Schedule Tier 2 Retainer Intake &rarr;
-                                </a>
                             </article>
 
                         </div>
                     </section>
 
-                    {/* 4. GROUND RULES & EXPECTATIONS */}
+                    {/* 4. THE QUESTIONNAIRE BRIDGE */}
+                    <section className="consulting-section" id="fit-diagnostic" aria-labelledby="diagnostic-title">
+                        <div className="consulting-desk-card" style={{ textAlign: "left" }}>
+                            <span className="tier-badge">Systemic Self-Assessment</span>
+                            <h2 id="diagnostic-title" className="consulting-section-title" style={{ marginTop: "0.5rem" }}>
+                                Not Sure Which Engagement Fits Your Architecture?
+                            </h2>
+                            <p className="consulting-lead-text" style={{ fontSize: "1.05rem", margin: "0.5rem 0 1rem 0" }}>
+                                Modern systems fail across seams—data persistence, environment drift, API synchronization, and team silos. Take our self-paced Product Integrity Diagnostic to map your system's current maturity and receive a suggested match between <strong>Anveṣaṇa</strong> and <strong>Anupālana</strong>.
+                            </p>
+
+                            <Callout type="info">
+                                <strong>Answer at Your Own Pace:</strong> None of the questions are required. Jump directly to the technical or operational areas that matter most to your team today. You can answer five questions or fifty—the diagnostic scores your selections dynamically without cognitive exhaustion.
+                            </Callout>
+
+                            <div style={{ marginTop: "1rem" }}>
+                                <Callout type="note">
+                                    <strong>Zero Data Retention Disclaimer:</strong> We respect the confidentiality of your architecture. We do not collect, track, or save your answers to any remote database. Your diagnostic brief exists purely in your local browser session. To save your findings, generate a printout or PDF and bring it directly to your consultation.
+                                </Callout>
+                            </div>
+
+                            <div style={{ marginTop: "1.5rem" }}>
+                                <Link
+                                    to="/consulting/project-details"
+                                    className="tier-action-button"
+                                    style={{ display: "inline-block", width: "auto", padding: "0.85rem 2rem" }}
+                                >
+                                    Open Product Integrity Diagnostic &rarr;
+                                </Link>
+                            </div>
+                        </div>
+                    </section>
+
+                    {/* 5. GROUND RULES & EXPECTATIONS */}
                     <section className="consulting-section" id="ground-rules" aria-labelledby="ground-rules-title">
                         <header className="consulting-section-header">
                             <span className="consulting-hero-tag">Working Principles</span>
@@ -435,7 +463,7 @@ function Consulting() {
                         </div>
                     </section>
 
-                    {/* 5. PREREQUISITES & THE ACCESS CONTRACT */}
+                    {/* 6. PREREQUISITES & THE ACCESS CONTRACT */}
                     <section className="consulting-section" id="access-contract" aria-labelledby="contract-title">
                         <header className="consulting-section-header">
                             <span className="consulting-hero-tag">The Autonomous Contract</span>
@@ -478,7 +506,7 @@ function Consulting() {
                         </div>
                     </section>
 
-                    {/* 6. INQUIRY DIALOGUE (PRSNUTTAR) */}
+                    {/* 7. INQUIRY DIALOGUE (PRSNUTTAR) */}
                     <section className="consulting-section" id="consulting-dialogue">
                         <PrsnUttar
                             id="consulting-inquiry"
@@ -488,29 +516,32 @@ function Consulting() {
                         />
                     </section>
 
-                    {/* 7. DESK CONTACT */}
+                    {/* 8. DESK CONTACT (CONNECT TO CONTACT-US)
                     <section className="consulting-section" aria-labelledby="contact-desk">
                         <div className="consulting-desk-card">
-                            <span className="tier-badge">Direct Advisory Desk</span>
+                            <span className="tier-badge">Advisory Inquiries</span>
                             <h2 id="contact-desk" className="consulting-section-title" style={{ marginTop: "0.5rem" }}>
                                 Ready to Discuss Your Product?
                             </h2>
-                            <p className="consulting-section-subtitle" style={{ margin: "0 auto" }}>
+                            <p className="consulting-section-subtitle" style={{ margin: "0 auto 1.5rem auto" }}>
                                 Every engagement begins with an informal 45-minute architectural walkthrough to talk about
                                 your current builds, environment stability, and release milestones.
                             </p>
 
-                            <div className="desk-contact-line">
-                                Call: (704) 925-2817 &bull;{" "}
-                                <a href="mailto:advisory@productownerintest.com" className="desk-contact-link">
-                                    advisory@productownerintest.com
-                                </a>
+                            <div style={{ marginTop: "1.25rem" }}>
+                                <Link
+                                    to="/contact-us"
+                                    className="tier-action-button"
+                                    style={{ display: "inline-block", width: "auto", padding: "0.85rem 2.5rem" }}
+                                >
+                                    Get in Touch with the Advisory Desk &rarr;
+                                </Link>
                             </div>
-                            <div className="desk-subline">
+                            <div className="desk-subline" style={{ marginTop: "1.25rem" }}>
                                 Product Owner in Test Society, LLC &bull; Charlotte, NC
                             </div>
                         </div>
-                    </section>
+                    </section> */}
 
                 </main>
             </div>

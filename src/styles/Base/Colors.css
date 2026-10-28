@@ -178,6 +178,9 @@
   --card-accent: #8b5cf6;
   background-color: #f5f3ff;
   border-left: 4px solid #8b5cf6;
+  border-radius: var(--radius-lg, 12px);
+  margin: 0.5rem 0;
+  padding: 1rem;
 }
 
 .purple-r {
@@ -209,10 +212,15 @@
 .yellow {
   background-color: #fefce8;
   border-left: 4px solid #f59e0b;
+  border-radius: var(--radius-lg, 12px);
+  margin: 0.5rem 0;
+  padding: 1rem;
 }
 
 .yellow-r {
   background-color: #fefce8;
   border-right: 4px solid #f59e0b;
+  border-radius: var(--radius-lg, 12px);
+  margin: 0.5rem 0;
+  padding: 1rem;
 }
-
