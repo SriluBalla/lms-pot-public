@@ -71,7 +71,7 @@ import DatabaseReality from "@pages/Testing/DatabaseReality/01_DatabaseReality.j
 import IdentitySession from "@pages/Testing/IdentitySession/01_IdentitySession.jsx";
 
 // 💼 Consulting Pages
-import ProjectDetails from "@pages/Consulting/ProjectDetails/01_ProjectDetails.jsx";
+import ProjectAssessment from "@pages/Consulting/ProjectAssessment/01_ProjectAssessment.jsx";
 import Consulting from "@pages/Consulting/Consulting.jsx";
 // import TierOneSingleApp from "@pages/Consulting/TierOneSingleApp.jsx";
 // import TierTwoRetainer from "@pages/Consulting/TierTwoRetainer.jsx";
@@ -152,7 +152,7 @@ const routes = [
 
   // 💼 Consulting Pages
   { path: "/consulting/overview", element: <Consulting /> },
-  { path: "/consulting/project-details", element: <ProjectDetails /> },
+  { path: "/consulting/project-assessment", element: <ProjectAssessment /> },
   // { path: "/consulting/audit-checklist", element: <AuditChecklist /> },
   // { path: "/consulting/tier-one-single-app", element: <TierOneSingleApp /> },
   // { path: "/consulting/tier-two-retainer", element: <TierTwoRetainer /> },

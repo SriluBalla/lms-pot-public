@@ -143,18 +143,18 @@ const Header = () => {
 
           {/* Menu: Consulting */}
           <div
-            className={`nav-item dropdown ${activeDropdown === "consulting" ? "open" : ""}`}
-            onMouseEnter={() => window.innerWidth > 768 && setActiveDropdown("consulting")}
+            className={`nav-item dropdown ${activeDropdown === "services" ? "open" : ""}`}
+            onMouseEnter={() => window.innerWidth > 768 && setActiveDropdown("services")}
             onMouseLeave={() => window.innerWidth > 768 && setActiveDropdown(null)}
           >
             <button
               type="button"
               className="dropdown-trigger"
-              onClick={() => toggleDropdown("consulting")}
+              onClick={() => toggleDropdown("services")}
               aria-haspopup="true"
-              aria-expanded={activeDropdown === "consulting"}
+              aria-expanded={activeDropdown === "services"}
             >
-              Consulting <span className="dropdown-caret" aria-hidden="true">▾</span>
+              Services <span className="dropdown-caret" aria-hidden="true">▾</span>
             </button>
             <div className="dropdown-menu">
               <NavLink
@@ -162,28 +162,14 @@ const Header = () => {
                 className="dropdown-link"
                 onClick={closeAllMenus}
               >
-                Overview
+                Consulting
               </NavLink>
-              <NavLink
-                to="/consulting/tier-one-single-app"
+               <NavLink
+                to="/consulting/project-assessment"
                 className="dropdown-link"
                 onClick={closeAllMenus}
               >
-                Tier One - Single App
-              </NavLink>
-              <NavLink
-                to="/consulting/tier-two-retainer"
-                className="dropdown-link"
-                onClick={closeAllMenus}
-              >
-                Tier Two - Retainer
-              </NavLink>
-              <NavLink
-                to="/consulting/tier-three-org-transition"
-                className="dropdown-link"
-                onClick={closeAllMenus}
-              >
-                Tier Three - Organizational Transition
+                Project Assessment
               </NavLink>
 
             </div>

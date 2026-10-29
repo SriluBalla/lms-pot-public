@@ -19,7 +19,7 @@
 
 .consulting-section-header {
   margin-bottom: 2rem;
-  text-align: left;
+  text-align: centre;
 }
 
 .consulting-section-title {
@@ -35,7 +35,6 @@
   font-size: 1.05rem;
   line-height: 1.6;
   margin: 0;
-  max-width: 780px;
 }
 
 /* --- Hero Layout --- */

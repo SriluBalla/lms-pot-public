@@ -11,12 +11,18 @@ const wrap = (
   );
 };
 
-const ProductContext = lazy(() => import("./ProductContext"));
+const QuestDelivery = lazy(() => import("./QuestDelivery"));
+const QuestProduct = lazy(() => import("./QuestProduct"));
+const QuestProject = lazy(() => import("./QuestProject"));
+
 const PrintProject = lazy(() => import("./PrintProject"));
 const ClientDetails = lazy(() => import("./ClientDetails"));
 
-export const ProjectDetailsAllFiles = [
-  wrap(ProductContext),
+export const ProjectAssessmentAllFiles = [
+  wrap(QuestProduct),
+  wrap(QuestProject),
+  wrap(QuestDelivery),
+
   wrap(PrintProject),
   wrap(ClientDetails),
 ];

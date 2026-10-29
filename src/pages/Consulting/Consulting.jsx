@@ -65,14 +65,12 @@ function Consulting() {
             answer:
                 "Yes, because a POT doesn't get pulled into daily sprint ceremonies, backlog groomings, or Jira card shuffling. While developers build, the POT explores the running application across the full stack, traces data persistence, and isolates root causes down to network status codes and database columns before raising them with the tech lead.",
         },
-
         {
             question:
                 "Are you going to act as a gatekeeper and block our team from releasing?",
             answer:
                 "No. You and your engineering leadership own the ship date. The POT is here to run the system, trace payloads down to disk, and show you empirical truth during weekly live demos. You get verifiable facts so your team can make informed risk decisions.",
         },
-
         {
             question:
                 "Why is write access to our lower-environment database required?",
@@ -109,6 +107,11 @@ function Consulting() {
                 "How do you ensure our customer data stays protected during lower-environment testing?",
             answer:
                 "The POT adheres to strict production data sanctity. We champion synthetic test datasets, structured SQL seeding recipes, and irreversible PII scrubbing protocols when database snapshots are brought into lower tiers, ensuring no real customer credentials or sensitive records are ever exposed.",
+        },
+        {
+            question: "Why does the advisory desk decline projects in strict medical or heavily audited environments?",
+            answer:
+                "POT focuses on rapid, full-stack empirical discovery, living Check Cases, and unblocking development teams rather than administering ticket workflows. Highly regulated environments—such as clinical medical devices, GxP pharma systems, or organizations requiring formal QA sign-off signatures on every Jira card—require heavy bureaucratic compliance documentation. The POT operates as an empirical advisor, not a ceremonial release gatekeeper or compliance clerk. For these domains, we hold a direct consultation to clarify whether the framework can be isolated safely or if conventional compliance testing is required."
         },
         {
             question:
@@ -377,7 +380,7 @@ function Consulting() {
                                 </div>
 
                                 <div className="tier-pricing-box">
-                                    <div className="tier-price-amount">$15,000 USD / month</div>
+                                    <div className="tier-price-amount">$12,000 to $15,000 USD / Month</div>
                                     <div className="tier-price-detail">
                                         Predictable monthly billing • 3-month initial commitment. All overhead included.
                                     </div>
@@ -396,22 +399,21 @@ function Consulting() {
                                 Not Sure Which Engagement Fits Your Architecture?
                             </h2>
                             <p className="consulting-lead-text" style={{ fontSize: "1.05rem", margin: "0.5rem 0 1rem 0" }}>
-                                Modern systems fail across seams—data persistence, environment drift, API synchronization, and team silos. Take our self-paced Product Integrity Diagnostic to map your system's current maturity and receive a suggested match between <strong>Anveṣaṇa</strong> and <strong>Anupālana</strong>.
+                                Modern systems are complex with data persistence, environment drift, API synchronization, and team silos. Take our self-paced Product Integrity Diagnostic to map your system's current maturity and receive a suggested match between <strong>Anveṣaṇa</strong> and <strong>Anupālana</strong>.
                             </p>
 
                             <Callout type="info">
-                                <strong>Answer at Your Own Pace:</strong> None of the questions are required. Jump directly to the technical or operational areas that matter most to your team today. You can answer five questions or fifty—the diagnostic scores your selections dynamically without cognitive exhaustion.
+                                <strong>Answer at Your Own Pace:</strong> Answer the required questions. Jump directly to the technical or operational areas that matter most to your team today. You can answer five questions or fifty. The diagnostic scores your selections dynamically without cognitive exhaustion.
                             </Callout>
 
-                            <div style={{ marginTop: "1rem" }}>
-                                <Callout type="note">
-                                    <strong>Zero Data Retention Disclaimer:</strong> We respect the confidentiality of your architecture. We do not collect, track, or save your answers to any remote database. Your diagnostic brief exists purely in your local browser session. To save your findings, generate a printout or PDF and bring it directly to your consultation.
-                                </Callout>
-                            </div>
+                            <Callout type="note">
+                                <strong>Zero Data Retention unless Submitted:</strong> Use the assessment to understand your Project & Product needs. Save PDF / Print the assesment to discuss with your team and peers.  Your diagnostic brief exists purely in your local browser session. <strong>Submit </strong> the assessment When you are ready to talk with us. We will reach out to you promptly.
+                            </Callout>
+
 
                             <div style={{ marginTop: "1.5rem" }}>
                                 <Link
-                                    to="/consulting/project-details"
+                                    to="/consulting/project-assessment"
                                     className="tier-action-button"
                                     style={{ display: "inline-block", width: "auto", padding: "0.85rem 2rem" }}
                                 >
@@ -515,33 +517,6 @@ function Consulting() {
                             qaPairs={intakeQuestions}
                         />
                     </section>
-
-                    {/* 8. DESK CONTACT (CONNECT TO CONTACT-US)
-                    <section className="consulting-section" aria-labelledby="contact-desk">
-                        <div className="consulting-desk-card">
-                            <span className="tier-badge">Advisory Inquiries</span>
-                            <h2 id="contact-desk" className="consulting-section-title" style={{ marginTop: "0.5rem" }}>
-                                Ready to Discuss Your Product?
-                            </h2>
-                            <p className="consulting-section-subtitle" style={{ margin: "0 auto 1.5rem auto" }}>
-                                Every engagement begins with an informal 45-minute architectural walkthrough to talk about
-                                your current builds, environment stability, and release milestones.
-                            </p>
-
-                            <div style={{ marginTop: "1.25rem" }}>
-                                <Link
-                                    to="/contact-us"
-                                    className="tier-action-button"
-                                    style={{ display: "inline-block", width: "auto", padding: "0.85rem 2.5rem" }}
-                                >
-                                    Get in Touch with the Advisory Desk &rarr;
-                                </Link>
-                            </div>
-                            <div className="desk-subline" style={{ marginTop: "1.25rem" }}>
-                                Product Owner in Test Society, LLC &bull; Charlotte, NC
-                            </div>
-                        </div>
-                    </section> */}
 
                 </main>
             </div>

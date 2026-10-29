@@ -162,16 +162,25 @@
 .green {
   background-color: #ecfdf5;
   border-left: 4px solid #05750c;
+  border-radius: var(--radius-lg, 12px);
+  margin: 0.5rem 0;
+  padding: 1rem;
 }
 
 .green-r {
   background-color: #ecfdf5;
   border-right: 4px solid #05750c;
+  border-radius: var(--radius-lg, 12px);
+  margin: 0.5rem 0;
+  padding: 1rem;
 }
 
 .orange {
   background-color: #fff7ed;
   border-left: 4px solid #f97316;
+  border-radius: var(--radius-lg, 12px);
+  margin: 0.5rem 0;
+  padding: 1rem;
 }
 
 .purple {
@@ -189,10 +198,22 @@
   border-right: 4px solid #8b5cf6;
 }
 
+.violet-r {
+  --card-accent: #6366f1;
+  background-color: #eef2ff;
+  border-right: 4px solid #6366f1;
+  border-radius: var(--radius-lg, 12px);
+  margin: 0.5rem 0;
+  padding: 1rem;
+}
+
 .violet {
   --card-accent: #6366f1;
   background-color: #eef2ff;
   border-left: 4px solid #6366f1;
+  border-radius: var(--radius-lg, 12px);
+  margin: 0.5rem 0;
+  padding: 1rem;
 }
 
 .red {

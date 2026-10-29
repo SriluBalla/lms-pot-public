@@ -1,10 +1,10 @@
 // src/pages/Consulting/ProjectDetails/01_ProjectDetails.jsx
-import HeroHeading from "@components/Course/Heading";
+import Heading from "@components/Course/Heading";
 import TableOfContents from "@components/LMS/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
 import "@styles/main.css";
-import { ProjectDetailsAllFiles } from "./01_ProjectDetailsAllFiles";
+import { ProjectAssessmentAllFiles } from "./01_ProjectAssessmentAllFiles";
 
 const STICKY_OFFSET = 88;
 
@@ -13,7 +13,7 @@ const ProjectDetails = () => {
 
   return (
     <Layout
-      title="Project & Product Diagnostic Intake | POT"
+      title="Project & Product Assessment"
       description="Interactive architectural intake to evaluate system footprint, assess engagement fit between Anveṣaṇa and Anupālana, and generate client briefs."
       keywords={[
         "Product Owner in Test",
@@ -21,21 +21,22 @@ const ProjectDetails = () => {
         "Anveshana Audit",
         "Anupalana Retainer",
         "Product Diagnostics",
+        "Project & Product Assessment",
         "Check Cases",
       ]}
     >
       <div style={{ display: "flex", alignItems: "flex-start" }}>
         <div className="body__outline">
           <div className="main-body">
-            <HeroHeading
+            <Heading
               colorClass=""
-              heading="📋 Project &amp; Product Architecture Intake"
+              heading="📋 Project &amp; Product Assessment Questionaire"
             />
 
             <div className="course-content-toc">
               <div style={{ width: "250px", marginLeft: "1rem" }}>
                 <TableOfContents
-                  title="📋 Intake Navigation"
+                  title="📋 Project &amp; Product Assessment"
                   containerSelector=".body__outline"
                   className="toc"
                   stickyOffset={STICKY_OFFSET}
@@ -43,7 +44,7 @@ const ProjectDetails = () => {
               </div>
 
               <main className="course-content">
-                {ProjectDetailsAllFiles.map((Group, i) => (
+                {ProjectAssessmentAllFiles.map((Group, i) => (
                   <Group key={i} />
                 ))}
               </main>
