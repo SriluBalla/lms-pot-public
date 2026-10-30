@@ -45,19 +45,19 @@ const HelperKB = () => {
             heading="SQL Queries"
             imageHref="/helper-sql-queries"
             dataTestId="helper-sql-queries"
-            // imageSrc={`images/lms/issue/kb/SearchIssue.png`}
-            // imgAlt="Test search Report"
+            imageSrc={`images/helpers/SQLqueries.png`}
+            imgAlt="Test search Report"
             colorClass="helper-course"
           >
             <p> </p>
           </HeroSimple>
-
+ 
           <HeroSimple
             heading="Browser Console & JavaScript"
             imageHref="/helper-browser-console"
               dataTestId="helper-browser-console"
-            // imageSrc={`images/lms/issue/elements/IssueParts.png`}
-            // imgAlt="Test search Report"
+            imageSrc={`images/helpers/KB-ConsoleLogs.png`}
+            imgAlt="Test search Report"
             colorClass="helper-course"
           >
             <p> </p>
@@ -67,8 +67,8 @@ const HelperKB = () => {
             heading="CURL & API / Log Analysis & Debugging"
             imageHref="/helper-api-curl"
               dataTestId="helper-api-curl"
-            // imageSrc={`images/lms/issue/screenshot/M-Best.png`}
-            // imgAlt="Test search Report"
+            imageSrc={`images/helpers/KB-Logs.png`}
+            imgAlt="Test search Report"
             colorClass="helper-course"
           >
             <p> </p>
