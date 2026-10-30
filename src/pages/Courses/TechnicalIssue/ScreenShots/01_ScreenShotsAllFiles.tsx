@@ -14,7 +14,7 @@ const wrap = (
 const ScreenshotIntro = lazy(() => import("./SSIntro"));
 const SSName = lazy(() => import("./SSName"));
 const SSHighlight = lazy(() => import("./SSHighlight"));
-// const SSHighlight2 = lazy(() => import("./SSHighlight2"));
+const SSDrawbacks = lazy(() => import("./SSDrawbacks"));
 const SSTime = lazy(() => import("./SSTime"));
 const ScreenshotsCheatSheet = lazy(() => import("./SSCheatSheet"));
 
@@ -25,8 +25,8 @@ export const ScreenShotsAllFiles = [
   wrap(ScreenshotIntro),
   wrap(SSName),
   wrap(SSHighlight),
-  // wrap(SSHighlight2),
   wrap(SSTime),
+  wrap(SSDrawbacks),
   wrap(ScreenshotsCheatSheet),
 ];
 

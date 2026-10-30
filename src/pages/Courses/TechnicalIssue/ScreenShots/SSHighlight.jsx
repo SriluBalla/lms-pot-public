@@ -1,6 +1,6 @@
-// src/pages/LMS/IssueEvidence/SSHighlight.jsx
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
@@ -8,131 +8,105 @@ import { memo } from "react";
 function SSHighlight() {
   return (
     <>
-      {/* Highlighting Guidelines Overview */}
-      
+      {/* 1. Module Anchor Heading */}
+      <Heading
+        id="highlighting-guidelines-heading"
+        heading="Highlighting Issues in Screenshots"
+        headingLevel="h2"
+      />
+
+      {/* 2. Visual Grammar Overview */}
       <CourseContent
         id="highlighting-guidelines"
         dataTestId="highlighting-guidelines"
         ariaLabel="Guidelines for highlighting issues in screenshots"
-        heading="Highlighting Issues in Screenshots"
-        headingLevel="h1"
+        colorClass="lite-blue-r"
+        imagePosition="right"
       >
-        <section aria-labelledby="highlighting-guidelines">
-          <p>
-            Use a <strong>consistent visual language</strong> so reviewers can
-            grasp the problem at a glance. Apply these conventions in
-            screenshots and annotated evidence:
-          </p>
-          <ul>
-            <li>
-              <span className="anno-red">Red Boxes</span> → Problem or defect
-            </li>
-            <li>
-              <span className="anno-blue">Blue Boxes</span> → Correct/setup
-              context
-            </li>
-            <li>
-              <span className="anno-green">Green Boxes</span> → Expected or
-              resolved behavior after a fix
-            </li>
-            <li>
-              <span className="anno-red">Red Arrows</span> → Cause → effect for
-              how the issue is created
-            </li>
-            <li>
-              <span className="anno-green">Green Arrows</span> → Cause → effect
-              for how the issue is resolved
-            </li>
-            <li>
-              <span className="anno-gray">Short annotation text</span> → 2–5
-              words, outside the box edge where possible
-            </li>
-          </ul>
+        <p>
+          Disciplined issue evidence relies on an unambiguous, standardized visual grammar. When visual annotations follow uniform conventions, reviewers immediately comprehend the root failure without deciphering arbitrary markup.
+        </p>
 
-          <Callout type="info" title="Annotation Legend">
-            <ul>
-              <li>
-                <strong>Red = Problem</strong> (broken element, defect trigger)
-              </li>
-              <li>
-                <strong>Blue = Context</strong> (correct reference, setup, env)
-              </li>
-              <li>
-                <strong>Green = Fix</strong> (expected or resolved state)
-              </li>
-            </ul>
-            <p>
-              Pair color with labels/shapes so meaning remains clear in dark
-              mode, print, or for color-blind readers.
-            </p>
-          </Callout>
-          <Callout type="warning" compact>
-            Always redact personal or sensitive data (emails, tokens, customer
-            IDs) before sharing screenshots.
-          </Callout>
-        </section>
+        <ul>
+          <li>
+            <span className="anno-red">Red Bounding Boxes:</span> Pinpoint the defective element, misaligned container, or unhandled runtime failure.
+          </li>
+          <li>
+            <span className="anno-blue">Blue Bounding Boxes:</span> Establish environmental context, valid reference benchmarks, or prerequisite state.
+          </li>
+          <li>
+            <span className="anno-green">Green Bounding Boxes:</span> Demonstrate expected system behavior or post-remediation verification.
+          </li>
+          <li>
+            <span className="anno-red">Red Directional Vectors (Arrows):</span> Map cause-and-effect sequences triggering an anomaly.
+          </li>
+          <li>
+            <span className="anno-green">Green Directional Vectors (Arrows):</span> Trace remediation workflows and corrected state transitions.
+          </li>
+          <li>
+            <span className="anno-gray">Concise Callout Labels:</span> 2 to 5 words placed strictly adjacent to boundary perimeters rather than over underlying text.
+          </li>
+        </ul>
+
+        <Callout type="info">
+          <strong>Annotation Standard:</strong> Red designates the defect or trigger; Blue isolates context and prerequisites; Green highlights the verified or expected state. Pair color coding with concise textual descriptors and distinct geometrical contours to maintain legibility in monochrome prints, high-contrast displays, and dark mode.
+        </Callout>
+
+        <Callout type="warning">
+          Sanitize Personally Identifiable Information (PII), customer identities, session credentials, and bearer tokens before publishing visual evidence.
+        </Callout>
       </CourseContent>
 
-      {/* Red Boxes  explanation with image */}
+      {/* 3. Red Bounding Boxes */}
       <CourseContent
         id="red-boxes"
         dataTestId="red-boxes"
-        ariaLabel="Red boxes  problem areas"
-        heading={<span className="anno-red">Red Boxes  Problem Areas</span>}
-        headingLevel="h2"
-        imageSrc={`images/lms/issue/screenshot/SS-RedBox.png`}
-        imageAlt="Example red box highlighting a misaligned button in a form"
+        ariaLabel="Red boxes - problem areas"
+        heading="Red Boxes: Problem Areas"
+        headingLevel="h3"
+        colorClass="lite-blue"
         imagePosition="right"
+        imageSrc="images/lms/issue/screenshot/SS-RedBox.png"
+        imageAlt="Example red box highlighting a misaligned button in a form"
       >
-        <section aria-labelledby="red-boxes">
-          <p>
-            Use red to enclose the exact element or region that is incorrect,
-            broken, or unexpected.
-          </p>
-          <ul>
-            <li>
-              <strong>Overlap:</strong> Button covering part of a form field
-            </li>
-            <li>
-              <strong>Text bleed:</strong> Labels spilling out of their
-              container
-            </li>
-            <li>
-              <strong>Wrong data:</strong> Subtotal not matching line items
-            </li>
-            <li>
-              <strong>Incomplete data:</strong> Required field left blank after
-              submission
-            </li>
-            <li>
-              <strong>Loading issues:</strong> Persistent placeholders or blanks
-            </li>
-            <li>
-              <strong>Accessibility:</strong> Low-contrast text or missing alt
-              text
-            </li>
-          </ul>
+        <p>
+          Red bounding perimeters demarcate the precise interface component or viewport boundary exhibiting unhandled errors, structural collisions, or computational anomalies:
+        </p>
 
-          <h3>Tips</h3>
-          <ul>
-            <li>
-              <strong>Be precise:</strong> Enclose only the relevant area
-            </li>
-            <li>
-              <strong>Disambiguate multiples:</strong> Number issues (Step 1,
-              Step 2, Step 3) instead of stacking boxes
-            </li>
-            <li>
-              <strong>Keep contrast:</strong> Pick a red stroke visible on any
-              background
-            </li>
-          </ul>
-        </section>
+        <ul>
+          <li>
+            <strong>Element Collision:</strong> An action button overlapping input fields across responsive breakpoints.
+          </li>
+          <li>
+            <strong>Container Truncation:</strong> Text strings bleeding outside allocated cards or table cells.
+          </li>
+          <li>
+            <strong>Data Mismatch:</strong> Calculated invoice subtotals diverging from individual line items.
+          </li>
+          <li>
+            <strong>Unpopulated State:</strong> Mandatory fields remaining null post-submission without inline validation prompts.
+          </li>
+          <li>
+            <strong>Stalled Async States:</strong> Persistent skeleton placeholders or endless loading spinners.
+          </li>
+          <li>
+            <strong>Accessibility Deficiencies:</strong> Foreground typography failing minimum contrast ratios against background elements.
+          </li>
+        </ul>
+
+        <p>
+          Bounding boxes must remain strictly localized around defective elements. Enclosing an entire screen canvas destroys diagnostic focus. When an interface contains multiple isolated anomalies, sequence each failure numerically (Step 1, Step 2, Step 3) rather than stacking nested boxes. Stroke lines must maintain adequate contrast against both dark and light theme surfaces.
+        </p>
+
+        <Callout type="tip">
+          When an issue report requires multiple distinct visual focal points, split the capture into an ordered sequence (Frame A, Frame B, Frame C) and cross-reference each label directly within the written reproduction steps.
+        </Callout>
       </CourseContent>
 
-      {/* Red Boxes  Do vs Don't */}
+      {/* 4. Red Boxes Specification Matrix */}
       <HeroTable
-        heading={<span className="anno-red">Red Boxes  Dos Don'ts</span>}
+        heading="Red Boxes: Specification Matrix"
+        headingLevel="h4"
         colorClass="dont"
         id="table-red-boxes"
         headers={["Do ✅", "Don’t ❌"]}
@@ -141,68 +115,59 @@ function SSHighlight() {
           {
             do: (
               <ul>
-                <li>Box only the defective element/region</li>
-                <li>Number multiple issues sequentially</li>
-                <li>Ensure red remains visible on the background</li>
+                <li>Enclose only the specific failing element or localized container</li>
+                <li>Sequence multiple distinct defects with numerical index markers</li>
+                <li>Verify stroke contrast against the underlying background tokens</li>
               </ul>
             ),
             dont: (
               <ul>
-                <li>Outline the entire screen for a small problem</li>
-                <li>Use red to mark correct/reference areas (use blue)</li>
-                <li>Stack overlapping red boxes that clutter the image</li>
+                <li>Outline the entire viewport for an isolated component failure</li>
+                <li>Use red markup to identify valid references or setup state (use blue)</li>
+                <li>Stack overlapping red boxes that obscure nearby visual context</li>
               </ul>
             ),
           },
         ]}
       />
-      <CourseContent id="red-boxes-extra" dataTestId="red-boxes-extra">
-        <Callout type="tip" compact>
-          If one screenshot feels crowded, split into a short sequence (A, B, C)
-          and reference each by label in the ticket.
-        </Callout>
-      </CourseContent>
 
-      {/* Blue Boxes */}
+      {/* 5. Blue Bounding Boxes */}
       <CourseContent
         id="blue-boxes"
         dataTestId="blue-boxes"
-        ariaLabel="Blue boxes  context or correct reference"
-        heading={<span className="anno-blue">Blue Boxes  Context</span>}
-        headingLevel="h2"
-        imageSrc={`images/lms/issue/screenshot/SS-BlueBox.png`}
-        imageAlt="Example blue box highlighting correct total as reference"
+        ariaLabel="Blue boxes - context or correct reference"
+        heading="Blue Boxes: Context and State Anchors"
+        headingLevel="h3"
+        colorClass="lite-blue-r"
         imagePosition="right"
+        imageSrc="images/lms/issue/screenshot/SS-BlueBox.png"
+        imageAlt="Example blue box highlighting correct total as reference"
       >
-        <section aria-labelledby="blue-boxes">
-          <p>
-            Use blue to provide contrast around <strong>correct</strong> values
-            or <strong>setup/expected</strong> elements that help explain the
-            scenario.
-          </p>
-          <ul>
-            <li>
-              <strong>Correct reference:</strong> Blue around the correct Total,
-              red around the incorrect Subtotal
-            </li>
-            <li>
-              <strong>Setup artifacts:</strong> Feature flags, env banners, or
-              toggles
-            </li>
-            <li>
-              <strong>Contextual anchors:</strong> Date/time or time-zone for
-              time-sensitive issues
-            </li>
-          </ul>
-          <p>
-            This separation (red = problem, blue = context) reduces ambiguity
-            and makes your narrative self-evident.
-          </p>
-        </section>
+        <p>
+          Blue bounding perimeters provide visual anchoring around valid baseline values, configuration parameters, or environmental markers that validate the execution context:
+        </p>
+
+        <ul>
+          <li>
+            <strong>Baseline Benchmarks:</strong> Blue bounding around a valid summary total alongside a red box isolating an invalid subtotal calculation.
+          </li>
+          <li>
+            <strong>Environment Markers:</strong> Isolating tenant identifiers, feature flag toggles, or deployment tier banners (DEV, QA, STAGE).
+          </li>
+          <li>
+            <strong>Temporal Anchors:</strong> Framing server timestamps, network sync indicators, or timezone markers during time-sensitive evaluations.
+          </li>
+        </ul>
+
+        <p>
+          Strictly demarcating the failure (Red) from the surrounding operational baseline (Blue) removes ambiguity, allowing triage engineers to cross-reference expected inputs with broken runtime outputs at a glance.
+        </p>
       </CourseContent>
 
+      {/* 6. Blue Boxes Specification Matrix */}
       <HeroTable
-        heading={<span className="anno-blue">Blue Boxes  Dos Don'ts</span>}
+        heading="Blue Boxes: Specification Matrix"
+        headingLevel="h4"
         id="table-blue-boxes"
         colorClass="dont"
         headers={["Do ✅", "Don’t ❌"]}
@@ -211,68 +176,62 @@ function SSHighlight() {
           {
             do: (
               <ul>
-                <li>Mark correct references near the broken item</li>
-                <li>Box setup elements (env banners, flags, toggles)</li>
-                <li>
-                  Include anchors like date/time for time-sensitive issues
-                </li>
+                <li>Highlight valid baseline reference data adjacent to the defective component</li>
+                <li>Frame system state markers such as environment tags and feature toggles</li>
+                <li>Isolate timestamp and timezone telemetry during time-sensitive investigations</li>
               </ul>
             ),
             dont: (
               <ul>
-                <li>Use blue to mark the defective element (that’s red)</li>
-                <li>Overcrowd the screen with multiple blue boxes</li>
-                <li>Mix blue and red on the same tiny region</li>
+                <li>Use blue bounding to indicate defective runtime components (reserve red)</li>
+                <li>Clutter the canvas with excessive, unnecessary contextual markers</li>
+                <li>Combine blue and red bounding perimeters on identical small visual elements</li>
               </ul>
             ),
           },
         ]}
       />
 
-      {/* Red Arrows */}
+      {/* 7. Red Directional Vectors */}
       <CourseContent
         id="red-arrows"
         dataTestId="red-arrows"
-        ariaLabel="Red arrows  cause and effect"
-        heading={<span className="anno-red">Red Arrows  Cause → Effect</span>}
-        imageSrc={`images/lms/issue/screenshot/SS-RedArrow.png`}
+        ariaLabel="Red arrows - cause and effect"
+        heading="Red Arrows: Causal Defect Sequences"
+        headingLevel="h3"
+        colorClass="lite-blue"
+        imagePosition="left"
+        imageSrc="images/lms/issue/screenshot/SS-RedArrow.png"
         imageAlt="Example red arrow connecting button click to error message"
       >
-        <section aria-labelledby="red-arrows">
-          <p>
-            Use red arrows to connect the action that triggers the problem to
-            the visible outcome.
-          </p>
-          <ul>
-            <li>
-              <strong>Form validation:</strong> Submit → inline error
-            </li>
-            <li>
-              <strong>Navigation break:</strong> Menu link → wrong page
-            </li>
-            <li>
-              <strong>Console/API failure:</strong> Control → error toast or
-              trace
-            </li>
-            <li>
-              <strong>Timeout:</strong> “Fetch Data” → “Request Timed Out”
-            </li>
-          </ul>
+        <p>
+          Red directional vectors directly connect a specific user action or asynchronous event to its resulting runtime failure:
+        </p>
 
-          <h3>Why it works</h3>
-          <ul>
-            <li>
-              <strong>Clarity:</strong> Cause/effect without long explanations
-            </li>
-            <li>
-              <strong>Focus:</strong> Guides the eye along the defect path
-            </li>
-          </ul>
-        </section>
+        <ul>
+          <li>
+            <strong>Validation Failures:</strong> Connecting a form submission action directly to an unhandled inline exception prompt.
+          </li>
+          <li>
+            <strong>Routing Breaks:</strong> Connecting a specific breadcrumb or menu selection to an incorrect landing route.
+          </li>
+          <li>
+            <strong>Asynchronous Exception Triggers:</strong> Connecting an interactive control to a persistent error banner or console log trace.
+          </li>
+          <li>
+            <strong>Network Timeouts:</strong> Linking an on-click API trigger directly to an unhandled gateway timeout dialog.
+          </li>
+        </ul>
+
+        <p>
+          Establishing explicit visual vectors guides the reviewer&apos;s eye directly through the execution flow, communicating the failure mechanism without requiring speculative paragraphs.
+        </p>
       </CourseContent>
 
+      {/* 8. Red Arrows Specification Matrix */}
       <HeroTable
-        heading={<span className="anno-red">Red Arrows  Dos Don'ts</span>}
+        heading="Red Arrows: Specification Matrix"
+        headingLevel="h4"
         id="table-red-arrows"
         colorClass="dont"
         headers={["Do ✅", "Don’t ❌"]}
@@ -281,55 +240,55 @@ function SSHighlight() {
           {
             do: (
               <ul>
-                <li>Connect user action to the visible failure</li>
-                <li>Keep arrow paths short and clear</li>
-                <li>Use one arrow per causal step in sequence</li>
+                <li>Connect the exact user action to the resulting runtime symptom</li>
+                <li>Keep vector paths short, direct, and unobstructed</li>
+                <li>Restrict vectors to a single deterministic causal step per arrow</li>
               </ul>
             ),
             dont: (
               <ul>
-                <li>Decorate the screen without a clear cause/effect pair</li>
-                <li>Cross arrows that create noise</li>
-                <li>Point to outcomes not visible on screen</li>
+                <li>Add ornamental arrows without explicit cause-and-effect relationships</li>
+                <li>Cross multiple vector paths in ways that obscure underlying interface controls</li>
+                <li>Point toward elements or outcomes outside the visible capture boundary</li>
               </ul>
             ),
           },
         ]}
       />
 
-      {/* Green Boxes */}
+      {/* 9. Green Bounding Boxes */}
       <CourseContent
         id="green-boxes"
         dataTestId="green-boxes"
-        ariaLabel="Green boxes  expected or resolved state"
-        heading={<span className="anno-green">Green Boxes  Resolved</span>}
-        imageSrc={`images/lms/issue/screenshot/SS-GreenBox.png`}
+        ariaLabel="Green boxes - expected or resolved state"
+        heading="Green Boxes: Expected and Verified States"
+        headingLevel="h3"
+        colorClass="lite-blue-r"
+        imagePosition="right"
+        imageSrc="images/lms/issue/screenshot/SS-GreenBox.png"
         imageAlt="Example green box highlighting corrected subtotal after fix"
       >
-        <section aria-labelledby="green-boxes">
-          <p>
-            Use green to showcase the <strong>expected</strong> state or the{" "}
-            <strong>post-fix</strong> result. Helps reviewers compare broken vs
-            correct outcomes.
-          </p>
-          <ul>
-            <li>
-              <strong>Before vs After:</strong> Red on broken subtotal; green on
-              corrected total
-            </li>
-            <li>
-              <strong>Accessibility fix:</strong> Green around improved contrast
-              text
-            </li>
-            <li>
-              <strong>Content fix:</strong> Green on corrected copy or numbers
-            </li>
-          </ul>
-        </section>
+        <p>
+          Green bounding perimeters delineate expected functional behavior, acceptance criteria references, or post-remediation verification runs:
+        </p>
+
+        <ul>
+          <li>
+            <strong>Before vs. After Comparisons:</strong> Red bounding over the initial calculation breakdown paired with green bounding over the remediated ledger state.
+          </li>
+          <li>
+            <strong>Accessibility Remediation:</strong> Framing compliant typography after updated color palette tokens are deployed.
+          </li>
+          <li>
+            <strong>Copy and Schema Verification:</strong> Framing corrected numerical formatting or sanitized string data following an engineering patch.
+          </li>
+        </ul>
       </CourseContent>
 
+      {/* 10. Green Boxes Specification Matrix */}
       <HeroTable
-        heading={<span className="anno-green">Green Boxes  Dos Don'ts</span>}
+        heading="Green Boxes: Specification Matrix"
+        headingLevel="h4"
         id="table-green-boxes"
         colorClass="dont"
         headers={["Do ✅", "Don’t ❌"]}
@@ -338,217 +297,173 @@ function SSHighlight() {
           {
             do: (
               <ul>
-                <li>Use green for expected/resolved state</li>
-                <li>Pair with original red-boxed error for contrast</li>
-                <li>Label panels clearly (Before / After)</li>
+                <li>Highlight verified post-fix behavior or contractual expected states</li>
+                <li>Pair with initial red-boxed defect captures to provide empirical contrast</li>
+                <li>Clearly label comparative panels as Before and After</li>
               </ul>
             ),
             dont: (
               <ul>
-                <li>Use green to mark problems</li>
-                <li>Mix green with red on same small element</li>
-                <li>Show only “After” without the “Before”</li>
+                <li>Use green markup to indicate unresolved failures or anomalies</li>
+                <li>Apply green and red strokes simultaneously across the same UI container</li>
+                <li>Display post-fix results without preserving baseline failure evidence</li>
               </ul>
             ),
           },
         ]}
       />
 
-      {/* Green Arrows */}
+      {/* 11. Green Directional Vectors */}
       <CourseContent
         id="green-arrows"
         dataTestId="green-arrows"
-        ariaLabel="Green arrows  resolution flow"
-        heading={<span className="anno-green">Green Arrows  Resolution</span>}
-        headingLevel="h2"
-        imageSrc={`images/lms/issue/screenshot/SS-GreenArrow.png`}
+        ariaLabel="Green arrows - resolution flow"
+        heading="Green Arrows: Remediation Workflows"
+        headingLevel="h3"
+        colorClass="lite-blue"
+        imagePosition="left"
+        imageSrc="images/lms/issue/screenshot/SS-GreenArrow.png"
         imageAlt="Example green arrow connecting action to corrected behavior"
-        imagePosition="right"
       >
-        <section aria-labelledby="green-arrows">
-          <p>
-            Use green arrows for the <strong>solution path</strong> (what action
-            or change resolves the issue) and to guide the eye through the fixed
-            flow.
-          </p>
-          <ul>
-            <li>
-              <strong>Config change:</strong> Toggle on → corrected behavior
-            </li>
-            <li>
-              <strong>Data fix:</strong> Update field → correct calculation
-            </li>
-            <li>
-              <strong>Release:</strong> Deploy v1.2.4 → error gone
-            </li>
-          </ul>
-        </section>
+        <p>
+          Green directional vectors illustrate successful remediation paths, guiding the engineering eye through the corrected execution workflow:
+        </p>
+
+        <ul>
+          <li>
+            <strong>Configuration Adjustments:</strong> Toggling an updated environment flag resulting in corrected component behavior.
+          </li>
+          <li>
+            <strong>Payload Rectification:</strong> Supplying valid payload attributes leading to expected HTTP 200 persistence.
+          </li>
+          <li>
+            <strong>Deployment Verification:</strong> Promoting release hotfix tags resulting in verified exception removal.
+          </li>
+        </ul>
       </CourseContent>
 
-      {/* Annotation Text */}
-      
+      {/* 12. Annotation Text Standards */}
       <CourseContent
         id="annotation-text"
         dataTestId="annotation-text"
         ariaLabel="Annotation text guidelines"
-        heading={<span className="anno-gray">Annotation Text</span>}
-        headingLevel="h1"
-        imageSrc={`images/lms/issue/screenshot/SS-AnnoText.png`}
+        heading="Annotation Typography and Geometry"
+        headingLevel="h3"
+        colorClass="lite-blue-r"
+        imagePosition="right"
+        imageSrc="images/lms/issue/screenshot/SS-AnnoText.png"
         imageAlt="Annotation Text describing issue"
       >
-        <section aria-labelledby="annotation-text">
-          <ul>
-            <li>
-              <strong>Length:</strong> Keep annotations shortideally 2–5 words.
-              Use nouns, labels, or brief phrases rather than sentences. For
-              example, <code>“Wrong total”</code> or <code>“Null email”</code>
-              is clearer and faster to scan than a full sentence like “This
-              total is calculated incorrectly.” Short labels make your evidence
-              compact and reduce clutter.
-            </li>
-            <li>
-              <strong>Placement:</strong> Position annotation text{" "}
-              <em>outside</em>
-              the highlighted box or arrow edge whenever possible. Avoid
-              covering the actual UI element, as this may obscure critical
-              details (such as field names, values, or error codes). Place the
-              label nearby with a pointer line if needed. This ensures the
-              underlying evidence remains visible and verifiable.
-            </li>
-            <li>
-              <strong>Consistency:</strong> Use the same font family, size,
-              weight, and color scheme for annotations across all screenshots.
-              Inconsistent styling can be distracting and may cause reviewers to
-              wonder if style changes convey meaning. Consistency signals
-              professionalism and helps reviewers focus on the content rather
-              than the annotation itself. If you are working in a team, align on
-              a shared annotation template so evidence looks uniform regardless
-              of who produced it.
-            </li>
-            <li>
-              <strong>Clarity:</strong> Choose unambiguous, plain-language terms
-              that anyone on the team (developers, testers, product owners, or
-              auditors) can understand. Avoid jargon or shorthand that only one
-              subgroup would recognize.
-            </li>
-            <li>
-              <strong>Readability:</strong> Ensure text contrasts with the
-              background (meet WCAG AA if possible). Avoid red-on-red,
-              green-on-green, or semi-transparent text that disappears against
-              complex UI backgrounds. This matters in dark mode and for
-              color-blind reviewers.
-            </li>
-            <li>
-              <strong>Sequencing:</strong> If multiple annotations are needed,
-              number them (①, ②, ③) or use short IDs (A, B, C) so the ticket
-              description can reference them unambiguously. This prevents
-              confusion when multiple issues appear in the same screenshot.
-            </li>
-          </ul>
-        </section>
+        <ul>
+          <li>
+            <strong>String Length:</strong> Maintain short annotations strictly between 2 to 5 words. Use concise nouns and system descriptors rather than full conversational sentences. Concise labels such as <code>Wrong Subtotal</code> or <code>Null Identifier</code> allow faster scanning than verbose phrasing like &ldquo;This subtotal is calculated incorrectly.&rdquo;
+          </li>
+          <li>
+            <strong>Spatial Placement:</strong> Position textual labels strictly outside the perimeter of bounding boxes and vector arrows. Avoid overlaying text directly atop UI inputs, field headers, or error traces to prevent obscuring critical diagnostic details.
+          </li>
+          <li>
+            <strong>Visual Uniformity:</strong> Apply consistent typography, font weights, stroke dimensions, and color schemes across all evidence assets. Uniform styling reinforces professional credibility and eliminates ambiguity over whether graphical styling variations carry structural meaning.
+          </li>
+          <li>
+            <strong>Lexical Precision:</strong> Use clear, objective terminology understood across development, product, and architectural teams. Avoid subjective jargon or localized shorthand that obscures system reality.
+          </li>
+          <li>
+            <strong>Legibility and Contrast:</strong> Ensure annotation strings satisfy WCAG AA contrast thresholds against underlying canvases. Avoid low-contrast pairings (such as red text on red container backgrounds) that wash out across monitors or in high-ambient lighting.
+          </li>
+          <li>
+            <strong>Deterministic Sequencing:</strong> When an interface exhibits multiple related failure points, apply sequential index markers (①, ②, ③ or A, B, C) and reference each marker directly within the issue execution steps.
+          </li>
+        </ul>
       </CourseContent>
+
+      {/* 13. Annotation Anti-Patterns */}
       <CourseContent
         id="annotation-text-drawbacks"
         dataTestId="annotation-text-drawbacks"
         ariaLabel="Drawbacks of annotation text in screenshots"
-        heading="Drawbacks of Annotation Text"
-        colorClass="drawback"
-        imageSrc={`images/lms/issue/screenshot/SS-AnnoBad.png`}
+        heading="Annotation Anti-Patterns and Visual Pitfalls"
+        headingLevel="h3"
+        colorClass="lite-blue"
+        imagePosition="left"
+        imageSrc="images/lms/issue/screenshot/SS-AnnoBad.png"
         imageAlt="Example showing poor annotation practices on screenshots"
       >
-        <section aria-labelledby="annotation-text-drawbacks">
-          <ul>
-            <li>
-              <strong>Too verbose:</strong> Writing full sentences inside the
-              image clutters the view and makes evidence harder to scan.
-              Reviewers shouldn’t have to read a paragraph inside a screenshot.
-            </li>
-            <li>
-              <strong>Obscuring the UI:</strong> Placing labels directly on top
-              of fields, buttons, or error messages hides the very detail that
-              needs to be visible for verification.
-            </li>
-            <li>
-              <strong>Inconsistent styles:</strong> Mixing fonts, colors, or
-              sizes creates noise and can imply meaning where there is none. It
-              also makes evidence look less professional.
-            </li>
-            <li>
-              <strong>Over-annotation:</strong> Marking every element with text
-              distracts from the core issue. Annotations should direct
-              attention, not compete with it.
-            </li>
-            <li>
-              <strong>Ambiguous wording:</strong> Using vague phrases like “bad”
-              or “not working” doesn’t explain what’s wrong. The annotation
-              should reinforce the defect type (e.g., “Wrong subtotal”).
-            </li>
-            <li>
-              <strong>Unreadable placement:</strong> Labels placed in corners,
-              overlapping arrows, or squeezed into tight spaces reduce clarity
-              and may be missed entirely.
-            </li>
-            <li>
-              <strong>No reference back to ticket:</strong> If labels don’t
-              match step numbers or terms in the issue description, reviewers
-              can’t cross-reference easily.
-            </li>
-          </ul>
-        </section>
+        <ul>
+          <li>
+            <strong>Excessive Verbosity:</strong> Embedding paragraph-length narrative blocks inside images clutters the canvas. Comprehensive explanations belong in written issue steps, not within image pixels.
+          </li>
+          <li>
+            <strong>Occluding System Data:</strong> Placing labels directly over form values, status codes, or input fields hides the very evidence required for root-cause triage.
+          </li>
+          <li>
+            <strong>Stylistic Inconsistency:</strong> Mixing conflicting font families, arbitrary stroke widths, or random colors introduces visual noise and degrades document clarity.
+          </li>
+          <li>
+            <strong>Superfluous Over-Annotation:</strong> Flagging unrelated interface regions dilutes focus away from the core system contradiction.
+          </li>
+          <li>
+            <strong>Subjective Terminology:</strong> Using vague labels like &ldquo;broken&rdquo; or &ldquo;bad&rdquo; fails to state the defect. Annotations must specify the exact failure (e.g., <code>Total Mismatch</code>).
+          </li>
+          <li>
+            <strong>Obstructed Placement:</strong> Squeezing callouts into tiny corner margins or overlapping multiple arrow tails creates illegible visual clutter.
+          </li>
+          <li>
+            <strong>Detached Step References:</strong> Annotations that fail to correspond with the step sequence in the issue tracker force engineers to cross-reference evidence blindly.
+          </li>
+        </ul>
 
-        <Callout type="tip" compact>
-          Use consistent strokes (3–5px), padding (4–8px), and soft corners.
-          Verify annotations remain legible at ~75% zoom and in print preview.
-          Ensure WCAG AA color contrast. Avoid semi-transparent reds over red UI
-          elements.
+        <Callout type="tip">
+          Maintain stroke weights between 3px and 5px with 4px to 8px internal padding. Ensure visual annotations retain crisp legibility when scaled to 75% zoom and during print preview rendering.
         </Callout>
       </CourseContent>
+
+      {/* 14. Inquisitive Seeker-to-Expert Dialogue */}
       <PrsnUttar
         id="annotation-text-qa"
         dataTestId="annotation-text-qa"
-        ariaLabel="Questions and answers about annotation text in screenshots"
-        heading="Annotation Text"
+        ariaLabel="Questions and answers about highlighting and annotation in screenshots"
+        heading="Highlighting Issues in Screenshots"
+        headingLevel="h3"
         qaPairs={[
           {
-            question: "Why keep annotation text short?",
+            question: "Why should annotation text strings be restricted to short phrases?",
             answer:
-              "Short labels (2–5 words) are faster to scan and don’t clutter the screenshot. Long sentences distract from the defect itself.",
+              "Short 2-to-5 word labels scan rapidly and avoid occluding surrounding interface telemetry. Exhaustive narrative explanations belong within the structured reproduction steps in the ticket body.",
           },
           {
-            question: "Where should I place annotation text?",
+            question: "Where should annotation text and pointers be positioned on the image?",
             answer:
-              "Place labels just outside the box or arrow edges. Avoid covering the UI element so the underlying evidence remains visible and verifiable.",
+              "Position labels immediately outside bounding box perimeters, utilizing clean, unobtrusive pointer lines where necessary. Annotations must never overlay data values, labels, or error codes.",
           },
           {
-            question: "How important is consistency in annotation style?",
+            question: "Why is graphical consistency critical across evidence captures?",
             answer:
-              "Very important. Using the same font, size, and color across screenshots makes evidence look professional and prevents reviewers from assuming style changes have meaning.",
+              "Standardized stroke widths, color tokens, and font styles eliminate ambiguity, ensuring reviewers evaluate system behavior rather than wondering if styling discrepancies convey diagnostic meaning.",
           },
           {
-            question: "What’s a common mistake when writing annotation text?",
+            question: "What terminology anti-patterns occur most frequently in screenshot callouts?",
             answer:
-              "Vague or subjective labels like 'bad' or 'not working.' Instead, use precise terms such as 'Wrong subtotal' or 'Null email.'",
+              "Subjective expressions such as 'broken', 'wrong', or 'doesn't work.' Professional evidence applies descriptive system terms such as 'Subtotal Mismatch', 'Unbound Token', or 'HTTP 500 On Submit.'",
           },
           {
-            question:
-              "Should annotations explain everything in the screenshot?",
+            question: "Should every visible anomaly in a screenshot receive an annotation?",
             answer:
-              "No. They should highlight and clarify, not replace the issue description. Details belong in the ticket body; annotations should direct attention.",
+              "No. Annotations must guide visual triage directly toward the primary defect. Unrelated cosmetic anomalies should either be documented in separate issues or left unmarked to prevent diagnostic distraction.",
           },
           {
-            question: "How do I handle multiple issues in one screenshot?",
+            question: "How should multiple related defects appearing within a single screenshot be organized?",
             answer:
-              "Number or letter the annotations (①, ②, ③ or A, B, C) and reference them in the issue description. This avoids confusion when several defects are visible.",
+              "Apply ordered index badges (①, ②, ③ or A, B, C) directly adjacent to each defective element, referencing each alphanumeric token sequentially in the written reproduction steps.",
           },
           {
-            question: "How can I ensure annotations are readable?",
+            question: "How is visual accessibility preserved across annotated assets?",
             answer:
-              "Use high-contrast colors, avoid semi-transparent overlays, and check that labels remain legible at ~75% zoom or in printouts.",
+              "Enforce WCAG AA contrast standards between annotation strokes and underlying interface components, avoid color-only signifiers by pairing borders with explicit text tags, and verify legibility across high-DPI scaling tiers.",
           },
           {
-            question: "What’s the golden rule of annotation text?",
+            question: "What primary axiom governs visual evidence markup?",
             answer:
-              "Annotations should support, not obscure, the evidence. They must guide the reviewer’s eye without blocking or distracting from the defect itself.",
+              "Visual markup must isolate and clarify empirical truth without concealing the running interface. Annotations direct the engineer's eye; the running software remains the undeniable evidence.",
           },
         ]}
       />

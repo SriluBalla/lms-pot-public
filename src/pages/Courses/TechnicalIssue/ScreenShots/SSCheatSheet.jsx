@@ -1,9 +1,9 @@
-// src/pages/LMS/IssueEvidence/ScreenshotsCheatSheet.jsx
-import PrintButton from "@components/Button/PrintButton";
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
+import PrintButton from "@components/Button/PrintButton";
 import "@styles/Perm/Print.css";
 import { memo } from "react";
 
@@ -16,301 +16,391 @@ function ScreenshotsCheatSheet() {
       />
 
       <article className="pcs-content" id="cheat-screenshots-basic">
-        {/* Title */}
+        {/* Module Title */}
+        <Heading
+          id="ss-cheat-title-heading"
+          heading="📸 Screenshots Cheat Sheet: Visual Evidence Standards"
+          headingLevel="h2"
+        />
+
+        {/* Narrative Anchor */}
         <CourseContent
-          heading="📸 Screenshots Cheat Sheet (Basics)"
-          headingLevel="h1"
-          id="ss-cheat-title"
-          dataTestId="ss-cheat-title"
-          ariaLabel="Screenshots cheat sheet basics"
+          id="ss-cheat-intro"
+          dataTestId="ss-cheat-intro"
+          ariaLabel="Screenshots cheat sheet introduction"
+          colorClass="lite-blue-r"
+          imagePosition="right"
         >
           <p>
-            A one-page reference for capturing{" "}
-            <strong>clear, contextual, and trustworthy</strong> screenshot
-            evidence. Covers the essentials: when to capture, how to annotate,
-            what time data to show, and how to name evidence files so they
-            remain useful long after the fix.
+            This reference consolidates the architectural and operational rules
+            for capturing self-explanatory, immutable screenshot evidence. A
+            rigorous visual artifact answers three questions on sight: where the
+            anomaly occurred, what system state was rendered, and what business
+            impact resulted.
           </p>
-          <Callout type="warning" compact>
-            Redact PII, secrets, tokens, and customer identifiers before
-            sharing. Verify legibility at ~75% zoom and in print preview.
+
+          <p>
+            Grounding defect reports in complete window captures, standardized
+            markup semantics, and synchronized time anchors eliminates
+            subjective clarification cycles and preserves diagnostic reality
+            long after staging databases reset or ephemeral builds redeploy.
+          </p>
+
+          <Callout type="warning">
+            Sanitize Personally Identifiable Information (PII), customer
+            records, session tokens, and secrets prior to publishing. Verify
+            visual markup remains crisp and legible at 75% zoom and within print
+            renderings.
           </Callout>
         </CourseContent>
 
-        {/* 1. When Screenshots Help Most */}
+        {/* 1. When Screenshots Deliver Maximum Diagnostic Value */}
         <HeroTable
-          heading="1️⃣ When Screenshots Help Most"
-          id="ss-when"
-          dataTestId="ss-when"
-          headers={["Scenario", "What to Capture"]}
-          accessors={["col1", "col2"]}
+          heading="1. Diagnostic Scenarios and Capture Targets"
+          headingLevel="h3"
+          id="table-ss-when"
+          dataTestId="table-ss-when"
+          colorClass="lite-blue"
+          headers={["Failure Scenario", "Capture Target and Anchors", "Operational Value"]}
+          accessors={["scenario", "target", "value"]}
           rows={[
             {
-              col1: "🧱 Layout / Visual Bugs",
-              col2: "Full page or module with issue area highlighted (overlap, truncation, scaling). Keep header/title visible for identity.",
+              scenario: <strong>Layout & Responsive Breakdowns</strong>,
+              target:
+                "Full window preserving viewport borders, address bar, and parent breadcrumbs. Highlight element collisions or container overflow.",
+              value:
+                "Proves exact breakpoint failures and CSS token collisions without debate.",
             },
             {
-              col1: "⚠️ Error Messages / Notifications",
-              col2: "Exact wording and codes + surrounding UI (trigger, field, button). Include URL or screen title.",
+              scenario: <strong>Unhandled Error Dialogs & Codes</strong>,
+              target:
+                "Verbatim error banners, modal dialogs, HTTP error status codes, and the active route URL with query parameters.",
+              value:
+                "Enables rapid backend log correlation and exact server-side route tracing.",
             },
             {
-              col1: "📊 Data Display Problems",
-              col2: "Wrong/missing values with labels and a correct reference in frame (e.g., total vs subtotal).",
+              scenario: <strong>Data-Binding & Calculation Mismatches</strong>,
+              target:
+                "Calculated values positioned beside line items and labels, including both the broken output and valid reference data.",
+              value:
+                "Isolates whether the defect is a frontend display calculation or an API payload bug.",
             },
             {
-              col1: "🎬 Actions Fail Visually",
-              col2: "Before/After pair showing the attempted action and the unchanged/incorrect result.",
+              scenario: <strong>Asynchronous & State Failures</strong>,
+              target:
+                "Paired chronological captures (Before Action vs. Failed Action State) demonstrating unperformed UI updates.",
+              value:
+                "Confirms an interactive action failed to execute or update the visual canvas.",
             },
             {
-              col1: "🌐 Cross-Browser / Device",
-              col2: "Side-by-side captures labeled (Chrome/Safari/iOS/Android) with identical scenario and viewport.",
+              scenario: <strong>Cross-Browser / OS Variations</strong>,
+              target:
+                "Side-by-side viewports executing the exact same scenario with identical test accounts, labeled with platform identifiers.",
+              value:
+                "Exposes browser engine rendering divergence that server-side telemetry cannot detect.",
             },
             {
-              col1: "🕒 Time-Sensitive Issues",
-              col2: "UI timestamp + OS clock/time zone; add server/API timestamps where possible.",
+              scenario: <strong>Time-Bound & Expiry Defects</strong>,
+              target:
+                "Visible OS clock with timezone offset alongside on-screen expiration notices or countdown components.",
+              value:
+                "Differentiates application timeout logic errors from local client clock skew.",
             },
           ]}
         />
 
-        {/* 2. Capture Scope */}
+        {/* 2. Selecting the Proper Scope */}
         <HeroTable
-          heading="2️⃣ Capture Scope (Right Frame)"
-          id="ss-scope"
-          dataTestId="ss-scope"
-          headers={["Scope", "Use When", "Tip"]}
-          accessors={["col1", "col2", "col3"]}
+          heading="2. Framing and Scope Boundaries"
+          headingLevel="h3"
+          id="table-ss-scope"
+          dataTestId="table-ss-scope"
+          colorClass="lite-blue-r"
+          headers={["Framing Scope", "Operational Application", "Technical Standard"]}
+          accessors={["scope", "useCase", "rule"]}
           rows={[
             {
-              col1: "🖥 Whole Screen",
-              col2: "Multi-app/system flows.",
-              col3: "Hide unrelated windows; redact PII.",
+              scope: <strong>Application Window (Default)</strong>,
+              useCase:
+                "Web and desktop testing where routing URLs, page headers, environment banners, and modals establish identity.",
+              rule:
+                "Retain full window borders and the browser address bar. Isolate the window from unrelated background OS clutter.",
             },
             {
-              col1: "🪟 Whole App",
-              col2: "Header/nav/footer matter.",
-              col3: "Show URL/tab title or screen title.",
+              scope: <strong>Dedicated Component Region</strong>,
+              useCase:
+                "Defects isolated inside dense sub-modules, large data grids, multi-tab settings cards, or complex side sheets.",
+              rule:
+                "Retain sufficient surrounding structural headers and container boundaries to keep the component identifiable.",
             },
             {
-              col1: "📐 Section / Module",
-              col2: "Most issues (form, table, panel).",
-              col3: "Keep enough context to orient reviewers.",
+              scope: <strong>Granular Micro-Element</strong>,
+              useCase:
+                "Micro-typographical bugs, broken SVG icons, or minute styling artifacts.",
+              rule:
+                "Never post a micro-crop in isolation. Pair it with a full-window reference capture to establish route location.",
             },
             {
-              col1: "🎯 Single Element",
-              col2: "Typos or one control’s state.",
-              col3: "Pair with a wider shot if location is unclear.",
+              scope: <strong>Operating System Desktop</strong>,
+              useCase:
+                "Cross-application workflows, hardware interactions, or multi-window synchronization setups.",
+              rule:
+                "Strictly close or minimize personal communication apps, browser tabs, and unrelated monitors to prevent PII exposure.",
             },
           ]}
         />
 
-        {/* 3. Annotation Legend */}
+        {/* 3. Visual Annotation Standards */}
         <HeroTable
-          heading="3️⃣ Annotation Legend (Consistent & Accessible)"
-          id="ss-legend"
-          dataTestId="ss-legend"
-          headers={["Marking", "Meaning", "Use For"]}
-          accessors={["col1", "col2", "col3"]}
+          heading="3. Visual Markup Standards"
+          headingLevel="h3"
+          id="table-ss-markup"
+          dataTestId="table-ss-markup"
+          colorClass="lite-blue"
+          headers={["Visual Token", "Semantic Meaning", "Application Standard"]}
+          accessors={["token", "meaning", "application"]}
           rows={[
             {
-              col1: "🟥 Red Box",
-              col2: "Problem",
-              col3: "Broken/wrong/unexpected",
+              token: <span className="anno-red">🟥 Red Bounding Box</span>,
+              meaning: "Defect / Failure",
+              application:
+                "Enclose the precise defective element, misaligned container, or unhandled runtime error.",
             },
             {
-              col1: "🟦 Blue Box",
-              col2: "Context",
-              col3: "Correct value, setup/env flag",
+              token: <span className="anno-blue">🟦 Blue Bounding Box</span>,
+              meaning: "Context / Baseline",
+              application:
+                "Frame valid baseline benchmarks, environment tier banners, or active configuration toggles.",
             },
             {
-              col1: "🟩 Green Box",
-              col2: "Resolved",
-              col3: "Expected or post-fix state",
+              token: <span className="anno-green">🟩 Green Bounding Box</span>,
+              meaning: "Expected / Verified",
+              application:
+                "Delineate contractual acceptance criteria, expected outcomes, or post-remediation verification.",
             },
             {
-              col1: "➡️ Red Arrow",
-              col2: "Cause → effect (fail)",
-              col3: "Action that triggers defect",
+              token: <span className="anno-red">➡️ Red Vector Arrow</span>,
+              meaning: "Causal Failure Trigger",
+              application:
+                "Connect user inputs or async triggers directly to their resulting runtime failure or exception.",
             },
             {
-              col1: "➡️ Green Arrow",
-              col2: "Cause → effect (fix)",
-              col3: "Action after fix → correct outcome",
+              token: <span className="anno-green">➡️ Green Vector Arrow</span>,
+              meaning: "Remediation Path",
+              application:
+                "Guide the reviewer along the corrected operational flow or configuration path.",
+            },
+            {
+              token: <span className="anno-gray">🏷️ Text Callout Label</span>,
+              meaning: "Concise Identifier",
+              application:
+                "Maintain 2 to 5 words placed adjacent to bounding perimeters without occluding underlying data.",
             },
           ]}
         />
-        <Callout type="note" compact>
-          Pair color with labels/shapes so meaning survives dark mode, print,
-          and color-blind scenarios. Place labels <strong>outside</strong> boxes
-          when possible; keep arrows short and non-overlapping.
-        </Callout>
 
-        {/* 4. File Naming */}
         <CourseContent
-          heading="4️⃣ File Naming (Make Evidence Searchable)"
-          id="ss-naming"
-          dataTestId="ss-naming"
-          ariaLabel="File naming guidance for screenshots"
+          id="annotation-legend-guidance"
+          dataTestId="annotation-legend-guidance"
+          ariaLabel="Annotation legend rules"
+          colorClass="lite-blue-r"
+          imagePosition="right"
+        >
+          <Callout type="note">
+            Pair colored bounding boxes with concise text tags and distinct
+            geometric borders so meaning survives dark mode, high-contrast
+            displays, and monochrome printouts. Keep directional arrows short,
+            direct, and non-overlapping.
+          </Callout>
+        </CourseContent>
+
+        {/* 4. Canonical File Naming */}
+        <CourseContent
+          id="ss-naming-standards"
+          dataTestId="ss-naming-standards"
+          ariaLabel="File naming standards for screenshots"
+          heading="4. Canonical Asset Naming Standards"
+          headingLevel="h3"
+          colorClass="lite-blue"
+          imagePosition="left"
         >
           <p>
-            A screenshot file should describe itself, just like an issue title.
-            Keep names short, scannable, and consistent.
+            Screenshot filenames must remain completely self-describing outside
+            the ticket repository. When attachments are downloaded locally,
+            reviewed during audits, or attached to automated alerts, a
+            structured name preserves context that default system filenames
+            destroy.
           </p>
+
           <p>
-            <strong>Template:</strong>{" "}
             <code>App_Area_ScreenOrObject_Symptom[_State|StepN].ext</code>
           </p>
-          <ul className="wrap-anywhere">
+
+          <ul>
             <li>
-              Use <strong>_</strong> or <strong>-</strong> consistently (avoid
-              spaces/colons). Example:{" "}
-              <code>Web_Checkout_CartSummary_PromoRejects_Step2.png</code>
+              <strong>Structured Delimiters:</strong> Standardize on underscores (
+              <code>_</code>) or hyphens (<code>-</code>). Never use spaces,
+              colons, or slashes that break URL schemas or filesystem scripts.
             </li>
             <li>
-              Mirror the <strong>issue title</strong> keywords
-              (area/object/symptom).
+              <strong>Mirror Ticket Summaries:</strong> Preserve identical
+              domain, component, and symptom keywords between the issue title
+              and the file string.
             </li>
             <li>
-              Add <strong>sequence or state</strong>: <code>Before</code>,{" "}
-              <code>After</code>, <code>Step1</code>, <code>Step2</code>,{" "}
-              <code>A</code>/<code>B</code>.
+              <strong>Preserve Sequence & State:</strong> Explicitly append{" "}
+              <code>Step1</code>, <code>Step2</code>, <code>Before</code>,{" "}
+              <code>After</code>, or <code>A</code>/<code>B</code> to preserve
+              the execution narrative.
             </li>
             <li>
-              Optional time suffix for sorting:{" "}
-              <code>2025-09-16T14-03-10Z</code> (ISO-8601-friendly).
+              <strong>Chronological ISO-8601 Suffix:</strong> For time-sensitive
+              failures, append a standardized UTC timestamp (e.g.,{" "}
+              <code>2026-10-30T14-03-10Z</code>) for consistent chronological
+              sorting.
             </li>
           </ul>
-          <Callout type="warning" compact>
-            Rename default system files (e.g., <code>Screenshot (24).png</code>,
-            <code>IMG_20250916.png</code>) before attachinggeneric names slow
-            triage and confuse sequences.
+
+          <Callout type="warning">
+            Always rename operating system defaults like{" "}
+            <code>Screenshot (24).png</code> or <code>IMG_20261030.png</code>{" "}
+            prior to attaching. Generic names force triage engineers to open
+            files blindly and disrupt execution sequencing.
           </Callout>
         </CourseContent>
 
-        {/* 5. Time Evidence Checklist (expanded) */}
+        {/* 5. Time & Timing Verification */}
+        <HeroTable
+          heading="5. Temporal Telemetry Matrix"
+          headingLevel="h3"
+          id="table-time-telemetry"
+          dataTestId="table-time-telemetry"
+          colorClass="lite-blue-r"
+          headers={["Telemetry Anchor", "Operational Specification", "Diagnostic Purpose"]}
+          accessors={["anchor", "spec", "purpose"]}
+          rows={[
+            {
+              anchor: <strong>Host Operating System Clock</strong>,
+              spec: "Retain taskbar, menu bar, or system tray showing date, hours, minutes, and seconds.",
+              purpose:
+                "Grounds the visual evidence in absolute local time for server log queries.",
+            },
+            {
+              anchor: <strong>IANA Timezone Identifier</strong>,
+              spec: "Document regional IANA code (e.g., America/New_York) and active DST status.",
+              purpose:
+                "Prevents multi-hour log search offsets across distributed global engineering teams.",
+            },
+            {
+              anchor: <strong>Dual-Layer Telemetry</strong>,
+              spec: "Capture rendered on-screen timestamps alongside backend API response timestamps.",
+              purpose:
+                "Separates frontend rendering bugs from host-level client clock skew.",
+            },
+            {
+              anchor: <strong>Progressive Delta Benchmark</strong>,
+              spec: "Capture at least two chronological frames (Frame A vs. Frame B) with visible timestamps.",
+              purpose:
+                "Provides empirical proof of timer drift, background suspension, or network timeout latency.",
+            },
+          ]}
+        />
+
+        {/* 6. Pre-Flight Verification Checklist */}
         <CourseContent
-          id="time-checklist"
-          dataTestId="time-checklist"
-          ariaLabel="Checklist for timestamp evidence"
-          heading="5️⃣ Time Evidence Checklist"
-          colorClass="check-list"
-        >
-          <section aria-labelledby="time-checklist" className="wrap-anywhere">
-            <h3>Include ✅</h3>
-            <ul>
-              <li>
-                <strong>Visible clock or app timestamp:</strong> Show the OS
-                clock (taskbar/menubar) or the app’s timestamp to anchor the
-                evidence in real time.
-              </li>
-              <li>
-                <strong>Timezone label (IANA):</strong> Capture TZ or offset
-                (e.g., <code>America/New_York</code>, <code>UTC+05:30</code>)
-                for log correlation across regions.
-              </li>
-              <li>
-                <strong>Server/API timestamp:</strong> Include API response
-                fields, HTTP <code>Date</code> header, or server log time to
-                align frontend with backend.
-              </li>
-              <li>
-                <strong>Sequence order (A → B → C):</strong> Label short
-                sequences to show progression and timing gaps.
-              </li>
-              <li>
-                <strong>TTL / job interval:</strong> Note cache durations,
-                validity windows, or cron intervals that define expected timing.
-              </li>
-              <li>
-                <strong>ISO-8601 file names:</strong> Optional sortable suffix
-                like <code>2025-09-16T14-03-10Z</code> for clarity.
-              </li>
-            </ul>
-
-            <h3>Notes</h3>
-            <ul>
-              <li>
-                <strong>Capture at least two points in time:</strong> One shot
-                can miss drift; a second proves progression.
-              </li>
-              <li>
-                <strong>Note DST or offsets:</strong> Boundary shifts hide bugs;
-                record which rules applied.
-              </li>
-              <li>
-                <strong>Keep timestamps unobstructed:</strong> Don’t cover
-                clocks or labels with boxes/arrows.
-              </li>
-            </ul>
-
-            <Callout type="tip" compact>
-              If clocks might drift, add a quick reference (e.g.,{" "}
-              <strong>time.is</strong>) to show skew in seconds between client
-              and a reliable source.
-            </Callout>
-          </section>
-        </CourseContent>
-
-        {/* 6. Final Checklist */}
-        <CourseContent
-          heading="✅ Final Checklist"
-          id="ss-checklist"
-          dataTestId="ss-checklist"
-          ariaLabel="Final checklist for screenshots"
+          id="ss-final-checklist"
+          dataTestId="ss-final-checklist"
+          ariaLabel="Pre-flight verification checklist for screenshots"
+          heading="6. Pre-Flight Verification Checklist"
+          headingLevel="h3"
+          colorClass="lite-blue"
+          imagePosition="left"
         >
           <ul>
-            <li>URL + tab/screen title visible when relevant.</li>
-            <li>Env banner / feature flags visible if relevant.</li>
-            <li>Time evidence added for time-sensitive issues.</li>
-            <li>Annotations consistent: 🟥 problem, 🟦 context, 🟩 fix.</li>
-            <li>Readable resolution; uncluttered highlights; high contrast.</li>
             <li>
-              Descriptive file name aligned with issue name (no spaces/colons).
+              <strong>Context & Identity:</strong> The full application window,
+              address bar, page title, and route parameters remain clearly visible.
             </li>
-            <li>PII redacted; captions in ticket reference each image.</li>
+            <li>
+              <strong>Environment Anchors:</strong> Lower-environment tags
+              (DEV, QA, STAGE), feature flags, and tenant IDs are preserved.
+            </li>
+            <li>
+              <strong>Markup Semantics:</strong> Annotations follow standard
+              semantics (Red = failure, Blue = context, Green = verified) with
+              2-to-5 word labels positioned outside bounding boxes.
+            </li>
+            <li>
+              <strong>Asset Quality:</strong> The image is exported as a crisp,
+              lossless PNG captured at native 100% display scaling without
+              compression artifacts.
+            </li>
+            <li>
+              <strong>Data Sanitation:</strong> PII, customer accounts, payment
+              tokens, and secrets are sanitized or redacted.
+            </li>
+            <li>
+              <strong>Canonical Naming:</strong> The file is named using the
+              standard schema (
+              <code>App_Area_Object_Symptom_StepN.png</code>).
+            </li>
+            <li>
+              <strong>Inline Citation:</strong> The visual attachment is
+              explicitly cited within the ticket reproduction steps (e.g.,
+              &ldquo;See Screenshot A&rdquo;).
+            </li>
           </ul>
-          <Callout type="tip" title="Golden Rule" compact>
-            Show <strong>context first</strong>, then focus. One glance should
-            answer:{" "}
-            <strong>where you are, what happened, and why it matters</strong>.
+
+          <Callout type="tip">
+            <strong>The Core Standard:</strong> Establish context first, then
+            isolate the defect. A reviewer should determine the location, the
+            operational failure, and the systemic impact in a single glance.
           </Callout>
         </CourseContent>
 
-        {/* Q&A */}
+        {/* 7. Inquisitive Seeker-to-Expert Dialogue */}
         <PrsnUttar
           id="qa-screenshots-basics"
           dataTestId="qa-screenshots"
-          ariaLabel="Q&A on Screenshot Basics"
-          heading="Screenshots (Basics)  Prasn Uttar"
+          ariaLabel="Questions and answers on screenshot evidence standards"
+          heading="Screenshots Cheat Sheet: Visual Evidence Standards"
+          headingLevel="h3"
           qaPairs={[
             {
-              question: "When should I attach a screenshot to an issue?",
+              question:
+                "When does a screenshot provide superior diagnostic value compared to written steps?",
               answer:
-                "Use screenshots for visual/stateful problems: layout breaks, error messages, incorrect data, device differences, and time-sensitive states. They deliver instant, shareable proof.",
+                "Screenshots excel whenever interface geometry, state transitions, unhandled error dialogs, or cross-platform styling discrepancies occur. A capture proves runtime reality without relying on subjective written summaries.",
             },
             {
-              question: "How much of the screen should I capture?",
+              question:
+                "Why must tight crops around failing UI elements be avoided?",
               answer:
-                "Enough to prove identity and context: whole screen for cross-app flows, app for nav/header context, section for most issues, element for typospaired with a wider shot if needed.",
+                "Cropping away page headers, breadcrumbs, and address bars eliminates environmental and route identity. Engineers cannot tell which modal, module, or tier produced the failure without the surrounding context.",
             },
             {
-              question: "How do I annotate without clutter?",
+              question:
+                "What rule prevents visual annotations from cluttering an image?",
               answer:
-                "Use a consistent legend (Red=Problem, Blue=Context, Green=Resolved). Keep arrows short and non-overlapping; place labels outside boxes; split into A/B/C if crowded.",
+                "Limit each image to a single primary focal highlight, keep labels to 2 to 5 words placed outside bounding borders, and split multi-step interactions into an ordered sequence (A → B → C) rather than overcrowding a single frame.",
             },
             {
-              question: "What should time evidence include?",
+              question:
+                "Why are dual timestamps recorded during time-sensitive investigations?",
               answer:
-                "UI timestamp, OS clock, timezone, and when possible a server/API timestamp. For timed flows, capture A → B → C and note expected vs observed timing.",
+                "Recording both client-side UI clocks and backend API payload timestamps separates application logic failures from local client workstation clock skew, browser timezone calculation errors, or network latency.",
             },
             {
-              question: "How should I name screenshot files?",
+              question:
+                "How does canonical file naming accelerate defect remediation?",
               answer:
-                "Template: App_Area_ScreenOrObject_Symptom[_State|StepN].ext. Use underscores or hyphens, mirror issue title terms, and optionally add an ISO-8601 suffix for sorting.",
+                "Standardized names like Web_Checkout_CartSummary_PromoRejects_Step2.png communicate the module, component, symptom, and sequence directly. Assets remain traceable across local directories, email threads, and audit archives without requiring the original ticket.",
             },
             {
-              question: "What’s the golden rule of screenshots?",
+              question:
+                "What is the foundational standard for visual issue evidence?",
               answer:
-                "Show context first, then focus. A reviewer should understand location, problem, and impact at a glance.",
+                "Present context before focus. Every visual asset must clearly demonstrate where the execution occurred, what failure was produced, and why it represents an empirical defect.",
             },
           ]}
         />

@@ -1,306 +1,455 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
+import HeroTable from "@/components/Course/Table";
+import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
 function SSDrawback() {
   return (
     <>
-      {/* Common Drawbacks (section intro) */}
+      {/* 1. Module Anchor Heading */}
+      <Heading
+        id="drawbacks-screenshots-heading"
+        heading="Screenshot Pitfalls and Visual Anti-Patterns"
+        headingLevel="h2"
+      />
+
+      {/* 2. Narrative Anchor & Core Warning */}
       <CourseContent
         id="drawbacks-screenshots"
         dataTestId="drawbacks-screenshots"
         ariaLabel="Common drawbacks when using screenshots"
-        colorClass="drawback"
-        heading="Common Drawbacks for screenshots"
-        headingLevel="h2"
+        colorClass="lite-blue-r"
+        imagePosition="right"
       >
-        <section aria-labelledby="drawbacks-screenshots">
-          <p>
-            Poorly captured or presented images create confusion and delay.
-            Avoid these pitfalls so your screenshots add value instead of
-            friction.
-          </p>
+        <p>
+          Poorly captured or carelessly annotated visual assets generate
+          diagnostic friction, degrade report credibility, and delay defect
+          triage. Screenshots must function as objective, verifiable records
+          that establish empirical system reality rather than forcing reviewers
+          to decipher incomplete or ambiguous images.
+        </p>
 
-          <Callout type="warning" title="Avoid these anti-patterns">
-            Over-cropping, cluttered captures, and low-resolution images are the
-            top reasons reviewers can’t find or trust the issue. Include enough
-            context, capture the right scope, and keep text legible.
-          </Callout>
-        </section>
+        <p>
+          Eliminating common capture pitfalls ensures every attached asset
+          clarifies the runtime breakdown, preserves necessary system context,
+          and accelerates root-cause investigation across triage and development
+          teams.
+        </p>
+
+        <Callout type="warning">
+          <strong>Avoid Visual Anti-Patterns:</strong> Over-cropping, desktop
+          clutter, uncompressed blurriness, and chaotic annotations represent
+          the most frequent reasons triage teams reject or misunderstand visual
+          evidence. Provide adequate context, capture the proper scope, and
+          maintain complete legibility.
+        </Callout>
       </CourseContent>
 
-      {/* Pitfall: Over-cropping (h3) */}
+      {/* 3. Pitfall: Over-Cropping */}
       <CourseContent
         id="pitfall-over-cropping"
         dataTestId="pitfall-over-cropping"
-        ariaLabel="Common Mistakes  over-cropping screenshots"
-        colorClass="drawback"
-        heading="Capturing Only the Problem Element for screenshots"
+        ariaLabel="Common Mistakes - over-cropping screenshots"
+        colorClass="lite-blue"
+        heading="Over-Cropping: Removing Identity and Context"
         headingLevel="h3"
-        imageSrc={`images/lms/issue/screenshot/SS-NoContext.png`}
+        imagePosition="left"
+        imageSrc="images/lms/issue/screenshot/SS-NoContext.png"
         imageAlt="Capturing Only the Problem Element"
       >
-        <section aria-labelledby="pitfall-over-cropping">
-          <p>
-            Over-cropping removes important context, making it unclear where the
-            element exists in the UI or which environment you captured.
-          </p>
-          <p>
-            <strong>Example:</strong> A screenshot shows a typo on a button
-            label, but without the surrounding layout, reviewers can’t tell
-            which screen it belongs to or its function.
-          </p>
+        <p>
+          Isolating an individual UI element while cropping away the surrounding
+          interface destroys environmental and spatial context. Without parent
+          landmarks, reviewers cannot identify where the element resides, what
+          system route was loaded, or which environment tier generated the
+          failure.
+        </p>
 
-          {/* Replaces "Include Context vs Isolate the Element" Do/Don't table */}
-          <Callout type="tip" title="Include context anchors">
-            Show a clear page title, breadcrumbs or section header, keep nearby
-            labels/controls visible, and include the URL/address bar for web
-            pages. These anchors orient reviewers immediately.
-          </Callout>
-          <Callout type="warning" compact>
-            Avoid over-zooming that hides where the element lives or cuts off
-            anchors and orientation cuesdon’t force reviewers to guess the
-            screen or module.
-          </Callout>
-        </section>
+        <p>
+          <em>Example:</em> A capture shows a typographical error on an isolated
+          action button. Without the surrounding header, form card, or
+          navigation landmarks, engineering cannot identify which modal or
+          workflow is affected.
+        </p>
+
+        <Callout type="tip">
+          <strong>Retain Context Anchors:</strong> Keep application page titles,
+          breadcrumb trails, section headers, and form labels visible in the
+          frame. For web applications, always include the browser address bar to
+          verify the active route, query parameters, and environment tier (DEV,
+          QA, PROD).
+        </Callout>
+
+        <Callout type="warning">
+          Avoid extreme close-up zooms that eliminate orientation landmarks.
+          Never force engineering or triage reviewers to guess the target screen
+          or functional module.
+        </Callout>
       </CourseContent>
 
-      {/* Pitfall: Cluttered screenshot (h3) */}
+      {/* 4. Pitfall: Cluttered Scope */}
       <CourseContent
         id="pitfall-cluttered"
         dataTestId="pitfall-cluttered"
-        ariaLabel="Common Mistakes  cluttered screenshots"
-        colorClass="drawback"
-        heading="Cluttered Screenshot for screenshots"
+        ariaLabel="Common Mistakes - cluttered screenshots"
+        colorClass="lite-blue-r"
+        heading="Desktop Clutter and Scope Selection"
         headingLevel="h3"
-        imageSrc={`images/lms/issue/screenshot/SS-Clutter.png`}
-        imageAlt="Cluttered screenshot with unrelated applications in Screenshot"
         imagePosition="right"
+        imageSrc="images/lms/issue/screenshot/SS-Clutter.png"
+        imageAlt="Cluttered screenshot with unrelated applications in Screenshot"
       >
-        <section aria-labelledby="pitfall-cluttered">
-          <p>
-            Capturing the full desktop with unrelated windows, apps, or personal
-            information distracts reviewers and makes the issue harder to spot.
-          </p>
+        <p>
+          Capturing an entire multi-monitor workstation desktop littered with
+          unrelated background applications, personal messenger chats, or
+          extraneous browser tabs dilutes diagnostic focus and risks leaking
+          confidential data. Reviewers should never have to hunt across thousands
+          of unrelated pixels to spot the defect.
+        </p>
 
-          {/* Replaces "Capture the Right Scope" Do/Don't table */}
-          <Callout type="info" title="Choose the right scope">
-            <ul>
-              <li>
-                <strong>Window</strong>: When the whole app view matters.
-              </li>
-              <li>
-                <strong>Region</strong>: When the issue is limited to a panel or
-                section.
-              </li>
-              <li>
-                <strong>Element</strong>: When a single control/state is the
-                problemkeep nearby labels in frame.
-              </li>
-            </ul>
-          </Callout>
+        <Callout type="info">
+          <strong>Selecting the Proper Capture Scope:</strong>
+          <ul>
+            <li>
+              <strong>Active Window:</strong> Optimal when overall page layout,
+              route URLs, breadcrumbs, and cross-component relationships matter.
+            </li>
+            <li>
+              <strong>Dedicated Region:</strong> Appropriate when an anomaly is
+              strictly localized within a specific side drawer, data table, or
+              configuration card, provided parent section headers remain
+              visible.
+            </li>
+            <li>
+              <strong>Isolated Element:</strong> Permissible only when
+              illustrating granular component states (such as an icon rendering
+              artifact), provided adjacent field labels remain in frame to anchor
+              identity.
+            </li>
+          </ul>
+        </Callout>
 
-          <Callout type="warning" compact>
-            Avoid desktop-wide shots with unrelated apps or tabs, exposing
-            personal information (names, emails, IDs), or forcing reviewers to
-            hunt for the issue area.
-          </Callout>
+        <Callout type="warning">
+          Never attach raw, full-desktop captures that reveal private employee
+          data, internal customer IDs, credentials, or unrelated browser tabs.
+          Close or minimize background applications prior to recording evidence.
+        </Callout>
 
-          <Callout type="tip" compact>
-            Use your OS/app snipping tool to capture the <strong>window</strong>{" "}
-            or <strong>region</strong>. Close or hide unrelated apps/tabs before
-            capturing.
-          </Callout>
-        </section>
+        <Callout type="tip">
+          Utilize native operating system region tools to isolate the active
+          application window cleanly, eliminating distracting desktop wallpaper
+          and unrelated taskbars.
+        </Callout>
       </CourseContent>
 
-      {/* Pitfall: Low-quality images (h3) */}
+      {/* 5. Pitfall: Image Degradation & Compression */}
       <CourseContent
         id="pitfall-low-quality"
         dataTestId="pitfall-low-quality"
-        ariaLabel="Common Mistakes  low-quality screenshots"
-        colorClass="drawback"
-        heading="Low-Quality Screenshots for screenshots"
+        ariaLabel="Common Mistakes - low-quality screenshots"
+        colorClass="lite-blue"
+        heading="Low-Quality Assets and Artifact Distortion"
         headingLevel="h3"
+        imagePosition="left"
       >
-        <section aria-labelledby="pitfall-low-quality">
-          <p>
-            Blurry, pixelated, or overly compressed images obscure key details
-            and force the team to guess.
-          </p>
-          <p>
-            <strong>Example:</strong> A blurry data table makes values
-            unreadable, causing unnecessary back-and-forth.
-          </p>
+        <p>
+          Severely compressed, blurry, or low-resolution captures obscure
+          essential numerical values, error codes, and fine typographical
+          boundaries. Triage teams cannot evaluate visual defects when
+          compression artifacts degrade textual clarity.
+        </p>
 
-          <Callout type="tip" compact title="Capture and crop cleanly">
-            Capture at native scale, then crop to the relevant region. Keep text
-            legible and avoid heavy compression.
-          </Callout>
+        <p>
+          <em>Example:</em> An over-compressed screenshot of a financial summary
+          table renders ledger balances illegible, creating unnecessary
+          back-and-forth communication to verify raw figures.
+        </p>
 
-          <Callout type="info" compact title="PNG vs JPG">
-            PNG preserves crisp UI text and icons. Use JPG only for photo-heavy
-            content or to reduce size when necessary. Always verify legibility
-            before posting.
-          </Callout>
-        </section>
+        <Callout type="tip">
+          Capture evidence at native 100% display scaling before cropping the
+          canvas. Verify that all typography, data fields, and UI borders remain
+          crisp and legible at standard viewing resolutions.
+        </Callout>
+
+        <Callout type="info">
+          <strong>PNG vs. JPG:</strong> Use lossless PNG formatting for user
+          interface screenshots to preserve sharp vector borders, typography, and
+          icons. Reserve JPG compression exclusively for photo-dense content
+          where minor artifacting will not impair readability.
+        </Callout>
       </CourseContent>
 
-      {/* Section: Annotation Consistency */}
+      {/* 6. Pitfall: Inconsistent Visual Annotation */}
       <CourseContent
         id="highlighting-inconsistent"
         dataTestId="highlighting-inconsistent"
-        ariaLabel="Screenshots  Common Mistake: Inconsistent Highlighting"
-        colorClass="red"
-        heading="Screenshots  Common Mistake: Inconsistent Highlighting for screenshots"
-        headingLevel="h1"
-        imageSrc={`images/lms/issue/screenshot/SS-Irrelevant.png`}
-        imageAlt="Common Mistake: Inconsistent Highlighting"
+        ariaLabel="Screenshots - Common Mistake: Inconsistent Highlighting"
+        colorClass="lite-blue-r"
+        heading="Inconsistent Highlighting Standards"
+        headingLevel="h3"
         imagePosition="right"
+        imageSrc="images/lms/issue/screenshot/SS-Irrelevant.png"
+        imageAlt="Common Mistake: Inconsistent Highlighting"
       >
-        <section aria-labelledby="highlighting-inconsistent">
-          <p>
-            Mixing shapes, colors, or styles without a standard confuses the
-            viewer and dilutes attention from the actual problem. Inconsistent
-            annotation means reviewers must first decode your visuals before
-            they can understand the issue.
-          </p>
-          <p>
-            <strong>Example:</strong> Some screenshots use red boxes, others
-            yellow arrows, and a few random circles with no legend. The eye
-            doesn’t know which element signifies the bug versus the reference.
-          </p>
-          <p>
-            <strong>Better Approach:</strong> Adopt a simple, consistent legend:
-            <strong> Red</strong> = faulty behavior, <strong>Blue</strong> =
-            setup or reference, <strong>Green</strong> = correct behavior. Keep
-            the same box/arrow style and short labels across all visuals so
-            pattern recognition works in your favor.
-          </p>
+        <p>
+          Arbitrary shapes, random color choices, and fluctuating markup styles
+          confuse the reader and distract from the actual defect. When evidence
+          lacks a visual grammar standard, reviewers must spend effort decoding
+          the markup before they can assess the software.
+        </p>
 
-          <Callout type="tip" compact>
-            Add a one-line legend the first time you use annotations in a
-            ticket:{" "}
-            <strong>“Red = bug, Blue = context, Green = expected.”</strong>
-          </Callout>
+        <p>
+          <em>Example:</em> One attachment marks a failure with an unlabelled
+          yellow circle, another uses blue arrows for errors, and a third
+          includes random purple scribbles with no explanatory key, leaving the
+          viewer unsure what indicates a bug versus valid reference context.
+        </p>
 
-          <Callout type="info" compact>
-            Ensure annotations meet contrast needs: choose shades that are
-            visible over both light and dark UI backgrounds and avoid relying on
-            red/green alone. Consider underline or dashed outlines as secondary
-            cues.
-          </Callout>
-        </section>
+        <p>
+          Adopt an unambiguous, standardized visual grammar: <strong>Red</strong>{" "}
+          identifies defective components or triggers, <strong>Blue</strong>{" "}
+          identifies environmental context or baseline references, and{" "}
+          <strong>Green</strong> demonstrates expected or remediated states.
+          Consistent geometry and brief callouts ensure immediate comprehension.
+        </p>
+
+        <Callout type="tip">
+          When multiple annotations appear across ticket attachments, reinforce
+          the standard in the initial description: &ldquo;Red = defect, Blue =
+          context/baseline, Green = expected/verified.&rdquo;
+        </Callout>
+
+        <Callout type="info">
+          Ensure annotations maintain high contrast against both light and dark
+          UI themes. Never rely on color alone; pair colored borders with concise
+          text labels or numbered badges to accommodate color-blind reviewers.
+        </Callout>
       </CourseContent>
 
-      {/* Section: Overuse of annotations */}
+      {/* 7. Pitfall: Over-Annotation and Visual Noise */}
       <CourseContent
         id="overuse-annotations"
         dataTestId="overuse-annotations"
-        ariaLabel="Screenshots  Common Mistake: Overuse of Annotations"
-        colorClass="red"
-        heading="Screenshots  Common Mistake: Overuse of Annotations for screenshots"
-        headingLevel="h2"
-        imageSrc={`images/lms/issue/screenshot/SS-Clutt.png`}
+        ariaLabel="Screenshots - Common Mistake: Overuse of Annotations"
+        colorClass="lite-blue"
+        heading="Over-Annotation and Visual Clutter"
+        headingLevel="h3"
+        imagePosition="left"
+        imageSrc="images/lms/issue/screenshot/SS-Clutt.png"
         imageAlt="Common Mistake: Overuse of Annotations"
-        imagePosition="right"
       >
-        <section aria-labelledby="overuse-annotations">
-          <p>
-            Over-annotating (many arrows, boxes, and long text labels)
-            overwhelms the viewer and hides the signal. The more marks you add,
-            the harder it becomes to see the actual defect.
-          </p>
-          <p>
-            <strong>Example:</strong> A single page is marked with five arrows,
-            three callouts, and two circles pointing to unrelated items.
-            Reviewers can’t tell what to verify first.
-          </p>
-          <p>
-            <strong>Better Approach:</strong> Use minimal, targeted annotations
-            that guide the eye to the main problem. If multiple points matter,
-            split across a short ordered sequence and label them clearly.
-          </p>
+        <p>
+          Excessive annotation—layering dozens of crossing arrows, dense text
+          blocks, and overlapping boxes—obscures the underlying software state.
+          The more visual noise added to the canvas, the harder it becomes to
+          discern the runtime failure.
+        </p>
 
-          <Callout type="tip" compact>
-            Prefer <strong>one focused highlight per image</strong>. If you need
-            more, create a sequence (A, B, C) with short captions, rather than a
-            single crowded screenshot.
-          </Callout>
+        <p>
+          <em>Example:</em> A single screen capture marked with six crossing
+          arrows, five text callouts, and four bounding circles leaves reviewers
+          unable to determine which interaction triggered the defect.
+        </p>
 
-          <Callout type="warning" compact>
-            Keep labels to <strong>3–7 words</strong>. Avoid covering the defect
-            itselfplace boxes/labels adjacent so the element remains visible.
-          </Callout>
-        </section>
+        <p>
+          Apply minimal, surgical annotations that direct focus directly to the
+          failure. When documenting a complex multi-stage failure, divide the
+          evidence into an ordered sequence of focused captures rather than
+          crowding everything into a single chaotic image.
+        </p>
+
+        <Callout type="tip">
+          Aim for one primary focal highlight per image. When multiple elements
+          interact, produce an ordered sequence (Frame A, Frame B, Frame C)
+          accompanied by concise step captions.
+        </Callout>
+
+        <Callout type="warning">
+          Keep annotation text between 2 and 5 words. Position labels adjacent to
+          bounding boxes rather than directly on top of form fields, buttons, or
+          error messages.
+        </Callout>
       </CourseContent>
 
-      {/* Section: System-Generated File Names (problem) */}
+      {/* 8. Pitfall: Default System Filenames */}
       <CourseContent
         id="file-names-system"
         dataTestId="file-names-system"
-        ariaLabel="Screenshots  Common Mistake: System-Generated File Names"
-        colorClass="red"
-        heading="Screenshots  Common Mistake: System-Generated File Names for screenshots"
-        headingLevel="h2"
-        imageSrc={`images/lms/issue/screenshot/SS-Name.png`}
+        ariaLabel="Screenshots - Common Mistake: System-Generated File Names"
+        colorClass="lite-blue-r"
+        heading="System-Generated File Names"
+        headingLevel="h3"
+        imagePosition="right"
+        imageSrc="images/lms/issue/screenshot/SS-Name.png"
         imageAlt="Common Mistake: System-Generated File Names"
       >
-        <section aria-labelledby="file-names-system">
-          <p>
-            Generic names like <strong>Screenshot_0001.png</strong> or{" "}
-            <strong>Video.mov</strong> make it hard to match visuals to specific
-            steps or scenarios. Evidence becomes unsearchable and easy to
-            duplicate accidentally.
-          </p>
-          <p>
-            <strong>Problem:</strong> Reviewers must open each file to learn its
-            context, slowing triage and making evidence hard to search or reuse.
-            Sequence and intent get lost in long threads and shared drives.
-          </p>
-          <p>
-            <strong>Example:</strong> Ten attachments named “Screenshot-1” to
-            “Screenshot-10” with no indication of order or purpose. No one can
-            tell which shows the failure versus the expected state.
-          </p>
-        </section>
+        <p>
+          Operating system defaults such as <code>Screenshot_0001.png</code>,{" "}
+          <code>Capture.jpg</code>, or <code>Screen Shot 2026-10-30.png</code>{" "}
+          strip all operational meaning from attachments. Once extracted from the
+          ticket, evidence becomes disconnected from its execution context.
+        </p>
+
+        <p>
+          Reviewers must download and open every asset individually to infer
+          order, target area, and symptom, creating unnecessary triage drag and
+          preventing effective search across project asset repositories.
+        </p>
+
+        <p>
+          <em>Example:</em> An issue containing eight attachments labeled{" "}
+          <code>Screenshot (1).png</code> through <code>Screenshot (8).png</code>{" "}
+          leaves triage engineers unable to discern reproduction order or
+          distinguish baseline setups from final error states.
+        </p>
+
+        <Callout type="tip">
+          Apply canonical naming before uploading:{" "}
+          <code>App_Area_ScreenOrObject_Symptom[_State|StepN].ext</code>
+          <br />
+          <em>Example:</em>{" "}
+          <code>Web_Checkout_PaymentModal_CardDeclined_Step3.png</code>
+        </Callout>
       </CourseContent>
 
-      {/* Section: Visuals referenced in the ticket body */}
+      {/* 9. Pitfall: Unreferenced Visual Attachments */}
       <CourseContent
         id="without-reference"
         dataTestId="without-reference"
-        ariaLabel="Screenshots  Common Mistake: Visuals without reference in description"
-        colorClass="red"
-        heading="Screenshots  Common Mistake: Visuals Without Reference in Description for screenshots"
-        headingLevel="h2"
+        ariaLabel="Screenshots - Common Mistake: Visuals without reference in description"
+        colorClass="lite-blue"
+        heading="Unreferenced Attachments in Ticket Descriptions"
+        headingLevel="h3"
+        imagePosition="left"
       >
-        <section aria-labelledby="without-reference">
-          <p>
-            Attaching images or videos without mentioning them in the ticket
-            body reduces visibility and usefulness. Reviewers might miss
-            critical evidence because it wasn’t referenced where the steps were
-            described.
-          </p>
-          <p>
-            <strong>Example:</strong> Screenshots are attached but never
-            referenced by step or label, so readers don’t know they exist or how
-            they relate to the reproduction flow.
-          </p>
-          <p>
-            <strong>Better Approach:</strong> In your description, explicitly
-            call out the visual: “See <strong>Screenshot A</strong> for the
-            alignment issue.” Use the same label in the file name and in the
-            caption.
-          </p>
+        <p>
+          Attaching visual files without explicitly citing them inside the
+          reproduction steps undermines their utility. Reviewers may overlook
+          critical evidence if it is not mapped to the specific interaction
+          point where the defect manifests.
+        </p>
 
-          <Callout type="tip" compact>
-            Use consistent labels (<strong>Screenshot A, B, C…</strong>) and
-            reference them inline at the exact step where they apply. Add a
-            short caption for each attachment.
-          </Callout>
-        </section>
+        <p>
+          <em>Example:</em> Multiple screenshots sit in the ticket attachment
+          tray, but the reproduction narrative never mentions them, leaving
+          readers unaware of which image corresponds to which step.
+        </p>
+
+        <p>
+          Explicitly integrate visual assets into the reproduction steps: &ldquo;In
+          Step 3, click button Submit =&gt; see <strong>Screenshot A</strong> for
+          the unhandled validation overlap.&rdquo; Ensure the identifier matches
+          both the filename and the inline caption.
+        </p>
+
+        <Callout type="tip">
+          Maintain standardized sequential references (Screenshot A, B, C or
+          Step 1, 2, 3) and cite them directly beside the corresponding action in
+          the written steps.
+        </Callout>
       </CourseContent>
+
+      {/* 10. Summary Matrix */}
+      <HeroTable
+        heading="Screenshot Anti-Patterns vs. Professional Standards"
+        headingLevel="h3"
+        id="table-drawbacks-matrix"
+        colorClass="lite-blue"
+        headers={["Anti-Pattern ❌", "Professional Standard ✅", "Operational Impact"]}
+        accessors={["antiPattern", "standard", "impact"]}
+        rows={[
+          {
+            antiPattern: "Over-Cropping to an isolated button or icon",
+            standard: "Capture the full window with URL, section headers, and route breadcrumbs",
+            impact: "Preserves environment, route, and screen identity without ambiguity",
+          },
+          {
+            antiPattern: "Capturing entire multi-monitor desktop with personal apps",
+            standard: "Isolate the active window or relevant section using window capture",
+            impact: "Eliminates visual clutter and prevents PII or sensitive data leakage",
+          },
+          {
+            antiPattern: "Heavy JPG compression resulting in blurry typography",
+            standard: "Export crisp, lossless PNGs captured at native 100% display scaling",
+            impact: "Keeps status codes, ledger figures, and fine UI text readable",
+          },
+          {
+            antiPattern: "Inconsistent, multi-colored markup with no key",
+            standard: "Standardized visual grammar: Red (defect), Blue (context), Green (expected)",
+            impact: "Enables instant visual parsing across development and triage teams",
+          },
+          {
+            antiPattern: "Dozens of crossing arrows and long text paragraphs on screen",
+            standard: "Single focused callout with 2–5 word labels placed outside bounding borders",
+            impact: "Keeps the underlying interface visible and verifiable",
+          },
+          {
+            antiPattern: "Default system filenames like Screenshot (24).png",
+            standard: "Structured canonical naming: App_Area_Object_Symptom_StepN.png",
+            impact: "Maintains asset searchability and context across storage systems",
+          },
+          {
+            antiPattern: "Unreferenced attachments dumped into the ticket tray",
+            standard: "Inline citations mapped directly to reproduction steps (e.g., 'See Image A')",
+            impact: "Connects visual proof directly to the reproduction narrative",
+          },
+        ]}
+      />
+
+      {/* 11. Inquisitive Seeker-to-Expert Dialogue */}
+      <PrsnUttar
+        id="screenshots-drawbacks-qa"
+        dataTestId="screenshots-drawbacks-qa"
+        ariaLabel="Questions and answers about screenshot drawbacks and anti-patterns"
+        heading="Screenshot Pitfalls and Visual Anti-Patterns"
+        headingLevel="h3"
+        qaPairs={[
+          {
+            question:
+              "Why is capturing an isolated UI element considered an anti-pattern?",
+            answer:
+              "Cropping away page titles, breadcrumbs, and address bars strips away environmental and route identity. Triage teams are forced to guess which screen, build tier, or tenant generated the defect.",
+          },
+          {
+            question:
+              "When is capturing the entire desktop display appropriate?",
+            answer:
+              "Almost never. Desktop-wide captures introduce visual noise, expose unrelated open applications, and risk leaking sensitive data. Always isolate the active application window or relevant functional container.",
+          },
+          {
+            question:
+              "Why should PNG be chosen over JPG for interface screenshots?",
+            answer:
+              "PNG uses lossless compression, keeping fine typography, numerical figures, and thin UI borders crisp. JPG introduces compression artifacts around text and icons, making error codes and data values harder to read.",
+          },
+          {
+            question:
+              "How does inconsistent annotation styling slow defect remediation?",
+            answer:
+              "When markup colors and shapes fluctuate without a clear standard, reviewers must spend time interpreting the annotations before they can evaluate the defect. Consistent color semantics allow engineers to grasp the problem instantly.",
+          },
+          {
+            question:
+              "What is the maximum recommended text length for on-image annotations?",
+            answer:
+              "Keep annotations between 2 and 5 words. Concise phrases such as 'Wrong Subtotal' or 'Null Email' guide the eye without covering the UI. Detailed narrative explanations belong in the written ticket steps.",
+          },
+          {
+            question:
+              "What problem occurs when uploading attachments with default filenames?",
+            answer:
+              "Generic names like Screenshot_001.png force engineers to open every file blindly to establish context. When files are exported locally or attached to automated alerts, they lose all connection to the parent issue.",
+          },
+          {
+            question:
+              "How should attachments be linked to written reproduction steps?",
+            answer:
+              "Assign each asset a sequential label (Screenshot A, B, C or Step 1, 2, 3) and cite that label directly alongside the action in the reproduction path where the behavior occurs.",
+          },
+        ]}
+      />
     </>
   );
 }

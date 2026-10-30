@@ -1,347 +1,363 @@
-// src/pages/LMS/IssueEvidence/ScreenshotsIntro.jsx
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
 function ScreenshotsIntro() {
   return (
     <>
-      {/* Screenshots  Intro (h1) */}
+      {/* 1. Module Anchor Heading */}
+      <Heading
+        id="screenshots-intro-heading"
+        heading="Screenshots in Issue Evidence"
+        headingLevel="h2"
+      />
+
+      {/* 2. Narrative Anchor with Visual Asset */}
       <CourseContent
         id="screenshots-intro"
         dataTestId="screenshots-intro"
-        ariaLabel="Screenshots  page introduction"
-        imageSrc={`images/lms/issue/screenshot/Screenshot.png`}
+        ariaLabel="Screenshots introduction"
+        colorClass="lite-blue-r"
+        imagePosition="right"
+        imageSrc="images/lms/issue/screenshot/Screenshot.png"
         imageAlt="Screenshots"
       >
-        <section aria-labelledby="screenshots-intro">
-          <p>
-            Screenshots are the most common and effective form of{" "}
-            <strong>issue evidence</strong>. A single clear image can capture
-            what words often struggle to explainshowing the{" "}
-            <strong>problem</strong>, its <strong>context</strong>, and its{" "}
-            <strong>impact</strong> instantly.
-          </p>
+        <p>
+          Screenshots serve as the primary and most decisive form of visual
+          issue evidence. A single high-fidelity capture records what written
+          summaries often struggle to convey: the defect, the environmental
+          context, and the systemic impact in one immediate view.
+        </p>
 
-          <p>
-            In this module, you’ll learn{" "}
-            <strong>when screenshots are most valuable</strong>,{" "}
-            <strong>how much of the screen to capture</strong>,{" "}
-            <strong>how to highlight issues consistently</strong>, and{" "}
-            <strong>how to name files descriptively</strong>. These practices
-            ensure your screenshots add clarity, reduce ambiguity, and help
-            anyone reproduce and verify the issue quickly.
-          </p>
+        <p>
+          This module examines when screenshots deliver maximum diagnostic value,
+          how much of the interface canvas to capture, how to apply standardized
+          visual callouts, and how to construct descriptive canonical filenames.
+          Following these standards eliminates ambiguity, preserves execution
+          context, and enables engineering teams to isolate, reproduce, and
+          verify defects without back-and-forth friction.
+        </p>
 
-          <p>
-            By the end, you’ll know how to provide{" "}
-            <strong>trustworthy, self-explanatory visual evidence</strong> that
-            strengthens your issue reports and accelerates triage and
-            resolution.
-          </p>
+        <p>
+          By applying these principles, issue reports deliver self-explanatory,
+          verifiable proof that accelerates triage decisions and shortens resolution
+          turnaround.
+        </p>
 
-          <p>
-            It shows exactly what the reporter saw, in the exact environment, at
-            the exact moment. Screenshots capture details that words often miss:
-            the placement of an error, a layout shift, or timing cues that
-            disappear quickly.
-          </p>
+        <p>
+          A screenshot freezes what was visible at runtime, in the exact
+          environment, at that exact moment. Capturing the entire context reveals
+          critical details that text-only steps omit: the exact coordinate placement
+          of an unhandled error, layout container shifts, or subtle timing artifacts
+          that disappear after page navigation.
+        </p>
 
-          <p>
-            Screenshots reduce ambiguity, shorten back-and-forth, and give every
-            team membertester, developer, or product ownera shared view of the
-            problem. In many cases,{" "}
-            <strong>
-              one screenshot can replace paragraphs of explanation
-            </strong>
-            , ensuring the issue is not only described but also{" "}
-            <strong>demonstrated</strong>.
-          </p>
+        <p>
+          Visual evidence removes subjective debate, avoids repetitive clarification
+          cycles, and provides all stakeholders—engineers, product owners, and
+          triage teams—with an identical view of the runtime failure. A single
+          well-framed capture often replaces paragraphs of speculative explanation,
+          ensuring the defect is both documented and demonstrated with empirical
+          certainty.
+        </p>
 
-          <Callout type="note" title="Picture speaks a thousand words">
-            <p>
-              so does a <strong>screenshot</strong> for an issue. Where written
-              descriptions can become vague, misunderstood, or incomplete, a
-              screenshot provides <strong>immediate clarity</strong>.
-            </p>
-          </Callout>
-        </section>
+        <Callout type="note">
+          <strong>A Picture Speaks a Thousand Words:</strong> Visual proof brings
+          immediate clarity where verbal descriptions can become vague, incomplete,
+          or misinterpreted.
+        </Callout>
       </CourseContent>
-      {/* Why Include Screenshots (h2) */}
+
+      {/* 3. Core Operational Value */}
       <CourseContent
         id="why-screenshots"
         dataTestId="why-screenshots"
         ariaLabel="Why include screenshots"
-        heading="Why Include Screenshots for screenshots"
-        imageSrc={`images/lms/issue/screenshot/SS-ui.png`}
+        colorClass="lite-blue"
+        imagePosition="left"
+        heading="Why Include Screenshots"
+        headingLevel="h3"
+        imageSrc="images/lms/issue/screenshot/SS-ui.png"
         imageAlt="Why Include Screenshots"
       >
-        <section aria-labelledby="why-screenshots">
-          <ul>
-            <li>
-              <strong>Reduces ambiguity:</strong> Instead of relying on long
-              descriptions or subjective wording, a screenshot shows the exact
-              state of the interface at that moment. Reviewers don’t have to
-              guess which button, field, or message was meant, and
-              misunderstandings drop dramatically.
-            </li>
-            <li>
-              <strong>Accelerates triage:</strong> With visual proof, developers
-              and support staff can often spot the issue immediately without
-              back-and-forth clarification. A screenshot highlights the trigger,
-              the location, and the outcome in one glance, making it faster to
-              reproduce and isolate the defect.
-            </li>
-            <li>
-              <strong>Creates an objective record:</strong> A screenshot freezes
-              what was seen, where it occurred, and when it happened. This
-              becomes a reference point that survives environment resets, code
-              changes, or shifting memoryuseful for audits, compliance, and
-              regression tracking later.
-            </li>
-          </ul>
-          <p>
-            Screenshots work as clear, verifiable evidence. They reduce
-            confusion, speed up investigation, and preserve contextoften saving
-            significant time and effort on the path to resolution.
-          </p>
-        </section>
+        <ul>
+          <li>
+            <strong>Eliminating Ambiguity:</strong> Instead of relying on lengthy
+            prose or subjective phrasing, a screenshot captures the exact state of
+            the interface at runtime. Reviewers do not have to guess which form
+            field, button variant, or dialog triggered the failure, drastically
+            reducing misinterpretations.
+          </li>
+          <li>
+            <strong>Accelerating Defect Triage:</strong> With direct visual proof,
+            engineers and triage teams can pinpoint the root cause immediately
+            without round-trip requests for clarification. A single glance reveals
+            the trigger, the placement, and the visual outcome, expediting local
+            reproduction and component isolation.
+          </li>
+          <li>
+            <strong>Establishing an Immutable System Record:</strong> A capture
+            freezes what occurred, where it took place, and the operational
+            context of the run. This audit record survives lower-environment
+            rebuilds, subsequent commits, and shifting memories, proving invaluable
+            during regression tracking and post-mortem investigations.
+          </li>
+        </ul>
+
+        <p>
+          Screenshots establish verifiable, objective evidence. They remove
+          speculation, streamline investigation, and preserve system context—saving
+          measurable development time throughout the defect lifecycle.
+        </p>
       </CourseContent>
-      {/* When a Screenshot Helps Most (h2) */}
+
+      {/* 4. Strategic Capture Scenarios */}
       <CourseContent
         id="when-screenshot-helps"
         dataTestId="when-screenshot-helps"
         ariaLabel="When a screenshot helps most"
-        heading="When does a Screenshot help the most"
-        imageSrc={`images/lms/issue/screenshot/SS-CrossDevice.png`}
+        colorClass="lite-blue-r"
+        imagePosition="right"
+        heading="When a Screenshot Helps Most"
+        headingLevel="h3"
+        imageSrc="images/lms/issue/screenshot/SS-CrossDevice.png"
         imageAlt="When a Screenshot Helps Most"
       >
-        <section aria-labelledby="when-screenshot-helps">
-          <ul>
-            <li>
-              <strong>When the layout breaks:</strong> A screenshot makes
-              misaligned text, overlapping buttons, or scaling issues
-              immediately visible, so reviewers see exactly what is out of
-              place.
-            </li>
-            <li>
-              <strong>When error messages appear:</strong> Capturing the full
-              message (with codes and surrounding context) helps others search
-              logs, correlate failures, and reproduce the issue precisely.
-            </li>
-            <li>
-              <strong>When data displays incorrectly:</strong> Screenshots show
-              missing or wrong values right next to their labels, making it
-              clear how the UI is binding or formatting the data.
-            </li>
-            <li>
-              <strong>When actions fail visually:</strong> A before/after pair
-              demonstrates that clicking, submitting, or navigating didn’t yield
-              the expected change.
-            </li>
-            <li>
-              <strong>When platforms differ:</strong> Side-by-side captures
-              across browsers or devices reveal rendering and behavior
-              differences that may not surface in logs alone.
-            </li>
-          </ul>
-        </section>
+        <ul>
+          <li>
+            <strong>When Responsive Layouts Break:</strong> Misaligned typography,
+            overlapping containers, or broken viewport scaling become obvious
+            instantly, showing reviewers exactly which elements collide.
+          </li>
+          <li>
+            <strong>When Unhandled Error Messages Occur:</strong> Capturing the
+            verbatim message alongside error codes, correlation IDs, and nearby
+            screen anchors simplifies server log queries and targeted reproduction.
+          </li>
+          <li>
+            <strong>When Data Binds or Displays Incorrectly:</strong> Showing
+            missing or corrupted field values alongside their corresponding UI
+            labels clarifies whether the failure stems from layout formatting or
+            underlying API payloads.
+          </li>
+          <li>
+            <strong>When Visual Transitions Fail:</strong> Paired before-and-after
+            captures prove that user interactions—such as form submissions, toggles,
+            or modal dismissals—failed to trigger the expected DOM update.
+          </li>
+          <li>
+            <strong>When Cross-Platform Behavior Diverges:</strong> Side-by-side
+            comparisons across operating systems, browsers, or viewports expose
+            rendering discrepancies that standard console or server logs never
+            surface.
+          </li>
+        </ul>
       </CourseContent>
-      {/* Illustrative Examples (h2) */}
+
+      {/* 5. Concrete Real-World Examples */}
       <CourseContent
         id="screenshot-examples"
         dataTestId="screenshot-examples"
         ariaLabel="Illustrative examples for screenshots"
-        colorClass="examples"
-        heading="Illustrative Examples for screenshots"
-        imageSrc={`images/lms/issue/screenshot/SS-Intermittent.png`}
+        colorClass="lite-blue"
+        imagePosition="left"
+        heading="Illustrative Examples"
+        headingLevel="h3"
+        imageSrc="images/lms/issue/screenshot/SS-Intermittent.png"
         imageAlt="Illustrative Examples"
       >
-        <section aria-labelledby="screenshot-examples">
-          <ul>
-            <li>
-              <strong>Visual confirmation of UI layout:</strong>
-              <p>
-                A screenshot shows a misaligned button and overlapping labels on
-                smaller screens. Keeping the header and section labels visible
-                confirms page identity and makes the broken placement obvious.
-              </p>
-            </li>
-            <li>
-              <strong>Error messages and pop-ups:</strong>
-              <p>
-                A screenshot captures <code>404 Not Found</code> with the URL
-                visible. The combination of message + address bar speeds up
-                tracing and correlation in logs.
-              </p>
-            </li>
-            <li>
-              <strong>Data display issues:</strong>
-              <p>
-                A form screenshot highlights missing “Email” and incorrect
-                “Total” values with nearby labels in frame, pointing to a
-                data-binding or formatting defect.
-              </p>
-            </li>
-            <li>
-              <strong>Styling and formatting errors:</strong>
-              <p>
-                A single image shows inconsistent font size and color compared
-                with the rest of the app, helping design and engineering align
-                tokens and styles.
-              </p>
-            </li>
-            <li>
-              <strong>Cross-browser/device differences:</strong>
-              <ul>
-                <li>
-                  <strong>Example 1:</strong> On mobile, the navigation menu
-                  overlaps content; a screenshot demonstrates obstruction and
-                  severity.
-                </li>
-                <li>
-                  <strong>Example 2:</strong> A modal blocks the page after a
-                  specific action; the screenshot shows its position and trigger
-                  context.
-                </li>
-                <li>
-                  <strong>Example 3:</strong> Low-contrast link color; the
-                  screenshot makes the accessibility impact visible.
-                </li>
-              </ul>
-            </li>
-          </ul>
+        <ul>
+          <li>
+            <strong>Visual Layout Confirmation:</strong> A capture highlights an
+            overlapping checkout button and misaligned inputs on a tablet viewport.
+            Keeping the application header and breadcrumb trail visible confirms
+            the exact route and demonstrates the broken alignment.
+          </li>
+          <li>
+            <strong>Error Dialogs and Popups:</strong> A capture preserves an
+            unexpected <code>404 Not Found</code> screen with the browser URL bar
+            intact. Retaining query parameters and route paths accelerates server
+            log tracing.
+          </li>
+          <li>
+            <strong>Data Rendering and Calculation Discrepancies:</strong> A
+            checkout summary highlights missing customer identifiers alongside an
+            incorrect tax calculation, confirming a data-binding defect in the
+            billing summary card.
+          </li>
+          <li>
+            <strong>Styling and Visual Token Inconsistencies:</strong> A capture
+            exposes divergent font weights, incorrect padding, or mismatched theme
+            colors against production style standards, helping design systems teams
+            isolate CSS token overrides.
+          </li>
+          <li>
+            <strong>Cross-Browser and Multi-Device Variations:</strong>
+            <ul>
+              <li>
+                <strong>Mobile Drawer Collision:</strong> The navigation drawer
+                collides with the sticky bottom action bar, rendering the primary
+                call-to-action unclickable.
+              </li>
+              <li>
+                <strong>Modal Overlay Blocking:</strong> A dismissed backdrop
+                remains active at a high <code>z-index</code>, silently intercepting
+                pointer events across the page.
+              </li>
+              <li>
+                <strong>Accessibility and Contrast Deficiencies:</strong> Low
+                contrast between text and interactive background tokens fails
+                baseline visual accessibility criteria.
+              </li>
+            </ul>
+          </li>
+        </ul>
 
-          <Callout type="info" compact>
-            For intermittent behavior, include a short sequence (before → during
-            → after) to show progression. If timing is crucial, attach a brief
-            video as complementary evidence.
-          </Callout>
-        </section>
+        <Callout type="info">
+          For intermittent anomalies, supply an ordered visual sequence (before →
+          during → after) to trace state progression. If the defect involves race
+          conditions, animation stutter, or rapid DOM teardowns, supplement the
+          screenshot with a focused video clip.
+        </Callout>
       </CourseContent>
 
+      {/* 6. Inquisitive Seeker-to-Expert Dialogue */}
       <PrsnUttar
-        heading="Issue Screenshots"
         id="screenshots-intro-qacontent"
+        heading="Screenshots in Issue Evidence"
+        headingLevel="h3"
         qaPairs={[
           {
             question:
-              "When should I choose a screenshot over a long description?",
+              "When should visual evidence take precedence over a text description?",
             answer:
-              "When the issue is visual or stateful: layout shifts, error messages, incorrect data rendering, or anything where placement and context matter. A single clear image often replaces multiple paragraphs.",
+              "Whenever the defect involves interface state, element collisions, broken typography, or unhandled dialogs. A capture proves the exact rendered state and spatial context without relying on subjective descriptions.",
           },
           {
-            question: "How much of the screen should I capture?",
+            question: "How much of the screen canvas must be captured?",
             answer:
-              "Include the full page region that proves identity and context: visible URL or screen title, the affected component, and any nearby labels or totals. Avoid tight crops that hide context.",
+              "Include the full application window containing route markers: the address bar, screen titles, parent containers, and nearby state labels. Tight crops that isolate an isolated button remove environmental identity.",
           },
           {
-            question: "Should the URL be visible?",
+            question: "Why is preserving the URL and environment marker critical?",
             answer:
-              "Yes for web issues. Show the address bar and environment markers (DEV/QA/PROD). For native apps, show the screen title or route equivalent that proves location.",
-          },
-          {
-            question: "What if the problem needs multiple steps to understand?",
-            answer:
-              "Provide a short, ordered sequence (A → B → C). Use minimal labels and keep each frame uncluttered. Reference each image by label in the ticket steps.",
-          },
-          {
-            question: "When is a video better than screenshots?",
-            answer:
-              "For timing-dependent or transient defects (spinners, flicker, race conditions) where a sequence happens too fast. Keep clips short and focused on one flow.",
-          },
-          {
-            question: "What should I highlight and how?",
-            answer:
-              "Use a consistent system: red for problems, blue for context/reference, green for expected or post-fix outcomes. Keep arrows short and avoid overlaps. Add 2–5 word labels when necessary.",
+              "The browser address bar contains routing paths, query parameters, and domain tokens (such as DEV, QA, or PROD). For native mobile applications, the top navigation header provides identical location verification.",
           },
           {
             question:
-              "How do I name screenshot files so they are self-explanatory?",
+              "How should multi-step interactions be documented with screenshots?",
             answer:
-              "Mirror the issue title and include where, what, and state: App_Area_Object_Symptom[_State|StepN].ext. Example: Web_Checkout_CartSummary_PromoRejects_Step2.png.",
+              "Provide a chronological, ordered sequence (A → B → C). Keep visual callouts focused, avoid clutter, and reference each image step in the written execution sequence.",
           },
           {
-            question: "What are common mistakes in screenshots?",
+            question: "When is a video capture more appropriate than static screenshots?",
             answer:
-              "Tight crops that remove identity, missing URL or screen title, heavy annotations that cover the UI, default system filenames, and mixing many colors or styles.",
+              "When the failure involves timing-sensitive animations, sub-second screen flicker, loading spinner lockups, or asynchronous race conditions that cannot be conveyed in static frames.",
           },
           {
-            question: "How do I show the impact clearly?",
+            question: "What standardized visual highlighting system should be applied?",
             answer:
-              "Keep the relevant totals, labels, or calls to action in frame. If impact is numerical, show both the broken and the correct reference side by side or as Before/After.",
-          },
-          {
-            question: "Do I need timestamps or timezone?",
-            answer:
-              "Include visible time when the defect is time-sensitive (token expiry, cache TTL, cron windows, DST). Align evidence with server or API timestamps when possible.",
-          },
-          {
-            question: "How do I handle cross-browser or device differences?",
-            answer:
-              "Capture comparable views with the same scenario and viewport. Present side-by-side with clear labels (Chrome, Safari, iOS). Call out the anomaly with subtle highlights.",
-          },
-          {
-            question: "What about privacy and sensitive data?",
-            answer:
-              "Redact PII, secrets, tokens, and customer identifiers before sharing. Prefer test accounts and synthetic data. Never expose credentials in address bars or dev tools.",
-          },
-          {
-            question: "Should I include developer tools or console output?",
-            answer:
-              "Yes if it strengthens the claim. Place console or network panels in view when errors correlate with the visible issue. Keep them readable and not covering key UI.",
+              "Use red boxes or arrows to pinpoint failures, blue markers for reference points or contextual elements, and green markers for expected or corrected states. Keep pointer lines minimal and avoid obscuring surrounding text.",
           },
           {
             question:
-              "How can I make the screenshot accessible to everyone on the team?",
+              "What canonical naming convention ensures files are self-explanatory?",
             answer:
-              "Use high-contrast annotations, readable zoom (about 75–100%), and concise captions in the ticket. Avoid color-only signaling when possible; pair color with labels.",
+              "Follow a structured hierarchy that mirrors the defect: App_Area_Component_DefectSymptom_StepIndex.ext (for instance: Web_Checkout_CartSummary_PromoDiscountMissing_Step2.png).",
           },
           {
-            question: "What resolution or DPI works best?",
+            question: "What common visual evidence anti-patterns should be avoided?",
             answer:
-              "Capture at native resolution with legible text. Avoid ultra-high-DPI images that become heavy to load; downscale only if text remains crisp and identifiers stay readable.",
+              "Aggressively cropped images that obscure page headers, hidden browser URLs, excessive annotations covering UI elements, generic operating system default filenames, and mismatched annotation styles.",
           },
           {
-            question: "When should I not use a screenshot?",
+            question: "How can business or operational impact be displayed visually?",
             answer:
-              "When the issue is purely backend or data-only with no visible effect. In such cases attach logs, queries, or API responses and describe the expected vs actual result.",
+              "Ensure calculated subtotals, error badges, or blocked checkout CTAs remain in frame. For mathematical errors, display the broken result alongside the expected source data.",
           },
           {
-            question: "How do I keep annotations from cluttering the image?",
+            question:
+              "When are timestamps and system clocks required in visual evidence?",
             answer:
-              "Prefer minimal boxes and short labels near, not on top of, the element. If the image gets busy, split into two or three focused frames.",
+              "Include visible system clocks when investigating time-sensitive logic, such as token expiration windows, scheduled worker jobs, cache TTL invalidations, or timezone shifts.",
           },
           {
-            question: "How do I ensure reproducibility from my screenshot?",
+            question:
+              "How should cross-browser and cross-device defects be structured?",
             answer:
-              "Show identity (URL or screen title), state (user, env, feature flags), and trigger (what action led here). Pair the image with a clear step list and expected vs actual.",
+              "Capture comparable viewports using identical test accounts and preconditions. Present them side by side with explicit platform labels (Chrome Desktop, Safari iOS) and focused highlights on the discrepancy.",
           },
           {
-            question: "Can I reuse the same screenshot in multiple tickets?",
+            question:
+              "How must sensitive customer identifiers and secrets be protected?",
             answer:
-              "Only if the context is identical and the file name and caption still make sense. Otherwise, recapture or duplicate with a renamed, context-specific file.",
+              "Redact Personally Identifiable Information (PII), payment numbers, and session authentication tokens prior to attaching. Use synthetic test accounts and seeded test records whenever possible.",
           },
           {
-            question: "What is a good caption format inside the ticket?",
+            question:
+              "Should developer tooling panels be visible in issue screenshots?",
             answer:
-              "Short and explicit: “Screenshot B  Cart Summary after applying SAVE10; subtotal unchanged; expected discount missing.” Keep captions near the referenced step.",
+              "Yes, whenever network status codes, console stack traces, or payload inspection provide direct proof of the UI breakdown. Ensure the DevTools pane remains legible without occluding the affected interface.",
           },
           {
-            question: "How do I compare Before vs After effectively?",
+            question:
+              "How can visual evidence be made accessible to every collaborator?",
             answer:
-              "Use two images with consistent framing and labels: Before and After. Alternatively, a single composite with columns works if legible and not crowded.",
+              "Use high-contrast annotations, avoid color-only indicators by combining colors with text labels, maintain native zoom (75%–100%), and include descriptive text captions directly in the report.",
           },
           {
-            question: "How should I store or archive screenshots?",
+            question:
+              "What image resolution and compression standards should be used?",
             answer:
-              "Use descriptive filenames, keep them in the issue tracker or a versioned folder, and avoid renaming after others reference them. Link from the ticket body.",
+              "Capture at native display resolution so text stays crisp. Avoid heavy compression artifacts, but do not export uncompressed RAW files that slow down report loading.",
           },
           {
-            question: "How do screenshots help audits and compliance?",
+            question: "When should screenshots be omitted entirely?",
             answer:
-              "They preserve an objective, time-bound visual record that survives code changes and provides traceability for reviews and post-mortems.",
+              "When an issue is strictly backend or headless—such as a scheduled queue delay, a silent database update failure, or an internal microservice timeout. In those scenarios, attach structured JSON payloads and server logs instead.",
+          },
+          {
+            question:
+              "How can visual annotations be kept clean and legible?",
+            answer:
+              "Use minimal rectangular bounding boxes and concise label tags positioned adjacent to, rather than directly on top of, critical form inputs and text.",
+          },
+          {
+            question: "How does a screenshot guarantee reproducible triage?",
+            answer:
+              "By capturing the environment URL, active user role, form values, and visual error message together, establishing an exact replica of runtime state alongside the written execution steps.",
+          },
+          {
+            question:
+              "Can the same screenshot be linked across multiple defect tickets?",
+            answer:
+              "Only when the defect context, execution route, and symptom are completely identical. If the failure differs in scope or step progression, capture a distinct, context-specific asset.",
+          },
+          {
+            question:
+              "What structure produces an informative inline screenshot caption?",
+            answer:
+              "State the asset reference, interface location, and specific failure: 'Capture B: Checkout summary after promo submission; subtotal remains unchanged and discount line item is missing.'",
+          },
+          {
+            question:
+              "How should Before vs After comparisons be formatted?",
+            answer:
+              "Present two images using identical viewports and framing labeled 'Before' and 'After', or use a unified two-column composite with aligned headings.",
+          },
+          {
+            question:
+              "How should visual evidence files be stored and referenced?",
+            answer:
+              "Upload files using canonical naming conventions directly into the ticket repository or centralized document store, and link each asset directly within the corresponding test step.",
+          },
+          {
+            question:
+              "How do screenshots support compliance audits and engineering reviews?",
+            answer:
+              "They preserve an unalterable, time-stamped record of system behavior that persists through subsequent code deployments, providing empirical traceability for compliance audits and architectural post-mortems.",
           },
         ]}
       />
