@@ -38,13 +38,13 @@ const Index = () => {
             and database layers to build permanent living blueprints.
           </p>
           <div className="home-hero-actions">
-            <Link to="/qa-to-pot" className="home-btn home-btn--primary">
+            <Link to="/qa-to-pot" className="button">
               Compare QA vs. POT
             </Link>
             <Link to="/pot-manifesto" className="home-btn home-btn--secondary">
               Read the Manifesto
             </Link>
-            <Link to="/consulting/overview" className="home-btn home-btn--outline">
+            <Link to="/consulting/overview" className="button">
               Advisory & Audits
             </Link>
           </div>
@@ -213,7 +213,7 @@ const Index = () => {
             {/* Track 4: Testing 360° Forensics */}
             <article className="home-pillar-card">
               <Link to="/testing-zombie-pass" className="home-pillar-title-link">
-                <h3>Testing 360° Forensics</h3>
+                <h3>Testing 360°</h3>
               </Link>
               <p className="home-pillar-desc">
                 Expose the illusion of green checks. Investigate network payload seams,
