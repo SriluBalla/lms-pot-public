@@ -171,6 +171,13 @@ const Header = () => {
               >
                 Project Assessment
               </NavLink>
+              <NavLink
+                to="/contact-us"
+                className="dropdown-link"
+                onClick={closeAllMenus}
+              >
+                Contact Us
+              </NavLink>
 
             </div>
           </div>

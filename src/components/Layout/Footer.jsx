@@ -15,10 +15,6 @@ const Footer = () => {
           </span>
         </div>
         <div className="footer-links">
-          <Link to="/contact-us" className="footer_link">
-            Contact Us
-          </Link>
-          <span className="footer-divider">|</span>
           <Link to="/privacy-policy" className="footer_link">
             Privacy Policy
           </Link>
