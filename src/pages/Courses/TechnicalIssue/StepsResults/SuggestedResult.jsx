@@ -1,21 +1,96 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import Heading from "@/components/Course/Heading";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
-
-const BASE = import.meta.env.BASE_URL;
+import Callout from "@components/Course/Callout";
+import CourseContent from "@components/Course/CourseContent";
+import Heading from "@components/Course/Heading";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 function SuggestedResult() {
+  const qaPairs = [
+    {
+      question:
+        "When should I use a Suggested Result instead of an Expected Result?",
+      answer:
+        "Use a Suggested Result when the correct behavior isn’t confirmed. It keeps the ticket actionable with a reasoned, testable proposal.",
+    },
+    {
+      question: "What makes a Suggested Result credible (not a guess)?",
+      answer:
+        "Base it on analogous features in the product, core functionality, non-functional standards (usability, performance, accessibility, security), or established industry practices.",
+    },
+    {
+      question: "How do I label uncertainty so triage understands it?",
+      answer:
+        "Prefix clearly: “Suggested:” for your proposed outcome or “Question:” when you need a decision. Don’t label uncertain items as Expected Result.",
+    },
+    {
+      question: "Why propose anything if requirements are missing?",
+      answer:
+        "A concrete proposal prevents the issue from stalling, gives teams a starting point to refine, and distinguishes a missing requirement from a confirmed defect.",
+    },
+    {
+      question:
+        "What’s an example of a good Suggested Result from this module?",
+      answer:
+        "Apply consistent email validation across Web, iOS, and Android based on known best practices — or mirror the Delete confirmation flow for a new Archive feature.",
+    },
+    {
+      question: "When should I raise a Question instead?",
+      answer:
+        "If behavior is ambiguous and you lack authority to decide, write a concise Question to product/dev to confirm intent. Include a Suggested Result if you can.",
+    },
+    {
+      question:
+        "How do Suggested Results help triage and prioritization?",
+      answer:
+        "They surface the intended direction (e.g., 2-second image load target, consistent validations), enabling faster alignment on severity, scope, and next steps.",
+    },
+    {
+      question: "What should a Question include to be actionable?",
+      answer:
+        "A single decision point, relevant context, and — ideally — a brief Suggested Result (e.g., mirror existing pattern) for quick confirm/refine.",
+    },
+    {
+      question: "How do we close the loop once a decision is made?",
+      answer:
+        "Update the ticket: replace the Suggested/Question with the finalized Expected Result, then proceed with development and verification against that standard.",
+    },
+    {
+      question:
+        "How do you handle situations where product management and engineering disagree on a Suggested Result?",
+      answer:
+        "Keep the disagreement visible directly in the issue activity thread without editing the original empirical observation. Summarize both proposed paths with their respective architectural and UX trade-offs so delivery leadership can make an informed, final call.",
+    },
+    {
+      question:
+        "Should automated check scripts be authored against a Suggested Result?",
+      answer:
+        "No. Automated checks require deterministic, authoritative truth. Scripting against a provisional Suggested Result causes brittle churn when product defines the final contract. Authors should wait until triage transitions the Suggested Result into a confirmed Expected Result before codifying Check Cases.",
+    },
+    {
+      question:
+        "What is the risk of leaving an issue in the backlog with a 'Suggested Result' indefinitely?",
+      answer:
+        "It blurs the line between known bugs and unapproved feature requests. If product management does not confirm the behavior within one or two sprint triage cycles, the ticket should either be elevated to an architectural decision or closed as expected behavior until a formal story is funded.",
+    },
+    {
+      question:
+        "How should an engineer verify a bug fix when the ticket was closed with only a Suggested Result?",
+      answer:
+        "The verifying practitioner must confirm that the ticket body was officially updated to an Expected Result signed off by the Product Owner. Retesting without a confirmed baseline risks passing an implementation that satisfies the reporter's hunch but breaks cross-service contracts.",
+    },
+  ];
+
   return (
     <>
+      {/* Module Title */}
       <Heading
         heading="Suggested Result & Questions"
-        headingLevel="h1"
+        headingLevel="h2"
         id="alternative-expected-results"
-      / >
+      />
 
-      <CourseContent id="suggested-question-expected">
+      {/* Intro Narrative */}
+      <CourseContent id="suggested-question-expected" colorClass="lite-blue">
         <section aria-labelledby="alternative-expected-results">
           <p>
             When the <strong>Expected Result</strong> isn’t known, keep the
@@ -28,18 +103,21 @@ function SuggestedResult() {
         </section>
       </CourseContent>
 
+      {/* Alternatives to Expected Results */}
       <CourseContent
-        imageSrc={`images/lms/issue/elements/ExpectedAlt.png`}
+        imageSrc="images/lms/issue/elements/ExpectedAlt.png"
         imageAlt="Expected, Suggested, and Question paths"
         heading="Alternatives to Expected Results"
         id="alternatives-expected-results"
+        colorClass="lite-blue-r"
+        
       >
         <section aria-labelledby="alternatives-expected-results">
           <p>
             Teams often inherit applications with missing or incomplete
-            requirements. Modernizing legacy products isn’t just a UI
-            refresholder code can introduce compatibility issues, outdated
-            patterns, and unclear functionality.
+            requirements. Modernizing legacy products isn’t just a UI refresh —
+            older code can introduce compatibility issues, outdated patterns,
+            and unclear functionality.
           </p>
 
           <p>
@@ -48,7 +126,11 @@ function SuggestedResult() {
             suboptimal, or inconsistent with similar features.
           </p>
 
-          <h3>Practical Alternatives</h3>
+          <Heading
+            heading="Practical Alternatives"
+            headingLevel="h4"
+            id="practical-alternatives-heading"
+          />
           <ul>
             <li>
               <strong>Document a Suggested Result:</strong> describe the outcome
@@ -71,17 +153,19 @@ function SuggestedResult() {
         </section>
       </CourseContent>
 
+      {/* Suggested Result Guidance */}
       <CourseContent
         heading="Suggested Result"
-        headingLevel="h1"
+        headingLevel="h3"
         id="suggested-result-guidance"
+        colorClass="lite-blue"
       >
         <section aria-labelledby="suggested-result-guidance">
           <p>
             When the <strong>expected result</strong> is unknown and the team
             lacks clear product guidance, the reporter can still keep the ticket
             actionable by proposing a <strong>Suggested Result</strong>. A
-            suggested result is not a guessit’s a reasoned, evidence-based
+            suggested result is not a guess — it’s a reasoned, evidence-based
             proposal that gives the team something concrete to discuss, refine,
             or confirm.
           </p>
@@ -129,9 +213,11 @@ function SuggestedResult() {
         </section>
       </CourseContent>
 
+      {/* Examples of Suggested Results */}
       <CourseContent
-        colorClass="examples"
+        colorClass="lite-blue-r"
         heading="Examples of Suggested Results"
+        headingLevel="h3"
         id="suggested-results-examples"
       >
         <section aria-labelledby="suggested-results-examples">
@@ -172,10 +258,10 @@ function SuggestedResult() {
             </li>
 
             <li>
-              <span className="example-icon">📏</span>
+              <span className="example-icon">📏</span>{" "}
               <strong className="highlight">Follow Standards:</strong> For
               industry-governed areas (error messages, accessibility), propose
-              behavior consistent with best practicese.g.,{" "}
+              behavior consistent with best practices — e.g.,{" "}
               <span className="action">
                 lockout after 3 failed login attempts
               </span>
@@ -183,7 +269,7 @@ function SuggestedResult() {
             </li>
 
             <li>
-              <span className="example-icon">📝</span>
+              <span className="example-icon">📝</span>{" "}
               <strong className="highlight">Clarity in Language:</strong> Record
               suggested results in the{" "}
               <span className="action">same concise, testable style</span> used
@@ -193,12 +279,15 @@ function SuggestedResult() {
         </section>
       </CourseContent>
 
+      {/* Question */}
       <CourseContent
-        imageSrc={`images/lms/issue/elements/IssueQ.png`}
+        imageSrc="images/lms/issue/elements/IssueQ.png"
         imageAlt="Card illustrating a clarifying question in place of an expected result"
         heading="Question"
-        headingLevel="h1"
+        headingLevel="h3"
         id="question"
+        colorClass="lite-blue"
+        imagePosition="left"
       >
         <section aria-labelledby="question">
           <p>
@@ -208,21 +297,33 @@ function SuggestedResult() {
             can stall.
           </p>
 
-          <h4>When to Use a Question</h4>
+          <Heading
+            heading="When to Use a Question"
+            headingLevel="h4"
+            id="when-to-use-question"
+          />
           <p>
             When behavior is ambiguous, document a <strong>Question</strong> in
             place of a concrete expected result. It acts as a placeholder that
             prompts product/development to clarify intent.
           </p>
 
-          <h4>Include a Suggested Result</h4>
+          <Heading
+            heading="Include a Suggested Result"
+            headingLevel="h4"
+            id="include-suggested-result"
+          />
           <p>
             When possible, include a <strong>Suggested Result</strong> alongside
             the question based on your best understanding. This provides a
             provisional reference until the product team confirms or refines it.
           </p>
 
-          <h4>Workflow Impact</h4>
+          <Heading
+            heading="Workflow Impact"
+            headingLevel="h4"
+            id="question-workflow-impact"
+          />
           <ol>
             <li>Review the question noted in the issue.</li>
             <li>Confirm the intended behavior or propose adjustments.</li>
@@ -234,9 +335,11 @@ function SuggestedResult() {
         </section>
       </CourseContent>
 
+      {/* Examples of Well-Written Questions */}
       <CourseContent
-        colorClass="examples"
+        colorClass="lite-blue-r"
         heading="Examples of Well-Written Questions"
+        headingLevel="h3"
         id="question-examples"
       >
         <section aria-labelledby="question-examples">
@@ -246,7 +349,11 @@ function SuggestedResult() {
             and easy to scan.
           </p>
 
-          <h3>Clarifying Expected Behavior</h3>
+          <Heading
+            heading="Clarifying Expected Behavior"
+            headingLevel="h4"
+            id="q-clarify-behavior"
+          />
           <ul>
             <li>
               <strong>@product</strong> Could you confirm the intended behavior
@@ -264,7 +371,11 @@ function SuggestedResult() {
             </li>
           </ul>
 
-          <h3>Seeking Feedback on a Suggested Result</h3>
+          <Heading
+            heading="Seeking Feedback on a Suggested Result"
+            headingLevel="h4"
+            id="q-feedback-suggested"
+          />
           <ul>
             <li>
               <strong>@product</strong> Please review the suggested result for
@@ -281,7 +392,11 @@ function SuggestedResult() {
             </li>
           </ul>
 
-          <h3>Confirming Technical Feasibility</h3>
+          <Heading
+            heading="Confirming Technical Feasibility"
+            headingLevel="h4"
+            id="q-tech-feasibility"
+          />
           <ul>
             <li>
               <strong>@developer</strong> Is it feasible to apply the
@@ -298,7 +413,11 @@ function SuggestedResult() {
             </li>
           </ul>
 
-          <h3>Clarifying Cross-Platform Behavior</h3>
+          <Heading
+            heading="Clarifying Cross-Platform Behavior"
+            headingLevel="h4"
+            id="q-cross-platform"
+          />
           <ul>
             <li>
               <strong>@product</strong> Should <code>Save Draft</code> behave
@@ -310,7 +429,11 @@ function SuggestedResult() {
             </li>
           </ul>
 
-          <h3>Addressing Ambiguities in New Features</h3>
+          <Heading
+            heading="Addressing Ambiguities in New Features"
+            headingLevel="h4"
+            id="q-ambiguities-new"
+          />
           <ul>
             <li>
               <strong>@product</strong> For <code>Wishlist</code>, are purchased
@@ -324,60 +447,12 @@ function SuggestedResult() {
         </section>
       </CourseContent>
 
+      {/* Inquiry-Driven Dialogue */}
       <PrsnUttar
         heading="Suggested Result & Questions"
         id="qa-suggested-result"
         data-testid="qa-suggested-result"
-        qaPairs={[
-          {
-            question:
-              "When should I use a Suggested Result instead of an Expected Result?",
-            answer:
-              "Use a Suggested Result when the correct behavior isn’t confirmed. It keeps the ticket actionable with a reasoned, testable proposal.",
-          },
-          {
-            question: "What makes a Suggested Result credible (not a guess)?",
-            answer:
-              "Base it on analogous features in the product, core functionality, non-functional standards (usability, performance, accessibility, security), or established industry practices.",
-          },
-          {
-            question: "How do I label uncertainty so triage understands it?",
-            answer:
-              "Prefix clearly: “Suggested:” for your proposed outcome or “Question:” when you need a decision. Don’t label uncertain items as Expected Result.",
-          },
-          {
-            question: "Why propose anything if requirements are missing?",
-            answer:
-              "A concrete proposal prevents the issue from stalling, gives teams a starting point to refine, and distinguishes a missing requirement from a confirmed defect.",
-          },
-          {
-            question:
-              "What’s an example of a good Suggested Result from this module?",
-            answer:
-              "Apply consistent email validation across Web, iOS, and Android based on known best practicesor mirror the Delete confirmation flow for a new Archive feature.",
-          },
-          {
-            question: "When should I raise a Question instead?",
-            answer:
-              "If behavior is ambiguous and you lack authority to decide, write a concise Question to product/dev to confirm intent. Include a Suggested Result if you can.",
-          },
-          {
-            question:
-              "How do Suggested Results help triage and prioritization?",
-            answer:
-              "They surface the intended direction (e.g., 2-second image load target, consistent validations), enabling faster alignment on severity, scope, and next steps.",
-          },
-          {
-            question: "What should a Question include to be actionable?",
-            answer:
-              "A single decision point, relevant context, andideallya brief Suggested Result (e.g., mirror existing pattern) for quick confirm/refine.",
-          },
-          {
-            question: "How do we close the loop once a decision is made?",
-            answer:
-              "Update the ticket: replace the Suggested/Question with the finalized Expected Result, then proceed with development and verification against that standard.",
-          },
-        ]}
+        qaPairs={qaPairs}
       />
     </>
   );

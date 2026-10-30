@@ -12,9 +12,9 @@ const wrap = (
 const ElementsOfIssue = lazy(() => import("./ElementsOfIssue"));
 const IssueName = lazy(() => import("./IssueName"));
 const IssueSteps = lazy(() => import("./IssueSteps"));
-const ActualResult = lazy(() => import("./ActualResult"));
-const ExpectedResult = lazy(() => import("./ExpectedResult"));
-const SuggestedResult = lazy(() => import("./SuggestedResult"));
+// const ActualResult = lazy(() => import("../StepsResults/ActualResult"));
+// const ExpectedResult = lazy(() => import("../StepsResults/ExpectedResult"));
+// const SuggestedResult = lazy(() => import("../StepsResults/SuggestedResult"));
 const ElementsCheatSheet = lazy(() => import("./ElementsCheatSheet"));
 // const EmailNotification = lazy(() => import("./Template"));
 
@@ -24,9 +24,7 @@ export const ElementsAllFiles = [
   wrap(ElementsOfIssue), 
   wrap(IssueName), 
   wrap(IssueSteps), 
-  wrap(ActualResult), 
-  wrap(ExpectedResult),
-  wrap(SuggestedResult), 
+  
   wrap(ElementsCheatSheet), 
   // wrap(EmailNotification),
 ];

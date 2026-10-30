@@ -34,6 +34,7 @@ import APIcurl from "@courses/Helpers/APICurl/01_APIcurl.jsx";
 import TechnicalIssueKB from "@courses/TechnicalIssue/TechnicalIssueKB.jsx";
 import TestSearch from "@courses/TechnicalIssue/TestSearch/01_TestSearch.jsx";
 import ElementsOfIssue from "@courses/TechnicalIssue/Elements/01_ElementsIssue.jsx";
+import StepsResults from "@courses/TechnicalIssue/StepsResults/01_StepsResults.jsx";
 import ScreenShot from "@courses/TechnicalIssue/ScreenShots/01_ScreenShots.jsx";
 import ScreenShotAdvanced from "@courses/TechnicalIssue/ScreenShotsAdvanced/01_SSAdvanced.jsx";
 import IssueVideos from "@courses/TechnicalIssue/Video/01_IssueVideos.jsx";
@@ -90,9 +91,7 @@ import IdentitySession from "@pages/Testing/IdentitySession/01_IdentitySession.j
 // =========================================================================
 import Consulting from "@pages/Consulting/Consulting.jsx";
 import ProjectAssessment from "@pages/Consulting/ProjectAssessment/01_ProjectAssessment.jsx";
-// import TierOneSingleApp from "@pages/Consulting/TierOneSingleApp.jsx";
-// import TierTwoRetainer from "@pages/Consulting/TierTwoRetainer.jsx";
-// import TierThreeOrgTransition from "@pages/Consulting/TierThreeOrgTransition.jsx";
+
 
 
 // =========================================================================
@@ -127,7 +126,8 @@ const routes = [
   // 🏫 Technical Issue Reporting
   { path: "/kb-technical-issue", element: <TechnicalIssueKB /> },
   { path: "/issue-test-search", element: <TestSearch /> },
-  { path: "/issue-technical-report", element: <ElementsOfIssue /> },
+  { path: "/issue-elements-name", element: <ElementsOfIssue /> },
+  { path: "/issue-steps-results", element: <StepsResults /> },
   { path: "/issue-screen-shots", element: <ScreenShot /> },
   { path: "/issue-screen-shots-advanced", element: <ScreenShotAdvanced /> },
   { path: "/issue-videos", element: <IssueVideos /> },

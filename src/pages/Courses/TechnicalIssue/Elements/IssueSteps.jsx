@@ -1,25 +1,100 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import Heading from "@/components/Course/Heading";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
-
-const BASE = import.meta.env.BASE_URL;
+import Callout from "@components/Course/Callout";
+import CourseContent from "@components/Course/CourseContent";
+import Heading from "@components/Course/Heading";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 function IssueSteps() {
+  const qaPairs = [
+    {
+      question: "Why document steps if the issue is obvious?",
+      answer:
+        "Steps make the behavior reproducible and verifiable by anyone, at any time. They convert a one-time observation into a repeatable path for triage and later verification.",
+    },
+    {
+      question: "What level of detail is ‘just right’?",
+      answer:
+        "Write the fewest steps that reliably reproduce the behavior. Use exact labels. Add context like role, environment, or account only when it changes the outcome.",
+    },
+    {
+      question: "When should I use inline checkpoints (=>)?",
+      answer:
+        "Use them when intermediate expectations matter before the final step — e.g., a Save button enabling or a toast confirming progress — so reviewers don’t miss gating conditions.",
+    },
+    {
+      question: "Should I copy from existing check cases?",
+      answer:
+        "Yes. Reuse tested steps from a relevant check case to stay consistent. Link the source case; then trim or adapt for the specific failure path.",
+    },
+    {
+      question: "How do I note data without cluttering the steps?",
+      answer:
+        "Keep data minimal and inline (e.g., coupon=SAVE10). If the dataset is complex, link to a wiki/table and state the key fields that affect the behavior.",
+    },
+    {
+      question: "What about intermittent issues?",
+      answer:
+        "Say they’re intermittent and include frequency, conditions, and any patterns. If you can, attach a short video or logs and specify retries needed to observe it.",
+    },
+    {
+      question: "Do timing and waits belong in steps?",
+      answer:
+        "Only when they’re measurable and affect the outcome (e.g., ‘wait up to 5s for toast’). Otherwise omit to avoid brittle instructions.",
+    },
+    {
+      question: "Why name the actor (Admin vs Customer)?",
+      answer:
+        "Roles change permissions and visibility. Naming the actor removes ambiguity and prevents false negatives during reproduction.",
+    },
+    {
+      question: "How do steps help months later?",
+      answer:
+        "They preserve the path to the failure so anyone can retest after the fix — even if the original reporter is unavailable or the team has changed.",
+    },
+    {
+      question:
+        "How should an action step be written when an icon button has no visible text label?",
+      answer:
+        "Identify the button by its accessible tooltip or HTML attribute, followed by its visual placement (e.g., 'Click button [Trash Icon] (Delete Order) in the top-right table header'). This gives engineers both the accessible DOM token and visual orientation.",
+    },
+    {
+      question:
+        "What is the best way to document an action that triggers an asynchronous background job?",
+      answer:
+        "State the triggering action, the expected intermediate event, and the polling checkpoint explicitly (e.g., 'Click button Generate PDF => Modal closes; status pill changes from Pending to Complete within 10 seconds').",
+    },
+    {
+      question:
+        "How should steps navigate between multiple browser tabs or popup windows?",
+      answer:
+        "Explicitly state the window context shift (e.g., 'Click link View Receipt => Opens new tab; switch focus to tab [Receipt View]'). Ambiguous multi-tab steps cause developers to verify elements on the wrong active document.",
+    },
+    {
+      question:
+        "What should be done when an action button is disabled due to environment-specific configuration?",
+      answer:
+        "State the necessary gating condition in the prerequisites or note the required feature flag right above the reproduction steps, ensuring the reviewer configures the environment correctly before starting the step sequence.",
+    },
+  ];
+
   return (
     <>
-      
+      {/* Module Title */}
       <Heading
         heading="👣 Issue Steps"
-        headingLevel="h1"
+        headingLevel="h2"
         id="issue-steps-head"
       />
 
+      {/* Main Narrative & Best Practices */}
       <CourseContent
-        imageSrc={`images/lms/issue/elements/IssueSteps.png`}
+        imageSrc="images/lms/issue/elements/IssueSteps.png"
         imageAlt="Steps involved in reproducing an issue"
+        heading="Best Practices for Writing Issue Steps"
+        headingLevel="h3"
         id="issue-steps"
+        colorClass="lite-blue-r"
+        imagePosition="right"
       >
         <section>
           <p>
@@ -30,7 +105,11 @@ function IssueSteps() {
             misunderstandings during testing and resolution.
           </p>
 
-          <h3>Best Practices for Writing Issue Steps</h3>
+          <Heading
+            heading="Core Principles"
+            headingLevel="h4"
+            id="core-step-principles"
+          />
           <ul>
             <li>
               <strong>Keep steps simple and precise:</strong> describe each
@@ -62,9 +141,11 @@ function IssueSteps() {
         </section>
       </CourseContent>
 
+      {/* Examples of Poor Issue Steps */}
       <CourseContent
-        colorClass="drawback"
+        colorClass="lite-blue"
         heading="🚫 Examples of Poor Issue Steps"
+        headingLevel="h3"
         id="bad-issue-steps"
       >
         <section>
@@ -119,10 +200,12 @@ function IssueSteps() {
         </section>
       </CourseContent>
 
+      {/* Refer to Action Steps */}
       <CourseContent
         heading="Refer to Action Steps"
         headingLevel="h3"
         id="refer-action-steps"
+        colorClass="lite-blue-r"
       >
         <p>
           In cases where the issue involves a lengthy or complex set of steps,
@@ -137,10 +220,10 @@ function IssueSteps() {
         <p>
           Writing detailed action steps for each ticket may seem tedious and
           redundant, but it offers significant advantages. In practice, we
-          handle multiple products, projects, and activitiestesting, reviewing,
-          automationoften simultaneously. With so many moving parts, it’s easy
-          to lose track of each product’s functionality. Relying on memory leads
-          to delays and human error.
+          handle multiple products, projects, and activities — testing,
+          reviewing, automation — often simultaneously. With so many moving
+          parts, it’s easy to lose track of each product’s functionality. Relying
+          on memory leads to delays and human error.
         </p>
 
         <p>
@@ -152,13 +235,19 @@ function IssueSteps() {
         </p>
       </CourseContent>
 
+      {/* Recommended Issue Steps */}
       <CourseContent
-        colorClass="best-practices"
+        colorClass="lite-blue"
         heading="✅ Recommended Issue Steps"
+        headingLevel="h3"
         id="recommended-issue-steps"
       >
         <section id="repro-steps-guidance">
-          <h3>Reproduction Steps  Make Them Exact</h3>
+          <Heading
+            heading="Reproduction Steps — Make Them Exact"
+            headingLevel="h4"
+            id="repro-steps-exact"
+          />
 
           <p>
             <strong>
@@ -172,7 +261,7 @@ function IssueSteps() {
           </p>
 
           <p>
-            Reproduction steps should be simple and to the pointmuch like a
+            Reproduction steps should be simple and to the point — much like a
             check case. This approach saves time and ensures consistency,
             allowing reviewers to replicate the problem without guesswork.
           </p>
@@ -185,7 +274,11 @@ function IssueSteps() {
             from its expected result.
           </p>
 
-          <h4>Example (issue steps with inline expected)</h4>
+          <Heading
+            heading="Example (issue steps with inline expected)"
+            headingLevel="h4"
+            id="example-steps-inline"
+          />
           <ol>
             <li>
               Open <strong>Profile</strong> page.
@@ -239,13 +332,22 @@ function IssueSteps() {
             type="tip"
             title="Pro Tip"
             compact
-            listItems={[
-              "🧰 Keep data tiny and inline (e.g., coupon=SAVE10). Link to wiki for complex sets.",
-              "👤 Name the actor: ‘as Admin’ vs ‘as Customer’.",
-              "🧭 If navigation is deep, give breadcrumbs (Menu → Orders → Create).",
-              "⏱️ Call out timing/waits only when necessary and measurable.",
-            ]}
-          />
+          >
+            <ul>
+              <li>
+                🧰 Keep data tiny and inline (e.g., coupon=SAVE10). Link to wiki
+                for complex sets.
+              </li>
+              <li>👤 Name the actor: ‘as Admin’ vs ‘as Customer’.</li>
+              <li>
+                🧭 If navigation is deep, give breadcrumbs (Menu → Orders →
+                Create).
+              </li>
+              <li>
+                ⏱️ Call out timing/waits only when necessary and measurable.
+              </li>
+            </ul>
+          </Callout>
 
           <Callout type="note" title="Minimum Viable Steps (MVS) ✅" compact>
             Provide the fewest steps that still reproduce the behavior reliably.
@@ -259,12 +361,14 @@ function IssueSteps() {
         </section>
       </CourseContent>
 
+      {/* Template */}
       <CourseContent
-        imageSrc={`images/lms/issue/elements/Issue1.png`}
+        imageSrc="images/lms/issue/elements/Issue1.png"
         imageAlt="Example bug report template"
-        colorClass="check-list"
+        colorClass="lite-blue-r"
+        imagePosition="left"
         heading="📝 Template"
-        headingLevel="h1"
+        headingLevel="h3"
         id="issue-template"
       >
         <section>
@@ -275,7 +379,11 @@ function IssueSteps() {
             and avoids gaps.
           </p>
 
-          <h3>Template Example (Website)</h3>
+          <Heading
+            heading="Template Example (Website)"
+            headingLevel="h4"
+            id="template-example-site"
+          />
           <ul>
             <li>
               In browser <strong>[name/version]</strong>, resize to half screen
@@ -290,7 +398,11 @@ function IssueSteps() {
             </li>
           </ul>
 
-          <h3>Common Actions</h3>
+          <Heading
+            heading="Common Actions"
+            headingLevel="h4"
+            id="template-common-actions"
+          />
           <ul>
             <li>
               Type in <strong>field</strong> <strong>Field Name</strong> ={" "}
@@ -308,7 +420,11 @@ function IssueSteps() {
             </li>
           </ul>
 
-          <h3>Include Expected Results Inline</h3>
+          <Heading
+            heading="Include Expected Results Inline"
+            headingLevel="h4"
+            id="template-inline-expected"
+          />
           <p>
             For multi-page workflows, include brief checkpoints. These confirm
             progress and prevent missed steps.
@@ -329,12 +445,19 @@ function IssueSteps() {
             type="tip"
             title="Pro Tip"
             compact
-            listItems={[
-              "📎 Use square brackets [ ] for placeholders; replace with real values in tickets.",
-              "🔗 Link to the exact check case ID for long flows.",
-              "🧭 Prefer stable routes over temporary query params in examples.",
-            ]}
-          />
+          >
+            <ul>
+              <li>
+                📎 Use square brackets [ ] for placeholders; replace with real
+                values in tickets.
+              </li>
+              <li>🔗 Link to the exact check case ID for long flows.</li>
+              <li>
+                🧭 Prefer stable routes over temporary query params in
+                examples.
+              </li>
+            </ul>
+          </Callout>
 
           <p>
             Even a small note about expected results can save time, prevent
@@ -343,56 +466,11 @@ function IssueSteps() {
         </section>
       </CourseContent>
 
+      {/* Inquiry-Driven Dialogue */}
       <PrsnUttar
         heading="Issue Steps"
         id="issue-steps-qa"
-        qaPairs={[
-          {
-            question: "Why document steps if the issue is obvious?",
-            answer:
-              "Steps make the behavior reproducible and verifiable by anyone, at any time. They convert a one-time observation into a repeatable path for triage and later verification.",
-          },
-          {
-            question: "What level of detail is ‘just right’?",
-            answer:
-              "Write the fewest steps that reliably reproduce the behavior. Use exact labels. Add context like role, environment, or account only when it changes the outcome.",
-          },
-          {
-            question: "When should I use inline checkpoints (=>)?",
-            answer:
-              "Use them when intermediate expectations matter before the final stepe.g., a Save button enabling or a toast confirming progressso reviewers don’t miss gating conditions.",
-          },
-          {
-            question: "Should I copy from existing check cases?",
-            answer:
-              "Yes. Reuse tested steps from a relevant check case to stay consistent. Link the source case; then trim or adapt for the specific failure path.",
-          },
-          {
-            question: "How do I note data without cluttering the steps?",
-            answer:
-              "Keep data minimal and inline (e.g., coupon=SAVE10). If the dataset is complex, link to a wiki/table and state the key fields that affect the behavior.",
-          },
-          {
-            question: "What about intermittent issues?",
-            answer:
-              "Say they’re intermittent and include frequency, conditions, and any patterns. If you can, attach a short video or logs and specify retries needed to observe it.",
-          },
-          {
-            question: "Do timing and waits belong in steps?",
-            answer:
-              "Only when they’re measurable and affect the outcome (e.g., ‘wait up to 5s for toast’). Otherwise omit to avoid brittle instructions.",
-          },
-          {
-            question: "Why name the actor (Admin vs Customer)?",
-            answer:
-              "Roles change permissions and visibility. Naming the actor removes ambiguity and prevents false negatives during reproduction.",
-          },
-          {
-            question: "How do steps help months later?",
-            answer:
-              "They preserve the path to the failure so anyone can retest after the fixeven if the original reporter is unavailable or the team has changed.",
-          },
-        ]}
+        qaPairs={qaPairs}
       />
     </>
   );

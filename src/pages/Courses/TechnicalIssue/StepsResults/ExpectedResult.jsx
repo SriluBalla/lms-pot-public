@@ -1,26 +1,99 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import Heading from "@/components/Course/Heading";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
-
-const BASE = import.meta.env.BASE_URL;
+import Callout from "@components/Course/Callout";
+import CourseContent from "@components/Course/CourseContent";
+import Heading from "@components/Course/Heading";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 function ExpectedResult() {
+  const qaPairs = [
+    {
+      question: "Why write an Expected Result at all?",
+      answer:
+        "It defines the concrete standard for comparison. Without it, reviewers must guess the “right” behavior, slowing triage and risking misclassification.",
+    },
+    {
+      question: "What makes a strong Expected Result?",
+      answer:
+        "Concise, specific, and testable language that states the intended, observable outcome (what appears, where, and under which conditions).",
+    },
+    {
+      question: "How does it help new and experienced team members?",
+      answer:
+        "New teammates avoid assumptions and ramp faster; experienced teammates get a precise checkpoint to verify behavior without context-switching.",
+    },
+    {
+      question: "Where should I place the Expected Result?",
+      answer:
+        "Either inline next to the action using => for quick checkpoints, or as a short checklist at the end for broader contracts.",
+    },
+    {
+      question: "How do I avoid vague expectations?",
+      answer:
+        "Replace generic phrases like “works” or “loads” with observable criteria: text shown, element state, URL, timing, counts, or file details.",
+    },
+    {
+      question:
+        "How does a clear Expected Result improve triage and prioritization?",
+      answer:
+        "It clarifies the gap from intended behavior, helping teams judge severity and impact accurately and choose the right next steps.",
+    },
+    {
+      question: "What if the current expectation is wrong or incomplete?",
+      answer:
+        "Document your best understanding and link the source of truth. Subject-matter experts can refine it, improving accuracy for everyone.",
+    },
+    {
+      question: "How does it streamline verification later?",
+      answer:
+        "It defines what success looks like, so re-testing is straightforward: verify each stated outcome and close with confidence.",
+    },
+    {
+      question: "What should I include when timing or performance matters?",
+      answer:
+        "Measurable thresholds (e.g., loads within 2 seconds, sends a confirmation within 5 minutes) so results are objectively verifiable.",
+    },
+    {
+      question:
+        "How should an Expected Result describe backend database persistence when the UI passes?",
+      answer:
+        "State both the user-facing checkpoint and the database row state: 'UI shows order confirmation modal with Order ID #1042; database table orders inserts matching row with status=PENDING_FULFILLMENT and user_id=88.'",
+    },
+    {
+      question:
+        "What is the best way to formulate Expected Results for asynchronous event-driven processes?",
+      answer:
+        "Specify the triggering event, the intermediate state, and the terminal timeout: 'Publishing message to queue updates status badge to In Progress within 2 seconds; background worker transitions state to Complete within 15 seconds.'",
+    },
+    {
+      question:
+        "How should Expected Results handle multi-locale currency rounding or tax calculations?",
+      answer:
+        "State the exact mathematical calculation and localized formatting rule: 'Subtotal $100.00 + 8.25% Texas state tax displays as $108.25; Euro locale displays as €108,25 with comma decimal separator.'",
+    },
+    {
+      question:
+        "How do you define an Expected Result when third-party sandbox webhooks are delayed?",
+      answer:
+        "Define the retry window and fallback handling: 'If Stripe webhook response is delayed beyond 5 seconds, UI displays processing banner and polls endpoint /api/payment-status every 2 seconds up to 3 attempts before displaying status.'",
+    },
+  ];
+
   return (
     <>
+      {/* Module Title */}
       <Heading
         heading="Expected Results"
-        headingLevel="h1"
+        headingLevel="h2"
         id="expected-results-head"
       />
 
-      <CourseContent  id="expected-results">
+      {/* Intro Narrative */}
+      <CourseContent id="expected-results" colorClass="lite-blue">
         <p>
           Documenting the <strong>Expected Result</strong> is essential. It
           provides a concrete standard to compare against the application’s{" "}
-          <strong>Actual Result</strong>, so anyonenew or seasoned team
-          memberscan quickly judge whether behavior truly deviates from the
+          <strong>Actual Result</strong>, so anyone — new or seasoned team
+          members — can quickly judge whether behavior truly deviates from the
           intended functionality.
         </p>
 
@@ -40,17 +113,24 @@ function ExpectedResult() {
 
         <p>
           In short: the <strong>Expected Result</strong> states the intended,
-          observable outcome. Keep it concise, specific, and testablethe
+          observable outcome. Keep it concise, specific, and testable — the
           yardstick against which the <strong>Actual</strong> is measured.
         </p>
       </CourseContent>
 
+      {/* Why Expected Results Matter */}
       <CourseContent
         heading="Why Expected Results Matter"
+        headingLevel="h3"
         id="why-expected-results-matter"
+        colorClass="lite-blue-r"
       >
         <section>
-          <h3>Benefits of Documenting the Expected Result</h3>
+          <Heading
+            heading="Benefits of Documenting the Expected Result"
+            headingLevel="h4"
+            id="benefits-expected-result"
+          />
           <ul>
             <li>
               <strong>Provides a clear benchmark:</strong> defines correct
@@ -94,9 +174,11 @@ function ExpectedResult() {
         </section>
       </CourseContent>
 
+      {/* Common Drawbacks */}
       <CourseContent
-        colorClass="drawback"
+        colorClass="lite-blue"
         heading="Common Drawbacks in Documenting Expected Results"
+        headingLevel="h3"
         id="drawbacks-expected-results"
       >
         <section aria-labelledby="drawbacks-expected-results">
@@ -277,7 +359,7 @@ function ExpectedResult() {
               <ul>
                 <li>
                   <strong className="anno-red">Why it’s weak:</strong> it is
-                  ambiguous - no criteria.
+                  ambiguous — no criteria.
                 </li>
                 <li>
                   <strong className="anno-green">Better:</strong> “Product image
@@ -289,10 +371,11 @@ function ExpectedResult() {
         </section>
       </CourseContent>
 
+      {/* Recommended Examples */}
       <CourseContent
-        colorClass="best-practices"
+        colorClass="lite-blue-r"
         heading="Recommended Examples of Expected Results"
-        headingLevel="h1"
+        headingLevel="h3"
         id="expected-results-examples"
       >
         <section>
@@ -302,7 +385,7 @@ function ExpectedResult() {
               <code>https://example.com</code>.
             </li>
             <li>
-              The previous message doee not appear; the user can click and
+              The previous message does not appear; the user can click and
               interact with any part of the page without restrictions.
             </li>
             <li>All questions appear exactly as configured in the system.</li>
@@ -404,69 +487,31 @@ function ExpectedResult() {
             type="info"
             title="Write Expected Results That Stick"
             compact
-            listItems={[
-              "Be observable: what the user sees/gets (text, UI state, URL).",
-              "Be measurable: timing, counts, size, exact wording.",
-              "Be precise: name the element (Button/Link/Field) and location.",
-              "Be singular: one outcome per line; avoid compound expectations.",
-              "Be consistent: mirror patterns used in similar features.",
-            ]}
-          />
+          >
+            <ul>
+              <li>
+                Be observable: what the user sees/gets (text, UI state, URL).
+              </li>
+              <li>Be measurable: timing, counts, size, exact wording.</li>
+              <li>
+                Be precise: name the element (Button/Link/Field) and location.
+              </li>
+              <li>
+                Be singular: one outcome per line; avoid compound expectations.
+              </li>
+              <li>Be consistent: mirror patterns used in similar features.</li>
+            </ul>
+          </Callout>
         </section>
       </CourseContent>
-      <PrsnUttar
-  heading="Expected Results"
-  id="qa-expected-results"
-  data-testid="qa-expected-results"
-  qaPairs={[
-    {
-      question: "Why write an Expected Result at all?",
-      answer:
-        "It defines the concrete standard for comparison. Without it, reviewers must guess the “right” behavior, slowing triage and risking misclassification."
-    },
-    {
-      question: "What makes a strong Expected Result?",
-      answer:
-        "Concise, specific, and testable language that states the intended, observable outcome (what appears, where, and under which conditions)."
-    },
-    {
-      question: "How does it help new and experienced team members?",
-      answer:
-        "New teammates avoid assumptions and ramp faster; experienced teammates get a precise checkpoint to verify behavior without context-switching."
-    },
-    {
-      question: "Where should I place the Expected Result?",
-      answer:
-        "Either inline next to the action using => for quick checkpoints, or as a short checklist at the end for broader contracts."
-    },
-    {
-      question: "How do I avoid vague expectations?",
-      answer:
-        "Replace generic phrases like “works” or “loads” with observable criteria: text shown, element state, URL, timing, counts, or file details."
-    },
-    {
-      question: "How does a clear Expected Result improve triage and prioritization?",
-      answer:
-        "It clarifies the gap from intended behavior, helping teams judge severity and impact accurately and choose the right next steps."
-    },
-    {
-      question: "What if the current expectation is wrong or incomplete?",
-      answer:
-        "Document your best understanding and link the source of truth. Subject-matter experts can refine it, improving accuracy for everyone."
-    },
-    {
-      question: "How does it streamline verification later?",
-      answer:
-        "It defines what success looks like, so re-testing is straightforward: verify each stated outcome and close with confidence."
-    },
-    {
-      question: "What should I include when timing or performance matters?",
-      answer:
-        "Measurable thresholds (e.g., loads within 2 seconds, sends a confirmation within 5 minutes) so results are objectively verifiable."
-    }
-  ]}
-/>
 
+      {/* Inquiry-Driven Dialogue */}
+      <PrsnUttar
+        heading="Expected Results"
+        id="qa-expected-results"
+        data-testid="qa-expected-results"
+        qaPairs={qaPairs}
+      />
     </>
   );
 }

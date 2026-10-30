@@ -1,27 +1,83 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import Heading from "@/components/Course/Heading";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
-
-const BASE = import.meta.env.BASE_URL;
+import Callout from "@components/Course/Callout";
+import CourseContent from "@components/Course/CourseContent";
+import Heading from "@components/Course/Heading";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 function IssueName() {
+  const qaPairs = [
+    {
+      question: "Why should the issue name start with the product name?",
+      answer:
+        "Starting with the product name establishes immediate context. It tells everyone — testers, developers, support staff, or new team members — exactly which application or product the issue concerns.",
+    },
+    {
+      question:
+        "Isn’t that redundant if the team already knows the product?",
+      answer:
+        "It may feel redundant, but products usually outlive teams and projects. People come and go, but the product continues to need support. By including the product name, the issue log stays consistent over time. If redundancy is a concern, an abbreviated name is fine — but never omit it entirely.",
+    },
+    {
+      question:
+        "How does starting with the product name help in the long run?",
+      answer:
+        "It provides a stable reference point and documents the product’s evolution. Even when issues are exported to Word, Excel, or other formats, the product name preserves context and clarity.",
+    },
+    {
+      question: "Does it really make searching easier?",
+      answer:
+        "Yes. Including the product name allows faster filtering and searching in large issue trackers, especially when multiple products are supported. It saves time when retrieving past issues.",
+    },
+    {
+      question: "How does this practice support future teams?",
+      answer:
+        "It future-proofs issue logs. New teams or support staff can immediately see which product each issue applies to, reducing confusion and preserving clarity throughout the product’s lifecycle.",
+    },
+    {
+      question:
+        "Why should separators like colons or slashes be standardized across all issue titles?",
+      answer:
+        "Standardized delimiters allow search filters and automated scrapers to parse product hierarchy cleanly. When every ticket follows 'Product: Module: Scenario: Correction', team members can scan fifty backlog cards in seconds without reading full prose sentences.",
+    },
+    {
+      question:
+        "How should an issue name be structured when a failure spans multiple microservices?",
+      answer:
+        "Anchor the title to the primary user-facing entry point and append the failing backend service in parentheses (e.g., 'Checkout: Payment Gateway (AuthService): 504 Gateway Timeout on Submit'). This gives both frontend and platform engineers immediate routing context.",
+    },
+    {
+      question:
+        "What is the danger of writing an issue title as a full narrative sentence?",
+      answer:
+        "Full sentences bury the product location and the exact broken function in conversational fluff. On compact Kanban boards and sprint backlogs, long sentences get truncated, forcing readers to open every card individually just to see where the failure occurred.",
+    },
+    {
+      question:
+        "Is it acceptable to rename an issue title after triage or during investigation?",
+      answer:
+        "Yes. If initial testing identified a superficial symptom but deeper network or database inspection uncovers the true architectural failure, updating the title to reflect the specific subsystem makes the ticket far more valuable for long-term searchability.",
+    },
+  ];
+
   return (
     <>
-      
-
+      {/* Module Title */}
       <Heading
         heading="Name, Title, Summary"
-        headingLevel="h1"
+        headingLevel="h2"
         id="name-title-head"
         data-testid="name-title-head"
       />
 
-      <CourseContent id="name-title-summary" data-testid="name-title-summary">
+      {/* Intro Narrative */}
+      <CourseContent
+        id="name-title-summary"
+        data-testid="name-title-summary"
+        colorClass="lite-blue"
+      >
         <section aria-labelledby="name-title-head">
           <p>
-            A name gives identitywhether to a person, place, or thing. For an
+            A name gives identity — whether to a person, place, or thing. For an
             issue, it’s the unique identifier that sets the stage for the entire
             report. A well-chosen name acts as the headline, clearly signaling
             the nature of the problem and making the report an accessible,
@@ -30,11 +86,14 @@ function IssueName() {
         </section>
       </CourseContent>
 
+      {/* Examples of Poor Issue Names */}
       <CourseContent
-        imageSrc={`images/lms/issue/elements/BadBug.png`}
+        imageSrc="images/lms/issue/elements/BadBug.png"
         imageAlt="Examples of poorly written issue titles shown on a screen"
-        colorClass="drawback"
+        colorClass="lite-blue-r"
+        imagePosition="right"
         heading="Examples of Poor Issue Names"
+        headingLevel="h3"
         id="bad-issue-names"
         data-testid="bad-issue-names"
       >
@@ -79,10 +138,13 @@ function IssueName() {
         </section>
       </CourseContent>
 
+      {/* Why Are These Poor Issue Names? */}
       <CourseContent
         heading="⁉️ Why Are These Poor Issue Names?"
+        headingLevel="h3"
         id="why-bad-issue-names"
         data-testid="why-bad-issue-names"
+        colorClass="lite-blue"
       >
         <section aria-labelledby="why-bad-issue-names">
           <ul aria-label="Reasons names are poor">
@@ -103,7 +165,7 @@ function IssueName() {
               on which platform?
             </li>
             <li>
-              <strong>Data issue:</strong> too genericwhat data, where, and how
+              <strong>Data issue:</strong> too generic — what data, where, and how
               is it affected?
             </li>
             <li>
@@ -119,7 +181,7 @@ function IssueName() {
               the expected behavior?
             </li>
             <li>
-              <strong>Bug in module:</strong> “module” is too vaguename it and
+              <strong>Bug in module:</strong> “module” is too vague — name it and
               describe the impact.
             </li>
             <li>
@@ -130,11 +192,14 @@ function IssueName() {
         </section>
       </CourseContent>
 
+      {/* Recommended Issue Names and Their Parts */}
       <CourseContent
-        imageSrc={`images/lms/issue/elements/IssueParts.png`}
+        imageSrc="images/lms/issue/elements/IssueParts.png"
         imageAlt="Diagram labeling the parts that form a precise issue title"
-        colorClass="best-practices"
+        colorClass="lite-blue-r"
+        imagePosition="left"
         heading="Recommended Issue Names and Their Parts"
+        headingLevel="h3"
         id="parts-of-an-issue-name"
         data-testid="parts-of-an-issue-name"
       >
@@ -169,28 +234,38 @@ function IssueName() {
               Overlap, Crash, Bleed).
             </li>
             <li>
-              <strong>Correction:</strong> expected outcomewhat should have
+              <strong>Correction:</strong> expected outcome — what should have
               happened or how it should work.
             </li>
           </ul>
-        </section>
 
-        <Callout
-          type="tip"
-          title="Separate each part"
-          compact
-          data-testid="separate-parts"
-          listItems={[
-            "Use “/” or “:” as lightweight separators (e.g., App: Area / Feature).",
-            "🔡 Use Title Case for areas/features; sentence case for the correction.",
-          ]}
-        />
+          <Callout
+            type="tip"
+            title="Separate each part"
+            compact
+            data-testid="separate-parts"
+          >
+            <ul>
+              <li>
+                Use “/” or “:” as lightweight separators (e.g., App: Area /
+                Feature).
+              </li>
+              <li>
+                🔡 Use Title Case for areas/features; sentence case for the
+                correction.
+              </li>
+            </ul>
+          </Callout>
+        </section>
       </CourseContent>
 
+      {/* First Part of the Issue Name */}
       <CourseContent
         heading="First Part of the Issue Name"
+        headingLevel="h3"
         id="first-part-of-issue-name"
         data-testid="first-part-of-issue-name"
+        colorClass="lite-blue"
       >
         <section aria-labelledby="first-part-of-issue-name">
           <p>
@@ -198,12 +273,16 @@ function IssueName() {
               Starting the issue name with the product name establishes a clear
               and immediate context.
             </strong>{" "}
-            This ensures that everyonetesters, developers, support staff, or
-            new team memberscan quickly identify the application or product the
+            This ensures that everyone — testers, developers, support staff, or
+            new team members — can quickly identify the application or product the
             issue pertains to.
           </p>
 
-          <h3>Why This Matters</h3>
+          <Heading
+            heading="Why This Matters"
+            headingLevel="h4"
+            id="why-product-name-matters"
+          />
           <ul aria-label="Why product-first naming matters">
             <li>
               <strong>Tells the product’s story:</strong> a consistent naming
@@ -229,50 +308,17 @@ function IssueName() {
 
           <p>
             Some may feel the product name is redundant. In that case,{" "}
-            <strong>an abbreviated name</strong> is a good compromisebut never
+            <strong>an abbreviated name</strong> is a good compromise — but never
             omit the product identifier entirely.
           </p>
         </section>
       </CourseContent>
 
-      <PrsnUttar
-        heading="Issue Name"
-        id="qa-product-name"
-        data-testid="qa-product-name"
-        qaPairs={[
-          {
-            question: "Why should the issue name start with the product name?",
-            answer:
-              "Starting with the product name establishes immediate context. It tells everyonetesters, developers, support staff, or new team membersexactly which application or product the issue concerns.",
-          },
-          {
-            question:
-              "Isn’t that redundant if the team already knows the product?",
-            answer:
-              "It may feel redundant, but products usually outlive teams and projects. People come and go, but the product continues to need support. By including the product name, the issue log stays consistent over time. If redundancy is a concern, an abbreviated name is finebut never omit it entirely.",
-          },
-          {
-            question:
-              "How does starting with the product name help in the long run?",
-            answer:
-              "It provides a stable reference point and documents the product’s evolution. Even when issues are exported to Word, Excel, or other formats, the product name preserves context and clarity.",
-          },
-          {
-            question: "Does it really make searching easier?",
-            answer:
-              "Yes. Including the product name allows faster filtering and searching in large issue trackers, especially when multiple products are supported. It saves time when retrieving past issues.",
-          },
-          {
-            question: "How does this practice support future teams?",
-            answer:
-              "It future-proofs issue logs. New teams or support staff can immediately see which product each issue applies to, reducing confusion and preserving clarity throughout the product’s lifecycle.",
-          },
-        ]}
-      />
-
+      {/* Recommended Issue Names */}
       <CourseContent
-        colorClass="best-practices"
+        colorClass="lite-blue-r"
         heading="Recommended Issue Names"
+        headingLevel="h3"
         id="recommended-issue-names"
         data-testid="recommended-issue-names"
       >
@@ -318,10 +364,13 @@ function IssueName() {
         </section>
       </CourseContent>
 
+      {/* Why the Issue Name Matters */}
       <CourseContent
         heading="Why the Issue Name Matters"
+        headingLevel="h3"
         id="why-issue-names"
         data-testid="why-issue-names"
+        colorClass="lite-blue"
       >
         <section aria-labelledby="why-issue-names">
           <ul aria-label="Benefits of strong issue names">
@@ -344,7 +393,7 @@ function IssueName() {
             </li>
             <li>
               <strong>Enable communication:</strong> provide a quick, accessible
-              summary for all stakeholdersnot just engineers.
+              summary for all stakeholders — not just engineers.
             </li>
             <li>
               <strong>Enhance reference:</strong> make issues easy to find and
@@ -354,9 +403,11 @@ function IssueName() {
         </section>
       </CourseContent>
 
+      {/* Conclusion Card */}
       <CourseContent
         colorClass="blue"
         heading="🔑 Conclusion"
+        headingLevel="h3"
         id="issue-names-conclusion"
         data-testid="issue-names-conclusion"
       >
@@ -365,10 +416,18 @@ function IssueName() {
             An issue name is the anchor of the report. It sets the tone, guides
             readers to the right place, and ensures the issue can be searched,
             tracked, and understood long after the fix. Clear names are not
-            optionalthey are the foundation of effective issue management.
+            optional — they are the foundation of effective issue management.
           </p>
         </section>
       </CourseContent>
+
+      {/* Learning Dialogue */}
+      <PrsnUttar
+        heading="Name, Title, Summary"
+        id="qa-product-name"
+        data-testid="qa-product-name"
+        qaPairs={qaPairs}
+      />
     </>
   );
 }

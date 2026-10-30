@@ -1,22 +1,97 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import Heading from "@/components/Course/Heading";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
-
-const BASE = import.meta.env.BASE_URL;
+import Callout from "@components/Course/Callout";
+import CourseContent from "@components/Course/CourseContent";
+import Heading from "@components/Course/Heading";
+import PrsnUttar from "@components/Course/PrsnUttar";
 
 function ActualResult() {
+  const qaPairs = [
+    {
+      question: "Why capture the Actual Result right away?",
+      answer:
+        "Context switching makes details easy to forget. Writing what you observe in the moment preserves accuracy and prevents loss of critical information.",
+    },
+    {
+      question: "How do Actual Results support diagnosis?",
+      answer:
+        "They give developers concrete symptoms, error messages, and UI behavior. These specifics act as root-cause clues and reduce time spent guessing.",
+    },
+    {
+      question: "Why note changes over time?",
+      answer:
+        "Issues can evolve into different failures. Recording how behavior shifts helps track progression and improves accuracy of analysis.",
+    },
+    {
+      question: "What strengthens an Actual Result?",
+      answer:
+        "Use verbatim error messages, add timestamps when relevant, attach screenshots/videos/logs, and include environment details like browser, OS, or device.",
+    },
+    {
+      question: "What should you avoid when writing Actual Results?",
+      answer:
+        "Do not hypothesize causes. Keep observations neutral and reproducible. Save analysis for a separate note or discussion.",
+    },
+    {
+      question:
+        "How do Actual Results help with walkthroughs and handoffs?",
+      answer:
+        "A clear written record refreshes the reporter’s memory and allows teammates or assignees to reproduce and investigate the issue without relying on the original reporter.",
+    },
+    {
+      question:
+        "Why are vague phrases like 'doesn’t work' or 'UI glitch' harmful?",
+      answer:
+        "They provide no actionable detail. Instead, describe the exact failure — for example, 'Clicking Export to CSV does nothing; console shows Missing export parameters.'",
+    },
+    {
+      question: "How do Actual Results help with re-testing?",
+      answer:
+        "Past Actual Results define what was broken before. They become a baseline to confirm the issue no longer appears after a fix.",
+    },
+    {
+      question:
+        "What should be recorded when the UI displays success but the backend fails silently?",
+      answer:
+        "Document both system layers explicitly in the Actual Result: 'UI displays green toast stating Order Submitted, but network request to /api/v2/orders returns 502 Bad Gateway and database orders table shows no new record created.' This exposes a Blind Pass immediately.",
+    },
+    {
+      question:
+        "How should an actual result be documented when an error occurs only after prolonged network latency?",
+      answer:
+        "Include the elapsed time and network state: 'After clicking Checkout on simulated 3G network, button remains in loading state for 45 seconds before rendering an unhandled Gateway Timeout modal; no auto-retry is triggered.'",
+    },
+    {
+      question:
+        "Should raw customer PII or auth headers be pasted into the Actual Result section?",
+      answer:
+        "Never paste live customer passwords, full credit card numbers, or production JWTs. Redact tokens (e.g., Bearer eyJhbGciOi...) and replace private customer emails with test account aliases while keeping the JSON schema and status codes intact.",
+    },
+    {
+      question:
+        "How do you document an actual result that changes between consecutive test runs?",
+      answer:
+        "Log the sequence of observations with run counts: 'Attempt 1-3: Clicking Submit throws 500 Internal Server Error. Attempt 4: Clicking Submit renders infinite spinner with no console output. Attempt 5: Page crashes with Out of Memory error.' This alerts engineering to a resource leak or race condition.",
+    },
+  ];
+
   return (
     <>
+      {/* Module Title */}
       <Heading
-        heading="Expected Result, Actual Result"
-        headingLevel="h1"
+        headingLevel="h2"
         id="actual-vs-expected-head"
         data-testid="actual-vs-expected-head"
-      / >
+        heading="Actual Result, Expected Result"
+      />
 
-      <CourseContent id="actual-vs-expected" data-testid="actual-vs-expected">
+      {/* Intro Narrative */}
+      <CourseContent
+        id="actual-vs-expected"
+        data-testid="actual-vs-expected"
+        colorClass="lite-blue-r"
+        imageSrc="images/lms/issue/elements/ActualResult.png"
+        imageAlt="Actual Result, Expected Result"
+      >
         <p>
           In many issue tickets, the actual and expected results are omitted,
           incomplete, or included only in part. Sometimes only the actual result
@@ -33,14 +108,20 @@ function ActualResult() {
         </p>
       </CourseContent>
 
+      {/* Actual Results Section */}
       <Heading
         heading="Actual Results"
-        headingLevel="h1"
+        headingLevel="h2"
         id="actual-results-head"
         data-testid="actual-results-head"
-      / >
+      />
 
-      <CourseContent id="actual-result" data-testid="actual-result">
+      {/* Narrative & Benefits */}
+      <CourseContent
+        id="actual-result"
+        data-testid="actual-result"
+        colorClass="lite-blue-r"
+      >
         <section aria-labelledby="actual-results-head">
           <p>
             Documenting the <strong>Actual Result</strong> provides immediate
@@ -71,11 +152,15 @@ function ActualResult() {
           <p>
             When the reporter is later asked to walk through the issue, the
             documented record quickly refreshes context. If the reporter is
-            unavailable, any teammateespecially the assigneecan understand,
+            unavailable, any teammate — especially the assignee — can understand,
             reproduce, and investigate the issue from the record alone.
           </p>
 
-          <h3 className="center">Why documenting the Actual Result matters</h3>
+          <Heading
+            heading="Why Documenting the Actual Result Matters"
+            headingLevel="h3"
+            id="why-actual-result-matters"
+          />
 
           <ul aria-label="Benefits of documenting actual results">
             <li>
@@ -91,12 +176,12 @@ function ActualResult() {
             </li>
             <li>
               <strong>Capture Actual Behavior:</strong> Document the actual
-              resulteven if temporaryto give developers concrete symptoms and
-              clues toward root causes.
+              result — even if temporary — to give developers concrete symptoms
+              and clues toward root causes.
             </li>
             <li>
               <strong>Preserve first observation:</strong> record what you saw
-              initially to maintain a reliable historyeven if it later
+              initially to maintain a reliable history — even if it later
               self-resolves.
             </li>
             <li>
@@ -158,7 +243,11 @@ function ActualResult() {
             separate note.
           </Callout>
 
-          <h3>Tips for capturing high-quality actual results</h3>
+          <Heading
+            heading="Tips for Capturing High-Quality Actual Results"
+            headingLevel="h3"
+            id="tips-quality-actual-results"
+          />
           <ul aria-label="Tips for quality actual results">
             <li>
               Record error messages verbatim, including punctuation and
@@ -174,29 +263,31 @@ function ActualResult() {
               device).
             </li>
             <li>
-              Be specificreplace “didn’t work” with “Clicked{" "}
+              Be specific — replace “didn’t work” with “Clicked{" "}
               <strong>button</strong> <strong>Save</strong> → spinner displayed;
               no confirmation message; changes not saved.”
             </li>
           </ul>
 
           <blockquote>
-            “Your future selfand your teammateswill thank you for the details
-            you write down today.”
+            “Your future self — and your teammates — will thank you for the
+            details you write down today.”
           </blockquote>
         </section>
       </CourseContent>
 
+      {/* Common Drawbacks */}
       <CourseContent
-        colorClass="drawback"
+        colorClass="lite-blue"
         heading="Common Drawbacks in Documenting Actual Results"
+        headingLevel="h3"
         id="actual-result-drawbacks"
         data-testid="actual-result-drawbacks"
       >
         <section>
           <p>
             Avoid vague or uninformative descriptions. Here are commonly used,
-            but ineffective, ways to document actual resultsand better
+            but ineffective, ways to document actual results — and better
             alternatives.
           </p>
 
@@ -235,7 +326,7 @@ function ActualResult() {
               <strong>“Undesired behavior is happening”</strong>
               <ul>
                 <li>
-                  <strong>Why it’s weak:</strong> could mean anythingfrom a
+                  <strong>Why it’s weak:</strong> could mean anything — from a
                   crash to slowness.
                 </li>
                 <li>
@@ -328,10 +419,11 @@ function ActualResult() {
         </section>
       </CourseContent>
 
+      {/* Recommended Examples */}
       <CourseContent
-        colorClass="best-practices"
+        colorClass="lite-blue-r"
         heading="Recommended Examples of Actual Results"
-        headingLevel="h1"
+        headingLevel="h3"
         id="actual-result-examples"
         data-testid="actual-result-examples"
       >
@@ -437,54 +529,12 @@ function ActualResult() {
         </Callout>
       </CourseContent>
 
+      {/* Inquiry-Driven Dialogue */}
       <PrsnUttar
         heading="Actual Results"
         id="qa-actual-results"
         data-testid="qa-actual-results"
-        qaPairs={[
-          {
-            question: "Why capture the Actual Result right away?",
-            answer:
-              "Context switching makes details easy to forget. Writing what you observe in the moment preserves accuracy and prevents loss of critical information.",
-          },
-          {
-            question: "How do Actual Results support diagnosis?",
-            answer:
-              "They give developers concrete symptoms, error messages, and UI behavior. These specifics act as root-cause clues and reduce time spent guessing.",
-          },
-          {
-            question: "Why note changes over time?",
-            answer:
-              "Issues can evolve into different failures. Recording how behavior shifts helps track progression and improves accuracy of analysis.",
-          },
-          {
-            question: "What strengthens an Actual Result?",
-            answer:
-              "Use verbatim error messages, add timestamps when relevant, attach screenshots/videos/logs, and include environment details like browser, OS, or device.",
-          },
-          {
-            question: "What should you avoid when writing Actual Results?",
-            answer:
-              "Do not hypothesize causes. Keep observations neutral and reproducible. Save analysis for a separate note or discussion.",
-          },
-          {
-            question:
-              "How do Actual Results help with walkthroughs and handoffs?",
-            answer:
-              "A clear written record refreshes the reporter’s memory and allows teammates or assignees to reproduce and investigate the issue without relying on the original reporter.",
-          },
-          {
-            question:
-              "Why are vague phrases like 'doesn’t work' or 'UI glitch' harmful?",
-            answer:
-              "They provide no actionable detail. Instead, describe the exact failurefor example, 'Clicking Export to CSV does nothing; console shows Missing export parameters.'",
-          },
-          {
-            question: "How do Actual Results help with re-testing?",
-            answer:
-              "Past Actual Results define what was broken before. They become a baseline to confirm the issue no longer appears after a fix.",
-          },
-        ]}
+        qaPairs={qaPairs}
       />
     </>
   );

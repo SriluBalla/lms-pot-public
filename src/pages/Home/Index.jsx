@@ -29,13 +29,11 @@ const Index = () => {
         {/* 2. THE HOOK: QA IS BROKEN */}
         <section className="home-hero-section" aria-labelledby="hero-headline">
           <h1 id="hero-headline" className="home-hero-title">
-            QA is trapped in tickets. <br />
-            It's time for Product Ownership in Testing.
+            QA is confined to tickets and sprints. <br />
+            The Product Owner in Test restores ownership of the complete system through Testing.
           </h1>
           <p className="home-hero-subtitle">
-            Traditional QA inspects tickets at the end of the line. A Product Owner in Test (POT)
-            owns the software's functional truth—exploring the complete system across UI, API,
-            and database layers to build permanent living blueprints.
+            The Product Owner in Test maintains an independent, hands-off posture during design and development, allowing product and engineering teams the freedom to innovate and build without friction. Once software is deployed, the POT explores the running system across all architectural layers to uncover functional truth, empowering teams to make informed decisions on how to improve the product based on empirical reality before going to production.
           </p>
           <div className="home-hero-actions">
             <Link to="/qa-to-pot" className="button">
@@ -61,7 +59,7 @@ const Index = () => {
             <article className="home-pillar-card">
               <h3>Whole Product vs. Isolated Cards</h3>
               <p className="home-pillar-desc">
-                Traditional QA only checks the three bullets on a Jira card. A POT inspects 
+                Traditional QA only checks the three bullets on a Jira card. A POT inspects
                 the entire running ecosystem to ensure new code doesn't quietly break adjacent systems.
               </p>
               <div className="home-pillar-links">
@@ -77,7 +75,7 @@ const Index = () => {
             <article className="home-pillar-card">
               <h3>Living Blueprints vs. Rotting Tests</h3>
               <p className="home-pillar-desc">
-                Disposable test cases are abandoned once sprints close. A POT authors 
+                Disposable test cases are abandoned once sprints close. A POT authors
                 living Check Cases—durable, type-first operating manuals that remain accurate for years.
               </p>
               <div className="home-pillar-links">
@@ -93,7 +91,7 @@ const Index = () => {
             <article className="home-pillar-card">
               <h3>Advisory Reality vs. Gatekeeping</h3>
               <p className="home-pillar-desc">
-                A POT never acts as a bottleneck tollbooth or a scapegoat. They run full-stack 
+                A POT never acts as a bottleneck tollbooth or a scapegoat. They run full-stack
                 live demos so technical and business leaders make release decisions with eyes wide open.
               </p>
               <div className="home-pillar-links">

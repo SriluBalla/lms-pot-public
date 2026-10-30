@@ -17,7 +17,7 @@ const TechnicalIssueKB = () => {
     <Layout
       title="Technical Issue Reporting | POT™ Academy"
       heading="Technical Issue Reporting"
-      description="Stop logging disposable bug cards. Learn how to document reproducible technical issues backed by console logs, network payloads, database state, and clean visual evidence."
+      description="Move beyond disposable bug cards. Document reproducible, high-signal technical defects backed by browser console telemetry, API network contracts, database mutation states, and forensic visual evidence."
       keywords={[
         "Technical Issue Reporting",
         "Bug Reports",
@@ -47,12 +47,12 @@ const TechnicalIssueKB = () => {
           />
 
           <Callout type="tip">
-            <strong>The Practitioner Truth:</strong> A bug report is not an emotional complaint or a developer blame card. It is a forensic technical document. If an engineer has to leave their desk to ask you &quot;how do I reproduce this?&quot; or &quot;what data did you use?&quot;, the report failed before anyone touched the code. Document demonstrable reality across UI, API, and Database layers.
+            <strong>The Practitioner Truth:</strong> An issue report is never an emotional complaint or an editorial blame card. It is an empirical forensic document. When an engineer must leave their terminal to inquire about reproduction steps or prerequisite data, the report failed before code investigation began. Report demonstrable reality across UI, API, and database layers.
           </Callout>
 
           {/* Module 1: Test, Search, Report */}
           <HeroSimple
-            imageSrc="images/lms/issue/kb/SearchIssue.png"
+            imageSrc="images/lms/issue/kb/KB-Issue.png"
             imgAlt="Test Search and Backlog Investigation"
             colorClass="issue-course"
             heading="Test, Search, Report"
@@ -61,25 +61,39 @@ const TechnicalIssueKB = () => {
             onClick={() => handleClick("/issue-test-search")}
           >
             <p>
-              Before you rush to file a ticket, stop and search. Half of testing time gets burned creating duplicates of known issues or logging expected architectural limits. Learn how to investigate the existing backlog, isolate system noise, and report with absolute clarity so teams fix problems instead of triaging clutter.
+              Before filing an issue report, disciplined practitioners pause to interrogate the backlog. Substantial engineering capacity is lost to duplicating established defects or logging intentional architectural boundaries. Interrogating ticket history, filtering out environmental noise, and documenting findings with empirical precision ensures teams remediate actual code failures rather than triaging administrative clutter.
             </p>
           </HeroSimple>
 
-          {/* Module 2: Elements of an Issue */}
+          {/* Module 2: Elements of an Issue, Name and Steps */}
           <HeroSimple
-            heading="Elements of an Issue"
-            imageHref="/issue-technical-report"
+            heading="Elements of an Issue: Name and Steps"
+            imageHref="/issue-elements-name"
             imageSrc="images/lms/issue/elements/IssueParts.png"
             dataTestId="course-elements-issue"
             colorClass="issue-course"
-            onClick={() => handleClick("/issue-technical-report")}
+            onClick={() => handleClick("/issue-elements-name")}
           >
             <p>
-              An issue report is built on strict architectural anatomy: 3 Non-Negotiable Elements (The Address Name, Step Forensics, and Actual vs. Expected results) and 3 Supporting Anchors (Visual Evidence, Logs/Payloads, and Data Prerequisites). Master the structure that turns messy bug cards into undeniable engineering truth.
+              Defect reporting requires strict architectural anatomy: a structured address name that instantly isolates component boundaries, and atomic, numbered reproduction steps with inline checkpoints. Master the foundational structure that converts vague issue descriptions into deterministic, repeatable engineering truth.
             </p>
           </HeroSimple>
 
-          {/* Module 3: Screenshots */}
+          {/* Module 3: Actual Result, Expected Result and More */}
+          <HeroSimple
+            heading="Actual Result, Expected Result and More"
+            imageHref="/issue-steps-results"
+            imageSrc="images/lms/issue/kb/KB-IssueResults.png"
+            dataTestId="course-steps-results"
+            colorClass="issue-course"
+            onClick={() => handleClick("/issue-steps-results")}
+          >
+            <p>
+              An issue report is anchored by a strict empirical contract: 3 Pillars of Truth (The Verbatim Actual, The Contractual Expected, and The Bridge of Suggested Solutions). Master the discipline that pairs observable runtime telemetry with unambiguous success criteria to eliminate triage debates and convert software defects into engineering facts.
+            </p>
+          </HeroSimple>
+
+          {/* Module 4: Screenshots */}
           <HeroSimple
             heading="Screenshots: Capturing the Crime Scene"
             imageHref="/issue-screen-shots"
@@ -89,11 +103,11 @@ const TechnicalIssueKB = () => {
             onClick={() => handleClick("/issue-screen-shots")}
           >
             <p>
-              Just hitting Print Screen and pasting an uncropped desktop image is pure laziness. We capture targeted proof: highlighting the failure area without obscuring vital system breadcrumbs, viewports, or error messages. Make the defect instantly obvious in under three seconds of scanning.
+              Pasting raw, uncropped desktop captures introduces noise and delays triage. Forensic reporting captures focused visual proof: isolating the failure zone while preserving essential breadcrumbs, environment banners, viewports, and system dialogs. Make runtime defects unmistakably obvious within three seconds of visual inspection.
             </p>
           </HeroSimple>
 
-          {/* Module 4: Advanced Screenshots */}
+          {/* Module 5: Advanced Screenshots */}
           <HeroSimple
             heading="Screenshots Advanced: Annotated Forensics"
             imageHref="/issue-screen-shots-advanced"
@@ -103,11 +117,11 @@ const TechnicalIssueKB = () => {
             onClick={() => handleClick("/issue-screen-shots-advanced")}
           >
             <p>
-              Complex software failures require multi-layered evidence. Learn how to combine visual layout defects with DevTools console errors, network inspect panels, and side-by-side state comparisons in a single annotated image that leaves zero room for debate.
+              Multidimensional failures demand layered forensic evidence. Learn how to combine visual layout defects with DevTools console exceptions, network inspection panels, and side-by-side state comparisons in a unified, annotated capture that leaves zero room for debate.
             </p>
           </HeroSimple>
 
-          {/* Module 5: Videos */}
+          {/* Module 6: Videos */}
           <HeroSimple
             heading="Video Evidence: Capturing State & Timing"
             imageHref="/issue-videos"
@@ -117,11 +131,11 @@ const TechnicalIssueKB = () => {
             onClick={() => handleClick("/issue-videos")}
           >
             <p>
-              Some bugs only happen when things move: tricky microsecond race conditions, focus shifts, jumpy animations, or multi-step wizard state resets. When static pictures cannot tell the whole story, short, targeted video clips capture the exact user action and timing that broke the runtime.
+              Certain defects manifest only in motion: microsecond race conditions, focus shifts, layout recalculation jumps, or multi-step wizard state resets. When static captures cannot convey runtime progression, concise, targeted recordings preserve the exact sequence and timing that broke the execution path.
             </p>
           </HeroSimple>
 
-          {/* Module 6: Files and Logs */}
+          {/* Module 7: Files and Logs */}
           <HeroSimple
             heading="Files & Logs: Hard Network Proof"
             imageHref="/issue-logs-files"
@@ -131,11 +145,11 @@ const TechnicalIssueKB = () => {
             onClick={() => handleClick("/issue-logs-files")}
           >
             <p>
-              The front end might look fine while the backend is screaming. Discover when and how to extract raw HAR files, console stack traces, API response payloads, and server logs. Hand developers the exact stack trace and HTTP contract that failed rather than guessing what went wrong.
+              A calm frontend interface often conceals backend service collapse. Forensic defect investigation extracts raw HAR files, unhandled console stack traces, API response bodies, and server execution logs—providing engineering with the exact broken HTTP contract instead of subjective speculation.
             </p>
           </HeroSimple>
 
-          {/* Module 7: Data & Prerequisites */}
+          {/* Module 8: Data & Prerequisites */}
           <HeroSimple
             heading="Data & Prerequisites: Eliminating Vague Assumptions"
             imageHref="/issue-data-prereq"
@@ -145,11 +159,11 @@ const TechnicalIssueKB = () => {
             onClick={() => handleClick("/issue-data-prereq")}
           >
             <p>
-              Never write &quot;Use existing account.&quot; That's a lazy dead end. A solid technical issue isolates the exact database state, specific customer profile criteria, and seed scripts needed to recreate the scenario. If someone cannot replicate your data setup instantly, they cannot fix your bug.
+              Vague instructions like &quot;use existing account&quot; create dead-end reports. High-signal issue reporting isolates exact database states, customer account flags, and idempotent seed scripts required to recreate the failure. Without deterministic data conditions, defects cannot be reliably reproduced or resolved.
             </p>
           </HeroSimple>
 
-          {/* Module 8: Re-Test & Report */}
+          {/* Module 9: Re-Test & Report */}
           <HeroSimple
             heading="Re-Test & Report: Beyond the Happy Path"
             imageHref="/issue-retest-report"
@@ -159,11 +173,11 @@ const TechnicalIssueKB = () => {
             onClick={() => handleClick("/issue-retest-report")}
           >
             <p>
-              A developer hits &quot;Fixed&quot; and reassigns the card. What could possibly go wrong? Everything. Learn how to verify the fix across the original failure point, explore regression ripple effects in adjacent features, check database persistence, and document the final sign-off evidence cleanly.
+              Marking an issue &quot;Fixed&quot; in a tracker represents developer intent, not proven system stability. Thorough verification tests the original failure vector, evaluates regression ripple effects across adjacent features, inspects database persistence, and produces definitive sign-off documentation.
             </p>
           </HeroSimple>
 
-          {/* Module 9: Issue Life Cycle */}
+          {/* Module 10: Issue Life Cycle */}
           <HeroSimple
             heading="Issue Life Cycle: From Discovery to Closure"
             imageHref="/issue-life-cycle"
@@ -173,11 +187,11 @@ const TechnicalIssueKB = () => {
             onClick={() => handleClick("/issue-life-cycle")}
           >
             <p>
-              Bugs don’t just open and close in a vacuum. Understand the end-to-end journey of an issue: triage, developer handover, environment promotion, verification, and regression closure. Adapt the lifecycle to fit your product architecture, release tempo, and team structure without falling into administrative bureaucracy.
+              Defects do not open and close in isolation. Follow the complete lifecycle of an issue: triage, engineering handover, environment promotion, verification, and regression suite consolidation. Adapt lifecycle states to support architecture, release cadence, and team workflow without administrative bloat.
             </p>
           </HeroSimple>
 
-          {/* Module 10: Software Issue Prioritization Guide */}
+          {/* Module 11: Software Issue Prioritization Guide */}
           <HeroSimple
             heading="Software Issue Prioritization: The Impact Matrix"
             imageHref="/issue-prioritization-guide"
@@ -187,7 +201,7 @@ const TechnicalIssueKB = () => {
             onClick={() => handleClick("/issue-prioritization-guide")}
           >
             <p>
-              The most broken part of defect management is prioritization: where everything is labeled &quot;Urgent&quot; and nothing gets fixed. Master the objective Severity vs. Priority matrix based on actual business risk, architectural blast radius, and workarounds ensuring the team fixes what truly matters first.
+              Defect management stalls when every ticket is inflated to &quot;Urgent.&quot; Implement an objective Severity versus Priority matrix based on actual business risk, architectural blast radius, and available workarounds—ensuring engineering capacity is directed toward what matters most.
             </p>
           </HeroSimple>
         </div>
