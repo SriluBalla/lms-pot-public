@@ -157,7 +157,7 @@ function ProductDataSheet() {
                         id="user-table"
                         heading="Test Accounts & Vault Secrets (All Environments)"
                         headingLevel="h3"
-                        colorClass="best-practices"
+                        colorClass="green"
                         headers={["User Type", "Criteria (Role ID)", "Login/Username", "Password (Preset)"]}
                         accessors={["type", "role", "user", "pass"]}
                         rows={[

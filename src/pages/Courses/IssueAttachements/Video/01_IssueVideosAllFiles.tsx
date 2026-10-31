@@ -16,7 +16,7 @@ const VideoNaming = lazy(() => import("./VideoNaming"));
 const VideoVsGif = lazy(() => import("./VideoVsGif"));
 const Animated = lazy(() => import("./Animated"));
 const EphemeralMessages = lazy(() => import("./EphemeralMessages"));
-const VideoCheatsheet = lazy(() => import("./VideoCheatsheet"));
+const VideoCheatsheet = lazy(() => import("./01_VideoCheatsheet"));
 
 
 export const IssueVideoAllFiles = [

@@ -156,7 +156,7 @@ If password rotation required, user is sent to /force-reset ONCE, then proceeds 
       <HeroTable
         heading="✅ Do’s for Preconditions"
         id="prerequisites-dos"
-        colorClass="best-practices"
+        colorClass="green"
         headers={["Do", "Why It Helps"]}
         accessors={["col1", "col2"]}
         rows={[

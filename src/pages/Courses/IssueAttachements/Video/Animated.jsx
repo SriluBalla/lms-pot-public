@@ -1,212 +1,261 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
-
-const BASE = import.meta.env.BASE_URL;
 
 function Animated() {
   return (
     <>
-      {/* Intro (h1, course-color, image mandatory) */}
-      
+      {/* 1. Module Anchor Heading */}
+      <Heading
+        id="dynamic-transitions-heading"
+        heading="Capturing Issues in Dynamic Content & Transitions"
+        headingLevel="h2"
+      />
+
+      {/* 2. Narrative Anchor with Visual Asset */}
       <CourseContent
-        imageSrc={`images/lms/issue/screenshot/SS-Trans.png`}
-        imageAlt="Animated sequence recording example"
+        imageSrc="images/lms/issue/video/V-Time.png"
+        imageAlt="Annotated screen recording capturing sub-second dynamic transition failure"
         imagePosition="right"
-        heading="Capturing Issues in Dynamic Content or Transitions"
-        headingLevel="h1"
-        id="dynamic-transitions"
+        colorClass="lite-blue-r"
+        heading="The Forensic Limit of Static Stills"
+        headingLevel="h3"
+        id="dynamic-transitions-overview"
       >
-        <section aria-labelledby="dynamic-transitions">
+        <section aria-labelledby="dynamic-transitions-overview">
           <p>
-            Animations, hover effects, spinners, and page transitions often hide defects that
-            static screenshots can’t capture. Because these issues surface <em>in motion</em>,
-            the most reliable evidence is a <strong>short screen recording</strong> that shows
-            <em> before → interaction → after</em> with anchors (URL/env/time) visible.
+            Animations, hover states, layout reflows, and view transitions often conceal defects
+            that static screenshots cannot capture. Microsecond layout shifts, CSS specificity
+            flickers, and race conditions surface exclusively during motion.
           </p>
 
-          {/* Why it matters (h3) */}
-          <h3 id="dynamic-transitions-why">Why it matters</h3>
-          <ul>
-            <li>
-              <strong>Timing-sensitive bugs:</strong> Flickers or frame glitches can last a split secondonly video reveals them.
-            </li>
-            <li>
-              <strong>Reproducibility:</strong> A complete sequence lets developers re-run the exact steps and confirm fixes.
-            </li>
-            <li>
-              <strong>Debug precision:</strong> Frame-by-frame review with DevTools pinpoints the moment a style, request, or script fails.
-            </li>
-            <li>
-              <strong>User trust:</strong> Honest, anchored recordings reduce debate and accelerate triage.
-            </li>
-          </ul>
+          <p>
+            Verifiable evidence demands a concise screen recording documenting the canonical
+            chronology: <em>baseline state &rarr; triggering interaction &rarr; erroneous transition</em>.
+            Captures must keep ambient environmental anchors (URL bar, browser tab title, viewport
+            resolution, and system clock) visible throughout the entire interaction sequence.
+          </p>
+
+          <Callout type="tip">
+            <strong>The Three-State Rule:</strong> A valid motion capture must include a 2–3 second
+            pre-roll before user input and a 2–3 second post-roll after the failure settles to
+            demonstrate state propagation and log correlation.
+          </Callout>
         </section>
       </CourseContent>
 
-      {/* Best Practices (h2) */}
+      {/* 3. Operational Standards & Best Practices */}
       <CourseContent
-        colorClass="best-practices"
-        heading="Best Practices for Dynamic/Transition Video Evidence"
-        headingLevel="h2"
+        colorClass="green"
+        heading="Best Practices for Dynamic Evidence Capture"
+        headingLevel="h3"
         id="dynamic-best-practices"
       >
         <section aria-labelledby="dynamic-best-practices">
           <ul>
             <li>
-              <strong>Pre-roll & post-roll:</strong> start recording 2–3s before the interaction and stop 2–3s after the outcome to preserve context.
+              <strong>Frame Rate Calibration:</strong> Standardize on <strong>60 fps</strong> when
+              diagnosing visual jank, layout flutter, or animation timing. A baseline of{" "}
+              <strong>30 fps</strong> is sufficient for multi-step navigation flows.
             </li>
             <li>
-              <strong>Keep anchors visible:</strong> show <strong>URL + tab title</strong>, environment/flag, andif timing matters<strong>UI time + OS clock</strong>.
+              <strong>Visible Environmental Anchors:</strong> Retain the complete browser chrome
+              showing the full URL, tab title, build hash, active feature flags, and OS system clock.
             </li>
             <li>
-              <strong>Pick the right FPS:</strong> use <strong>60 fps</strong> for jank/animation timing; <strong>30 fps</strong> is fine for most flows.
+              <strong>Deterministic Interaction Cues:</strong> Enable visible cursor ripple highlights,
+              touch indicators, and keystroke overlays so reviewer playback confirms the exact moment
+              input events register.
             </li>
             <li>
-              <strong>Lock parity:</strong> same dataset, viewport/zoom, and state across retries or A/B variants to avoid false diffs.
+              <strong>Split-Screen DevTools Pairing:</strong> Dock DevTools adjacent to the viewport
+              whenever the defect relates to network latency or script execution. The Console,
+              Network payload waterfall, or CSS Styles pane must update synchronously with the UI failure.
             </li>
             <li>
-              <strong>Show input:</strong> enable cursor highlights, click ripples, touch indicators, and (where available) keystroke overlays.
+              <strong>Viewport and Parity Locking:</strong> Maintain consistent screen resolutions,
+              device pixel ratios, and zoom levels across comparative passes to prevent synthetic
+              layout diffs.
             </li>
             <li>
-              <strong>DevTools side-by-side (when cause isn’t visual):</strong> Console errors; Network status/payload/IDs; CSS Rules/Computed; headers (ETag/cache/security).
+              <strong>Minimal In-Clip Annotations:</strong> Keep text callouts bounded (3–7 words)
+              using standard color anchors: red for defect boundaries, blue for interaction targets,
+              and green for expected parameters.
             </li>
             <li>
-              <strong>Annotate sparingly:</strong> short labels (3–7 words) and a consistent legend (🟥 problem, 🟦 reference, 🟩 expected).
-            </li>
-            <li>
-              <strong>Quality targets:</strong> 1080p; keep clips <strong>&lt; 30s</strong> per point. Convert long GIFs to MP4 for clarity/size.
-            </li>
-            <li>
-              <strong>Privacy & stability:</strong> redact PII/tokens, enable Do Not Disturb, and close noisy extensions unless required for repro.
-            </li>
-            <li>
-              <strong>Naming for traceability:</strong> <code>App(Platform/Env):Module-Feature:Result_Step01[_60fps|_Before|_After].mp4</code>
+              <strong>File Format and Duration Limits:</strong> Retain clips under 30 seconds encoded
+              as MP4 (H.264). Limit animated GIFs to short micro-interactions under 8 seconds to prevent
+              color banding and unindexed file bloat.
             </li>
           </ul>
 
-          <Callout type="tip" title="Catch the moment" compact>
-            Missed a transient glitch? Add a 2–3s pre-roll buffer and rehearse the flow once before recording.
+          <Callout type="warning">
+            Never crop out the browser URL bar or system clock to make the clip appear cleaner.
+            Cropping eliminates environmental traceability and prevents backend engineers from
+            correlating user interactions with distributed server traces.
           </Callout>
         </section>
       </CourseContent>
 
-      {/* Examples (h3)  mini case studies */}
+      {/* 4. Concrete Forensic Case Studies */}
       <CourseContent
         colorClass="examples"
-        heading="Examples for Dynamic/Transition Video Evidence"
+        heading="Forensic Realities: Dynamic Failures Diagnosed"
         headingLevel="h3"
         id="dynamic-examples"
       >
         <section aria-labelledby="dynamic-examples">
           <article>
-            <h4>1) Hover underline flickers</h4>
+            <h4>1. Navigation Link Underline Flutter (CSS Specificity Conflict)</h4>
             <p>
-              <strong>What happened:</strong> Link underline flickers on hover.{" "}
-              <strong>What was captured:</strong> 12s MP4 at 60 fps with cursor highlight and URL/env visible; frame-by-frame shows a duplicate transition.{" "}
-              <strong>Outcome:</strong> Removed conflicting CSS; added regression at 60 fps.
+              <strong>Observable Symptom:</strong> Header navigation underlines oscillate rapidly on
+              cursor hover.
+              <br />
+              <strong>Forensic Evidence:</strong> A 10-second 60 fps MP4 clip with cursor tracking
+              enabled. Frame-by-frame scrubbing exposes two conflicting CSS transition declarations
+              fighting for priority on the pseudo-class selector.
+              <br />
+              <strong>Remediation:</strong> Removed duplicate vendor rules and introduced automated
+              visual regression checks running at 60 fps.
             </p>
           </article>
 
           <article>
-            <h4>2) Modal fade-in crashes</h4>
+            <h4>2. Modal Dialog Freeze on Entry (Unhandled Async Rejection)</h4>
             <p>
-              <strong>What happened:</strong> Opening a modal freezes partway through the fade.{" "}
-              <strong>What was captured:</strong> UI + DevTools Console/Network; 500 on <code>/feature-flags</code> occurs at 00:03.{" "}
-              <strong>Outcome:</strong> Backend fix deployed; client now guards missing flags.
+              <strong>Observable Symptom:</strong> Modal backdrop fades in but freezes at 50% opacity;
+              the dialog never renders.
+              <br />
+              <strong>Forensic Evidence:</strong> Side-by-side capture of the UI alongside the DevTools
+              Network tab. At 00:03, a <code>POST /api/flags</code> returns HTTP 500, triggering an
+              unhandled rejection that halts the UI thread before the transition finishes.
+              <br />
+              <strong>Remediation:</strong> Added client-side error boundaries for feature flag resolution
+              and patched backend default fallback values.
             </p>
           </article>
 
           <article>
-            <h4>3) Carousel slide misalignment</h4>
+            <h4>3. Responsive Carousel Layout Breakpoint Shift</h4>
             <p>
-              <strong>What happened:</strong> Slide ends 8px off after transition at 414px width.{" "}
-              <strong>What was captured:</strong> Clip toggling 390 ↔ 414 ↔ 430 px; OS clock and UI width label shown.{" "}
-              <strong>Outcome:</strong> Tokenized gap corrected at that breakpoint; VR test added.
+              <strong>Observable Symptom:</strong> Content cards overlap by 12px immediately following
+              a touch-swipe gesture.
+              <br />
+              <strong>Forensic Evidence:</strong> Screen recording capturing viewport resize from 390px
+              to 414px with the browser layout ruler visible, pinpointing an incorrect CSS calc
+              computation on flexbox containers.
+              <br />
+              <strong>Remediation:</strong> Standardized responsive token margins and enforced breakpoint
+              assertions across standard mobile viewports.
             </p>
           </article>
 
           <article>
-            <h4>4) Skeleton loader never resolves</h4>
+            <h4>4. Persistent Skeleton Loader Stalling Content Paint</h4>
             <p>
-              <strong>What happened:</strong> Skeleton stays visible after content loads.{" "}
-              <strong>What was captured:</strong> 20s MP4 with Network “200 OK” then CSS overlay persisting; annotation “overlay not removed @00:12”.{" "}
-              <strong>Outcome:</strong> Removed stale class on success; added e2e assertion.
+              <strong>Observable Symptom:</strong> Pulsing gray skeleton placeholders persist over fully
+              hydrated product tables.
+              <br />
+              <strong>Forensic Evidence:</strong> A 15-second MP4 recording with the Network panel
+              proving the data payload resolved with <code>200 OK</code> at 00:04, while the DOM
+              retained the loading class indefinitely.
+              <br />
+              <strong>Remediation:</strong> Corrected state management to guarantee the cleanup handler
+              dispatches on both successful hydration and edge-case payload empty states.
             </p>
           </article>
         </section>
       </CourseContent>
 
-      {/* Drawbacks (h4) */}
+      {/* 5. Common Anti-Patterns & Pitfalls */}
       <CourseContent
         colorClass="drawback"
-        heading="Drawbacks for Dynamic/Transition Video Evidence"
+        heading="Common Video Evidence Anti-Patterns"
         headingLevel="h4"
         id="dynamic-drawbacks"
       >
         <section aria-labelledby="dynamic-drawbacks">
           <ul>
-            <li><strong>Low FPS hides defects:</strong> 15–24 fps can miss flickers and jank.</li>
-            <li><strong>Over-annotation:</strong> Heavy shapes can obscure the UI and the moment of failure.</li>
-            <li><strong>Missing anchors:</strong> Cropping out URL/env/time breaks reproducibility.</li>
-            <li><strong>Only end state shown:</strong> Without the interaction, reviewers can’t see cause → effect.</li>
-            <li><strong>Over-compression:</strong> Text and fine motion become unreadableprefer MP4 over long GIFs.</li>
-            <li><strong>Privacy leaks:</strong> Notifications and tokens appear in recordingsuse DND and redact.</li>
+            <li>
+              <strong>Inadequate Frame Rates:</strong> Recording at 15–24 fps causes sub-second
+              glitches, flickers, and frame drops to disappear entirely from the recording.
+            </li>
+            <li>
+              <strong>Missing Pre-Roll and Post-Roll:</strong> Starting the recording mid-action
+              prevents reviewers from verifying the initial DOM state, preconditions, or user data setup.
+            </li>
+            <li>
+              <strong>Unanchored Viewports:</strong> Cropping the video directly to the failing button
+              or modal strips the URL, environment tag, and time markers needed to trace server logs.
+            </li>
+            <li>
+              <strong>Obtrusive Annotations:</strong> Overcrowding the video with shapes, animated text,
+              or excessive arrows obscures the underlying DOM transition failure.
+            </li>
+            <li>
+              <strong>Uncompressed Asset Bloat:</strong> Attaching multi-hundred-megabyte uncompressed
+              screen captures stalls ticketing systems; video must be transcoded cleanly to MP4.
+            </li>
+            <li>
+              <strong>PII & Security Breaches:</strong> Leaking customer auth tokens, internal cluster
+              URIs, or background OS notifications during recording.
+            </li>
           </ul>
         </section>
       </CourseContent>
 
-      {/* Checklist (h4) */}
+      {/* 6. Execution Verification Checklist */}
       <CourseContent
-        colorClass="check-list"
-        heading="Quick Capture Checklist for Dynamic/Transition Video Evidence"
+        colorClass="green"
+        heading="Checklist for Capturing Dynamic Video Evidence"
         headingLevel="h4"
         id="dynamic-checklist"
       >
         <section aria-labelledby="dynamic-checklist">
           <ul>
-            <li>Record 2–3s before and after the interaction.</li>
-            <li>Keep URL/env visible; add UI time + OS clock for timing issues.</li>
-            <li>Use 60 fps for animation/jank; otherwise 30 fps is fine.</li>
-            <li>Enable cursor/touch/keystrokes; keep viewport/zoom consistent.</li>
-            <li>Open DevTools if cause isn’t visual (Console/Network/CSS/Headers).</li>
-            <li>Annotate minimally; call out key timestamps (mm:ss).</li>
-            <li>Redact PII; enable Do Not Disturb; prefer MP4 for anything &gt; 8–10s.</li>
-            <li>Use descriptive filenames with step/variant suffixes.</li>
+            <li>Pre-roll buffer maintained (2–3 seconds before triggering action).</li>
+            <li>Post-roll buffer captured (2–3 seconds after failure state completes).</li>
+            <li>Target frame rate verified (60 fps for animations/flickers, 30 fps for standard flows).</li>
+            <li>Environmental anchors retained (URL, tab title, environment label, system clock).</li>
+            <li>Input feedback active (cursor ripple, touch circles, keyboard stroke indicators).</li>
+            <li>DevTools docked side-by-side when diagnosing API, console, or CSS layout errors.</li>
+            <li>PII, tokens, and OS notifications redacted or suppressed via Do Not Disturb.</li>
+            <li>File standardized using the canonical pattern: <code>App_Area_Object_Symptom_StepN.mp4</code>.</li>
           </ul>
         </section>
       </CourseContent>
 
-      {/* Prasna Uttar  Q&A (always included) */}
+      {/* 7. Inquisitive Seeker-to-Expert Dialogue */}
       <PrsnUttar
         id="qa-dynamic-transitions"
         heading="Dynamic Content & Transitions"
         qaPairs={[
           {
-            question: "When should I choose 60 fps over 30 fps?",
+            question: "When does an issue require a 60 fps screen recording rather than 30 fps?",
             answer:
-              "Use 60 fps for animation timing, flickers, and jank analysis. For simple flows without motion issues, 30 fps is adequate and lighter."
+              "A frame rate of 60 fps is mandatory when documenting microsecond animation glitches, sub-pixel CSS reflows, cursor hover flutter, or frame drops. Standard 30 fps recording is reserved for sequential page-to-page navigation and form submission flows."
           },
           {
-            question: "What if I can’t record due to security controls?",
+            question: "How should dynamic evidence be captured in environments where screen recording tools are blocked by policy?",
             answer:
-              "Capture a short sequence of stills (before → during → after) with timestamps, and attach sanitized logs/headers from DevTools."
+              "Capture a precise sequence of timestamped full-page still screenshots documenting the three chronological phases: baseline pre-state, interaction event, and failure result. Pair the stills with an exported HAR file and console network trace covering the same timeframe."
           },
           {
-            question: "How do I prove a transient glitch reliably?",
+            question: "Why is an animated GIF discouraged for recordings longer than 8 seconds?",
             answer:
-              "Add a pre-roll buffer, rehearse once without recording, turn on cursor/touch, and reference exact mm:ss where the glitch occurs."
+              "GIF encoding lacks temporal compression and audio support, inflates file sizes exponentially, and introduces heavy 256-color palette dithering that blurs text and DevTools readouts. MP4 delivers superior frame clarity, deterministic scrubbing, and compact file sizes."
           },
           {
-            question: "Should I use GIFs for tiny motion defects?",
+            question: "What technical indicators in DevTools should be paired with dynamic UI issues?",
             answer:
-              "Yes2–8s looping GIFs work for micro issues. For timing, multi-step flows, or audio, use MP4 with anchors."
+              "Pair the UI recording with the Console panel for unhandled promise rejections, the Network panel showing request execution timing and HTTP status codes, and the Elements/Computed pane demonstrating active transition and transform CSS properties."
           },
           {
-            question: "What DevTools details matter most for transitions?",
+            question: "How is an intermittent timing defect verified when it fails to appear on every attempt?",
             answer:
-              "Console errors, Network status/payload/IDs, CSS Rules/Computed (transition/transform), and cache/security headers when relevant."
+              "Maintain continuous background recording during reproduction passes, note the exact frequency ratio (e.g., reproduces 2 out of 5 runs), and document external runtime variables including network throttling, CPU utilization, and system background processes."
           }
         ]}
       />

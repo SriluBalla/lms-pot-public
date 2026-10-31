@@ -97,7 +97,7 @@ function IntroData() {
       <HeroTable
         heading="Screenshot vs Text Data"
         id="screenshot-vs-text"
-        colorClass="dont"
+        colorClass="red"
         headers={["Screenshot Only", "Screenshot + Text Data"]}
         accessors={["col1", "col2"]}
         rows={[
@@ -176,7 +176,7 @@ function IntroData() {
       <HeroTable
         heading="✅ Best Practices for Test Data in Issue Management"
         id="test-data-best-practices"
-        colorClass="best-practices"
+        colorClass="green"
         headers={["Best Practice", "Why It Helps"]}
         accessors={["col1", "col2"]}
         rows={[

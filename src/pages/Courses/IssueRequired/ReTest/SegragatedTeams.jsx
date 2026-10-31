@@ -212,7 +212,7 @@ function SegragatedTeams() {
 
       {/* Key Insight */}
       <CourseContent
-        colorClass="best-practices"
+        colorClass="green"
         heading="🌟 Key Insight"
         headingLevel="h2"
         id="key-insight"

@@ -1,192 +1,301 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
+import Table from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
-
-const BASE = import.meta.env.BASE_URL;
 
 function VideoNaming() {
   return (
     <>
-      
+      {/* 1. Module Anchor Heading */}
+      <Heading
+        id="video-naming-heading"
+        heading="Structured File Naming for Motion Evidence"
+        headingLevel="h2"
+      />
 
-      {/* Intro (h1, course-color, image mandatory) */}
+      {/* 2. Narrative Anchor with Visual Asset */}
       <CourseContent
-        imageSrc={`images/lms/issue/video/V-Name.png`}
-        imageAlt="Clear, structured file names for bug evidence videos"
-        heading="File Naming for Videos"
-        headingLevel="h1"
-        id="video-naming"
+        imageSrc="images/lms/issue/video/V-Name.png"
+        imageAlt="Structured file naming convention for video defect evidence"
+        imagePosition="right"
+        colorClass="lite-blue-r"
+        heading="Filenames as Structured Metadata"
+        headingLevel="h3"
+        id="video-naming-overview"
       >
-        <section aria-labelledby="video-naming">
+        <section aria-labelledby="video-naming-overview">
           <p>
-            Video filenames act like mini tickets. A good name <strong>tells a reviewer where to look, what happened, and under which environment</strong>before they even press play. Treat names as structured metadata you can scan and search.
+            A video filename is not a disposable label; it functions as an indexed forensic
+            metadata record. An engineered file name conveys the target application, runtime
+            environment, component boundary, and observed defect before playback begins.
           </p>
 
-          {/* Why it matters (h3) */}
-          <h3 id="video-naming-why">Why it matters</h3>
-          <ul>
-            <li><strong>Searchability:</strong> Consistent tokens (App, Env, Module, Result) make evidence discoverable in drive tools.</li>
-            <li><strong>Traceability:</strong> Filenames carry context across Slack/Jira/email without relying on link titles.</li>
-            <li><strong>Speed-to-fix:</strong> Triage can route by platform/env directly from the filename.</li>
-            <li><strong>De-duplication:</strong> Standard fields prevent “mystery clips” and reduce duplicate investigations.</li>
-          </ul>
+          <p>
+            Unstructured names such as <code>screen_record_01.mp4</code> or <code>bug.mov</code> force
+            reviewers to download and watch media files merely to identify their context. Standardized
+            nomenclature ensures evidence remains discoverable across storage volumes, ticketing
+            attachments, terminal sessions, and CI audit pipelines.
+          </p>
 
-          <Callout type="tip" title="Base pattern">
-            <code>App(Platform/Browser-OS/Env):Module-Feature:Result[:Extra]_Step01[_{'{'}Speed2x|Before|After{'}'}].mp4</code>
+          <Callout type="tip">
+            <strong>The Canonical Token Pattern:</strong> Video assets adhere to the deterministic
+            schema:
+            <br />
+            <code>App(Platform-OS/Env):Module-Feature:Symptom_StepNN[_Modifier].mp4</code>
           </Callout>
         </section>
       </CourseContent>
 
-      {/* Best Practices (h2) */}
+      {/* 3. Token Anatomy & Structural Standards */}
       <CourseContent
-        colorClass="best-practices"
-        heading="Best Practices for Video Naming"
-        headingLevel="h2"
-        id="video-naming-best"
+        colorClass="green"
+        heading="Anatomy of the POT Video Naming Standard"
+        headingLevel="h3"
+        id="video-naming-anatomy"
       >
-        <section aria-labelledby="video-naming-best">
+        <section aria-labelledby="video-naming-anatomy">
+          <p>
+            Every filename consists of four primary structural blocks separated by colons and
+            underscores to allow deterministic string parsing:
+          </p>
+
+          <Table
+            heading="Video Filename Component Breakdown"
+            id="table-video-naming-tokens"
+            colorClass="green"
+            headers={["Token Segment", "Format & Delimiters", "Operational Function", "Concrete Example"]}
+            accessors={["segment", "format", "function", "example"]}
+            rows={[
+              {
+                segment: "Application & Runtime",
+                format: "App(Platform-OS/Env)",
+                function: "Identifies application surface, device OS, browser engine, and deployment tier.",
+                example: "Retail(Web-Chrome128/QA)",
+              },
+              {
+                segment: "Functional Boundary",
+                format: ":Module-Feature:",
+                function: "Locates the exact functional subsystem and UI component undergoing execution.",
+                example: ":Cart-ItemQuantity:",
+              },
+              {
+                segment: "Observable Symptom",
+                format: "SymptomVerb",
+                function: "Concise description of the system failure or state breakdown.",
+                example: "StepperNotUpdating",
+              },
+              {
+                segment: "Step & Sequence Token",
+                format: "_StepNN",
+                function: "Maps the recording directly to the corresponding step in the Check Case or ticket.",
+                example: "_Step02",
+              },
+              {
+                segment: "Forensic Modifier",
+                format: "[_Speed2x|_Before|_After|_60fps]",
+                function: "Identifies playback alterations, comparative fixes, or high-speed frame sampling.",
+                example: "_Speed2x",
+              },
+            ]}
+          />
+
+          <Callout type="warning">
+            <strong>Filesystem Safety:</strong> Filenames must strictly use alphanumeric characters,
+            hyphens (<code>-</code>), underscores (<code>_</code>), and colons (or dot separators on
+            restricted storage systems). Whitespace, slashes, and special characters break automated
+            scripts, curl payloads, and terminal downloads.
+          </Callout>
+        </section>
+      </CourseContent>
+
+      {/* 4. Operational Best Practices */}
+      <CourseContent
+        colorClass="green"
+        heading="Operational Standards for Motion Asset Naming"
+        headingLevel="h3"
+        id="video-naming-best-practices"
+      >
+        <section aria-labelledby="video-naming-best-practices">
           <ul>
             <li>
-              <strong>Lead with App + runtime context:</strong> <code>Retail(Web-Chrome128/QA)</code>, <code>Wallet(iOS17.5/PROD)</code>, <code>Console(Android14/DEV)</code>.
+              <strong>Lead with Environment Context:</strong> Place the application title and
+              runtime tier at the start of the string to enable alphabetical sorting by tier in shared storage.
             </li>
             <li>
-              <strong>Specify the surface:</strong> <code>Module-Feature</code> (e.g., <code>Cart-Quantity</code>, <code>Auth-OTP</code>, <code>Reports-Export</code>).
+              <strong>Use Specific Outcome Verbs:</strong> Replace vague phrases with concrete failure
+              terms: <code>FreezeOnMount</code>, <code>NetworkTimeout</code>, <code>LayoutOverlap</code>,
+              <code>UnmountedDropdown</code>.
             </li>
             <li>
-              <strong>Use a concise outcome verb:</strong> <code>NotUpdating</code>, <code>Spinner</code>, <code>Timeout</code>, <code>Misaligned</code>, <code>ToastMissing</code>.
+              <strong>Trace Step Sequences:</strong> Append sequential step numbers (<code>_Step01</code>,
+              <code>_Step02</code>) to isolate multi-part flows into individual reviewable clips.
             </li>
             <li>
-              <strong>Number sequences:</strong> append <code>_Step01</code>, <code>_Step02</code> to map to ticket steps; add <code>_Before</code>/<code>_After</code> for fix validation and <code>_Speed2x</code> for sped segments.
+              <strong>Mask Identifier References:</strong> Append synthetic or masked database record
+              IDs (e.g., <code>_OrdA1B2</code>) when correlating video clips with log traces. Never place
+              unmasked customer email addresses or personal identification in file names.
             </li>
             <li>
-              <strong>Include stable IDs when safe:</strong> masked user/data IDs (<code>User1234</code>, <code>OrderA1B2</code>) to correlate logsnever raw PII.
+              <strong>Comparative Pair Suffixes:</strong> Use <code>_Before</code> and <code>_After</code>
+              suffixes when pairing the failing recording with the verification run on the candidate build.
             </li>
             <li>
-              <strong>Keep it filesystem-friendly:</strong> letters, numbers, dashes, underscores only; avoid spaces and special characters.
-            </li>
-            <li>
-              <strong>Prefer MP4 (H.264):</strong> maximize shareability; keep extensions accurate (<code>.mp4</code> vs <code>.mov</code>).
-            </li>
-            <li>
-              <strong>Mirror the ticket title:</strong> keep keywords aligned so ticket search surfaces the file.
+              <strong>Explicit Encoding Extensions:</strong> Always use lowercase standard file
+              extensions matching the actual container codec (<code>.mp4</code>). Avoid generic <code>.mov</code>
+              or <code>.avi</code> formats that fail to render natively in web-based issue trackers.
             </li>
           </ul>
 
-          <Callout type="info" title="Good examples">
+          <Callout type="info">
+            <strong>Standardized Production Examples:</strong>
             <ul>
-              <li><code>Retail(Web-Chrome128/QA):Cart-Quantity:NotUpdating_OrderA1B2_Step01.mp4</code></li>
-              <li><code>Wallet(iOS17.5/PROD):Auth-OTP:ToastMissing_Step02_Before.mp4</code></li>
-              <li><code>Console(Android14/DEV):Reports-Export:Timeout_Speed2x_Step03.mp4</code></li>
+              <li><code>Retail(Web-Chrome128/QA):Cart-ItemQuantity:StepperNotUpdating_Step02.mp4</code></li>
+              <li><code>Wallet(iOS17.5/PROD):Auth-Passcode:BiometricToastMissing_Step01_Before.mp4</code></li>
+              <li><code>Admin(Web-Firefox124/STAGE):Reports-CSVExport:GatewayTimeout_Step03_Speed2x.mp4</code></li>
             </ul>
           </Callout>
         </section>
       </CourseContent>
 
-      {/* Examples (h3)  mini case studies */}
+      {/* 5. Concrete Forensic Case Studies */}
       <CourseContent
         colorClass="examples"
-        heading="Examples for Video Naming"
+        heading="Forensic Realities: Asset Naming in Action"
         headingLevel="h3"
         id="video-naming-examples"
       >
         <section aria-labelledby="video-naming-examples">
           <article>
-            <h4>1) Cross-env triage win</h4>
+            <h4>1. Rapid Environment Triage Routing</h4>
             <p>
-              <strong>What happened:</strong> Timeout only in QA, not PROD.{" "}
-              <strong>What was captured:</strong> <code>Billing(Web-Firefox120/QA):Invoices-Load:Timeout_Step01.mp4</code>.{" "}
-              <strong>Outcome:</strong> Triage routed to QA infra; fix bypassed PROD rollback discussion.
+              <strong>Observable Incident:</strong> An API timeout bug is reported during a major release cycle.
+              <br />
+              <strong>Forensic Filename:</strong> <code>Billing(Web-Firefox120/QA):Invoices-Load:Timeout_Step01.mp4</code>.
+              <br />
+              <strong>Triage Outcome:</strong> The release manager routed the issue directly to the QA infrastructure
+              team based on the filename alone, confirming the defect stemmed from an unscaled mock server in QA
+              rather than a production regression.
             </p>
           </article>
+
           <article>
-            <h4>2) Before/After clarity</h4>
+            <h4>2. Deterministic Before-and-After Verification</h4>
             <p>
-              <strong>What happened:</strong> Dropdown transition missing in Safari.{" "}
-              <strong>What was captured:</strong> <code>Studio(Web-Safari17.3/DEV):UI-Dropdown:NoTransition_Step02_Before.mp4</code> and{" "}
-              <code>..._After.mp4</code>. <strong>Outcome:</strong> Reviewer verified fix without opening the ticket details.
+              <strong>Observable Incident:</strong> Animation frame flutter observed in mobile WebKit.
+              <br />
+              <strong>Forensic Filename:</strong> <code>Studio(Web-Safari17/DEV):Nav-Drawer:FrameJank_Step02_Before.mp4</code> paired
+              with <code>Studio(Web-Safari17/DEV):Nav-Drawer:SmoothTransition_Step02_After_60fps.mp4</code>.
+              <br />
+              <strong>Triage Outcome:</strong> The frontend architect validated the pull request without having
+              to clone the branch or deploy a preview environment.
             </p>
           </article>
+
           <article>
-            <h4>3) Sequence mapping to steps</h4>
+            <h4>3. Multi-Step Execution Isolation</h4>
             <p>
-              <strong>What happened:</strong> Export fails on the second step only.{" "}
-              <strong>What was captured:</strong> <code>Ops(Web-Chrome128/PROD):Reports-Export:Spinner_Step01.mp4</code> and{" "}
-              <code>..._Step02.mp4</code>. <strong>Outcome:</strong> Devs jumped to the failing step instantly.
+              <strong>Observable Incident:</strong> Multi-tier registration stalls only upon completing the payment step.
+              <br />
+              <strong>Forensic Filename:</strong> <code>Portal(Android14/STAGING):Onboarding-Profile:Success_Step01.mp4</code> and
+              <code>Portal(Android14/STAGING):Onboarding-Payment:TokenExpiry_Step02.mp4</code>.
+              <br />
+              <strong>Triage Outcome:</strong> Engineering immediately bypassed profile validation logic and
+              focused investigation on the payment gateway session token lifecycle.
             </p>
           </article>
         </section>
       </CourseContent>
 
-      {/* Drawbacks (h4, unique, >5) */}
+      {/* 6. Common Anti-Patterns & Pitfalls */}
       <CourseContent
         colorClass="drawback"
-        heading="Drawbacks for Video Naming"
+        heading="Common Video Naming Anti-Patterns"
         headingLevel="h4"
         id="video-naming-drawbacks"
       >
         <section aria-labelledby="video-naming-drawbacks">
           <ul>
-            <li><strong>Vague names:</strong> “bug.mov”, “test.mp4” are unsearchable and useless in shared folders.</li>
-            <li><strong>Missing env/platform:</strong> Without <code>(Web-Chrome/QA)</code> or <code>(iOS17/PROD)</code>, repro routing slows.</li>
-            <li><strong>Spaces & symbols:</strong> Break links and scripts; prefer <code>-</code> and <code>_</code> only.</li>
-            <li><strong>Overlong titles:</strong> Truncate in tools; keep under ~120 chars and front-load key tokens.</li>
-            <li><strong>Leaking PII/secrets:</strong> Never place emails, full names, or tokens in filenames; mask IDs.</li>
-            <li><strong>Mismatched extension:</strong> Wrong suffix (<code>.mov</code> vs actual codec) hurts preview compatibility.</li>
-            <li><strong>Inconsistent ordering:</strong> Swapping field order kills bulk sorting and folder scans.</li>
+            <li>
+              <strong>Generic Nomenclature:</strong> Labels such as <code>recording.mp4</code>, <code>screen.mov</code>,
+              or <code>test.mp4</code> introduce ambiguity and risk collision during automated file uploads.
+            </li>
+            <li>
+              <strong>Missing Runtime Context:</strong> Omitting the environment or browser tier prevents engineers
+              from determining whether an issue is platform-specific without opening ticket comments.
+            </li>
+            <li>
+              <strong>Whitespace &amp; Illegal Characters:</strong> Spaces and shell control characters (<code>?</code>,
+              <code>&amp;</code>, <code>*</code>) break CLI downloads, cURL scripts, and continuous integration webhooks.
+            </li>
+            <li>
+              <strong>Unbounded Length:</strong> File names exceeding 120 characters get truncated in issue tracker
+              previews and filesystem dialogs.
+            </li>
+            <li>
+              <strong>PII Contamination:</strong> Including raw email addresses, account passwords, or production credit
+              card numbers within the filename creates an immediate security compliance violation.
+            </li>
+            <li>
+              <strong>Inconsistent Token Delimiting:</strong> Mixing delimiters unpredictably (e.g., alternating between
+              spaces, dots, and hyphens) disables automated regex-based asset indexing.
+            </li>
           </ul>
         </section>
       </CourseContent>
 
-      {/* Checklist (h4, unique, >5) */}
+      {/* 7. Execution Verification Checklist */}
       <CourseContent
-        colorClass="check-list"
-        heading="Quick Capture Checklist for Video Naming"
+        colorClass="green"
+        heading="Checklist for Standardized Asset Naming"
         headingLevel="h4"
         id="video-naming-checklist"
       >
         <section aria-labelledby="video-naming-checklist">
           <ul>
-            <li>Start with <strong>App(Platform/Env)</strong>.</li>
-            <li>Add <strong>Module-Feature</strong> and a concise <strong>Result</strong> verb.</li>
-            <li>Append <strong>_StepNN</strong> for sequences; <strong>_Before</strong>/<strong>_After</strong> for fixes; <strong>_Speed2x</strong> if sped up.</li>
-            <li>Include masked IDs (<strong>User1234</strong>, <strong>OrderA1B2</strong>) if they aid traceabilitynever raw PII.</li>
-            <li>Use safe characters (A–Z, 0–9, <code>-</code>, <code>_</code>); no spaces/symbols.</li>
-            <li>Keep length reasonable (&lt;~120 chars); align keywords with the ticket title for search.</li>
-            <li>Prefer <strong>.mp4</strong> (H.264); ensure the extension matches the file.</li>
+            <li>Begins with application name and runtime brackets: <code>App(Platform-OS/Env)</code>.</li>
+            <li>Contains colon-delimited subsystem boundary: <code>:Module-Feature:</code>.</li>
+            <li>Includes a concise, passive failure verb (e.g., <code>Timeout</code>, <code>Misaligned</code>).</li>
+            <li>Includes step sequence tracking: <code>_StepNN</code>.</li>
+            <li>Forensic modifiers appended where applicable (<code>_Speed2x</code>, <code>_Before</code>, <code>_After</code>).</li>
+            <li>Zero whitespace or unescaped shell characters used.</li>
+            <li>Customer PII excluded; synthetic record identifiers masked.</li>
+            <li>File length contained within standard limits (&lt; 120 characters).</li>
+            <li>Standard lowercase extension matches container encoding (<code>.mp4</code>).</li>
           </ul>
         </section>
       </CourseContent>
 
-      {/* Prasna Uttar  QAContent (learning dialogue) */}
+      {/* 8. Inquisitive Seeker-to-Expert Dialogue */}
       <PrsnUttar
         id="qa-video-naming"
-        heading="Video Naming"
+        heading="Video Naming Standards"
         qaPairs={[
           {
-            question: "Underscores or dashesdoes it matter?",
+            question: "Why should environment and platform brackets be placed at the very start of the filename?",
             answer:
-              "Pick one convention and stick to it org-wide. We recommend dashes for fields and underscores for suffixes (e.g., _Step01, _Before, _Speed2x) to keep parsing consistent."
+              "Front-loading the application name and environment ensures assets sort cleanly by platform in directory views, shared buckets, and CI artifact tabs. Reviewers can instantly differentiate mobile Safari failures from desktop Chrome runs without opening the files."
           },
           {
-            question: "Where should environment and platform go?",
+            question: "How should operating systems with filename character restrictions handle colon delimiters?",
             answer:
-              "Right after the app in parentheses, e.g., Retail(Web-Chrome128/QA). This keeps platform/env visible in folder views and sorts correctly."
+              "If local operating systems or shared network drives restrict colon characters, substitute double hyphens or periods (e.g., App(Env)--Module-Feature--Symptom_Step01.mp4). The key is maintaining a consistent, parseable delimiter pattern across the team."
           },
           {
-            question: "Can I include user/order IDs?",
+            question: "Is it acceptable to include record IDs or user IDs in a video filename?",
             answer:
-              "Yesmask them (User1234, OrderA1B2) for traceability. Never include emails, tokens, or full names in filenames."
+              "Masked or synthetic record IDs (such as Order_A1B2 or User_987) are acceptable because they allow engineers to correlate files with database logs. Real customer PII, unhashed email addresses, and production phone numbers must never appear in filenames."
           },
           {
-            question: "How do I name multi-clip sequences?",
+            question: "When should the _Speed2x modifier be applied to a filename?",
             answer:
-              "Mirror ticket steps with _StepNN. For fix validation, pair _Before and _After. If any segment is sped up, append _Speed2x."
+              "The _Speed2x modifier is reserved for recordings where long idle wait states, polling loops, or batch background processing periods were accelerated during post-processing to save review time."
           },
           {
-            question: "Do filenames need to match the ticket title?",
+            question: "Should the video filename match the defect ticket title exactly?",
             answer:
-              "Align key terms so the ticket’s search finds the file. Exact match isn’t required, but keywords should be shared."
+              "The filename should share the primary technical tokens (application, component, symptom) with the ticket title to support search indexing, but it remains shorter and more structured to comply with filesystem safety rules."
           }
         ]}
       />

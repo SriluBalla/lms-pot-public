@@ -76,7 +76,7 @@ function TestingVsCheckingCheatSheet() {
           heading="The Four Reality Gaps: Paper Criteria vs. Live Runtime Breakdown"
           headingLevel="h3"
           id="cheatsheet-four-reality-gaps"
-          colorClass="dont"
+          colorClass="red"
           headers={[
             "Reality Gap",
             "The Paper Check (Jira AC)",

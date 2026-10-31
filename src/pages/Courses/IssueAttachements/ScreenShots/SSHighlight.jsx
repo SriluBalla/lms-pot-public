@@ -107,7 +107,7 @@ function SSHighlight() {
       <HeroTable
         heading="Red Boxes: Specification Matrix"
         headingLevel="h4"
-        colorClass="dont"
+        colorClass="red"
         id="table-red-boxes"
         headers={["Do ✅", "Don’t ❌"]}
         accessors={["do", "dont"]}
@@ -169,7 +169,7 @@ function SSHighlight() {
         heading="Blue Boxes: Specification Matrix"
         headingLevel="h4"
         id="table-blue-boxes"
-        colorClass="dont"
+        colorClass="red"
         headers={["Do ✅", "Don’t ❌"]}
         accessors={["do", "dont"]}
         rows={[
@@ -233,7 +233,7 @@ function SSHighlight() {
         heading="Red Arrows: Specification Matrix"
         headingLevel="h4"
         id="table-red-arrows"
-        colorClass="dont"
+        colorClass="red"
         headers={["Do ✅", "Don’t ❌"]}
         accessors={["do", "dont"]}
         rows={[
@@ -290,7 +290,7 @@ function SSHighlight() {
         heading="Green Boxes: Specification Matrix"
         headingLevel="h4"
         id="table-green-boxes"
-        colorClass="dont"
+        colorClass="red"
         headers={["Do ✅", "Don’t ❌"]}
         accessors={["do", "dont"]}
         rows={[

@@ -1,217 +1,269 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
+import Heading from "@/components/Course/Heading";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
-
-const BASE = import.meta.env.BASE_URL;
 
 function VideoEditing() {
   return (
     <>
-      
+      {/* 1. Module Anchor Heading */}
+      <Heading
+        id="video-editing-heading"
+        heading="Video Editing & Evidence Integrity"
+        headingLevel="h2"
+      />
 
-      {/* Intro (h1, default course color, image mandatory) */}
+      {/* 2. Narrative Anchor with Visual Asset */}
       <CourseContent
-        imageSrc={`images/lms/issue/video/V-Edit.png`}
-        imageAlt="Video editing for defect reporting"
-        id="video-editing-recommendations"
-        heading="Video Editing Recommendations"
-        headingLevel="h1"
+        imageSrc="images/lms/issue/video/V-Edit.png"
+        imageAlt="Forensic video timeline editing illustrating labeled trims and environmental anchors"
+        imagePosition="right"
+        colorClass="lite-blue-r"
+        heading="The Forensic Role of Evidence Editing"
+        headingLevel="h3"
+        id="video-editing-overview"
       >
-        <section aria-labelledby="video-editing-recommendations">
+        <section aria-labelledby="video-editing-overview">
           <p>
-            The goal of editing is to <strong>make the problem or resolution clear and time-traceable</strong>.
-            Trim noise without breaking the narrative or hiding delays. Keep anchors visible and preserve the
-            sequence so reviewers can trust what they’re seeing.
+            The purpose of editing motion evidence is not cosmetic polish. The objective is to
+            eliminate dead time and navigational noise while preserving the absolute forensic
+            integrity of the defect timeline.
           </p>
 
-          {/* Why it matters (h3) */}
-          <h3 id="video-editing-why">Why it matters</h3>
-          <ul>
-            <li>
-              <strong>Speed:</strong> Tight, well-edited clips reduce review time and accelerate triage.
-            </li>
-            <li>
-              <strong>Authenticity:</strong> Timestamps and visible anchors prove <em>when</em> and <em>where</em> things happened.
-            </li>
-            <li>
-              <strong>Reproducibility:</strong> Clean sequences help others follow the same steps and confirm the outcome.
-            </li>
-            <li>
-              <strong>Trust:</strong> Honest edits (with labeled trims/speed-ups) build confidence across QA, dev, and product.
-            </li>
-          </ul>
+          <p>
+            Editing must never sever the causal chain. A complete record preserves the canonical
+            chronology: <em>baseline state &rarr; triggering interaction &rarr; systemic failure</em>.
+            Every environmental anchor—the browser URL bar, active environment flags, tab titles,
+            and the system clock—must remain uncropped throughout the recording to guarantee log
+            correlation across distributed services.
+          </p>
 
-          <Callout type="warning" title="Evidence integrity">
-            Never remove a step that materially affects reproduction. If you trim or speed up, add an on-screen note
-            (e.g., “Waited ~25s at 2×”) and keep visible time references.
+          <Callout type="warning">
+            <strong>Evidence Integrity Standard:</strong> Deleting reproduction steps or silently
+            cutting out long idle waits destroys forensic credibility. If dead time or long-polling
+            delays must be accelerated, the clip must display a clear, permanent on-screen label
+            (e.g., <em>&quot;Waited 30s at 2&times;&quot;</em>) while the system clock confirms elapsed time.
           </Callout>
         </section>
       </CourseContent>
 
-      {/* Best Practices (h2) */}
+      {/* 3. Operational Standards & Best Practices */}
       <CourseContent
-        colorClass="best-practices"
-        heading="Best Practices for Video Editing"
-        headingLevel="h2"
+        colorClass="green"
+        heading="Best Practices for Motion Evidence Post-Processing"
+        headingLevel="h3"
         id="video-editing-best-practices"
       >
         <section aria-labelledby="video-editing-best-practices">
           <ul>
             <li>
-              <strong>Start slate (2–3s):</strong> show <strong>URL + tab title</strong>, environment (DEV/QA/PROD),
-              app version, user role, and system clock/time zone before the flow begins.
+              <strong>Initial Slate Buffer:</strong> Dedicate the first 2–3 seconds of the clip to
+              an unhurried view of the application slate: full URL, environment indicator (DEV, QA,
+              STAGING), deployment version hash, user role, and visible system clock.
             </li>
             <li>
-              <strong>Lock anchors:</strong> keep URL/env visible throughout; for timing issues, include <strong>UI time + OS clock</strong>.
+              <strong>Lock Viewport Anchors:</strong> Avoid localized zooming or panning that crops
+              out the browser chrome. Backend engineers require the URL and network path to isolate
+              gateway errors from client-side render stalls.
             </li>
             <li>
-              <strong>Maintain narrative clarity:</strong> preserve each <em>action → result</em>; do not cut across cause/effect.
+              <strong>Unbroken Cause and Effect:</strong> Keep the triggering event and the resulting
+              failure within the same continuous frame cut. Splicing separate clips across the failure
+              point introduces ambiguity regarding whether state was artificially modified.
             </li>
             <li>
-              <strong>Handle long waits responsibly:</strong> speed up (1.5×–2×) or trim idle segments <em>with a label</em> indicating duration.
+              <strong>Honest Latency Acceleration:</strong> Compress static network wait states or
+              long spinners at 1.5&times; to 2&times; playback speed with an explicit on-screen label
+              documenting the true duration.
             </li>
             <li>
-              <strong>Show input:</strong> enable cursor highlights, click ripples, touch indicators, and (where available) keystroke overlays.
+              <strong>Deterministic Interaction Overlays:</strong> Render high-contrast cursor
+              ripples, touch target circles, and modifier keystroke overlays so playback scrubbing
+              verifies the exact millisecond user input occurred.
             </li>
             <li>
-              <strong>Use DevTools when cause isn’t visual:</strong> record Console errors, Network status/payload/IDs,
-              CSS Rules/Computed, and headers (ETag/cache/security) side-by-side with the UI.
+              <strong>Synchronous DevTools Pairing:</strong> Dock the browser DevTools alongside the
+              UI whenever the defect stems from API rejections, console exceptions, or computed CSS
+              overrides.
             </li>
             <li>
-              <strong>Keep quality readable:</strong> 1080p/30 fps default; use 60 fps for animation/jank; target 10–45 s per clip.
+              <strong>Standardized Encoding &amp; Duration:</strong> Encode clips as 1080p MP4 (H.264)
+              at 30 fps (60 fps for animations or frame drops). Keep total runtime under 30–45 seconds.
             </li>
             <li>
-              <strong>Privacy & stability:</strong> redact PII/tokens, enable Do Not Disturb, and close noisy extensions unless required for repro.
+              <strong>PII &amp; Security Sanitization:</strong> Redact authentication tokens, customer
+              personally identifiable information (PII), and internal domain routing while keeping
+              Do Not Disturb active to suppress desktop notifications.
             </li>
             <li>
-              <strong>Before/After validation:</strong> when showcasing a fix, include the failing clip and the retest with the same steps/data.
-            </li>
-            <li>
-              <strong>Name for traceability:</strong>{" "}
-              <code>App(Env-Flag):Module:UserOrDataID:_Step01[_Speed2x|_Before|_After].mp4</code>
+              <strong>Standardized File Naming:</strong> Enforce the canonical format:
+              <code>App_Module_Feature_Symptom_StepNN[_Speed2x|_Before|_After].mp4</code>.
             </li>
           </ul>
 
-          <Callout type="tip" title="Short & sharp" compact>
-            Aim for <strong>&lt; 30s</strong> per clip: one flow, one point. If you need multiple angles, use multiple short clips.
+          <Callout type="tip">
+            <strong>Duration Discipline:</strong> Target clips under 30 seconds focusing on a single
+            failure point. If an issue involves multiple architectural layers, attach two focused clips
+            (e.g., UI reproduction and DevTools network waterfall) rather than one unedited 5-minute video.
           </Callout>
         </section>
       </CourseContent>
 
-      {/* Examples (h3)  mini case studies */}
+      {/* 4. Concrete Forensic Case Studies */}
       <CourseContent
         colorClass="examples"
-        heading="Examples for Video Editing"
+        heading="Forensic Realities: Video Post-Processing Diagnosed"
         headingLevel="h3"
         id="video-editing-examples"
       >
         <section aria-labelledby="video-editing-examples">
           <article>
-            <h4>1) Long raw capture → honest trim</h4>
+            <h4>1. Long Polling Timeout Sped Up With Duration Label</h4>
             <p>
-              <strong>What happened:</strong> Issue occurs after a 25 s spinner.{" "}
-              <strong>What was captured:</strong> Start slate, spinner sped to 2× with on-screen label “Waited ~25 s (2×)”, anchors and clocks visible.{" "}
-              <strong>Outcome:</strong> Reviewer sees the real duration and location without watching idle time.
+              <strong>Observable Symptom:</strong> Report generation spinner hangs before failing silently.
+              <br />
+              <strong>Forensic Editing:</strong> The initial slate captures the initiation click. The
+              subsequent 45-second wait is accelerated to 2&times; with an on-screen overlay:
+              <em>&quot;Waited 45s (2&times;)&quot;</em>. At 00:24, DevTools displays an HTTP 504 Gateway
+              Timeout, while the system clock verifies the full elapsed duration.
+              <br />
+              <strong>Remediation:</strong> Backend adjusted gateway proxy timeout values; client
+              implemented an explicit retry error modal.
             </p>
           </article>
+
           <article>
-            <h4>2) Missed toast → pre-roll buffer</h4>
+            <h4>2. Pre-Roll Buffer Capturing Fast Dismissal Toast</h4>
             <p>
-              <strong>What happened:</strong> Save toast disappears in &lt;2 s; prior attempts missed it.{" "}
-              <strong>What was captured:</strong> Recording starts 3 s before click; input overlays on; toast appears and fades with URL/header in frame.{" "}
-              <strong>Outcome:</strong> Copy and placement verified; timing bug identified.
+              <strong>Observable Symptom:</strong> A transient error notification auto-dismisses in
+              under 800ms, making static screen capture impossible.
+              <br />
+              <strong>Forensic Editing:</strong> Recording started 3 seconds prior to clicking the
+              submission button. Scrubbing the resulting 60 fps MP4 frame-by-frame exposes the raw
+              error string: <code>ValidationFailed: E-1049</code>, which dismissed before rendering
+              its bounding box.
+              <br />
+              <strong>Remediation:</strong> Extended minimum toast display threshold to 4000ms and
+              fixed schema validation parsing.
             </p>
           </article>
+
           <article>
-            <h4>3) DevTools side-by-side for root cause</h4>
+            <h4>3. DevTools Network Split for Asynchronous Mutation Failures</h4>
             <p>
-              <strong>What happened:</strong> Form submit fails intermittently.{" "}
-              <strong>What was captured:</strong> UI + Network panel expanded to show 500 status and request/correlation IDs.{" "}
-              <strong>Outcome:</strong> Backend error traced immediately; no extra back-and-forth.
+              <strong>Observable Symptom:</strong> Form submit button shows a persistent loading state
+              without updating the interface.
+              <br />
+              <strong>Forensic Editing:</strong> Side-by-side clip framing the form input alongside
+              the DevTools Network panel. Scrubbing to 00:04 highlights a <code>POST /checkout</code>
+              payload failing with <code>422 Unprocessable Entity</code>, exposing a missing correlation
+              token.
+              <br />
+              <strong>Remediation:</strong> Client state machine updated to catch 422 responses and
+              display actionable field-level validation errors.
             </p>
           </article>
+
           <article>
-            <h4>4) Before/After fix validation</h4>
+            <h4>4. Side-by-Side Comparative Validation (Before vs. After)</h4>
             <p>
-              <strong>What happened:</strong> Dropdown transition missing in Safari.{" "}
-              <strong>What was captured:</strong> Two short clips with identical steps/data: failing (pre-fix) and passing (post-fix, 60 fps).{" "}
-              <strong>Outcome:</strong> Change verified across engines; regression test added.
+              <strong>Observable Symptom:</strong> Navigation drawer animation stutters severely on WebKit.
+              <br />
+              <strong>Forensic Editing:</strong> A split-screen comparative clip showing the pre-fix
+              build dropping frames on the left and the post-fix build running at a clean 60 fps on
+              the right, using identical test data and browser window dimensions.
+              <br />
+              <strong>Remediation:</strong> Migrated non-composited CSS layout margins to GPU-accelerated
+              <code>transform: translate3d()</code> properties.
             </p>
           </article>
         </section>
       </CourseContent>
 
-      {/* Drawbacks (h4) */}
+      {/* 5. Common Anti-Patterns & Pitfalls */}
       <CourseContent
         colorClass="drawback"
-        heading="Drawbacks for Video Editing"
+        heading="Common Video Post-Processing Anti-Patterns"
         headingLevel="h4"
         id="video-editing-drawbacks"
       >
         <section aria-labelledby="video-editing-drawbacks">
           <ul>
-            <li><strong>Over-editing hides evidence:</strong> removing waits or steps without labels undermines trust.</li>
-            <li><strong>Missing anchors:</strong> cropping out URL/env/clock breaks reproducibility.</li>
-            <li><strong>Unreadable quality:</strong> 4K scaled down or over-compressed clips make UI text illegible.</li>
-            <li><strong>No input visualization:</strong> without cursor/touch/keystrokes, reviewer can’t see intent.</li>
-            <li><strong>Cache/extension noise:</strong> stale assets or extensions can fabricate differencesnormalize or disclose.</li>
-            <li><strong>PII leaks:</strong> notifications/pop-ups expose datause DND and redact overlays.</li>
-            <li><strong>Single run for flaky issues:</strong> intermittent bugs need 2–3 short runs to demonstrate a pattern.</li>
+            <li>
+              <strong>Unlabeled Jump Cuts:</strong> Splicing out wait states without on-screen labels
+              leads developers to believe failures occur immediately, distorting latency triage.
+            </li>
+            <li>
+              <strong>Cropping Browser Chrome:</strong> Trimming out the address bar, URL parameters,
+              or operating system time eliminates essential telemetry required to locate server logs.
+            </li>
+            <li>
+              <strong>Resolution Downscaling:</strong> Over-compressing 1080p video into low-bitrate
+              renders renders small code strings, DevTools headers, and UI text illegible.
+            </li>
+            <li>
+              <strong>Missing Input Feedback:</strong> Omitting cursor click ripples or touch circles
+              leaves reviewers uncertain about the exact moment an action occurred.
+            </li>
+            <li>
+              <strong>Exposing Sensitive Data:</strong> Leaving internal test auth tokens, staging API
+              keys, or real customer names unredacted within the video container.
+            </li>
           </ul>
         </section>
       </CourseContent>
 
-      {/* Checklist (h4) */}
+      {/* 6. Execution Verification Checklist */}
       <CourseContent
-        colorClass="check-list"
-        heading="Quick Capture Checklist for Video Editing"
+        colorClass="green"
+        heading="Checklist for Verifying Video Evidence"
         headingLevel="h4"
         id="video-editing-checklist"
       >
         <section aria-labelledby="video-editing-checklist">
           <ul>
-            <li>Start slate with URL/tab, env, app version, role, and system clock/time zone.</li>
-            <li>Clip length 10–45 s; 1080p/30 fps (60 fps for animations/jank).</li>
-            <li>Anchors visible throughout; add UI time + OS clock for timing issues.</li>
-            <li>Cursor/touch/keystroke overlays enabled; gesture clearly visible.</li>
-            <li>DevTools open when cause isn’t visual (Console/Network/CSS/Headers).</li>
-            <li>Label trims/speed-ups (e.g., “Waited ~25 s at 2×”).</li>
-            <li>Redact PII/tokens; enable Do Not Disturb.</li>
-            <li>Use traceable filenames with steps and suffixes (_Speed2x, _Before, _After).</li>
+            <li>Start slate documents URL, environment, version hash, and system clock.</li>
+            <li>Clip length bounded between 10 and 45 seconds; encoded as 1080p MP4.</li>
+            <li>Environmental anchors (URL bar, tab headers, time) visible throughout the runtime.</li>
+            <li>Cursor ripple effects and touch indicators actively visualized.</li>
+            <li>DevTools docked side-by-side when diagnosing API, console, or CSS layout errors.</li>
+            <li>Accelerated segments clearly labeled with duration multipliers (e.g., 2&times;).</li>
+            <li>PII and sensitive authorization tokens blurred or redacted prior to upload.</li>
+            <li>Deterministic filename standard applied: <code>App_Module_Feature_Symptom_StepNN.mp4</code>.</li>
           </ul>
         </section>
       </CourseContent>
 
-      {/* Prasna Uttar  QAContent (always included) */}
+      {/* 7. Inquisitive Seeker-to-Expert Dialogue */}
       <PrsnUttar
         id="qa-video-editing"
         heading="Video Editing"
         qaPairs={[
           {
-            question: "How much trimming is acceptable without losing credibility?",
+            question: "How much editing can be performed on a recording before its evidentiary value is compromised?",
             answer:
-              "Trim or speed up idle periods, but always overlay a note indicating the duration and keep visible clocks/anchors. Never remove steps that affect reproduction."
+              "Trimming empty pre-roll and accelerating long idle waits with on-screen annotations is acceptable. Cutting across the triggering action, removing intermediate error states, or omitting steps in the reproduction path destroys evidentiary value."
           },
           {
-            question: "How do I prove delays honestly while keeping clips short?",
+            question: "Why is an on-screen duration label mandatory when speeding up idle periods?",
             answer:
-              "Show the start slate and the point the wait begins; speed up to 1.5×–2× with an on-screen label like “Waited ~25 s (2×)”."
+              "An unlabeled speed-up falsifies timing perception. Backend engineers must know whether an endpoint failed after a 30-second gateway timeout or failed instantly due to a 500 error. The label maintains temporal truth without forcing reviewers to watch dead air."
           },
           {
-            question: "When should I record DevTools alongside the UI?",
+            question: "When should the DevTools console or network waterfall be included in an edited recording?",
             answer:
-              "Whenever the cause isn’t purely visualfailed requests, console errors, CSS overrides, cache headers, or security/CSP issues."
+              "Whenever the defect produces an invisible failure mode, such as an unhandled promise rejection, a blocked network call, a silent 500 status code, or an overridden CSS class. If the failure is purely visual, DevTools can remain closed."
           },
           {
-            question: "What if I missed the transient moment (e.g., a toast)?",
+            question: "What remediation exists when a transient glitch is missed during a recording pass?",
             answer:
-              "Add a pre-roll buffer (start recording 2–3 s before the action) and ensure input overlays are on so the trigger is evident."
+              "Configure a 3-second pre-roll buffer in the capture software and rehearse the navigation path once before recording. If the issue is intermittent, keep the recorder running in the background across multiple passes and trim down to the failing iteration."
           },
           {
-            question: "How should I name and organize edited clips?",
+            question: "Why should screen recordings be saved as MP4 files rather than high-resolution GIFs?",
             answer:
-              "Use a descriptive, consistent pattern: App(Env-Flag):Module:UserOrDataID:_Step01[_Speed2x|_Before|_After].mp4 and keep clips under 30–45 s."
+              "GIF files lack temporal compression, causing severe file bloat on long recordings. They also use an indexed 256-color palette that dithers text and DevTools panels into illegibility. MP4 provides precise scrub control, smaller file sizes, and high fidelity."
           }
         ]}
       />

@@ -296,7 +296,7 @@ function SSHighlight() {
       <HeroTable
         heading="Red Boxes: Operational Do vs. Don't"
         headingLevel="h4"
-        colorClass="dont"
+        colorClass="red"
         id="table-red-boxes"
         headers={["Do ✅", "Don’t ❌"]}
         accessors={["do", "dont"]}
@@ -371,7 +371,7 @@ function SSHighlight() {
       <HeroTable
         heading="Blue Boxes: Operational Do vs. Don't"
         headingLevel="h4"
-        colorClass="dont"
+        colorClass="red"
         id="table-blue-boxes"
         headers={["Do ✅", "Don’t ❌"]}
         accessors={["do", "dont"]}
@@ -450,7 +450,7 @@ function SSHighlight() {
       <HeroTable
         heading="Red Arrows: Operational Do vs. Don't"
         headingLevel="h4"
-        colorClass="dont"
+        colorClass="red"
         id="table-red-arrows"
         headers={["Do ✅", "Don’t ❌"]}
         accessors={["do", "dont"]}
@@ -513,7 +513,7 @@ function SSHighlight() {
         <HeroTable
           heading="Green Markup: Operational Do vs. Don't"
           headingLevel="h4"
-          colorClass="dont"
+          colorClass="red"
           id="table-green-markup"
           headers={["Do ✅", "Don’t ❌"]}
           accessors={["do", "dont"]}

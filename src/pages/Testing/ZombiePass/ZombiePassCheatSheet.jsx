@@ -32,7 +32,7 @@ function ZombiePassCheatSheet() {
         <HeroTable
           heading="🔍 360° Forensic Audit: Do’s & Don’ts"
           id="cheatsheet-audit-dodont"
-          colorClass="dont"
+          colorClass="red"
           headers={["Do", "Don’t"]}
           accessors={["col1", "col2"]}
           rows={[

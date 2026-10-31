@@ -33,7 +33,7 @@ function ManufacturingHistoryCheatSheet() {
           heading="Creation vs. Reproduction: The Fundamental Mismatch"
           headingLevel="h3"
           id="cheatsheet-creation-reproduction"
-          colorClass="dont"
+          colorClass="red"
           headers={["Physical Manufacturing (Reproduction)", "Software Engineering (Invention)"]}
           rows={[
             [

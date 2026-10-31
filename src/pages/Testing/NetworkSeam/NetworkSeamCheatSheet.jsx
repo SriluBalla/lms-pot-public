@@ -31,7 +31,7 @@ function NetworkSeamCheatSheet() {
         <HeroTable
           heading="🔍 API & Network Auditing: Do’s & Don’ts"
           id="cheatsheet-network-dodont"
-          colorClass="dont"
+          colorClass="red"
           headers={["Do", "Don’t"]}
           accessors={["col1", "col2"]}
           rows={[

@@ -299,7 +299,7 @@ function IssueAssignStage() {
         headingLevel="h1"
         id="retest-report-brief"
         data-testid="retest-report-brief"
-        colorClass="best-practices"
+        colorClass="green"
       >
         <section
           aria-labelledby="retest-report-brief"

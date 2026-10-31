@@ -31,7 +31,7 @@ function DatabaseRealityCheatSheet() {
         <HeroTable
           heading="🔍 Database Auditing: Do’s & Don’ts"
           id="cheatsheet-db-dodont"
-          colorClass="dont"
+          colorClass="red"
           headers={["Do", "Don’t"]}
           accessors={["col1", "col2"]}
           rows={[

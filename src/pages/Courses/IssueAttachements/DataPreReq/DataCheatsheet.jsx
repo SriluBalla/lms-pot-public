@@ -35,7 +35,7 @@ function DataCheatsheet() {
         <HeroTable
           heading="✅ Test Data: Do’s & Don’ts"
           id="cheatsheet-testdata"
-          colorClass="dont"
+          colorClass="red"
           headers={["Do", "Don’t"]}
           accessors={["col1", "col2"]}
           rows={[
@@ -61,7 +61,7 @@ function DataCheatsheet() {
         <HeroTable
           heading="⚙️ Preconditions: Do’s & Don’ts"
           id="cheatsheet-prereq"
-          colorClass="dont"
+          colorClass="red"
           headers={["Do", "Don’t"]}
           accessors={["col1", "col2"]}
           rows={[

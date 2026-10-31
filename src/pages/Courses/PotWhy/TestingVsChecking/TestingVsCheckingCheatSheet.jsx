@@ -76,7 +76,7 @@ function TestingVsCheckingCheatSheet() {
           heading="The Reality Breakdown: Paper Check vs. Integrated Runtime Breakdown"
           headingLevel="h3"
           id="cheatsheet-four-reality-gaps"
-          colorClass="dont"
+          colorClass="red"
           headers={[
             "Operational Area",
             "Isolated Ticket Check (Pass)",

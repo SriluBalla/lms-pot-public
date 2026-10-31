@@ -32,7 +32,7 @@ function DataInIssue() {
       <HeroTable
         heading="Why Embedding Test Data Matters"
         id="embedding-test-data"
-        colorClass="best-practices"
+        colorClass="green"
         headers={["Role", "Benefit"]}
         accessors={["col1", "col2"]}
         rows={[

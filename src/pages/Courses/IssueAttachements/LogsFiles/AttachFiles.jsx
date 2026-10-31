@@ -99,7 +99,7 @@ function AttachFiles() {
       <CourseContent
         imageSrc={`images/lms/issue/fileslogs/E-Golden.png`}
         imageAlt="Golden rules for attaching evidence"
-        colorClass="best-practices"
+        colorClass="green"
         heading="Golden Rules to Capture Files and Logs"
         id="attach-golden-rules"
       >
@@ -132,7 +132,7 @@ function AttachFiles() {
       <HeroTable
         heading="How to Capture (Fast)"
         id="attach-how-to"
-        colorClass="check-list"
+        colorClass="green"
         headers={["Artifact", "How to Export", "Save As / Notes"]}
         accessors={["a", "b", "c"]}
         rows={[
@@ -273,7 +273,7 @@ function AttachFiles() {
       <HeroTable
         heading="Attachment Quality Checklist"
         id="attach-quality"
-        colorClass="best-practices"
+        colorClass="green"
         headers={["Check", "What to Do", "Example"]}
         accessors={["col1", "col2", "col3"]}
         rows={[

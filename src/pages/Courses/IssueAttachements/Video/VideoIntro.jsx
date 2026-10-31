@@ -1,377 +1,347 @@
 import Callout from "@/components/Course/Callout";
 import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/Table";
+import Heading from "@/components/Course/Heading";
+import Table from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
 
 function VideoIntro() {
   return (
     <>
-      {/* Intro */}
+      {/* 1. Module Anchor Heading */}
+      <Heading
+        id="videos-intro-heading"
+        heading="Video Evidence in Technical Defect Reporting"
+        headingLevel="h2"
+      />
+
+      {/* 2. Narrative Anchor with Visual Asset */}
       <CourseContent
-        imageSrc={`images/lms/issue/video/ScreenRecord.png`}
-        imageAlt="Screen recording moments for intermittent and animated issues"
-        heading="Videos as Evidence"
-        headingLevel="h1"
-        id="videos-intro"
+        imageSrc="images/lms/issue/video/ScreenRecord.png"
+        imageAlt="Screen recording setup capturing runtime sequence and timing"
+        imagePosition="right"
+        colorClass="lite-blue-r"
+        heading="The Forensic Role of Motion Evidence"
+        headingLevel="h3"
+        id="videos-intro-overview"
       >
-        <section aria-labelledby="videos-intro">
+        <section aria-labelledby="videos-intro-overview">
           <p>
-            <strong>Videos</strong> are the most effective form of evidence when
-            issues involve motion, timing, or complex interactions. Where
-            screenshots provide a static snapshot, a recording captures
-            transitions, sequences, and delays that text or stills can’t fully
-            express.
+            Video recordings represent the definitive empirical record when software defects involve
+            temporal dynamics, state transitions, or race conditions. Where static screenshots provide
+            an isolated state snapshot, motion captures preserve the end-to-end operational sequence:
+            <em> baseline state &rarr; triggering action &rarr; systemic failure</em>.
           </p>
+
           <p>
-            Used properly, videos <strong>bridge the gap</strong> between
-            reporter and reviewer: they let teams{" "}
-            <strong>see the issue unfold in real time</strong>
-            without interpretation or guesswork. Always keep{" "}
-            <strong>URL + tab title</strong>, environment/flag, andwhen timing
-            matters<strong>UI timestamp + OS clock/time zone</strong> in frame.
+            System recordings eliminate speculation between engineering and triage teams by exposing the
+            defect in runtime context. An evidentiary recording must maintain all environmental anchors
+            within the frame, including the full browser URL, tab title, build hash, active feature flags,
+            and the system clock.
           </p>
+
+          <Callout type="tip">
+            <strong>The 30-Second Standard:</strong> Recordings must remain concise and bounded. Each clip
+            targets a single interaction flow under 30 seconds, documenting the exact causal chain without
+            superfluous navigation or unindexed runtime dead air.
+          </Callout>
         </section>
       </CourseContent>
 
-      {/* When to Record */}
+      {/* 3. Operational Scenarios */}
       <CourseContent
         colorClass="course-color"
-        heading="When to Record"
+        heading="Operational Scenarios Requiring Motion Capture"
+        headingLevel="h3"
         id="when-record"
       >
         <section aria-labelledby="when-record">
           <p>
-            Record a video when the defect cannot be fully understood from a
-            single screenshot. Common scenarios include:
+            Screen recordings are required whenever static screenshots fail to establish deterministic causality:
           </p>
           <ul>
             <li>
-              <strong>Ephemeral messages (toasts/alerts):</strong> appear and
-              disappear quickly; screenshots miss timing and placement.
+              <strong>Ephemeral UI Feedback:</strong> Alerts, status pills, and toasts that auto-dismiss
+              within seconds and risk being missed or cropped in stills.
             </li>
             <li>
-              <strong>Animated or dynamic issues:</strong> dropdowns that
-              freeze, loaders that loop, transitions that fail halfway.
+              <strong>Dynamic Transition Stalls:</strong> Modals that freeze mid-fade, CSS animations that
+              stutter, and skeleton loaders that persist over hydrated data.
             </li>
             <li>
-              <strong>Multi-step workflows:</strong> checkout processes,
-              multi-form submissions, login/MFA flows where sequence matters.
+              <strong>Multi-Step Transaction Flows:</strong> Checkout funnels, multi-factor authentication
+              handshakes, and registration wizards where step sequence dictates system state.
             </li>
             <li>
-              <strong>Intermittent or timing-dependent problems:</strong> race
-              conditions, delays, or brief error states.
+              <strong>Intermittent &amp; Timing-Dependent Failures:</strong> Race conditions, delayed asynchronous
+              responses, and session timeout boundaries.
             </li>
             <li>
-              <strong>Transient UI elements:</strong> tooltips, popovers, or
-              menus that appear only during hover/focus.
+              <strong>Transient Interaction Layers:</strong> Hover dropdowns, contextual popovers, and tooltips
+              that unmount immediately when cursor focus leaves the element.
             </li>
             <li>
-              <strong>Gesture/focus flows:</strong> touch targets, keyboard tab
-              order, or screen-reader narration timing.
+              <strong>Accessibility &amp; Focus Traversal:</strong> Keyboard tab order traps, screen-reader
+              speech synthesis timing, and high-contrast toggle rendering.
             </li>
             <li>
-              <strong>Cross-system behavior:</strong> browser ↔ emulator ↔ API
-              console interactions that need to be seen together.
+              <strong>Cross-System Synchronization:</strong> Split-screen captures correlating browser actions
+              against mobile emulators, terminal tails, or API network consoles.
             </li>
           </ul>
 
-          <Callout type="note" title="Quick rule of thumb">
-            If timing, sequence, or motion mattersrecord a video.
+          <Callout type="warning">
+            Audio must remain muted by default to eliminate background noise and reduce file size. Audio is
+            retained exclusively when the defect relates directly to sound, such as screen reader narration,
+            alert chimes, or audio-visual synchronization failures.
           </Callout>
-
-          <Callout
-            type="tip"
-            title="Pro Tips"
-            compact
-            listItems={[
-              "🎯 Keep clips under 30sone flow, one point.",
-              "🧭 Keep URL/env visible; add UI time + OS clock if timing matters.",
-              "🖱️ Turn on cursor/touch and keystroke overlays to show intent.",
-              "🔈 Mute audio unless the sound is the bug (SR narration, alerts).",
-              "🔗 Link the clip near the exact ticket step it demonstrates.",
-            ]}
-          />
         </section>
       </CourseContent>
 
-      {/* Best Practices */}
+      {/* 4. Best Practices */}
       <CourseContent
-        colorClass="best-practices"
-        heading="Best Practices for Video Evidence"
-        headingLevel="h2"
+        colorClass="green"
+        heading="Best Practices for Motion Evidence Capture"
+        headingLevel="h3"
         id="video-best-practices"
       >
         <section aria-labelledby="video-best-practices">
           <ul>
             <li>
-              <strong>Short & sharp:</strong> capture{" "}
-              <strong>trigger → result → aftermath</strong>.
+              <strong>Pre-Roll &amp; Post-Roll Buffers:</strong> Initiate recording 2–3 seconds prior to the
+              initiating user event and conclude 2–3 seconds after the defect settles to document full state
+              propagation.
             </li>
             <li>
-              <strong>Lock parity:</strong> same dataset, viewport/zoom, and
-              state across retries or A/B variants.
+              <strong>State &amp; Viewport Parity:</strong> Maintain identical screen resolutions, device pixel
+              ratios, and seed datasets when recording comparative passes or A/B variants.
             </li>
             <li>
-              <strong>Show input:</strong> enable cursor highlights, click
-              ripples, touch indicators, and (where available) keystroke
-              overlays.
+              <strong>Deterministic Input Visualization:</strong> Enable visible cursor ripple highlights, touch
+              target dots, and keystroke overlays to confirm exact input registration.
             </li>
             <li>
-              <strong>DevTools when cause isn’t visual:</strong> Console errors;
-              Network status/payload/IDs; CSS Rules/Computed; headers/ETag;
-              Security/CSP.
+              <strong>Synchronous DevTools Pairing:</strong> Dock DevTools beside the interface whenever the
+              root cause is non-visual, showing the Console, Network payload waterfall, or CSS Styles pane.
             </li>
             <li>
-              <strong>Privacy first:</strong> staging account; redact
-              PII/tokens; enable Do Not Disturb to avoid pop-ups.
+              <strong>PII &amp; Credential Scrubbing:</strong> Redact authentication tokens, customer personal
+              identifiable information (PII), and internal cluster hostnames prior to submission.
             </li>
             <li>
-              <strong>Pair with a still:</strong> attach one annotated frame so
-              reviewers can scan quickly in the ticket.
+              <strong>Thumbnail Framing:</strong> Pair every video clip with one uncropped, annotated still frame
+              in the defect ticket to facilitate rapid visual triage without requiring full playback.
             </li>
           </ul>
-
-          <Callout type="warning" title="Don’t crop anchors" compact>
-            If secrets appear, <strong>redact</strong> themdon’t crop away the
-            URL/env/clock you need to prove context.
-          </Callout>
         </section>
       </CourseContent>
 
-      {/* Recording Settings  Quick Guide */}
-      <HeroTable
-        heading="Recording Settings  Quick Guide"
+      {/* 5. Recommended Settings Table */}
+      <Table
+        heading="Technical Specifications for Video Capture"
         id="video-settings"
-        colorClass="check-list"
-        headers={["Setting", "Recommended", "Why / Notes"]}
-        accessors={["p", "r", "n"]}
+        colorClass="green"
+        headers={["Parameter", "Standard Specification", "Forensic Rationale"]}
+        accessors={["parameter", "specification", "rationale"]}
         rows={[
           {
-            p: "Duration",
-            r: "< 30s (one flow)",
-            n: "Faster to review, share, and embed in tickets",
+            parameter: "Duration",
+            specification: "< 30s per clip",
+            rationale: "Ensures immediate triage scanning, eliminates irrelevant navigation, and minimizes storage bloat.",
           },
           {
-            p: "Resolution",
-            r: "1280×720 or 1920×1080",
-            n: "Text legible; file size reasonable",
+            parameter: "Resolution",
+            specification: "1920×1080 (1080p) or 1280×720 (720p)",
+            rationale: "Guarantees full legibility of code lines, DevTools headers, and UI text without pixelation.",
           },
           {
-            p: "Frame rate",
-            r: "30 fps (60 for jank/animation)",
-            n: "Captures stutter and timing accurately",
+            parameter: "Frame Rate",
+            specification: "30 fps (60 fps for animations/jank)",
+            rationale: "Prevents sub-second frame drops and UI flutter from disappearing during playback.",
           },
           {
-            p: "Cursor/Touch",
-            r: "On (click ripple/touch dots)",
-            n: "Shows user intent and focus",
+            parameter: "Input Cues",
+            specification: "Active (Click ripples, touch circles)",
+            rationale: "Provides deterministic proof of user input timing relative to application responsiveness.",
           },
           {
-            p: "Keystrokes",
-            r: "On (if available)",
-            n: "Proves input (e.g., Tab order, shortcuts)",
+            parameter: "Keystrokes",
+            specification: "Active for keyboard navigation",
+            rationale: "Verifies tab order traversal, keyboard accessibility, and shortcut event dispatching.",
           },
           {
-            p: "Audio",
-            r: "Off (unless needed)",
-            n: "Use for SR narration, audio cues, or AV sync bugs",
+            parameter: "Audio Track",
+            specification: "Muted by default",
+            rationale: "Eliminates ambient background noise; enabled only for screen reader or auditory feedback testing.",
           },
           {
-            p: "Format",
-            r: "MP4 (H.264); alt WebM",
-            n: "Broad compatibility across tools",
+            parameter: "Container & Codec",
+            specification: "MP4 (H.264)",
+            rationale: "Ensures universal cross-platform playback across ticket trackers, browsers, and mobile devices.",
           },
           {
-            p: "DevTools",
-            r: "Open when cause isn’t visual",
-            n: "Console/Network/CSS/Headers/ETag/Security",
+            parameter: "DevTools Docking",
+            specification: "Side-by-side when non-visual",
+            rationale: "Correlates UI failure moments with network HTTP status codes, console errors, or DOM mutations.",
           },
           {
-            p: "Time anchors",
-            r: "UI time + OS clock/time zone",
-            n: "Correlates with logs/cron/TTL",
+            parameter: "Environmental Anchors",
+            specification: "Full URL, tab title, OS clock",
+            rationale: "Enables backend engineers to cross-reference timestamps with microservice trace logs and cron tasks.",
           },
         ]}
       />
 
-      {/* Illustrative Example (kept from original) */}
-      <CourseContent
-        imageSrc={`images/lms/issue/video/V-Time.png`}
-        imageAlt="Recording shows exact sequence and timing of user actions"
-        colorClass="examples"
-        heading="Illustrative Example"
-        headingLevel="h2"
-        id="video-example"
-      >
-        <section aria-labelledby="video-example">
-          <p>
-            Suppose an animation freezes halfway through a page transition. A
-            screenshot won’t show the sequence, but a <strong>video</strong>:
-          </p>
-          <ul>
-            <li>captures the moment the animation begins,</li>
-            <li>shows exactly where it fails,</li>
-            <li>
-              and provides the <strong>timing context</strong> (e.g., how long
-              it stalled).
-            </li>
-          </ul>
-          <p>
-            The reviewer now knows not just <strong>what</strong> failed, but{" "}
-            <strong>when</strong>, <strong>how often</strong>, and
-            <strong> under what sequence</strong> of actions.
-          </p>
-        </section>
-      </CourseContent>
-
-      {/* Examples (mini case studies) */}
+      {/* 6. Concrete Forensic Case Studies */}
       <CourseContent
         colorClass="examples"
-        heading="Examples for Video Evidence"
+        heading="Forensic Realities: Video Evidence Diagnosed"
         headingLevel="h3"
         id="video-examples"
-        imageSrc={`images/lms/issue/video/V-Example.png`}
-        imageAlt="Video examples: toasts, animations, intermittent bugs"
+        imageSrc="images/lms/issue/video/V-Example.png"
+        imageAlt="Forensic screen recording case study breakdown"
       >
         <section aria-labelledby="video-examples">
           <article>
-            <h4>1) Toast disappears &lt;2s after Save</h4>
+            <h4>1. Transient Toast Dismissal (Under-Threshold Display Time)</h4>
             <p>
-              <strong>Capture:</strong> click Save → toast appears → toast
-              fades, with URL and header visible. <strong>Outcome:</strong>{" "}
-              Verified copy/placement; fixed delayed badge update due to race
-              condition.
+              <strong>Observable Symptom:</strong> A validation error flashes briefly upon form submission
+              and disappears before the text can be deciphered.
+              <br />
+              <strong>Forensic Evidence:</strong> A 5-second 60 fps MP4 clip capturing the submit click,
+              notification paint, and fade-out with the system clock visible. Frame scrubbing reveals the toast
+              dismissed in 650ms, violating accessibility guidelines.
+              <br />
+              <strong>Remediation:</strong> Adjusted notification duration logic to enforce a minimum 4000ms
+              display window.
             </p>
           </article>
+
           <article>
-            <h4>2) Dropdown transition missing in Safari</h4>
+            <h4>2. CSS Transition Property Mismatch Across Rendering Engines</h4>
             <p>
-              <strong>Capture:</strong> 60fps clip + DevTools Styles (transition
-              tokens), same viewport across browsers. <strong>Outcome:</strong>{" "}
-              Added missing token in Safari-specific stylesheet; validated
-              cross-engine.
+              <strong>Observable Symptom:</strong> Navigation menu snaps open instantly in Safari while sliding
+              smoothly in Chromium.
+              <br />
+              <strong>Forensic Evidence:</strong> A 60 fps comparative recording with DevTools Styles open,
+              showing that an un-prefixed transition property was dropped by the WebKit CSS parser.
+              <br />
+              <strong>Remediation:</strong> Normalized CSS build tokens to bundle vendor-neutral transform
+              rules across target browsers.
             </p>
           </article>
+
           <article>
-            <h4>3) Responsive overlap at 414px</h4>
+            <h4>3. Breakpoint Grid Collapse on Viewport Resize</h4>
             <p>
-              <strong>Capture:</strong> Clip toggling 390 ↔ 414 ↔ 430 px in
-              DevTools; labels failing breakpoint. <strong>Outcome:</strong>{" "}
-              Adjusted grid gap tokens; added visual regression at 414px.
+              <strong>Observable Symptom:</strong> Product listing grid cards overlap and truncate text at
+              specific tablet dimensions.
+              <br />
+              <strong>Forensic Evidence:</strong> A screen recording displaying DevTools responsive rulers
+              resizing between 760px and 780px, proving that flex items collapsed at precisely 768px due to a
+              conflicting media query.
+              <br />
+              <strong>Remediation:</strong> Corrected the breakpoint media query ceiling from <code>max-width: 768px</code>
+              to <code>max-width: 767px</code>.
             </p>
           </article>
         </section>
       </CourseContent>
 
-      {/* Drawbacks */}
+      {/* 7. Common Anti-Patterns & Pitfalls */}
       <CourseContent
         colorClass="drawback"
-        heading="Drawbacks for Video Evidence"
+        heading="Common Video Evidence Anti-Patterns"
         headingLevel="h4"
         id="video-drawbacks"
       >
         <section aria-labelledby="video-drawbacks">
           <ul>
             <li>
-              <strong>Too long:</strong> reviewers miss the signalkeep it under
-              30s per point.
+              <strong>Unbounded Recording Runtime:</strong> Submitting 5-minute unedited video sessions buries
+              the defect signal and wastes review time.
             </li>
             <li>
-              <strong>Missing anchors:</strong> cropping out URL/env/time kills
-              reproducibility.
+              <strong>Cropping Out Chrome &amp; Anchors:</strong> Localized zooming that cuts out the address
+              bar, branch indicators, and system clock breaks auditability and prevents backend log tracing.
             </li>
             <li>
-              <strong>Low legibility:</strong> tiny UI at 4K or over-compressed
-              text becomes unreadable.
+              <strong>Aggressive Compression Artifacts:</strong> Encoding at excessively low bitrates renders
+              small text, network response statuses, and stack traces unreadable.
             </li>
             <li>
-              <strong>No input visualization:</strong> without
-              cursor/touch/keystrokes, intent is unclear.
+              <strong>Missing Input Feedback:</strong> Omitting cursor clicks and touch targets leaves reviewers
+              uncertain about the precise action that provoked the failure.
             </li>
             <li>
-              <strong>Cache/extension noise:</strong> stale assets or extensions
-              fabricate issuesnormalize or disclose them.
+              <strong>Neglecting Background Noise &amp; Parity:</strong> Testing with stale cache, non-standard
+              browser extensions, or differing viewport zoom factors introduces false diffs.
             </li>
             <li>
-              <strong>PII leaks:</strong> notifications/pop-ups expose datause
-              DND and redact overlays.
-            </li>
-            <li>
-              <strong>One-off flukes:</strong> intermittent failures need 2–3
-              short runs to show pattern.
+              <strong>Single-Attempt Intermittent Reporting:</strong> Documenting an intermittent defect with
+              only one run; timing issues require comparative failing and passing passes.
             </li>
           </ul>
         </section>
       </CourseContent>
 
-      {/* Quick Capture Checklist */}
+      {/* 8. Execution Verification Checklist */}
       <CourseContent
-        colorClass="check-list"
-        heading="Quick Capture Checklist for Video Evidence"
+        colorClass="green"
+        heading="Checklist for Verifying Motion Evidence"
         headingLevel="h4"
         id="video-checklist"
       >
         <section aria-labelledby="video-checklist">
           <ul>
-            <li>&lt; 30s, 30 fps (60 for jank), 720p/1080p.</li>
-            <li>
-              URL + tab title + env/flag visible; add UI time + OS clock if
-              timing matters.
-            </li>
-            <li>Cursor/touch and keystroke overlays on.</li>
-            <li>Same dataset/viewport/steps across retries or variants.</li>
-            <li>
-              Open DevTools when cause isn’t visual
-              (Console/Network/CSS/Headers/ETag/Security).
-            </li>
-            <li>
-              Mute audio unless it’s the bug; pair clip with one annotated
-              still.
-            </li>
-            <li>
-              Redact PII/tokens; DND on; descriptive filename + step/variant
-              suffixes.
-            </li>
+            <li>Clip length restricted to under 30 seconds for a single interaction path.</li>
+            <li>Target frame rate configured (30 fps standard, 60 fps for animations or jank).</li>
+            <li>Resolution set to 1080p or 720p to guarantee text and locator legibility.</li>
+            <li>Environmental anchors (URL, tab title, build tag, system clock) fully visible.</li>
+            <li>Cursor ripple and touch interaction overlays active.</li>
+            <li>DevTools docked alongside the UI for API, console, or style defects.</li>
+            <li>Audio track muted unless sound is an explicit element of the defect.</li>
+            <li>PII, tokens, and OS notifications suppressed or redacted.</li>
+            <li>Canonical filename pattern applied: <code>App_Module_Feature_Symptom_StepNN.mp4</code>.</li>
           </ul>
         </section>
       </CourseContent>
 
-      {/* Q&A */}
+      {/* 9. Inquisitive Seeker-to-Expert Dialogue */}
       <PrsnUttar
         id="qa-video-evidence"
-        heading="Video Evidence"
+        heading="Video Evidence Standards"
         qaPairs={[
           {
-            question: "When do I choose video over screenshots?",
+            question: "When should a practitioner record video instead of taking a screenshot?",
             answer:
-              "When timing, motion, or transience is central: toasts, animations, intermittent issues, performance stutter, or gesture flows.",
+              "Video is required whenever defect verification depends on motion, sequence, or time. Common examples include auto-dismissing toast notifications, CSS animation drops, asynchronous race conditions, and keyboard focus traversal."
           },
           {
-            question: "How short is short enough?",
+            question: "Why must screen recordings remain under 30 seconds?",
             answer:
-              "Under 30 seconds per point. If you need multiple angles, record multiple concise clips and label them clearly.",
+              "Long recordings obscure the failure point, burden ticketing infrastructure, and slow triage. A focused 30-second clip captures the essential pre-roll, the triggering event, and the resulting state without dead time."
           },
           {
-            question: "What proves user intent in the clip?",
+            question: "How does input visualization protect the evidentiary value of a clip?",
             answer:
-              "Cursor highlights, click ripples, keystroke overlays, and touch indicators on mobile. They remove ambiguity.",
+              "Enabling cursor click ripples, touch targets, and keystroke indicators provides definitive proof of user intent. It demonstrates the precise frame an interaction occurred, ruling out passive or automated UI interference."
           },
           {
-            question: "Should I include audio?",
+            question: "Under what circumstances should audio recording be enabled?",
             answer:
-              "Only when the sound is the bug (screen reader narration, alert tone, AV sync). Otherwise keep it mute to cut noise and size.",
+              "Audio must be muted unless the sound constitutes the defect itself. Legitimate use cases include verifying screen reader accessibility narration, checking audible system alerts, or auditing audio-video synchronization."
           },
           {
-            question: "How do I keep videos reproducible?",
+            question: "Why should an annotated screenshot still be provided when attaching a video?",
             answer:
-              "Lock dataset/viewport/zoom, show URL/env/flag, include timestamps for time-sensitive flows, and normalize cache/extensions.",
+              "An annotated screenshot acts as an immediate visual index. Engineers and product managers can review the problem in thumbnail view during triage meetings without scrubbing through video timelines."
           },
           {
-            question: "Do I still need a screenshot?",
+            question: "How should intermittent defects be documented through video?",
             answer:
-              "Yesattach one annotated still that shows anchors and highlights the key frame for quick scanning in the ticket.",
-          },
+              "Intermittent defects require comparative evidence: capture one short clip showing the failure alongside another clip showing the successful run under identical parameters, documenting the observed reproduction frequency."
+          }
         ]}
       />
     </>

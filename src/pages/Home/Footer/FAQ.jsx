@@ -113,7 +113,7 @@ function FAQ() {
               id="academy-principles-faq"
               heading="Methodological & Framework Inquiries"
               headingLevel="h2"
-              colorClass="best-practices"
+              colorClass="green"
               qaPairs={academyFaq}
             />
           </section>

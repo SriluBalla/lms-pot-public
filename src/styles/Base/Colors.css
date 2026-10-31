@@ -32,11 +32,6 @@
   padding: 1rem;
 }
 
-.best-practices {
-  background-color: #ecfdf5;
-  border-left: 4px solid #059669;
-}
-
 .check-case {
   background-color: #ecfdf5;
   border: 3px solid #10b981;
@@ -58,12 +53,6 @@
 .course-color {
   background-color: var(--brand-blue-surface, #add7de);
   border-left: 4px solid var(--brand-blue, #4fc4eb);
-}
-
-.dont,
-.drawback {
-  background-color: #fff1f2;
-  border-left: 4px solid #e11d48;
 }
 
 .examples {
@@ -159,6 +148,7 @@
   padding: 1rem;
 }
 
+
 .green {
   background-color: #ecfdf5;
   border-left: 4px solid #05750c;
@@ -217,13 +207,13 @@
 }
 
 .red {
-  background-color: #fef2f2;
-  border-left: 4px solid #ef4444;
+  background-color: #fff1f2;
+  border-left: 4px solid #e11d48;
 }
 
 .red-r {
-  background-color: #fef2f2;
-  border-right: 4px solid #ef4444;
+  background-color: #fff1f2;
+  border-right: 4px solid #e11d48;
 }
 
 .side-lite-blue-r {

@@ -264,7 +264,7 @@ function SSAdv1CheatSheet() {
 
         {/* 6. Execution Verification Checklist */}
         <CourseContent
-          colorClass="check-list"
+          colorClass="green"
           heading="✅ Verification Checklist (Before Attaching Evidence)"
           headingLevel="h2"
           id="ss-adv1-checklist"

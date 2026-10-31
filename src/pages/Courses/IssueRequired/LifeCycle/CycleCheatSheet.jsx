@@ -61,7 +61,7 @@ function IssueLifeCycleCheatSheet() {
           heading="Core Life Cycle Stages"
           id="ilc-core-stages"
           data-testid="ilc-core-stages"
-          colorClass="check-list"
+          colorClass="green"
           headers={["Status", "Description", "Key Actions"]}
           accessors={["status", "desc", "actions"]}
           rows={[
@@ -162,7 +162,7 @@ function IssueLifeCycleCheatSheet() {
           heading="Evidence & Exit Criteria (by Stage)"
           id="ilc-evidence-exit"
           data-testid="ilc-evidence-exit"
-          colorClass="best-practices"
+          colorClass="green"
           headers={["Stage", "Required Evidence", "Exit Criteria"]}
           accessors={["stage", "evidence", "exit"]}
           rows={[
