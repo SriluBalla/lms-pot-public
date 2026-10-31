@@ -25,11 +25,11 @@ const SSAdv1CheatSheet = lazy(() => import("./SSAdv1CheatSheet"))
 // Optional: grouped exports for sectioned rendering or a sidebar TOC
 export const SSAdv1AllFiles = [
 
-  wrap(SSAdvancedIntro), // Done
-  wrap(SSWorkflows), // Done
-  wrap(SSPage), // Done
-  wrap(SSMultiApp), // Done
-  wrap(UiUxDiscrepancies), // Done  
+  wrap(SSAdvancedIntro), 
+  wrap(SSWorkflows), 
+  wrap(SSPage), 
+  wrap(SSMultiApp), 
+  wrap(UiUxDiscrepancies), 
   wrap(ErrorMessages),
   wrap(SSBest),
   wrap(SSAdv1CheatSheet),

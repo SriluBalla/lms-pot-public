@@ -10,426 +10,347 @@ function SSAdv1CheatSheet() {
   return (
     <>
       <PrintButton
-        target="#cheat-screenshots-advanced"
-        label="🖨 Print Advanced Screenshots Checklist"
+        target="#cheat-screenshots-advanced-1"
+        label="🖨 Print Advanced Screenshots (Part 1) Reference"
       />
 
-      <article className="pcs-content" id="cheat-screenshots-advanced">
-        {/* Title */}
+      <article className="pcs-content" id="cheat-screenshots-advanced-1">
+        {/* Module Title */}
         <CourseContent
-          heading="📸 Advanced Screenshots Cheat Sheet"
+          heading="📸 Advanced Screenshots Reference: Workflows & Interface State"
           headingLevel="h1"
           colorClass="white"
-          id="ss-adv-title"
+          id="ss-adv1-title"
         >
           <p>
-            A one-page reference for{" "}
-            <strong>complex, multi-step, multi-system</strong> evidence:
-            DevTools side-by-side, accessibility modes, workflow collages, data
-            persistence, multi-browser/device diffs, time-sensitive captures,
-            caching/version-drift, localization, UI/UX deltas, and error
-            messaging. Optimize for <strong>reproducibility</strong>,{" "}
-            <strong>traceability</strong>, and <strong>speed-to-fix</strong>.
+            An operational reference for capturing{" "}
+            <strong>complex, multi-screen, and multi-system</strong> visual
+            evidence: single-page route identity, multi-page user journeys,
+            cross-application admin-to-portal chains, design token UI/UX
+            discrepancies, and ephemeral error messaging. Optimized for{" "}
+            <strong>reproducibility</strong>, <strong>spatial context</strong>,
+            and <strong>rapid defect isolation</strong>.
           </p>
         </CourseContent>
 
-        {/* 1. When Advanced Screenshots Are Essential */}
+        {/* 1. Core Capture Domains */}
         <HeroTable
-          heading="1️⃣ When Advanced Screenshots Are Essential"
-          id="ss-adv-when"
+          heading="1️⃣ Capture Domains (Part 1 Scope)"
+          id="ss-adv1-domains"
           colorClass="course-color"
-          headers={["Advanced Scenario", "What to Capture (at a glance)"]}
-          accessors={["col1", "col2"]}
+          headers={["Forensic Scenario", "What to Capture (at a glance)"]}
+          accessors={["scenario", "evidence"]}
           rows={[
             {
-              col1: "🛠 Side-by-Side DevTools",
-              col2: "UI + Console/Network/CSS; highlight errors, failed requests, specificity overrides.",
+              scenario: "📄 Single-Page Isolation",
+              evidence:
+                "Complete page canvas with URL address bar and tab title visible; paired cropped inset focusing on the defect area.",
             },
             {
-              col1: "♿ Accessibility Mode",
-              col2: "Screen reader output, focus order, forced-colors/high-contrast; normal vs a11y side-by-side (cite WCAG).",
+              scenario: "📑 Multi-Page Progression",
+              evidence:
+                "Sequential composite (1 → 2 → 3) maintaining consistent zoom and aligned headers/totals rows across route transitions.",
             },
             {
-              col1: "🧱 Multi-App Workflow",
-              col2: "Admin → DB/Logs → Front-End collage or sequence; arrows show dependencies and breakpoints.",
+              scenario: "🧭 End-to-End Workflow Collage",
+              evidence:
+                "Multi-step journey (≤4 screens) showing state progression, shared entity IDs, and directional cause-and-effect vectors.",
             },
             {
-              col1: "🔁 Data Persistence / Session / Tokens",
-              col2: "Before → Action → After; network payloads, DB before/after, cookie/session expiry, request IDs.",
+              scenario: "🧱 Multi-App Integration Chain",
+              evidence:
+                "Canonical chain: Admin Configuration → Integration/Sync Job → Front-End Portal UI; highlights cross-tier data drops.",
             },
             {
-              col1: "🌐 Multi-Browser / Device Matrix",
-              col2: "Same state across Chrome/Firefox/Safari + iOS/Android; identical viewport/zoom; browser headers/versions visible.",
+              scenario: "🎨 UI/UX Token & Layout Deltas",
+              evidence:
+                "Live build contrasted against design spec or design tokens; explicit pixel calipers for spacing, padding, typography, and color values.",
             },
             {
-              col1: "📱 Responsive Breakpoints",
-              col2: "Mobile/Tablet/Desktop triad; failing widths (e.g., 375/414/768); show orientation.",
-            },
-            {
-              col1: "🕒 Time-Sensitive / Cron / TTL",
-              col2: "UI timestamp + OS clock (+ server if applicable); capture pre/during/post job or expiry.",
-            },
-            {
-              col1: "🧩 Feature Flags / A/B Variants",
-              col2: "Env + flag ID/variant; A vs B side-by-side; request headers carrying experiment bucketing.",
-            },
-            {
-              col1: "🧮 Caching / Version Drift",
-              col2: "Disable-cache vs cached; hard reload; resource versions/ETags; stale vs fresh UI diff.",
-            },
-            {
-              col1: "🚦 Permissions / Roles",
-              col2: "Role banner, restricted control states, API 401/403; redact sensitive claims.",
-            },
-            {
-              col1: "🎨 UI/UX Deltas vs Mock",
-              col2: "Build vs mock/tokens; numeric deltas for type/spacing/colors; overlays or side-by-sides.",
-            },
-            {
-              col1: "🌍 Localization / RTL",
-              col2: "Source vs target locale; locale tag; formats (date/currency); RTL mirroring; translation keys/IDs.",
-            },
-            {
-              col1: "❗ Error Messages (UI)",
-              col2: "Trigger + exact text + placement (toast/inline/banner/modal) + surrounding UI; IDs/timestamps if shown.",
+              scenario: "❗ Error Messages & Ephemeral Dialogs",
+              evidence:
+                "Trigger action, exact verbatim text, visual placement (inline, banner, modal, toast), and nearby contextual field anchors.",
             },
           ]}
         />
 
-        {/* 2. Capture Patterns (Choose the Right Pattern) */}
+        {/* 2. Capture Patterns & Composition Formats */}
         <HeroTable
           heading="2️⃣ Capture Patterns (Choose the Right Pattern)"
-          id="ss-adv-patterns"
+          id="ss-adv1-patterns"
           colorClass="course-color"
-          headers={["Pattern", "Use When", "Pro Tips"]}
-          accessors={["col1", "col2", "col3"]}
+          headers={["Pattern", "Use When", "Operational Rules"]}
+          accessors={["pattern", "useWhen", "rules"]}
           rows={[
             {
-              col1: "🧭 Workflow Collage (Annotated)",
-              col2: "Short flows (≤4 screens) where arrows/labels clarify relationships.",
-              col3: "Minimal annotations; consistent zoom; align Admin→DB→UI.",
+              pattern: "🧭 Workflow Collage (Annotated)",
+              useWhen:
+                "Short, linear multi-step journeys (≤4 screens) where state transitions require immediate visibility.",
+              rules:
+                "Maintain uniform zoom and color themes; use concise directional arrows; align identical entity IDs across panels.",
             },
             {
-              col1: "🔢 Sequential Screenshots",
-              col2: "Long/branching flows (≥5 screens) or cluttered collages.",
-              col3: "Number steps; include timestamps; preserve same dataset.",
+              pattern: "🔢 Numbered Sequential Stills",
+              useWhen:
+                "Journeys exceeding 4 screens, branching decision flows, or high-density forms.",
+              rules:
+                "Number each capture chronologically (Step 1, Step 2); retain address bar and active form controls in every frame.",
             },
             {
-              col1: "🛠 DevTools Side-by-Side",
-              col2: "Root cause needs Console/Network/CSS evidence.",
-              col3: "Expand request details; include status, payload, request/correlation ID.",
+              pattern: "🔗 Cross-App Integration Panel",
+              useWhen:
+                "Administrative setup directly determines customer portal permissions, pricing, or visibility.",
+              rules:
+                "Follow the canonical chain (Admin → Sync/Job → Portal); correlate identical record keys across both interfaces.",
             },
             {
-              col1: "🧪 Multi-Browser Grid",
-              col2: "Rendering or API diffs across browsers/devices.",
-              col3: "Lock scenario and viewport; label each tile clearly (e.g., Chrome 128, iOS 17.3).",
+              pattern: "📏 Build vs. Mock Spec Overlay",
+              useWhen:
+                "Container collisions, margin collapses, typography drift, or component size discrepancies.",
+              rules:
+                "Place live screen side-by-side with design spec; annotate numerical deltas in pixels (px) or spacing tokens (rem).",
             },
             {
-              col1: "🎨 Build vs Mock Overlay",
-              col2: "Pixel/spacing/typography/color disputes.",
-              col3: "Overlay or side-by-side; annotate numeric deltas (px, rem, hex).",
-            },
-            {
-              col1: "🌍 Source vs Locale Side-by-Side",
-              col2: "Translation/format/RTL issues.",
-              col3: "Show locale tag; call out formats; include translation key/ID.",
-            },
-            {
-              col1: "♿ Accessibility Dual View",
-              col2: "A11y-specific gaps.",
-              col3: "Normal vs accessibility mode; include screen reader output and focus order.",
-            },
-            {
-              col1: "📱 Breakpoint Matrix",
-              col2: "Responsive layout behavior.",
-              col3: "Triad of widths; same data; show orientation and failing breakpoint label.",
-            },
-            {
-              col1: "⏱ Time-Series",
-              col2: "Cron, TTL, token expiry, delayed jobs.",
-              col3: "Pre → During → Post; include OS clock + UI timestamp (+ server if relevant).",
-            },
-            {
-              col1: "🎥 Short Video (MP4)",
-              col2: "Intermittent, multi-step, or motion-dependent issues.",
-              col3: "Keep under 30s; call out timestamps; pair with one or two annotated stills.",
+              pattern: "⚠️ Anchored Error Capture",
+              useWhen:
+                "Form validation failures, modal error dialogs, or system alert banners.",
+              rules:
+                "Preserve surrounding input fields and form headers; never crop to an isolated floating error badge.",
             },
           ]}
         />
 
-        {/* 3. Evidence Enrichment (Add the Signals Devs Need) */}
+        {/* 3. Essential Forensic Signals */}
         <HeroTable
-          heading="3️⃣ Evidence Enrichment (Add the Signals Devs Need)"
-          id="ss-adv-enrichment"
+          heading="3️⃣ Environmental Context & Traceability Signals"
+          id="ss-adv1-signals"
           colorClass="course-color"
-          headers={["Signal", "Why It Helps", "Where It Lives"]}
-          accessors={["col1", "col2", "col3"]}
+          headers={["Diagnostic Signal", "Operational Value", "Location"]}
+          accessors={["signal", "value", "location"]}
           rows={[
             {
-              col1: "URL + Tab Title",
-              col2: "Locates exact route/version.",
-              col3: "Browser chrome / address bar.",
+              signal: "Address Bar URL & Query Params",
+              value:
+                "Eliminates ambiguity regarding route paths, deep links, and environment tier (DEV, QA, STAGING, PROD).",
+              location: "Browser chrome / address bar.",
             },
             {
-              col1: "Env / Feature Flag / Variant",
-              col2: "Explains conditional behavior.",
-              col3: "UI banner, headers, query params.",
+              signal: "Browser Tab Title",
+              value:
+                "Confirms document title and active workspace or multi-tab context.",
+              location: "Browser tab strip.",
             },
             {
-              col1: "Browser + Version",
-              col2: "Cross-browser specificity.",
-              col3: "Browser header/about dialog.",
+              signal: "Persistent Entity Identifiers",
+              value:
+                "Enables engineering to correlate records across admin views and user-facing screens (e.g., Order ID, SKU, User ID).",
+              location: "UI form headers, breadcrumbs, data tables.",
             },
             {
-              col1: "OS / Device Model (Mobile)",
-              col2: "Device-specific repro.",
-              col3: "Settings/About screen.",
+              signal: "Design Token / Computed Values",
+              value:
+                "Replaces subjective aesthetic opinion with verifiable numerical measurements.",
+              location: "Figma specs, CSS computed dimensions.",
             },
             {
-              col1: "Viewport / Breakpoint / Orientation",
-              col2: "Responsive root cause.",
-              col3: "DevTools rulers, device emulation, status bars.",
-            },
-            {
-              col1: "Timestamps (UI + OS + Server)",
-              col2: "Correlates with logs/jobs/TTL.",
-              col3: "UI clock, OS menubar/Taskbar, server response.",
-            },
-            {
-              col1: "Request/Correlation IDs",
-              col2: "Trace in logs/APM.",
-              col3: "Network panel, headers, response body.",
-            },
-            {
-              col1: "Payloads / Status Codes",
-              col2: "Explains success/failure.",
-              col3: "DevTools Network > Preview/Response.",
-            },
-            {
-              col1: "Cache/ETag/Version",
-              col2: "Explains stale UIs.",
-              col3: "Response headers; disable-cache toggle.",
-            },
-            {
-              col1: "Design Tokens / Spec Values",
-              col2: "Removes subjectivity.",
-              col3: "Figma/Zeplin/Design docs; DevTools computed styles.",
-            },
-            {
-              col1: "Screen Reader Output / Focus Order",
-              col2: "Makes a11y gaps testable.",
-              col3: "SR speech viewer; keyboard nav recording.",
-            },
-            {
-              col1: "Locale Tag / Keys / Formats",
-              col2: "Prevents translation/format guesswork.",
-              col3: "UI language picker; resource keys; Intl output.",
+              signal: "System Clock & Timestamps",
+              value:
+                "Correlates UI interactions with background synchronization schedules or batch jobs.",
+              location: "Application timestamp banner, OS taskbar.",
             },
           ]}
         />
 
-        <Callout type="danger" title="Protect Secrets">
-          Redact/blur{" "}
-          <strong>PII, tokens, JWTs, internal hostnames, card data</strong>.
-          Share only what’s essential to reproduce and diagnose.
+        <Callout type="danger" title="Redaction and Data Protection">
+          Redact Personally Identifiable Information (PII), customer credit
+          cards, session tokens, and internal hostnames prior to uploading.
+          Preserve data structure (field labels, table headers, primary key
+          prefixes) so engineers can reproduce the scenario deterministically.
         </Callout>
 
-        <Callout type="info" title="Ephemeral Messages">
-          Short-lived toasts/alerts are best captured as{" "}
-          <strong>video clips</strong>; see the <strong>Video</strong> section.
+        <Callout type="info" title="Ephemeral Message Handling">
+          For transient toasts that dismiss automatically in under 3 seconds,
+          capture the triggering action immediately or record a focused short
+          video clip to verify appearance and dismissal timing.
         </Callout>
 
-        {/* 4. Annotation Legend (keep consistent across the org) */}
+        {/* 4. Standardized Visual Markup Legend */}
         <HeroTable
-          heading="4️⃣ Annotation Legend (Consistent Across Tickets)"
-          id="ss-adv-legend"
+          heading="4️⃣ Standardized Visual Markup Legend"
+          id="ss-adv1-legend"
           colorClass="course-color"
-          headers={["Marking", "Meaning", "Use For"]}
-          accessors={["col1", "col2", "col3"]}
+          headers={["Visual Marking", "Semantic Meaning", "Operational Application"]}
+          accessors={["marking", "meaning", "application"]}
           rows={[
             {
-              col1: "🟥 Red Box",
-              col2: "Problem area",
-              col3: "Broken/incorrect state",
+              marking: "🟥 Red Box / Border",
+              meaning: "Defective Component / Error",
+              application:
+                "Surrounds failing form fields, misaligned containers, or error banners.",
             },
             {
-              col1: "🟦 Blue Box",
-              col2: "Reference/Context",
-              col3: "Correct value, env/flag, source/locale",
+              marking: "🟦 Blue Box / Border",
+              meaning: "Reference / Context Anchor",
+              application:
+                "Identifies route markers, valid admin settings, or reference tokens.",
             },
             {
-              col1: "🟩 Green Box",
-              col2: "Expected/Fixed",
-              col3: "Post-fix evidence",
+              marking: "🟩 Green Box / Border",
+              meaning: "Expected / Verified Baseline",
+              application:
+                "Highlights expected values or post-fix verification states.",
             },
             {
-              col1: "➡️ Red Arrow",
-              col2: "Cause → effect (fail)",
-              col3: "Trigger → defect",
+              marking: "➡️ Red Arrow",
+              meaning: "Defective Causal Flow",
+              application:
+                "Points from triggering action to resulting UI failure or collision.",
             },
             {
-              col1: "➡️ Green Arrow",
-              col2: "Cause → effect (ok)",
-              col3: "Trigger → correct outcome",
+              marking: "➡️ Blue / Gray Arrow",
+              meaning: "Journey Sequence",
+              application:
+                "Connects sequential steps across panels in a workflow collage.",
             },
             {
-              col1: "🔢 Step Labels",
-              col2: "Sequence clarity",
-              col3: "1, 2, 3… in sequential sets",
+              marking: "🔢 Step Number Badges",
+              meaning: "Chronological Order",
+              application:
+                "Enforces reproduction order (1, 2, 3) across multi-screen flows.",
             },
           ]}
         />
-        <Callout type="note" compact>
-          Use the same legend org-wide so reviewers don’t relearn conventions
-          per ticket.
-        </Callout>
 
-        {/* 5. File Naming for Advanced Evidence */}
+        {/* 5. Canonical Filename Pattern */}
         <CourseContent
           colorClass="course-color"
-          heading="5️⃣ File Naming (Advanced Evidence)"
+          heading="5️⃣ Canonical File Naming Standard"
           headingLevel="h2"
-          id="ss-adv-naming"
+          id="ss-adv1-naming"
         >
           <p>
-            Make filenames self-describing and traceable to runs/variants.
-            Include step numbers for sequences.
+            Filename metadata must communicate execution context, component
+            identity, and sequence when assets are downloaded locally or
+            reviewed outside the issue tracker.
           </p>
           <p>
             <strong>Pattern:</strong>{" "}
             <code>
-              App(Env-Flag/Variant):Browser/OS/Device:Module:UserOrDataID:IssueOrFlow:_Step01[_DevTools|_A|_B|_Pre|_Post].png
+              App_Area_ScreenOrObject_Symptom[_State|StepN].ext
             </code>
           </p>
           <ul>
             <li>
-              Append <code>_DevTools</code> for side-by-side captures;{" "}
-              <code>_A</code>/<code>_B</code> for variants.
+              <strong>Single Page Insets:</strong>{" "}
+              <code>Web_Checkout_CartSummary_DisabledSubmitButton_Full.png</code>{" "}
+              and <code>..._Inset.png</code>.
             </li>
             <li>
-              Use <code>_Pre</code>, <code>_During</code>, <code>_Post</code>{" "}
-              for time-series around jobs/TTL.
+              <strong>Multi-Page Workflows:</strong>{" "}
+              <code>Retail_OrderFlow_CartToPayment_DiscountMissing_Step01.png</code>,{" "}
+              <code>..._Step02.png</code>.
             </li>
             <li>
-              For videos: same base name (<code>.mp4</code>); keep &lt;30s;
-              include a companion still frame.
+              <strong>Multi-App Chains:</strong>{" "}
+              <code>01_Admin_TaxRuleSet_7Pct.png</code> &rarr;{" "}
+              <code>02_Checkout_TaxRenders_10Pct.png</code>.
+            </li>
+            <li>
+              <strong>UI/UX Discrepancies:</strong>{" "}
+              <code>Portal_Navbar_PrimaryCTA_PaddingOverflow_SpecDelta.png</code>.
             </li>
           </ul>
         </CourseContent>
 
-        {/* 6. Final Advanced Checklist */}
+        {/* 6. Execution Verification Checklist */}
         <CourseContent
           colorClass="check-list"
-          heading="✅ Final Advanced Checklist"
+          heading="✅ Verification Checklist (Before Attaching Evidence)"
           headingLevel="h2"
-          id="ss-adv-checklist"
+          id="ss-adv1-checklist"
         >
           <ul>
             <li>
-              Same dataset + viewport across comparisons; URL + tab title
-              visible.
+              Browser address bar, URL route, and tab title remain visible in
+              full-page captures.
             </li>
             <li>
-              Browser header/version shown; on mobile, attach device/OS/app
-              version.
+              Single-page issues provide both a full context capture and a
+              focused inset for the defect.
             </li>
             <li>
-              UI timestamp + OS clock (and server time if relevant) for
-              time-sensitive flows.
+              Multi-page composites maintain chronological order (1 &rarr; 2
+              &rarr; 3) with aligned headers and consistent zoom.
             </li>
             <li>
-              DevTools: relevant tab expanded (Console/Network/CSS); request IDs
-              visible.
+              Cross-application evidence follows the canonical sequence (Admin
+              &rarr; Sync/Job &rarr; User UI).
             </li>
             <li>
-              Localization: locale tag + source vs target; formats
-              (date/currency) and keys/IDs.
+              Shared entity IDs (order numbers, account IDs) remain visible
+              across all workflow panels.
             </li>
             <li>
-              Accessibility: SR output/focus order; forced-colors/high-contrast;
-              cite WCAG when obvious.
+              UI/UX issues document numerical measurements (px, rem, hex)
+              against the design spec.
             </li>
             <li>
-              Error messages: trigger + exact text + placement + surrounding UI;
-              paste verbatim in ticket.
+              Error messages capture the triggering action, surrounding
+              fields, and exact verbatim text.
             </li>
             <li>
-              Responsive: portrait/landscape and failing breakpoint labels
-              (375/414/768).
+              Annotations follow the organization-wide color legend without
+              obscuring critical UI elements.
             </li>
             <li>
-              Caching/version drift: cache disabled vs enabled; ETag/resource
-              version diffs.
-            </li>
-            <li>
-              UI/UX: numeric measurements; overlay/side-by-side against
-              mock/tokens.
-            </li>
-            <li>
-              Annotations follow legend; filenames mirror flow/sequence; redact
-              sensitive data.
+              All sensitive customer data, credentials, and authentication
+              tokens are sanitized.
             </li>
           </ul>
         </CourseContent>
 
-        <Callout type="tip" title="Golden Rule (Advanced)" compact>
-          Start with a <strong>concise collage or grid</strong> to tell the
-          story at a glance, then add{" "}
-          <strong>sequential steps + DevTools</strong> for root cause and
-          reproducibility.
-        </Callout>
-
-        {/* Q&A (Advanced) */}
+        {/* 7. Pragmatic Inquiry-Driven Dialogue */}
         <PrsnUttar
-          id="qa-screenshots-advanced"
-          dataTestId="qa-screenshots-advanced"
-          ariaLabel="Q&A on Advanced Screenshots"
-          heading="Advanced Screenshots"
+          id="qa-screenshots-advanced-1"
+          dataTestId="qa-screenshots-advanced-1"
+          ariaLabel="Q&A on Workflows and Interface State Visual Evidence"
+          heading="Advanced Screenshots: Workflows & Interface State"
           qaPairs={[
             {
-              question: "When do I pick Annotated Collage vs Sequential?",
+              question:
+                "Why should full-page captures be retained when an inset crop is clearer?",
               answer:
-                "Use Annotated Collage for short flows (≤4 screens). If annotations get dense or the flow branches, switch to Sequential with clear step labels.",
+                "A tight crop isolates the visual symptom but removes the address bar, route parameters, and parent landmarks. Pairing a full-window capture with a cropped inset ensures reviewers verify the active environment and page identity while examining the defect in detail.",
             },
             {
-              question: "What DevTools details matter most?",
+              question:
+                "When should a workflow collage be preferred over sequential individual screenshots?",
               answer:
-                "Console errors; Network status, payload, and request/correlation IDs; CSS specificity/overrides; cache headers (ETag); timing/waterfall for perf.",
+                "Use a single annotated collage for short, linear journeys of four screens or fewer. If the journey branches, contains extensive form steps, or text becomes illegible when merged, transition to a numbered sequence of individual screenshots.",
             },
             {
-              question: "How do I prove a persistence bug?",
+              question:
+                "How does multi-application evidence prevent cross-team finger-pointing?",
               answer:
-                "Capture before → action → after with timestamps; include API/DB before/after. If intermittent, repeat the same steps 2–3 times to show pattern.",
+                "Capturing the administrative configuration, the background synchronization event, and the end-user interface in a single narrative identifies the exact layer where data diverged, preventing frontend and backend teams from disputing ownership.",
             },
             {
-              question: "What should an accessibility capture include?",
+              question:
+                "What makes UI/UX discrepancy evidence actionable for developers?",
               answer:
-                "Normal vs a11y side-by-side: screen reader output, focus indicators, forced-colors/high-contrast, and touch target sizes. Reference WCAG criteria where obvious.",
+                "Replacing subjective descriptions like 'button spacing looks wrong' with an overlay or side-by-side comparison that lists exact numerical deltas (e.g., 24px actual vs. 16px design token) against the design specification.",
             },
             {
-              question: "How do I show multi-browser problems reliably?",
+              question:
+                "How should error messages be captured when they appear inside modal dialogs?",
               answer:
-                "Lock viewport/zoom and dataset; present a labeled grid (Chrome/Firefox/Safari/iOS/Android) with the same state and steps.",
+                "Capture the entire modal along with the background interface to show the context of the user action that triggered the modal, ensuring error codes, correlation IDs, and form inputs are clearly visible.",
             },
             {
-              question: "How do I document caching/version drift?",
+              question:
+                "How should files be organized when a single workflow produces multiple screenshots?",
               answer:
-                "Show cache disabled vs enabled, hard reload, resource versions/ETags, and the visual or behavioral differences they cause.",
-            },
-            {
-              question: "What about feature flags and A/B tests?",
-              answer:
-                "Include env, flag/variant ID, and any bucketing headers/cookies. Provide A vs B side-by-side with identical steps/data.",
-            },
-            {
-              question: "Can I include sensitive data for clarity?",
-              answer:
-                "Redact/blur PII, secrets, and internal hostnames. If a value is essential (e.g., order ID), include a partial or masked form.",
-            },
-            {
-              question: "When do I prefer video over stills?",
-              answer:
-                "For intermittent issues, animations, or gesture flows. Keep it short (<30s) and pair with one or two annotated still frames for key moments.",
+                "Prefix each filename with a zero-padded chronological step index (e.g., Step01, Step02) and include the application domain and screen name to preserve execution order when files are downloaded locally.",
             },
           ]}
         />

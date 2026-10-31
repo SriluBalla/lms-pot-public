@@ -10,426 +10,350 @@ function SSAdv2CheatSheet() {
   return (
     <>
       <PrintButton
-        target="#cheat-screenshots-advanced"
-        label="🖨 Print Advanced Screenshots Checklist"
+        target="#cheat-screenshots-advanced-2"
+        label="🖨 Print Advanced Screenshots (Part 2) Reference"
       />
 
-      <article className="pcs-content" id="cheat-screenshots-advanced">
-        {/* Title */}
+      <article className="pcs-content" id="cheat-screenshots-advanced-2">
+        {/* Module Title */}
         <CourseContent
-          heading="📸 Advanced Screenshots Cheat Sheet"
+          heading="📸 Advanced Screenshots Reference: Runtime Telemetry & Environmental Variability"
           headingLevel="h1"
           colorClass="white"
-          id="ss-adv-title"
+          id="ss-adv2-title"
         >
           <p>
-            A one-page reference for{" "}
-            <strong>complex, multi-step, multi-system</strong> evidence:
-            DevTools side-by-side, accessibility modes, workflow collages, data
-            persistence, multi-browser/device diffs, time-sensitive captures,
-            caching/version-drift, localization, UI/UX deltas, and error
-            messaging. Optimize for <strong>reproducibility</strong>,{" "}
-            <strong>traceability</strong>, and <strong>speed-to-fix</strong>.
+            An operational reference for capturing{" "}
+            <strong>deep runtime telemetry, environmental divergence, and client variability</strong>:
+            DevTools side-by-side inspection, database state persistence, cross-browser
+            engine matrices (Blink vs. WebKit vs. Gecko), mobile device viewports,
+            WCAG accessibility modes, and internationalization (I18n/L10n) layout shifts.
+            Optimized for <strong>ground truth isolation</strong>, <strong>reproducibility</strong>,
+            and <strong>traceable defect root causes</strong>.
           </p>
         </CourseContent>
 
-        {/* 1. When Advanced Screenshots Are Essential */}
+        {/* 1. Core Capture Domains */}
         <HeroTable
-          heading="1️⃣ When Advanced Screenshots Are Essential"
-          id="ss-adv-when"
+          heading="1️⃣ Capture Domains (Part 2 Scope)"
+          id="ss-adv2-domains"
           colorClass="course-color"
-          headers={["Advanced Scenario", "What to Capture (at a glance)"]}
-          accessors={["col1", "col2"]}
+          headers={["Forensic Scenario", "What to Capture (at a glance)"]}
+          accessors={["scenario", "evidence"]}
           rows={[
             {
-              col1: "🛠 Side-by-Side DevTools",
-              col2: "UI + Console/Network/CSS; highlight errors, failed requests, specificity overrides.",
+              scenario: "🛠 Side-by-Side Browser DevTools",
+              evidence:
+                "UI paired in one frame with Console (stack trace), Network (status, headers, payload, correlation ID), or Computed CSS rules.",
             },
             {
-              col1: "♿ Accessibility Mode",
-              col2: "Screen reader output, focus order, forced-colors/high-contrast; normal vs a11y side-by-side (cite WCAG).",
+              scenario: "🔁 Data Persistence & Storage Integrity",
+              evidence:
+                "Canonical sequence: Before UI → Action Trigger → After UI; paired with API payloads, DB query rows (updated_at/version), or sessionStorage state.",
             },
             {
-              col1: "🧱 Multi-App Workflow",
-              col2: "Admin → DB/Logs → Front-End collage or sequence; arrows show dependencies and breakpoints.",
+              scenario: "🌐 Multi-Browser Rendering Matrix",
+              evidence:
+                "Side-by-side composite across Blink (Chrome/Edge), WebKit (Safari), and Gecko (Firefox) locking viewport, 100% zoom, and seed data.",
             },
             {
-              col1: "🔁 Data Persistence / Session / Tokens",
-              col2: "Before → Action → After; network payloads, DB before/after, cookie/session expiry, request IDs.",
+              scenario: "📱 Physical Device & Responsive Viewports",
+              evidence:
+                "Full-screen capture retaining native OS status bar, notch/home rails, soft keyboard emergence, and explicit CSS breakpoints (375/414/768px).",
             },
             {
-              col1: "🌐 Multi-Browser / Device Matrix",
-              col2: "Same state across Chrome/Firefox/Safari + iOS/Android; identical viewport/zoom; browser headers/versions visible.",
+              scenario: "♿ Accessibility & Assistive Modalities",
+              evidence:
+                "Screen reader speech viewer (VoiceOver/NVDA), chronological Tab order overlays, high-contrast/forced-colors mode, and measured WCAG contrast ratios.",
             },
             {
-              col1: "📱 Responsive Breakpoints",
-              col2: "Mobile/Tablet/Desktop triad; failing widths (e.g., 375/414/768); show orientation.",
-            },
-            {
-              col1: "🕒 Time-Sensitive / Cron / TTL",
-              col2: "UI timestamp + OS clock (+ server if applicable); capture pre/during/post job or expiry.",
-            },
-            {
-              col1: "🧩 Feature Flags / A/B Variants",
-              col2: "Env + flag ID/variant; A vs B side-by-side; request headers carrying experiment bucketing.",
-            },
-            {
-              col1: "🧮 Caching / Version Drift",
-              col2: "Disable-cache vs cached; hard reload; resource versions/ETags; stale vs fresh UI diff.",
-            },
-            {
-              col1: "🚦 Permissions / Roles",
-              col2: "Role banner, restricted control states, API 401/403; redact sensitive claims.",
-            },
-            {
-              col1: "🎨 UI/UX Deltas vs Mock",
-              col2: "Build vs mock/tokens; numeric deltas for type/spacing/colors; overlays or side-by-sides.",
-            },
-            {
-              col1: "🌍 Localization / RTL",
-              col2: "Source vs target locale; locale tag; formats (date/currency); RTL mirroring; translation keys/IDs.",
-            },
-            {
-              col1: "❗ Error Messages (UI)",
-              col2: "Trigger + exact text + placement (toast/inline/banner/modal) + surrounding UI; IDs/timestamps if shown.",
+              scenario: "🌍 Localization (L10n) & RTL Layout Shifts",
+              evidence:
+                "Source vs. target locale side-by-side, locale tag (e.g., de-DE, ar-SA), translation keys, character expansion wrapping, and mirrored RTL containers.",
             },
           ]}
         />
 
-        {/* 2. Capture Patterns (Choose the Right Pattern) */}
+        {/* 2. Capture Patterns & Analytical Frameworks */}
         <HeroTable
           heading="2️⃣ Capture Patterns (Choose the Right Pattern)"
-          id="ss-adv-patterns"
+          id="ss-adv2-patterns"
           colorClass="course-color"
-          headers={["Pattern", "Use When", "Pro Tips"]}
-          accessors={["col1", "col2", "col3"]}
+          headers={["Pattern", "Use When", "Operational Rules"]}
+          accessors={["pattern", "useWhen", "rules"]}
           rows={[
             {
-              col1: "🧭 Workflow Collage (Annotated)",
-              col2: "Short flows (≤4 screens) where arrows/labels clarify relationships.",
-              col3: "Minimal annotations; consistent zoom; align Admin→DB→UI.",
+              pattern: "🛠 Unified DevTools Side-by-Side",
+              useWhen:
+                "Root cause is technical: API 4xx/5xx failures, unhandled JS TypeErrors, CORS preflights, or style specificity overrides.",
+              rules:
+                "Never crop away the UI; expand failing Network request tabs (Headers, Payload, Response) or expand Console stack traces.",
             },
             {
-              col1: "🔢 Sequential Screenshots",
-              col2: "Long/branching flows (≥5 screens) or cluttered collages.",
-              col3: "Number steps; include timestamps; preserve same dataset.",
+              pattern: "🔁 Three-State Persistence Audit",
+              useWhen:
+                "Data vanishes on page refresh, autosave silently fails, or split-brain session states overwrite customer records.",
+              rules:
+                "Capture 01-Before → 02-Action → 03-After; link to DB table queries with matching entity IDs and server timestamps.",
             },
             {
-              col1: "🛠 DevTools Side-by-Side",
-              col2: "Root cause needs Console/Network/CSS evidence.",
-              col3: "Expand request details; include status, payload, request/correlation ID.",
+              pattern: "🧪 Cross-Engine Comparative Grid",
+              useWhen:
+                "CSS styling, form buttons, table columns, or event handling differs between Chrome, Safari, and Firefox.",
+              rules:
+                "Display top browser headers/versions; isolate a single variable (engine only); keep URL, account, and viewports identical.",
             },
             {
-              col1: "🧪 Multi-Browser Grid",
-              col2: "Rendering or API diffs across browsers/devices.",
-              col3: "Lock scenario and viewport; label each tile clearly (e.g., Chrome 128, iOS 17.3).",
+              pattern: "📱 Hardware Chrome & Dual Orientation",
+              useWhen:
+                "Native soft keyboard covers submit buttons, or rotating between portrait and landscape breaks container reflow.",
+              rules:
+                "Test on physical hardware; preserve native OS status bar and navigation indicators; attach Settings > About specs.",
             },
             {
-              col1: "🎨 Build vs Mock Overlay",
-              col2: "Pixel/spacing/typography/color disputes.",
-              col3: "Overlay or side-by-side; annotate numeric deltas (px, rem, hex).",
+              pattern: "♿ Dual View A11y & Speech Transcript",
+              useWhen:
+                "Missing accessible labels, keyboard focus traps, or color-only status indicators violate WCAG criteria.",
+              rules:
+                "Place default view next to high-contrast or speech viewer transcript; overlay numbered badges (①, ②, ③) for tab order.",
             },
             {
-              col1: "🌍 Source vs Locale Side-by-Side",
-              col2: "Translation/format/RTL issues.",
-              col3: "Show locale tag; call out formats; include translation key/ID.",
-            },
-            {
-              col1: "♿ Accessibility Dual View",
-              col2: "A11y-specific gaps.",
-              col3: "Normal vs accessibility mode; include screen reader output and focus order.",
-            },
-            {
-              col1: "📱 Breakpoint Matrix",
-              col2: "Responsive layout behavior.",
-              col3: "Triad of widths; same data; show orientation and failing breakpoint label.",
-            },
-            {
-              col1: "⏱ Time-Series",
-              col2: "Cron, TTL, token expiry, delayed jobs.",
-              col3: "Pre → During → Post; include OS clock + UI timestamp (+ server if relevant).",
-            },
-            {
-              col1: "🎥 Short Video (MP4)",
-              col2: "Intermittent, multi-step, or motion-dependent issues.",
-              col3: "Keep under 30s; call out timestamps; pair with one or two annotated stills.",
+              pattern: "🌐 Golden Wiki Locale Composite",
+              useWhen:
+                "German text expansion breaks button boundaries or Arabic/Hebrew RTL flips fail to mirror navigation rails.",
+              rules:
+                "Pair default English with target locale; show active locale tag and translation key; verify against the Visual Wiki.",
             },
           ]}
         />
 
-        {/* 3. Evidence Enrichment (Add the Signals Devs Need) */}
+        {/* 3. Essential Environmental Signals */}
         <HeroTable
-          heading="3️⃣ Evidence Enrichment (Add the Signals Devs Need)"
-          id="ss-adv-enrichment"
+          heading="3️⃣ Technical Signals Developers Need"
+          id="ss-adv2-signals"
           colorClass="course-color"
-          headers={["Signal", "Why It Helps", "Where It Lives"]}
-          accessors={["col1", "col2", "col3"]}
+          headers={["Diagnostic Signal", "Why It Eliminates Guesswork", "Capture Placement"]}
+          accessors={["signal", "why", "placement"]}
           rows={[
             {
-              col1: "URL + Tab Title",
-              col2: "Locates exact route/version.",
-              col3: "Browser chrome / address bar.",
+              signal: "Browser Engine & Version",
+              why: "Confirms WebKit vs. Blink vs. Gecko build versions and vendor patch levels.",
+              placement: "Top browser chrome, window header, or about:support dialog.",
             },
             {
-              col1: "Env / Feature Flag / Variant",
-              col2: "Explains conditional behavior.",
-              col3: "UI banner, headers, query params.",
+              signal: "Device Model & OS Build",
+              why: "Identifies physical GPU compositing, safe-area insets, and vendor OS quirks.",
+              placement: "Settings > About screen or device header.",
             },
             {
-              col1: "Browser + Version",
-              col2: "Cross-browser specificity.",
-              col3: "Browser header/about dialog.",
+              signal: "Request / Correlation IDs",
+              why: "Allows backend and SRE squads to trace failed transactions across distributed logs.",
+              placement: "DevTools Network response headers (e.g., x-request-id).",
             },
             {
-              col1: "OS / Device Model (Mobile)",
-              col2: "Device-specific repro.",
-              col3: "Settings/About screen.",
+              signal: "Database Entity Timestamp",
+              why: "Proves whether a write committed to disk or merely reflected in optimistic client cache.",
+              placement: "SQL query results: updated_at, version, or now() timestamps.",
             },
             {
-              col1: "Viewport / Breakpoint / Orientation",
-              col2: "Responsive root cause.",
-              col3: "DevTools rulers, device emulation, status bars.",
+              signal: "WCAG Contrast / ARIA Roles",
+              why: "Provides objective, legal compliance measurement rather than subjective visual opinion.",
+              placement: "DevTools Accessibility pane, Contrast picker, or Speech Viewer.",
             },
             {
-              col1: "Timestamps (UI + OS + Server)",
-              col2: "Correlates with logs/jobs/TTL.",
-              col3: "UI clock, OS menubar/Taskbar, server response.",
-            },
-            {
-              col1: "Request/Correlation IDs",
-              col2: "Trace in logs/APM.",
-              col3: "Network panel, headers, response body.",
-            },
-            {
-              col1: "Payloads / Status Codes",
-              col2: "Explains success/failure.",
-              col3: "DevTools Network > Preview/Response.",
-            },
-            {
-              col1: "Cache/ETag/Version",
-              col2: "Explains stale UIs.",
-              col3: "Response headers; disable-cache toggle.",
-            },
-            {
-              col1: "Design Tokens / Spec Values",
-              col2: "Removes subjectivity.",
-              col3: "Figma/Zeplin/Design docs; DevTools computed styles.",
-            },
-            {
-              col1: "Screen Reader Output / Focus Order",
-              col2: "Makes a11y gaps testable.",
-              col3: "SR speech viewer; keyboard nav recording.",
-            },
-            {
-              col1: "Locale Tag / Keys / Formats",
-              col2: "Prevents translation/format guesswork.",
-              col3: "UI language picker; resource keys; Intl output.",
+              signal: "Locale Code & Text Keys",
+              why: "Prevents translation guesswork and locates the broken string in translation dictionaries.",
+              placement: "Language switcher, HTML lang attribute, or i18n resource keys.",
             },
           ]}
         />
 
-        <Callout type="danger" title="Protect Secrets">
-          Redact/blur{" "}
-          <strong>PII, tokens, JWTs, internal hostnames, card data</strong>.
-          Share only what’s essential to reproduce and diagnose.
+        <Callout type="danger" title="Redact Secrets, Retain Structural Anchors">
+          Redact Personal Identifiable Information (PII), payment card details, JWT authorization
+          headers, and internal staging hostnames. Retain entity key structures, endpoint paths,
+          and SQL table columns intact so engineering can reproduce the state deterministically.
         </Callout>
 
-        <Callout type="info" title="Ephemeral Messages">
-          Short-lived toasts/alerts are best captured as{" "}
-          <strong>video clips</strong>; see the <strong>Video</strong> section.
+        <Callout type="warning" title="The Emulation & Caching Trap">
+          Resizing desktop DevTools does not test physical mobile keyboards, hardware gestures, or
+          OS safe-area insets. Always validate client bugs on physical hardware, toggle &ldquo;Disable Cache&rdquo;
+          during network triage, and verify whether persisted state lives in memory or client storage.
         </Callout>
 
-        {/* 4. Annotation Legend (keep consistent across the org) */}
+        {/* 4. Standardized Visual Markup Legend */}
         <HeroTable
-          heading="4️⃣ Annotation Legend (Consistent Across Tickets)"
-          id="ss-adv-legend"
+          heading="4️⃣ Annotation Legend (Standard Across Teams)"
+          id="ss-adv2-legend"
           colorClass="course-color"
-          headers={["Marking", "Meaning", "Use For"]}
-          accessors={["col1", "col2", "col3"]}
+          headers={["Visual Marking", "Semantic Meaning", "Operational Application"]}
+          accessors={["marking", "meaning", "application"]}
           rows={[
             {
-              col1: "🟥 Red Box",
-              col2: "Problem area",
-              col3: "Broken/incorrect state",
+              marking: "🟥 Red Box / Border",
+              meaning: "Defect / Runtime Failure",
+              application:
+                "Surrounds Console errors, failed Network calls (500/404), clipped text, or contrast drops.",
             },
             {
-              col1: "🟦 Blue Box",
-              col2: "Reference/Context",
-              col3: "Correct value, env/flag, source/locale",
+              marking: "🟦 Blue Box / Border",
+              meaning: "Baseline / Environmental Context",
+              application:
+                "Frames valid passing browser, OS version, DevTools request payload, or baseline LTR layout.",
             },
             {
-              col1: "🟩 Green Box",
-              col2: "Expected/Fixed",
-              col3: "Post-fix evidence",
+              marking: "🟩 Green Box / Border",
+              meaning: "Expected / Persisted State",
+              application:
+                "Highlights confirmed DB records, WCAG-compliant contrast tokens, or post-fix verification.",
             },
             {
-              col1: "➡️ Red Arrow",
-              col2: "Cause → effect (fail)",
-              col3: "Trigger → defect",
+              marking: "➡️ Red Arrow",
+              meaning: "Causal Failure Flow",
+              application:
+                "Points from UI interaction directly to resulting Console stack trace or failing API call.",
             },
             {
-              col1: "➡️ Green Arrow",
-              col2: "Cause → effect (ok)",
-              col3: "Trigger → correct outcome",
-            },
-            {
-              col1: "🔢 Step Labels",
-              col2: "Sequence clarity",
-              col3: "1, 2, 3… in sequential sets",
+              marking: "🔢 Step Number Badges",
+              meaning: "Order / Tab Sequence",
+              application:
+                "Traces keyboard Tab progression (① → ② → ③) or persistence sequence (01, 02, 03).",
             },
           ]}
         />
-        <Callout type="note" compact>
-          Use the same legend org-wide so reviewers don’t relearn conventions
-          per ticket.
-        </Callout>
 
-        {/* 5. File Naming for Advanced Evidence */}
+        {/* 5. File Naming Standard */}
         <CourseContent
           colorClass="course-color"
-          heading="5️⃣ File Naming (Advanced Evidence)"
+          heading="5️⃣ Canonical File Naming Standard"
           headingLevel="h2"
-          id="ss-adv-naming"
+          id="ss-adv2-naming"
         >
           <p>
-            Make filenames self-describing and traceable to runs/variants.
-            Include step numbers for sequences.
+            Asset names must communicate testing tier, runtime environment, entity identifiers,
+            and inspection mode when downloaded locally or referenced in automation runs.
           </p>
           <p>
             <strong>Pattern:</strong>{" "}
             <code>
-              App(Env-Flag/Variant):Browser/OS/Device:Module:UserOrDataID:IssueOrFlow:_Step01[_DevTools|_A|_B|_Pre|_Post].png
+              App_Module_Scenario_TargetContext_StepN[_Mode].ext
             </code>
           </p>
           <ul>
             <li>
-              Append <code>_DevTools</code> for side-by-side captures;{" "}
-              <code>_A</code>/<code>_B</code> for variants.
+              <strong>DevTools Side-by-Side:</strong>{" "}
+              <code>Billing_Checkout_Payment500_Chrome128_NetworkDevTools.png</code>
             </li>
             <li>
-              Use <code>_Pre</code>, <code>_During</code>, <code>_Post</code>{" "}
-              for time-series around jobs/TTL.
+              <strong>Data Persistence Sequence:</strong>{" "}
+              <code>01_Profile_FormBefore_User482.png</code>,{" "}
+              <code>02_Profile_NetworkPUT_422.png</code>,{" "}
+              <code>03_Profile_DBQuery_Unchanged.png</code>
             </li>
             <li>
-              For videos: same base name (<code>.mp4</code>); keep &lt;30s;
-              include a companion still frame.
+              <strong>Multi-Browser Matrix:</strong>{" "}
+              <code>Retail_Catalog_ButtonRadius_Chrome128-vs-Safari17.png</code>
+            </li>
+            <li>
+              <strong>Device & Breakpoints:</strong>{" "}
+              <code>Portal_Nav_KeyboardCollision_iPhone14Pro_Portrait.png</code>
+            </li>
+            <li>
+              <strong>Accessibility & Assistive Tech:</strong>{" "}
+              <code>Auth_LoginModal_FocusTrap_WCAG-2-1-2_VoiceOver.png</code>
+            </li>
+            <li>
+              <strong>Localization & RTL:</strong>{" "}
+              <code>Cart_CheckoutSummary_ExpansionWrap_DE-vs-EN.png</code>
             </li>
           </ul>
         </CourseContent>
 
-        {/* 6. Final Advanced Checklist */}
+        {/* 6. Execution Verification Checklist */}
         <CourseContent
           colorClass="check-list"
-          heading="✅ Final Advanced Checklist"
+          heading="✅ Verification Checklist (Before Attaching Part 2 Evidence)"
           headingLevel="h2"
-          id="ss-adv-checklist"
+          id="ss-adv2-checklist"
         >
           <ul>
             <li>
-              Same dataset + viewport across comparisons; URL + tab title
-              visible.
+              DevTools captures show both the visible UI defect and the technical panel (Console/Network/Elements) in a single frame.
             </li>
             <li>
-              Browser header/version shown; on mobile, attach device/OS/app
-              version.
+              Network failures include the selected request with Method, Status, Headers, Payload, and Response tabs visible.
             </li>
             <li>
-              UI timestamp + OS clock (and server time if relevant) for
-              time-sensitive flows.
+              Data persistence reports provide the three-state sequence (Before → Action → After) paired with SQL query or storage proof.
             </li>
             <li>
-              DevTools: relevant tab expanded (Console/Network/CSS); request IDs
-              visible.
+              Multi-browser matrices maintain identical viewports, 100% zoom, and identical seed data across all engines.
             </li>
             <li>
-              Localization: locale tag + source vs target; formats
-              (date/currency) and keys/IDs.
+              Browser headers, versions, or physical device Settings &gt; About screens are visible to prove the execution environment.
             </li>
             <li>
-              Accessibility: SR output/focus order; forced-colors/high-contrast;
-              cite WCAG when obvious.
+              Responsive layout issues document exact CSS breakpoint widths (375/414/768px) and both portrait/landscape orientations.
             </li>
             <li>
-              Error messages: trigger + exact text + placement + surrounding UI;
-              paste verbatim in ticket.
+              Accessibility evidence includes screen reader Speech Viewer output, visible focus indicators, and cited WCAG criteria.
             </li>
             <li>
-              Responsive: portrait/landscape and failing breakpoint labels
-              (375/414/768).
+              Localization captures pair the target locale against the baseline Wiki, displaying locale codes and translation keys.
             </li>
             <li>
-              Caching/version drift: cache disabled vs enabled; ETag/resource
-              version diffs.
-            </li>
-            <li>
-              UI/UX: numeric measurements; overlay/side-by-side against
-              mock/tokens.
-            </li>
-            <li>
-              Annotations follow legend; filenames mirror flow/sequence; redact
-              sensitive data.
+              All sensitive customer credentials, JWT bearer tokens, and internal staging domains are sanitized before upload.
             </li>
           </ul>
         </CourseContent>
 
-        <Callout type="tip" title="Golden Rule (Advanced)" compact>
-          Start with a <strong>concise collage or grid</strong> to tell the
-          story at a glance, then add{" "}
-          <strong>sequential steps + DevTools</strong> for root cause and
-          reproducibility.
-        </Callout>
-
-        {/* Q&A (Advanced) */}
+        {/* 7. Pragmatic Inquiry-Driven Dialogue */}
         <PrsnUttar
-          id="qa-screenshots-advanced"
-          dataTestId="qa-screenshots-advanced"
-          ariaLabel="Q&A on Advanced Screenshots"
-          heading="Advanced Screenshots"
+          id="qa-screenshots-advanced-2"
+          dataTestId="qa-screenshots-advanced-2"
+          ariaLabel="Q&A on Runtime Telemetry and Environmental Variability Visual Evidence"
+          heading="Advanced Screenshots: Runtime Telemetry & Environment Variability"
           qaPairs={[
             {
-              question: "When do I pick Annotated Collage vs Sequential?",
+              question:
+                "Why must the browser UI and DevTools panel be captured in the exact same frame?",
               answer:
-                "Use Annotated Collage for short flows (≤4 screens). If annotations get dense or the flow branches, switch to Sequential with clear step labels.",
+                "Cropping DevTools into a separate disconnected image severs causality. A single unified frame proves the direct link between the visible UI breakdown and the underlying HTTP 500 status code, unhandled TypeError, or CSS specificity override.",
             },
             {
-              question: "What DevTools details matter most?",
+              question:
+                "How do three-state captures expose false 200 OK success toasts in persistence bugs?",
               answer:
-                "Console errors; Network status, payload, and request/correlation IDs; CSS specificity/overrides; cache headers (ETag); timing/waterfall for perf.",
+                "Client applications frequently display green success banners optimistically while the backend rejects the write with an unhandled validation error. Documenting Before, Action (Network payload), and After (direct database query row) proves whether state committed to disk.",
             },
             {
-              question: "How do I prove a persistence bug?",
+              question:
+                "Why is attaching an isolated screenshot of a broken Safari page considered an anti-pattern?",
               answer:
-                "Capture before → action → after with timestamps; include API/DB before/after. If intermittent, repeat the same steps 2–3 times to show pattern.",
+                "A single failing browser screenshot leaves triage squads wondering if the entire release is broken or if the test account has corrupt data. A side-by-side matrix contrasting failing WebKit against passing Blink proves the failure is an engine rendering bug.",
             },
             {
-              question: "What should an accessibility capture include?",
+              question:
+                "Why is desktop viewport resizing inadequate for mobile verification?",
               answer:
-                "Normal vs a11y side-by-side: screen reader output, focus indicators, forced-colors/high-contrast, and touch target sizes. Reference WCAG criteria where obvious.",
+                "DevTools window toggles only simulate CSS pixel dimensions. They do not spin up physical WebKit mobile engines, spawn native software keyboards that obscure form buttons, or replicate physical touch gesture boundaries.",
             },
             {
-              question: "How do I show multi-browser problems reliably?",
+              question:
+                "What makes an accessibility visual capture undeniable to engineering?",
               answer:
-                "Lock viewport/zoom and dataset; present a labeled grid (Chrome/Firefox/Safari/iOS/Android) with the same state and steps.",
+                "Displaying the screen reader Speech Viewer window directly adjacent to the focused element. This proves whether an input announces generic 'edit text' or its proper accessible label, removing design ambiguity against WCAG criteria.",
             },
             {
-              question: "How do I document caching/version drift?",
+              question:
+                "How does maintaining a Visual Localization Wiki accelerate bug triage?",
               answer:
-                "Show cache disabled vs enabled, hard reload, resource versions/ETags, and the visual or behavioral differences they cause.",
+                "Text expands 30% to 50% in languages like German, while Arabic flips layouts Right-to-Left. Comparing a live interface to an approved 'Golden State' Wiki image proves immediately whether text clipping is a known layout compromise or a genuine regression.",
             },
             {
-              question: "What about feature flags and A/B tests?",
+              question:
+                "When should a short video clip accompany static runtime screenshots?",
               answer:
-                "Include env, flag/variant ID, and any bucketing headers/cookies. Provide A vs B side-by-side with identical steps/data.",
-            },
-            {
-              question: "Can I include sensitive data for clarity?",
-              answer:
-                "Redact/blur PII, secrets, and internal hostnames. If a value is essential (e.g., order ID), include a partial or masked form.",
-            },
-            {
-              question: "When do I prefer video over stills?",
-              answer:
-                "For intermittent issues, animations, or gesture flows. Keep it short (<30s) and pair with one or two annotated still frames for key moments.",
+                "For timing-sensitive and motion defects: keyboard focus traps cycling infinitely, autosave race conditions, transient notification toasts that dismiss in seconds, and mobile drawer gesture physics.",
             },
           ]}
         />

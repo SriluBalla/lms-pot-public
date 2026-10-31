@@ -67,11 +67,11 @@ const KBIssueAttachments = () => {
           {/* Module 5: Advanced Screenshots */}
           <HeroSimple
             heading="Screenshots Advanced 1"
-            imageHref="/issue-screen-shots-advanced"
+            imageHref="/issue-screen-shots-advanced-1"
             imageSrc="images/lms/issue/screenshot/SS-Annotated.png"
             dataTestId="course-screenshots-advanced"
             colorClass="issue-course"
-            onClick={() => handleClick("/issue-screen-shots-advanced")}
+            onClick={() => handleClick("/issue-screen-shots-advanced-1")}
           >
             <p>
               Multidimensional failures demand layered forensic evidence. Learn how to combine visual layout defects with DevTools console exceptions, network inspection panels, and side-by-side state comparisons in a unified, annotated capture that leaves zero room for debate.
@@ -80,11 +80,11 @@ const KBIssueAttachments = () => {
 
            <HeroSimple
             heading="Screenshots Advanced 2"
-            imageHref="/issue-screen-shots-advanced"
+            imageHref="/issue-screen-shots-advanced-2"
             imageSrc="images/lms/issue/screenshot/SS-Annotated.png"
             dataTestId="course-screenshots-advanced"
             colorClass="issue-course"
-            onClick={() => handleClick("/issue-screen-shots-advanced")}
+            onClick={() => handleClick("/issue-screen-shots-advanced-2")}
           >
             <p>
               Multidimensional failures demand layered forensic evidence. Learn how to combine visual layout defects with DevTools console exceptions, network inspection panels, and side-by-side state comparisons in a unified, annotated capture that leaves zero room for debate.
