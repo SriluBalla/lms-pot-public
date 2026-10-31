@@ -3,7 +3,7 @@ import TableOfContents from "@components/LMS/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
 import "@styles/main.css";
-import { LogFilesAllFiles } from "./01_DataPreReqAllFiles";
+import { DataPrereqAllFiles } from "./01_DataAllFiles";
 
 const STICKY_OFFSET = 88;
 
@@ -12,7 +12,7 @@ const DataPreReq = () => {
 
   return (
     <Layout
-      title="Bug - Issue | Data and Prerequisites"
+      title="Bug - Data and Prerequisites"
       description="Learn how to create detailed, high-quality issue reports (also called bug reports or defect reports) that clearly communicate problems, help teams reproduce them, and support faster resolutions."
       keywords={[
         "Quality Assurance",
@@ -28,7 +28,7 @@ const DataPreReq = () => {
           <div className="main-body">
           <HeroHeading
             colorClass=""
-            heading="📘 Data and Prerequisites for Issue (WIP)"
+            heading="📘 Data and Prerequisites in Issues"
           />
 
           <div className="course-content-toc">
@@ -41,7 +41,7 @@ const DataPreReq = () => {
             </aside>
 
             <main className="course-content">
-              {LogFilesAllFiles.map((Group, i) => (
+              {DataPrereqAllFiles.map((Group, i) => (
                 <Group key={i} />
               ))}
             </main>

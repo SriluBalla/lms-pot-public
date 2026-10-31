@@ -10,24 +10,22 @@ function VideoEditing() {
       {/* 1. Module Anchor Heading */}
       <Heading
         id="video-editing-heading"
-        heading="Video Editing & Evidence Integrity"
+        heading="Video Editing & Telemetry Integrity"
         headingLevel="h2"
       />
 
-      {/* 2. Narrative Anchor with Visual Asset */}
+      {/* 2. Narrative Anchor with Visual Asset (Right Border) */}
       <CourseContent
         imageSrc="images/lms/issue/video/V-Edit.png"
-        imageAlt="Forensic video timeline editing illustrating labeled trims and environmental anchors"
-        imagePosition="right"
+        imageAlt="Video timeline editing illustrating labeled trims and environmental anchors"
         colorClass="lite-blue-r"
-        heading="The Forensic Role of Evidence Editing"
-        headingLevel="h3"
+        heading="The Role of Post-Processing in Defect Reporting"
         id="video-editing-overview"
       >
         <section aria-labelledby="video-editing-overview">
           <p>
-            The purpose of editing motion evidence is not cosmetic polish. The objective is to
-            eliminate dead time and navigational noise while preserving the absolute forensic
+            The purpose of editing motion recordings is not cosmetic polish. The objective is to
+            eliminate dead time and navigational noise while preserving the absolute chronological
             integrity of the defect timeline.
           </p>
 
@@ -40,19 +38,18 @@ function VideoEditing() {
           </p>
 
           <Callout type="warning">
-            <strong>Evidence Integrity Standard:</strong> Deleting reproduction steps or silently
-            cutting out long idle waits destroys forensic credibility. If dead time or long-polling
+            <strong>Timeline Integrity Standard:</strong> Deleting reproduction steps or silently
+            cutting out long idle waits destroys diagnostic credibility. If dead time or long-polling
             delays must be accelerated, the clip must display a clear, permanent on-screen label
             (e.g., <em>&quot;Waited 30s at 2&times;&quot;</em>) while the system clock confirms elapsed time.
           </Callout>
         </section>
       </CourseContent>
 
-      {/* 3. Operational Standards & Best Practices */}
+      {/* 3. Operational Standards & Best Practices (Left Border) */}
       <CourseContent
         colorClass="green"
-        heading="Best Practices for Motion Evidence Post-Processing"
-        headingLevel="h3"
+        heading="Best Practices for Post-Processing Motion Recordings"
         id="video-editing-best-practices"
       >
         <section aria-labelledby="video-editing-best-practices">
@@ -110,11 +107,10 @@ function VideoEditing() {
         </section>
       </CourseContent>
 
-      {/* 4. Concrete Forensic Case Studies */}
+      {/* 4. Concrete Diagnostic Case Studies (Right Border) */}
       <CourseContent
-        colorClass="examples"
-        heading="Forensic Realities: Video Post-Processing Diagnosed"
-        headingLevel="h3"
+        colorClass="yellow-r"
+        heading="System Realities: Post-Processing Diagnosed"
         id="video-editing-examples"
       >
         <section aria-labelledby="video-editing-examples">
@@ -123,7 +119,7 @@ function VideoEditing() {
             <p>
               <strong>Observable Symptom:</strong> Report generation spinner hangs before failing silently.
               <br />
-              <strong>Forensic Editing:</strong> The initial slate captures the initiation click. The
+              <strong>Diagnostic Walkthrough:</strong> The initial slate captures the initiation click. The
               subsequent 45-second wait is accelerated to 2&times; with an on-screen overlay:
               <em>&quot;Waited 45s (2&times;)&quot;</em>. At 00:24, DevTools displays an HTTP 504 Gateway
               Timeout, while the system clock verifies the full elapsed duration.
@@ -139,7 +135,7 @@ function VideoEditing() {
               <strong>Observable Symptom:</strong> A transient error notification auto-dismisses in
               under 800ms, making static screen capture impossible.
               <br />
-              <strong>Forensic Editing:</strong> Recording started 3 seconds prior to clicking the
+              <strong>Diagnostic Walkthrough:</strong> Recording started 3 seconds prior to clicking the
               submission button. Scrubbing the resulting 60 fps MP4 frame-by-frame exposes the raw
               error string: <code>ValidationFailed: E-1049</code>, which dismissed before rendering
               its bounding box.
@@ -155,7 +151,7 @@ function VideoEditing() {
               <strong>Observable Symptom:</strong> Form submit button shows a persistent loading state
               without updating the interface.
               <br />
-              <strong>Forensic Editing:</strong> Side-by-side clip framing the form input alongside
+              <strong>Diagnostic Walkthrough:</strong> Side-by-side clip framing the form input alongside
               the DevTools Network panel. Scrubbing to 00:04 highlights a <code>POST /checkout</code>
               payload failing with <code>422 Unprocessable Entity</code>, exposing a missing correlation
               token.
@@ -170,7 +166,7 @@ function VideoEditing() {
             <p>
               <strong>Observable Symptom:</strong> Navigation drawer animation stutters severely on WebKit.
               <br />
-              <strong>Forensic Editing:</strong> A split-screen comparative clip showing the pre-fix
+              <strong>Diagnostic Walkthrough:</strong> A split-screen comparative clip showing the pre-fix
               build dropping frames on the left and the post-fix build running at a clean 60 fps on
               the right, using identical test data and browser window dimensions.
               <br />
@@ -181,9 +177,9 @@ function VideoEditing() {
         </section>
       </CourseContent>
 
-      {/* 5. Common Anti-Patterns & Pitfalls */}
+      {/* 5. Common Anti-Patterns & Pitfalls (Left Border) */}
       <CourseContent
-        colorClass="drawback"
+        colorClass="red"
         heading="Common Video Post-Processing Anti-Patterns"
         headingLevel="h4"
         id="video-editing-drawbacks"
@@ -214,10 +210,10 @@ function VideoEditing() {
         </section>
       </CourseContent>
 
-      {/* 6. Execution Verification Checklist */}
+      {/* 6. Execution Verification Checklist (Right Border) */}
       <CourseContent
-        colorClass="green"
-        heading="Checklist for Verifying Video Evidence"
+        colorClass="purple-r"
+        heading="Checklist for Verifying Motion Recordings"
         headingLevel="h4"
         id="video-editing-checklist"
       >
@@ -238,12 +234,12 @@ function VideoEditing() {
       {/* 7. Inquisitive Seeker-to-Expert Dialogue */}
       <PrsnUttar
         id="qa-video-editing"
-        heading="Video Editing"
+        heading="Video Editing Standards"
         qaPairs={[
           {
-            question: "How much editing can be performed on a recording before its evidentiary value is compromised?",
+            question: "How much editing can be performed on a recording before its diagnostic value is compromised?",
             answer:
-              "Trimming empty pre-roll and accelerating long idle waits with on-screen annotations is acceptable. Cutting across the triggering action, removing intermediate error states, or omitting steps in the reproduction path destroys evidentiary value."
+              "Trimming empty pre-roll and accelerating long idle waits with on-screen annotations is acceptable. Cutting across the triggering action, removing intermediate error states, or omitting steps in the reproduction path destroys evidentiary clarity."
           },
           {
             question: "Why is an on-screen duration label mandatory when speeding up idle periods?",

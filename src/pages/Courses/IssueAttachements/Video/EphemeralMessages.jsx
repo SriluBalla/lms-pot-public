@@ -14,14 +14,12 @@ function EphemeralMessages() {
         headingLevel="h2"
       />
 
-      {/* 2. Narrative Anchor with Visual Asset */}
+      {/* 2. Narrative Anchor with Visual Asset (Right Border) */}
       <CourseContent
         imageSrc="images/lms/issue/video/V-Toast.png"
         imageAlt="Full-viewport capture of an ephemeral toast message with trigger action and DevTools network timing"
-        imagePosition="right"
         colorClass="lite-blue-r"
-        heading="The Forensic Challenge of Vanishing UI Feedback"
-        headingLevel="h3"
+        heading="The Challenge of Vanishing UI Feedback"
         id="ephemeral-messages-overview"
       >
         <section aria-labelledby="ephemeral-messages-overview">
@@ -41,16 +39,15 @@ function EphemeralMessages() {
           <Callout type="tip">
             <strong>The Video-First Rule:</strong> When documenting short-lived alerts, record a 3–5 second
             screen clip covering the trigger, rendering, and fade-out[cite: 2]. Extract a single uncropped still frame
-            for ticket thumbnails while attaching the original video to guarantee playback forensics[cite: 2].
+            for ticket thumbnails while attaching the original video to guarantee playback review[cite: 2].
           </Callout>
         </section>
       </CourseContent>
 
-      {/* 3. Operational Standards & Best Practices */}
+      {/* 3. Operational Standards & Best Practices (Left Border) */}
       <CourseContent
-        colorClass="green"
-        heading="Best Practices for Capturing Ephemeral Evidence"
-        headingLevel="h3"
+        colorClass="purple"
+        heading="Best Practices for Capturing Transient Alerts"
         id="ephemeral-best-practices"
       >
         <section aria-labelledby="ephemeral-best-practices">
@@ -89,11 +86,10 @@ function EphemeralMessages() {
         </section>
       </CourseContent>
 
-      {/* 4. Concrete Forensic Case Studies */}
+      {/* 4. Concrete Diagnostic Case Studies (Right Border) */}
       <CourseContent
-        colorClass="examples"
-        heading="Forensic Realities: Ephemeral Defects Diagnosed"
-        headingLevel="h3"
+        colorClass="yellow-r"
+        heading="System Realities: Ephemeral Defects Diagnosed"
         id="ephemeral-examples"
       >
         <section aria-labelledby="ephemeral-examples">
@@ -103,7 +99,7 @@ function EphemeralMessages() {
               <strong>Observable Symptom:</strong> Clicking <strong>Save</strong> yields an immediate green toast:
               <code>Profile updated successfully</code>, but reloading the page restores outdated data[cite: 2].
               <br />
-              <strong>Forensic Evidence:</strong> A 4-second video clip pairing the UI with the DevTools Network tab.
+              <strong>Diagnostic Walkthrough:</strong> A 4-second video clip pairing the UI with the DevTools Network tab.
               At 00:02, <code>PUT /api/v1/user</code> returns <code>HTTP 500 Internal Server Error</code>, exposing
               an optimistic frontend state machine that fired the success toast without awaiting API confirmation.
               <br />
@@ -118,7 +114,7 @@ function EphemeralMessages() {
               <strong>Observable Symptom:</strong> Adding an item to the cart triggers a notification banner that
               renders completely hidden behind the sticky site header[cite: 2].
               <br />
-              <strong>Forensic Evidence:</strong> Full-viewport recording demonstrating the <strong>Add to Cart</strong>
+              <strong>Diagnostic Walkthrough:</strong> Full-viewport recording demonstrating the <strong>Add to Cart</strong>
               click at 00:01, followed by a slight gray shadow peeking out from beneath the header bar[cite: 2]. Frame
               inspection in the Elements panel confirmed <code>z-index: 10</code> on the header versus
               <code>z-index: 5</code> on the notification container.
@@ -134,7 +130,7 @@ function EphemeralMessages() {
               <strong>Observable Symptom:</strong> German localization (<code>de-DE</code>) error toast dismisses
               before the user can read the expanded text translation.
               <br />
-              <strong>Forensic Evidence:</strong> Side-by-side clip comparing <code>en-US</code> (22 characters, 3s display)
+              <strong>Diagnostic Walkthrough:</strong> Side-by-side clip comparing <code>en-US</code> (22 characters, 3s display)
               and <code>de-DE</code> (87 characters, 3s display). System clock markers confirmed both alerts dismissed
               at exactly 3000ms, violating accessibility reading duration standards.
               <br />
@@ -149,7 +145,7 @@ function EphemeralMessages() {
               <strong>Observable Symptom:</strong> Toggling network connectivity causes the offline banner to flash
               and loop continuously across the screen[cite: 2].
               <br />
-              <strong>Forensic Evidence:</strong> A 6-second recording showing the network connection toggle alongside
+              <strong>Diagnostic Walkthrough:</strong> A 6-second recording showing the network connection toggle alongside
               the UI. The offline notice repeatedly mounts and unmounts every 200ms due to an uncached event listener
               triggering re-renders on the window object.
               <br />
@@ -160,9 +156,9 @@ function EphemeralMessages() {
         </section>
       </CourseContent>
 
-      {/* 5. Common Anti-Patterns & Pitfalls */}
+      {/* 5. Common Anti-Patterns & Pitfalls (Left Border) */}
       <CourseContent
-        colorClass="drawback"
+        colorClass="red"
         heading="Common Ephemeral Capture Anti-Patterns"
         headingLevel="h4"
         id="ephemeral-drawbacks"
@@ -193,10 +189,10 @@ function EphemeralMessages() {
         </section>
       </CourseContent>
 
-      {/* 6. Execution Verification Checklist */}
+      {/* 6. Execution Verification Checklist (Right Border) */}
       <CourseContent
-        colorClass="green"
-        heading="Checklist for Logging Ephemeral Evidence"
+        colorClass="green-r"
+        heading="Checklist for Logging Ephemeral Alerts"
         headingLevel="h4"
         id="ephemeral-checklist"
       >
@@ -216,7 +212,7 @@ function EphemeralMessages() {
       {/* 7. Inquisitive Seeker-to-Expert Dialogue */}
       <PrsnUttar
         id="qa-ephemeral"
-        heading="Ephemeral Messages &amp; Transient Alerts"
+        heading="Ephemeral Messages & Transient Alerts"
         qaPairs={[
           {
             question: "What technical indicators distinguish a complete ephemeral issue report from an incomplete one?",

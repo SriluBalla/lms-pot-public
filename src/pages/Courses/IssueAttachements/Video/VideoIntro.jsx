@@ -11,48 +11,45 @@ function VideoIntro() {
       {/* 1. Module Anchor Heading */}
       <Heading
         id="videos-intro-heading"
-        heading="Video Evidence in Technical Defect Reporting"
+        heading="Video Verification in Technical Defect Reporting"
         headingLevel="h2"
       />
 
       {/* 2. Narrative Anchor with Visual Asset */}
       <CourseContent
         imageSrc="images/lms/issue/video/ScreenRecord.png"
-        imageAlt="Screen recording setup capturing runtime sequence and timing"
-        imagePosition="right"
+        imageAlt="Screen recording setup capturing runtime sequence, environmental anchors, and system state"
         colorClass="lite-blue-r"
-        heading="The Forensic Role of Motion Evidence"
-        headingLevel="h3"
+        heading="The Role of Motion in Technical Investigation"
         id="videos-intro-overview"
       >
         <section aria-labelledby="videos-intro-overview">
           <p>
             Video recordings represent the definitive empirical record when software defects involve
-            temporal dynamics, state transitions, or race conditions. Where static screenshots provide
-            an isolated state snapshot, motion captures preserve the end-to-end operational sequence:
-            <em> baseline state &rarr; triggering action &rarr; systemic failure</em>.
+            temporal dynamics, state transitions, or asynchronous race conditions. Where static
+            screenshots provide an isolated snapshot in time, motion captures preserve the end-to-end
+            operational sequence: <em>baseline state &rarr; triggering interaction &rarr; systemic failure</em>.
           </p>
 
           <p>
-            System recordings eliminate speculation between engineering and triage teams by exposing the
-            defect in runtime context. An evidentiary recording must maintain all environmental anchors
-            within the frame, including the full browser URL, tab title, build hash, active feature flags,
-            and the system clock.
+            A concise screen recording eliminates speculation between engineering and triage teams
+            by exposing the defect directly within its runtime context. To maintain full technical credibility,
+            the capture frame must preserve ambient environmental anchors throughout the entire interaction
+            sequence, including the browser URL bar, active deployment tier, build hash, active feature
+            flags, and the operating system clock.
           </p>
 
           <Callout type="tip">
-            <strong>The 30-Second Standard:</strong> Recordings must remain concise and bounded. Each clip
+            <strong>The 30-Second Standard:</strong> Video recordings must remain concise and bounded. Each clip
             targets a single interaction flow under 30 seconds, documenting the exact causal chain without
-            superfluous navigation or unindexed runtime dead air.
+            superfluous navigation, idle waits, or unindexed runtime dead air.
           </Callout>
         </section>
       </CourseContent>
 
-      {/* 3. Operational Scenarios */}
+      {/* 3. Operational Scenarios Requiring Motion Capture */}
       <CourseContent
-        colorClass="course-color"
         heading="Operational Scenarios Requiring Motion Capture"
-        headingLevel="h3"
         id="when-record"
       >
         <section aria-labelledby="when-record">
@@ -100,9 +97,8 @@ function VideoIntro() {
 
       {/* 4. Best Practices */}
       <CourseContent
-        colorClass="green"
-        heading="Best Practices for Motion Evidence Capture"
-        headingLevel="h3"
+        colorClass="green-r"
+        heading="Best Practices for Motion Capture Investigation"
         id="video-best-practices"
       >
         <section aria-labelledby="video-best-practices">
@@ -140,8 +136,8 @@ function VideoIntro() {
       <Table
         heading="Technical Specifications for Video Capture"
         id="video-settings"
-        colorClass="green"
-        headers={["Parameter", "Standard Specification", "Forensic Rationale"]}
+        colorClass="purple"
+        headers={["Parameter", "Standard Specification", "Technical Rationale"]}
         accessors={["parameter", "specification", "rationale"]}
         rows={[
           {
@@ -192,14 +188,13 @@ function VideoIntro() {
         ]}
       />
 
-      {/* 6. Concrete Forensic Case Studies */}
+      {/* 6. Concrete Diagnostic Case Studies */}
       <CourseContent
-        colorClass="examples"
-        heading="Forensic Realities: Video Evidence Diagnosed"
-        headingLevel="h3"
+        colorClass="yellow-r"
+        heading="System Realities: Defect Patterns Diagnosed via Motion"
         id="video-examples"
         imageSrc="images/lms/issue/video/V-Example.png"
-        imageAlt="Forensic screen recording case study breakdown"
+        imageAlt="Screen recording case study breakdown showing synchronized input and defect state"
       >
         <section aria-labelledby="video-examples">
           <article>
@@ -208,7 +203,7 @@ function VideoIntro() {
               <strong>Observable Symptom:</strong> A validation error flashes briefly upon form submission
               and disappears before the text can be deciphered.
               <br />
-              <strong>Forensic Evidence:</strong> A 5-second 60 fps MP4 clip capturing the submit click,
+              <strong>Diagnostic Walkthrough:</strong> A 5-second 60 fps MP4 clip capturing the submit click,
               notification paint, and fade-out with the system clock visible. Frame scrubbing reveals the toast
               dismissed in 650ms, violating accessibility guidelines.
               <br />
@@ -223,7 +218,7 @@ function VideoIntro() {
               <strong>Observable Symptom:</strong> Navigation menu snaps open instantly in Safari while sliding
               smoothly in Chromium.
               <br />
-              <strong>Forensic Evidence:</strong> A 60 fps comparative recording with DevTools Styles open,
+              <strong>Diagnostic Walkthrough:</strong> A 60 fps comparative recording with DevTools Styles open,
               showing that an un-prefixed transition property was dropped by the WebKit CSS parser.
               <br />
               <strong>Remediation:</strong> Normalized CSS build tokens to bundle vendor-neutral transform
@@ -237,7 +232,7 @@ function VideoIntro() {
               <strong>Observable Symptom:</strong> Product listing grid cards overlap and truncate text at
               specific tablet dimensions.
               <br />
-              <strong>Forensic Evidence:</strong> A screen recording displaying DevTools responsive rulers
+              <strong>Diagnostic Walkthrough:</strong> A screen recording displaying DevTools responsive rulers
               resizing between 760px and 780px, proving that flex items collapsed at precisely 768px due to a
               conflicting media query.
               <br />
@@ -250,9 +245,8 @@ function VideoIntro() {
 
       {/* 7. Common Anti-Patterns & Pitfalls */}
       <CourseContent
-        colorClass="drawback"
-        heading="Common Video Evidence Anti-Patterns"
-        headingLevel="h4"
+        colorClass="red"
+        heading="Common Video Anti-Patterns in Defect Reporting"
         id="video-drawbacks"
       >
         <section aria-labelledby="video-drawbacks">
@@ -287,8 +281,8 @@ function VideoIntro() {
 
       {/* 8. Execution Verification Checklist */}
       <CourseContent
-        colorClass="green"
-        heading="Checklist for Verifying Motion Evidence"
+        colorClass="green-r"
+        heading="Checklist for Verifying Motion Recordings"
         headingLevel="h4"
         id="video-checklist"
       >
@@ -310,7 +304,7 @@ function VideoIntro() {
       {/* 9. Inquisitive Seeker-to-Expert Dialogue */}
       <PrsnUttar
         id="qa-video-evidence"
-        heading="Video Evidence Standards"
+        heading="Video Verification Standards"
         qaPairs={[
           {
             question: "When should a practitioner record video instead of taking a screenshot?",
@@ -323,7 +317,7 @@ function VideoIntro() {
               "Long recordings obscure the failure point, burden ticketing infrastructure, and slow triage. A focused 30-second clip captures the essential pre-roll, the triggering event, and the resulting state without dead time."
           },
           {
-            question: "How does input visualization protect the evidentiary value of a clip?",
+            question: "How does input visualization protect the diagnostic value of a clip?",
             answer:
               "Enabling cursor click ripples, touch targets, and keystroke indicators provides definitive proof of user intent. It demonstrates the precise frame an interaction occurred, ruling out passive or automated UI interference."
           },
@@ -340,7 +334,7 @@ function VideoIntro() {
           {
             question: "How should intermittent defects be documented through video?",
             answer:
-              "Intermittent defects require comparative evidence: capture one short clip showing the failure alongside another clip showing the successful run under identical parameters, documenting the observed reproduction frequency."
+              "Intermittent defects require comparative documentation: capture one short clip showing the failure alongside another clip showing the successful run under identical parameters, documenting the observed reproduction frequency."
           }
         ]}
       />

@@ -14,25 +14,23 @@ function Animated() {
         headingLevel="h2"
       />
 
-      {/* 2. Narrative Anchor with Visual Asset */}
+      {/* 2. Narrative Anchor with Visual Asset (Right Border) */}
       <CourseContent
         imageSrc="images/lms/issue/video/V-Time.png"
         imageAlt="Annotated screen recording capturing sub-second dynamic transition failure"
-        imagePosition="right"
         colorClass="lite-blue-r"
-        heading="The Forensic Limit of Static Stills"
-        headingLevel="h3"
+        heading="The Operational Limit of Static Stills"
         id="dynamic-transitions-overview"
       >
         <section aria-labelledby="dynamic-transitions-overview">
           <p>
             Animations, hover states, layout reflows, and view transitions often conceal defects
-            that static screenshots cannot capture. Microsecond layout shifts, CSS specificity
+            that static screenshots cannot capture. Sub-second layout shifts, CSS specificity
             flickers, and race conditions surface exclusively during motion.
           </p>
 
           <p>
-            Verifiable evidence demands a concise screen recording documenting the canonical
+            Verifiable reporting demands a concise screen recording documenting the canonical
             chronology: <em>baseline state &rarr; triggering interaction &rarr; erroneous transition</em>.
             Captures must keep ambient environmental anchors (URL bar, browser tab title, viewport
             resolution, and system clock) visible throughout the entire interaction sequence.
@@ -46,11 +44,10 @@ function Animated() {
         </section>
       </CourseContent>
 
-      {/* 3. Operational Standards & Best Practices */}
+      {/* 3. Operational Standards & Best Practices (Left Border) */}
       <CourseContent
         colorClass="green"
-        heading="Best Practices for Dynamic Evidence Capture"
-        headingLevel="h3"
+        heading="Best Practices for Dynamic Motion Investigation"
         id="dynamic-best-practices"
       >
         <section aria-labelledby="dynamic-best-practices">
@@ -99,11 +96,10 @@ function Animated() {
         </section>
       </CourseContent>
 
-      {/* 4. Concrete Forensic Case Studies */}
+      {/* 4. Concrete Diagnostic Case Studies (Right Border) */}
       <CourseContent
-        colorClass="examples"
-        heading="Forensic Realities: Dynamic Failures Diagnosed"
-        headingLevel="h3"
+        colorClass="yellow-r"
+        heading="System Realities: Dynamic Failures Diagnosed"
         id="dynamic-examples"
       >
         <section aria-labelledby="dynamic-examples">
@@ -113,7 +109,7 @@ function Animated() {
               <strong>Observable Symptom:</strong> Header navigation underlines oscillate rapidly on
               cursor hover.
               <br />
-              <strong>Forensic Evidence:</strong> A 10-second 60 fps MP4 clip with cursor tracking
+              <strong>Diagnostic Walkthrough:</strong> A 10-second 60 fps MP4 clip with cursor tracking
               enabled. Frame-by-frame scrubbing exposes two conflicting CSS transition declarations
               fighting for priority on the pseudo-class selector.
               <br />
@@ -128,7 +124,7 @@ function Animated() {
               <strong>Observable Symptom:</strong> Modal backdrop fades in but freezes at 50% opacity;
               the dialog never renders.
               <br />
-              <strong>Forensic Evidence:</strong> Side-by-side capture of the UI alongside the DevTools
+              <strong>Diagnostic Walkthrough:</strong> Side-by-side capture of the UI alongside the DevTools
               Network tab. At 00:03, a <code>POST /api/flags</code> returns HTTP 500, triggering an
               unhandled rejection that halts the UI thread before the transition finishes.
               <br />
@@ -143,7 +139,7 @@ function Animated() {
               <strong>Observable Symptom:</strong> Content cards overlap by 12px immediately following
               a touch-swipe gesture.
               <br />
-              <strong>Forensic Evidence:</strong> Screen recording capturing viewport resize from 390px
+              <strong>Diagnostic Walkthrough:</strong> Screen recording capturing viewport resize from 390px
               to 414px with the browser layout ruler visible, pinpointing an incorrect CSS calc
               computation on flexbox containers.
               <br />
@@ -158,7 +154,7 @@ function Animated() {
               <strong>Observable Symptom:</strong> Pulsing gray skeleton placeholders persist over fully
               hydrated product tables.
               <br />
-              <strong>Forensic Evidence:</strong> A 15-second MP4 recording with the Network panel
+              <strong>Diagnostic Walkthrough:</strong> A 15-second MP4 recording with the Network panel
               proving the data payload resolved with <code>200 OK</code> at 00:04, while the DOM
               retained the loading class indefinitely.
               <br />
@@ -169,10 +165,10 @@ function Animated() {
         </section>
       </CourseContent>
 
-      {/* 5. Common Anti-Patterns & Pitfalls */}
+      {/* 5. Common Anti-Patterns & Pitfalls (Left Border) */}
       <CourseContent
-        colorClass="drawback"
-        heading="Common Video Evidence Anti-Patterns"
+        colorClass="red"
+        heading="Common Video Capture Anti-Patterns"
         headingLevel="h4"
         id="dynamic-drawbacks"
       >
@@ -199,17 +195,17 @@ function Animated() {
               screen captures stalls ticketing systems; video must be transcoded cleanly to MP4.
             </li>
             <li>
-              <strong>PII & Security Breaches:</strong> Leaking customer auth tokens, internal cluster
+              <strong>PII &amp; Credential Leaks:</strong> Exposing user session tokens, internal cluster
               URIs, or background OS notifications during recording.
             </li>
           </ul>
         </section>
       </CourseContent>
 
-      {/* 6. Execution Verification Checklist */}
+      {/* 6. Execution Verification Checklist (Right Border) */}
       <CourseContent
-        colorClass="green"
-        heading="Checklist for Capturing Dynamic Video Evidence"
+        colorClass="green-r"
+        heading="Checklist for Capturing Dynamic Motion Recordings"
         headingLevel="h4"
         id="dynamic-checklist"
       >
@@ -238,7 +234,7 @@ function Animated() {
               "A frame rate of 60 fps is mandatory when documenting microsecond animation glitches, sub-pixel CSS reflows, cursor hover flutter, or frame drops. Standard 30 fps recording is reserved for sequential page-to-page navigation and form submission flows."
           },
           {
-            question: "How should dynamic evidence be captured in environments where screen recording tools are blocked by policy?",
+            question: "How should dynamic motion be recorded in environments where video capture software is restricted by policy?",
             answer:
               "Capture a precise sequence of timestamped full-page still screenshots documenting the three chronological phases: baseline pre-state, interaction event, and failure result. Pair the stills with an exported HAR file and console network trace covering the same timeframe."
           },

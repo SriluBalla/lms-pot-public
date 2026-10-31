@@ -11,24 +11,22 @@ function VideoVsGif() {
       {/* 1. Module Anchor Heading */}
       <Heading
         id="video-vs-gif-heading"
-        heading="Format Selection: Video Evidence vs. Animated GIF"
+        heading="Format Selection: Motion Recordings vs. Animated GIF"
         headingLevel="h2"
       />
 
-      {/* 2. Narrative Anchor with Visual Asset */}
+      {/* 2. Narrative Anchor with Visual Asset (Right Border) */}
       <CourseContent
         imageSrc="images/lms/issue/video/V-Gif.png"
         imageAlt="Comparative analysis of Video versus GIF formats in technical defect reporting"
-        imagePosition="right"
         colorClass="lite-blue-r"
-        heading="The Forensic Trade-Off Between Portability and Fidelity"
-        headingLevel="h3"
+        heading="Balancing Portability and Diagnostic Fidelity"
         id="video-vs-gif-overview"
       >
         <section aria-labelledby="video-vs-gif-overview">
           <p>
             Not every motion defect justifies a multi-second video container, and complex asynchronous
-            workflows can never be proven with an animated GIF. Selecting between MP4 video and GIF
+            workflows can never be verified with an animated GIF. Selecting between MP4 video and GIF
             depends on the interaction scope, temporal complexity, and diagnostic depth required.
           </p>
 
@@ -50,66 +48,56 @@ function VideoVsGif() {
       </CourseContent>
 
       {/* 3. Structural Format Comparison Table */}
-      <CourseContent
-        colorClass="course-color"
+      <Table
         heading="Technical Comparison: MP4 Video vs. Animated GIF"
-        headingLevel="h3"
-        id="video-vs-gif-matrix"
-      >
-        <section aria-labelledby="video-vs-gif-matrix">
-          <Table
-            heading="Format Trade-Off Evaluation Matrix"
-            id="table-video-vs-gif"
-            colorClass="green"
-            headers={["Technical Dimension", "Animated GIF", "MP4 Video (H.264)", "Operational Impact"]}
-            accessors={["dimension", "gif", "mp4", "impact"]}
-            rows={[
-              {
-                dimension: "Target Duration",
-                gif: "2–8 seconds (Micro-loop)",
-                mp4: "10–30 seconds (Standard flow)",
-                impact: "GIFs exceeding 8 seconds cause extreme file bloat and degrade ticket render performance.",
-              },
-              {
-                dimension: "Color & Text Fidelity",
-                gif: "Indexed 8-bit (256 colors)",
-                mp4: "Full 24-bit TrueColor",
-                impact: "GIF palette quantization blurs small console text, network headers, and fine CSS borders.",
-              },
-              {
-                dimension: "Playback Controls",
-                gif: "Passive continuous loop",
-                mp4: "Deterministic timeline scrubbing",
-                impact: "Reviewers cannot pause or frame-scrub a GIF to inspect exact failure moments.",
-              },
-              {
-                dimension: "Audio Support",
-                gif: "None (Silent format)",
-                mp4: "Synchronized AAC audio",
-                impact: "Audio is vital when documenting screen-reader narration, tone alerts, or AV lag.",
-              },
-              {
-                dimension: "Compression Efficiency",
-                gif: "Frame-by-frame bitmap stack",
-                mp4: "Temporal inter-frame H.264",
-                impact: "A 15-second GIF can exceed 40MB; the equivalent MP4 encodes under 4MB.",
-              },
-              {
-                dimension: "Environmental Anchors",
-                gif: "Requires overlaid static text",
-                mp4: "Full chrome (URL, time, flags)",
-                impact: "GIFs cropped to component bounds omit backend trace anchors.",
-              },
-            ]}
-          />
-        </section>
-      </CourseContent>
+        id="table-video-vs-gif"
+        colorClass="purple"
+        headers={["Technical Dimension", "Animated GIF", "MP4 Video (H.264)", "Operational Impact"]}
+        accessors={["dimension", "gif", "mp4", "impact"]}
+        rows={[
+          {
+            dimension: "Target Duration",
+            gif: "2–8 seconds (Micro-loop)",
+            mp4: "10–30 seconds (Standard flow)",
+            impact: "GIFs exceeding 8 seconds cause extreme file bloat and degrade ticket render performance.",
+          },
+          {
+            dimension: "Color & Text Fidelity",
+            gif: "Indexed 8-bit (256 colors)",
+            mp4: "Full 24-bit TrueColor",
+            impact: "GIF palette quantization blurs small console text, network headers, and fine CSS borders.",
+          },
+          {
+            dimension: "Playback Controls",
+            gif: "Passive continuous loop",
+            mp4: "Deterministic timeline scrubbing",
+            impact: "Reviewers cannot pause or frame-scrub a GIF to inspect exact failure moments.",
+          },
+          {
+            dimension: "Audio Support",
+            gif: "None (Silent format)",
+            mp4: "Synchronized AAC audio",
+            impact: "Audio is vital when documenting screen-reader narration, tone alerts, or AV lag.",
+          },
+          {
+            dimension: "Compression Efficiency",
+            gif: "Frame-by-frame bitmap stack",
+            mp4: "Temporal inter-frame H.264",
+            impact: "A 15-second GIF can exceed 40MB; the equivalent MP4 encodes under 4MB.",
+          },
+          {
+            dimension: "Environmental Anchors",
+            gif: "Requires overlaid static text",
+            mp4: "Full chrome (URL, time, flags)",
+            impact: "GIFs cropped to component bounds omit backend trace anchors.",
+          },
+        ]}
+      />
 
-      {/* 4. Operational Best Practices */}
+      {/* 4. Operational Best Practices (Right Border) */}
       <CourseContent
-        colorClass="green"
+        colorClass="green-r"
         heading="Best Practices for Format Deployment"
-        headingLevel="h3"
         id="video-vs-gif-best-practices"
       >
         <section aria-labelledby="video-vs-gif-best-practices">
@@ -149,11 +137,9 @@ function VideoVsGif() {
         </section>
       </CourseContent>
 
-      {/* 5. Concrete Forensic Case Studies */}
+      {/* 5. Concrete Diagnostic Case Studies (Default Left Border) */}
       <CourseContent
-        colorClass="examples"
-        heading="Forensic Realities: Format Selection in Action"
-        headingLevel="h3"
+        heading="Diagnostic Realities: Format Selection in Action"
         id="video-vs-gif-examples"
       >
         <section aria-labelledby="video-vs-gif-examples">
@@ -215,9 +201,9 @@ function VideoVsGif() {
         </section>
       </CourseContent>
 
-      {/* 6. Common Anti-Patterns & Pitfalls */}
+      {/* 6. Common Anti-Patterns & Pitfalls (Left Border) */}
       <CourseContent
-        colorClass="drawback"
+        colorClass="red-r"
         heading="Common Format Selection Anti-Patterns"
         headingLevel="h4"
         id="video-vs-gif-drawbacks"
@@ -248,7 +234,7 @@ function VideoVsGif() {
         </section>
       </CourseContent>
 
-      {/* 7. Execution Verification Checklist */}
+      {/* 7. Execution Verification Checklist (Right Border) */}
       <CourseContent
         colorClass="green"
         heading="Checklist for Video vs. GIF Format Selection"
@@ -292,7 +278,7 @@ function VideoVsGif() {
           {
             question: "Is it ever acceptable to attach both an MP4 video and an animated GIF to the same defect ticket?",
             answer:
-              "Yes. A 3-second looping GIF can be embedded directly in the ticket description to provide an immediate thumbnail signal for triage, while an anchored 20-second MP4 video containing DevTools and system clocks is attached to provide full forensic depth."
+              "Yes. A 3-second looping GIF can be embedded directly in the ticket description to provide an immediate thumbnail signal for triage, while an anchored 20-second MP4 video containing DevTools and system clocks is attached to provide full diagnostic depth."
           },
           {
             question: "What steps should be taken if an exported GIF file exceeds acceptable upload limits?",

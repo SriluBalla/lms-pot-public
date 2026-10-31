@@ -11,31 +11,29 @@ function VideoNaming() {
       {/* 1. Module Anchor Heading */}
       <Heading
         id="video-naming-heading"
-        heading="Structured File Naming for Motion Evidence"
+        heading="Structured File Naming for Motion Recordings"
         headingLevel="h2"
       />
 
-      {/* 2. Narrative Anchor with Visual Asset */}
+      {/* 2. Narrative Anchor with Visual Asset (Right Border) */}
       <CourseContent
         imageSrc="images/lms/issue/video/V-Name.png"
-        imageAlt="Structured file naming convention for video defect evidence"
-        imagePosition="right"
+        imageAlt="Structured file naming convention for video defect recordings"
         colorClass="lite-blue-r"
-        heading="Filenames as Structured Metadata"
-        headingLevel="h3"
+        heading="Filenames as Structured Technical Metadata"
         id="video-naming-overview"
       >
         <section aria-labelledby="video-naming-overview">
           <p>
-            A video filename is not a disposable label; it functions as an indexed forensic
-            metadata record. An engineered file name conveys the target application, runtime
-            environment, component boundary, and observed defect before playback begins.
+            A video filename is not a disposable label; it functions as an indexed
+            technical metadata record. An engineered file name conveys the target application,
+            runtime environment, component boundary, and observed defect before playback begins.
           </p>
 
           <p>
             Unstructured names such as <code>screen_record_01.mp4</code> or <code>bug.mov</code> force
             reviewers to download and watch media files merely to identify their context. Standardized
-            nomenclature ensures evidence remains discoverable across storage volumes, ticketing
+            nomenclature ensures recordings remain discoverable across storage volumes, ticketing
             attachments, terminal sessions, and CI audit pipelines.
           </p>
 
@@ -48,23 +46,13 @@ function VideoNaming() {
         </section>
       </CourseContent>
 
-      {/* 3. Token Anatomy & Structural Standards */}
-      <CourseContent
-        colorClass="green"
-        heading="Anatomy of the POT Video Naming Standard"
-        headingLevel="h3"
-        id="video-naming-anatomy"
-      >
-        <section aria-labelledby="video-naming-anatomy">
-          <p>
-            Every filename consists of four primary structural blocks separated by colons and
-            underscores to allow deterministic string parsing:
-          </p>
+      {/* 3. Token Anatomy & Structural Standards (Default Left Border) */}
+     
 
           <Table
-            heading="Video Filename Component Breakdown"
+        heading="Anatomy of the POT Video Naming Standard"
             id="table-video-naming-tokens"
-            colorClass="green"
+            colorClass="purple"
             headers={["Token Segment", "Format & Delimiters", "Operational Function", "Concrete Example"]}
             accessors={["segment", "format", "function", "example"]}
             rows={[
@@ -93,7 +81,7 @@ function VideoNaming() {
                 example: "_Step02",
               },
               {
-                segment: "Forensic Modifier",
+                segment: "Operational Modifier",
                 format: "[_Speed2x|_Before|_After|_60fps]",
                 function: "Identifies playback alterations, comparative fixes, or high-speed frame sampling.",
                 example: "_Speed2x",
@@ -107,14 +95,11 @@ function VideoNaming() {
             restricted storage systems). Whitespace, slashes, and special characters break automated
             scripts, curl payloads, and terminal downloads.
           </Callout>
-        </section>
-      </CourseContent>
 
-      {/* 4. Operational Best Practices */}
+      {/* 4. Operational Best Practices (Right Border) */}
       <CourseContent
-        colorClass="green"
+        colorClass="green-r"
         heading="Operational Standards for Motion Asset Naming"
-        headingLevel="h3"
         id="video-naming-best-practices"
       >
         <section aria-labelledby="video-naming-best-practices">
@@ -159,11 +144,10 @@ function VideoNaming() {
         </section>
       </CourseContent>
 
-      {/* 5. Concrete Forensic Case Studies */}
+      {/* 5. Concrete Diagnostic Case Studies (Right Border) */}
       <CourseContent
-        colorClass="examples"
-        heading="Forensic Realities: Asset Naming in Action"
-        headingLevel="h3"
+        colorClass="yellow"
+        heading="Diagnostic Realities: Asset Naming in Action"
         id="video-naming-examples"
       >
         <section aria-labelledby="video-naming-examples">
@@ -172,7 +156,7 @@ function VideoNaming() {
             <p>
               <strong>Observable Incident:</strong> An API timeout bug is reported during a major release cycle.
               <br />
-              <strong>Forensic Filename:</strong> <code>Billing(Web-Firefox120/QA):Invoices-Load:Timeout_Step01.mp4</code>.
+              <strong>Diagnostic Filename:</strong> <code>Billing(Web-Firefox120/QA):Invoices-Load:Timeout_Step01.mp4</code>.
               <br />
               <strong>Triage Outcome:</strong> The release manager routed the issue directly to the QA infrastructure
               team based on the filename alone, confirming the defect stemmed from an unscaled mock server in QA
@@ -185,7 +169,7 @@ function VideoNaming() {
             <p>
               <strong>Observable Incident:</strong> Animation frame flutter observed in mobile WebKit.
               <br />
-              <strong>Forensic Filename:</strong> <code>Studio(Web-Safari17/DEV):Nav-Drawer:FrameJank_Step02_Before.mp4</code> paired
+              <strong>Diagnostic Filename:</strong> <code>Studio(Web-Safari17/DEV):Nav-Drawer:FrameJank_Step02_Before.mp4</code> paired
               with <code>Studio(Web-Safari17/DEV):Nav-Drawer:SmoothTransition_Step02_After_60fps.mp4</code>.
               <br />
               <strong>Triage Outcome:</strong> The frontend architect validated the pull request without having
@@ -198,7 +182,7 @@ function VideoNaming() {
             <p>
               <strong>Observable Incident:</strong> Multi-tier registration stalls only upon completing the payment step.
               <br />
-              <strong>Forensic Filename:</strong> <code>Portal(Android14/STAGING):Onboarding-Profile:Success_Step01.mp4</code> and
+              <strong>Diagnostic Filename:</strong> <code>Portal(Android14/STAGING):Onboarding-Profile:Success_Step01.mp4</code> and
               <code>Portal(Android14/STAGING):Onboarding-Payment:TokenExpiry_Step02.mp4</code>.
               <br />
               <strong>Triage Outcome:</strong> Engineering immediately bypassed profile validation logic and
@@ -208,9 +192,9 @@ function VideoNaming() {
         </section>
       </CourseContent>
 
-      {/* 6. Common Anti-Patterns & Pitfalls */}
+      {/* 6. Common Anti-Patterns & Pitfalls (Left Border) */}
       <CourseContent
-        colorClass="drawback"
+        colorClass="red-r"
         heading="Common Video Naming Anti-Patterns"
         headingLevel="h4"
         id="video-naming-drawbacks"
@@ -238,14 +222,13 @@ function VideoNaming() {
               card numbers within the filename creates an immediate security compliance violation.
             </li>
             <li>
-              <strong>Inconsistent Token Delimiting:</strong> Mixing delimiters unpredictably (e.g., alternating between
-              spaces, dots, and hyphens) disables automated regex-based asset indexing.
+              <strong>Inconsistent Token Delimiting:</strong> Mixing delimiters unpredictably disables automated regex-based asset indexing.
             </li>
           </ul>
         </section>
       </CourseContent>
 
-      {/* 7. Execution Verification Checklist */}
+      {/* 7. Execution Verification Checklist (Right Border) */}
       <CourseContent
         colorClass="green"
         heading="Checklist for Standardized Asset Naming"
@@ -258,7 +241,7 @@ function VideoNaming() {
             <li>Contains colon-delimited subsystem boundary: <code>:Module-Feature:</code>.</li>
             <li>Includes a concise, passive failure verb (e.g., <code>Timeout</code>, <code>Misaligned</code>).</li>
             <li>Includes step sequence tracking: <code>_StepNN</code>.</li>
-            <li>Forensic modifiers appended where applicable (<code>_Speed2x</code>, <code>_Before</code>, <code>_After</code>).</li>
+            <li>Operational modifiers appended where applicable (<code>_Speed2x</code>, <code>_Before</code>, <code>_After</code>).</li>
             <li>Zero whitespace or unescaped shell characters used.</li>
             <li>Customer PII excluded; synthetic record identifiers masked.</li>
             <li>File length contained within standard limits (&lt; 120 characters).</li>

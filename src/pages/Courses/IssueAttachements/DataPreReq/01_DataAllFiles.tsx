@@ -14,13 +14,13 @@ const IntroData = lazy(() => import("./IntroData"));
 const DataInIssue = lazy(() => import("./DataInIssue"));
 const SQLWikis = lazy(() => import("./SQLWikis"));
 const IntroPreReq = lazy(() => import("./IntroPrereq"));
-const DataCheatsheet = lazy(() => import("./DataCheatsheet"));
+const DataCheatsheet = lazy(() => import("./01_DataCheatsheet"));
 
-export const LogFilesAllFiles = [
-  
-    wrap(IntroData), 
-  wrap(DataInIssue), 
-  wrap(SQLWikis), 
-  wrap(IntroPreReq), 
-  wrap(DataCheatsheet), 
+export const DataPrereqAllFiles = [
+
+  wrap(IntroData),
+  wrap(DataInIssue),
+  wrap(SQLWikis),
+  wrap(IntroPreReq),
+  wrap(DataCheatsheet),
 ];
