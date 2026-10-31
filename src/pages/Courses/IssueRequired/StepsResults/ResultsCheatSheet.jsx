@@ -274,9 +274,9 @@ function ResultsCheatSheet() {
 
         <Callout type="tip" title="⚡ Golden Rule of Results" compact>
           The <strong>Actual Result</strong> records undeniable system truth; the{" "}
-          <strong>Expected Result</strong> establishes the functional contract[cite: 1, 6].
+          <strong>Expected Result</strong> establishes the functional contract.
           Never allow a defect to stall in ambiguity—propose a <strong>Suggested Result</strong>{" "}
-          to drive rapid product alignment and unblock engineering[cite: 1, 7].
+          to drive rapid product alignment and unblock engineering.
         </Callout>
 
         <PrsnUttar

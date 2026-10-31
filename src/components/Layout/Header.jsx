@@ -23,7 +23,7 @@ const Header = () => {
 
   // Handle outside click & Escape key dismissal
   useEffect(() => {
-    const handleOutsideClick = (event) => { 
+    const handleOutsideClick = (event) => {
       if (navRef.current && !navRef.current.contains(event.target)) {
         closeAllMenus();
       }
@@ -129,7 +129,10 @@ const Header = () => {
               <NavLink to="/kb-check-case" className="dropdown-link" onClick={closeAllMenus}>
                 📜 Certified Check-Case Design Professional (CCDP)
               </NavLink>
-              <NavLink to="/kb-technical-issue" className="dropdown-link" onClick={closeAllMenus}>
+              <NavLink to="/kb-technical-issue-required" className="dropdown-link" onClick={closeAllMenus}>
+                🐞 Certified Issue Reporting Professional (Part 1)
+              </NavLink>
+              <NavLink to="/kb-technical-issue-attachments" className="dropdown-link" onClick={closeAllMenus}>
                 🐞 Certified Issue Reporting Professional (CIRP)
               </NavLink>
               <NavLink to="/kb-pot-why" className="dropdown-link" onClick={closeAllMenus}>
@@ -164,7 +167,7 @@ const Header = () => {
               >
                 Consulting
               </NavLink>
-               <NavLink
+              <NavLink
                 to="/consulting/project-assessment"
                 className="dropdown-link"
                 onClick={closeAllMenus}

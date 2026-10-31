@@ -3,16 +3,16 @@ import Layout from "@components/Layout/Layout";
 import HeroHeading from "@/components/Course/Heading";
 import { useScrollRestore } from "@hook/useScrollRestore";
 import "@styles/main.css";
-import { SSAdvancedAllFiles } from "./01_SSAdvancedAllFiles";
+import { SSAdv1AllFiles } from "./01_SSAdv1AllFiles";
 
 const STICKY_OFFSET = 88;
 
-const ScreenShots = () => {
+const SSAdv1 = () => {
   useScrollRestore(window.location.pathname);
 
   return (
     <Layout
-      title="Bug - Issue | Screenshot"
+      title="Bug Screenshot Advanced 1"
       description="Learn how to create detailed, high-quality issue reports (also called bug reports or defect reports) that clearly communicate problems, help teams reproduce them, and support faster resolutions."
       keywords={[
         "Quality Assurance",
@@ -41,7 +41,7 @@ const ScreenShots = () => {
               </aside>
 
               <main className="course-content">
-                {SSAdvancedAllFiles.map((Group, i) => (
+                {SSAdv1AllFiles.map((Group, i) => (
                   <Group key={i} />
                 ))}
               </main>
@@ -53,4 +53,4 @@ const ScreenShots = () => {
   );
 };
 
-export default ScreenShots;
+export default SSAdv1;

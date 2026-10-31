@@ -4,7 +4,7 @@ import Heading from "@/components/Course/Heading";
 import Callout from "@components/Course/Callout";
 import { useNavigate } from "react-router-dom";
 
-const TechnicalIssueKB = () => {
+const KBIssueRequired = () => {
   const navigate = useNavigate();
 
   const handleClick = (path, disabled) => {
@@ -15,7 +15,7 @@ const TechnicalIssueKB = () => {
 
   return (
     <Layout
-      title="Technical Issue Reporting | POT™ Academy"
+      title="Technical Issue Reporting"
       heading="Technical Issue Reporting"
       description="Move beyond disposable bug cards. Document reproducible, high-signal technical defects backed by browser console telemetry, API network contracts, database mutation states, and forensic visual evidence."
       keywords={[
@@ -41,7 +41,7 @@ const TechnicalIssueKB = () => {
           aria-labelledby="knowledge-paths"
         >
           <Heading
-            heading="🛠️ Technical Issue Reporting"
+            heading="🛠️ Technical Issue Reporting (Part 1)"
             id="technical-issue-heading"
             dataTestId="heading-technical-issue"
           />
@@ -67,7 +67,7 @@ const TechnicalIssueKB = () => {
 
           {/* Module 2: Elements of an Issue, Name and Steps */}
           <HeroSimple
-            heading="Elements of an Issue: Name and Steps"
+            heading="Elements of an Issue"
             imageHref="/issue-elements-name"
             imageSrc="images/lms/issue/elements/IssueParts.png"
             dataTestId="course-elements-issue"
@@ -81,7 +81,7 @@ const TechnicalIssueKB = () => {
 
           {/* Module 3: Actual Result, Expected Result and More */}
           <HeroSimple
-            heading="Actual Result, Expected Result and More"
+            heading="Actual Result, Expected Result"
             imageHref="/issue-steps-results"
             imageSrc="images/lms/issue/kb/KB-IssueResults.png"
             dataTestId="course-steps-results"
@@ -93,79 +93,9 @@ const TechnicalIssueKB = () => {
             </p>
           </HeroSimple>
 
-          {/* Module 4: Screenshots */}
-          <HeroSimple
-            heading="Screenshots: Capturing the Crime Scene"
-            imageHref="/issue-screen-shots"
-            imageSrc="images/lms/issue/screenshot/M-Best.png"
-            dataTestId="course-screenshots"
-            colorClass="issue-course"
-            onClick={() => handleClick("/issue-screen-shots")}
-          >
-            <p>
-              Pasting raw, uncropped desktop captures introduces noise and delays triage. Forensic reporting captures focused visual proof: isolating the failure zone while preserving essential breadcrumbs, environment banners, viewports, and system dialogs. Make runtime defects unmistakably obvious within three seconds of visual inspection.
-            </p>
-          </HeroSimple>
-
-          {/* Module 5: Advanced Screenshots */}
-          <HeroSimple
-            heading="Screenshots Advanced: Annotated Forensics"
-            imageHref="/issue-screen-shots-advanced"
-            imageSrc="images/lms/issue/screenshot/SS-Annotated.png"
-            dataTestId="course-screenshots-advanced"
-            colorClass="issue-course"
-            onClick={() => handleClick("/issue-screen-shots-advanced")}
-          >
-            <p>
-              Multidimensional failures demand layered forensic evidence. Learn how to combine visual layout defects with DevTools console exceptions, network inspection panels, and side-by-side state comparisons in a unified, annotated capture that leaves zero room for debate.
-            </p>
-          </HeroSimple>
-
-          {/* Module 6: Videos */}
-          <HeroSimple
-            heading="Video Evidence: Capturing State & Timing"
-            imageHref="/issue-videos"
-            imageSrc="images/lms/issue/video/Video-Intro.png"
-            dataTestId="course-videos"
-            colorClass="issue-course"
-            onClick={() => handleClick("/issue-videos")}
-          >
-            <p>
-              Certain defects manifest only in motion: microsecond race conditions, focus shifts, layout recalculation jumps, or multi-step wizard state resets. When static captures cannot convey runtime progression, concise, targeted recordings preserve the exact sequence and timing that broke the execution path.
-            </p>
-          </HeroSimple>
-
-          {/* Module 7: Files and Logs */}
-          <HeroSimple
-            heading="Files & Logs: Hard Network Proof"
-            imageHref="/issue-logs-files"
-            imageSrc="images/lms/issue/kb/LogsFiles.png"
-            dataTestId="course-files-logs"
-            colorClass="issue-course"
-            onClick={() => handleClick("/issue-logs-files")}
-          >
-            <p>
-              A calm frontend interface often conceals backend service collapse. Forensic defect investigation extracts raw HAR files, unhandled console stack traces, API response bodies, and server execution logs—providing engineering with the exact broken HTTP contract instead of subjective speculation.
-            </p>
-          </HeroSimple>
-
-          {/* Module 8: Data & Prerequisites */}
-          <HeroSimple
-            heading="Data & Prerequisites: Eliminating Vague Assumptions"
-            imageHref="/issue-data-prereq"
-            imageSrc="images/lms/issue/prereq/Prerequisites.png"
-            dataTestId="course-data-prereq"
-            colorClass="issue-course"
-            onClick={() => handleClick("/issue-data-prereq")}
-          >
-            <p>
-              Vague instructions like &quot;use existing account&quot; create dead-end reports. High-signal issue reporting isolates exact database states, customer account flags, and idempotent seed scripts required to recreate the failure. Without deterministic data conditions, defects cannot be reliably reproduced or resolved.
-            </p>
-          </HeroSimple>
-
           {/* Module 9: Re-Test & Report */}
           <HeroSimple
-            heading="Re-Test & Report: Beyond the Happy Path"
+            heading="Re-Test and Report"
             imageHref="/issue-retest-report"
             imageSrc="images/lms/issue/kb/ReTest.png"
             dataTestId="course-retest-report"
@@ -179,7 +109,7 @@ const TechnicalIssueKB = () => {
 
           {/* Module 10: Issue Life Cycle */}
           <HeroSimple
-            heading="Issue Life Cycle: From Discovery to Closure"
+            heading="Issue Life Cycle"
             imageHref="/issue-life-cycle"
             imageSrc="images/lms/issue/kb/IssueLifeCycle.png"
             dataTestId="course-lifecycle"
@@ -193,7 +123,7 @@ const TechnicalIssueKB = () => {
 
           {/* Module 11: Software Issue Prioritization Guide */}
           <HeroSimple
-            heading="Software Issue Prioritization: The Impact Matrix"
+            heading="Prioritization Impact Matrix"
             imageHref="/issue-prioritization-guide"
             imageSrc="images/lms/issue/kb/IssuePrioritization.png"
             dataTestId="course-prioritization-guide"
@@ -210,4 +140,4 @@ const TechnicalIssueKB = () => {
   );
 };
 
-export default TechnicalIssueKB;
+export default KBIssueRequired;

@@ -29,20 +29,28 @@ import BrowserJS from "@courses/Helpers/BrowserJs/01_BrowserJS.jsx";
 import APIcurl from "@courses/Helpers/APICurl/01_APIcurl.jsx";
 
 // =========================================================================
-// 🏫 3. KNOWLEDGE BLOCKS: TECHNICAL ISSUE REPORTING
+// 🏫 3.1 KNOWLEDGE BLOCKS: TECHNICAL ISSUE REPORTING
 // =========================================================================
-import TechnicalIssueKB from "@courses/TechnicalIssue/TechnicalIssueKB.jsx";
-import TestSearch from "@courses/TechnicalIssue/TestSearch/01_TestSearch.jsx";
-import ElementsOfIssue from "@courses/TechnicalIssue/Elements/01_ElementsIssue.jsx";
-import StepsResults from "@courses/TechnicalIssue/StepsResults/01_StepsResults.jsx";
-import ScreenShot from "@courses/TechnicalIssue/ScreenShots/01_ScreenShots.jsx";
-import ScreenShotAdvanced from "@courses/TechnicalIssue/ScreenShotsAdvanced/01_SSAdvanced.jsx";
-import IssueVideos from "@courses/TechnicalIssue/Video/01_IssueVideos.jsx";
-import AttachLogFiles from "@courses/TechnicalIssue/LogsFiles/01_LogFiles.jsx";
-import DataPreReq from "@courses/TechnicalIssue/DataPreReq/01_DataPreReq.jsx";
-import RetestReport from "@courses/TechnicalIssue/ReTest/01_Retest.jsx";
-import IssueLifeCycle from "@courses/TechnicalIssue/LifeCycle/01_LifeCycle.jsx";
-import IPMatrix from "@courses/TechnicalIssue/PIMatrix/01_IPMatrix.jsx";
+import KBIssueRequired from "@courses/IssueRequired/KB-IssueRequired.jsx";
+import TestSearch from "@courses/IssueRequired/TestSearch/01_TestSearch.jsx";
+import ElementsOfIssue from "@courses/IssueRequired/Elements/01_ElementsIssue.jsx";
+import StepsResults from "@courses/IssueRequired/StepsResults/01_StepsResults.jsx";
+import IssueLifeCycle from "@courses/IssueRequired/LifeCycle/01_LifeCycle.jsx";
+import RetestReport from "@courses/IssueRequired/ReTest/01_Retest.jsx";
+import IPMatrix from "@courses/IssueRequired/PIMatrix/01_IPMatrix.jsx";
+
+// =========================================================================
+// 🏫 3.2 KNOWLEDGE BLOCKS: TECHNICAL ISSUE REPORTING
+// =========================================================================
+import KBIssueAttachments from "@courses/IssueAttachements/KB-IssueAttachements.jsx";
+import ScreenShot from "@courses/IssueAttachements/ScreenShots/01_ScreenShots.jsx";
+import SSAdv1 from "@courses/IssueAttachements/ScreenShotAdv1/01_SSAdv1.jsx";
+import SSAdv2 from "@courses/IssueAttachements/ScreenShotAdv2/01_SSAdv2.jsx";
+import IssueVideos from "@courses/IssueAttachements/Video/01_IssueVideos.jsx";
+import AttachLogFiles from "@courses/IssueAttachements/LogsFiles/01_LogFiles.jsx";
+import DataPreReq from "@courses/IssueAttachements/DataPreReq/01_DataPreReq.jsx";
+
+
 
 // =========================================================================
 // 🏫 4. KNOWLEDGE BLOCKS: PRODUCT BASED CHECK CASES
@@ -123,19 +131,24 @@ const routes = [
   { path: "/helper-browser-console", element: <BrowserJS /> },
   { path: "/helper-api-curl", element: <APIcurl /> },
 
-  // 🏫 Technical Issue Reporting
-  { path: "/kb-technical-issue", element: <TechnicalIssueKB /> },
+  // 🏫 Technical Issue Basic
+  { path: "/kb-technical-issue-required", element: <KBIssueRequired /> },
   { path: "/issue-test-search", element: <TestSearch /> },
   { path: "/issue-elements-name", element: <ElementsOfIssue /> },
   { path: "/issue-steps-results", element: <StepsResults /> },
+  { path: "/issue-life-cycle", element: <IssueLifeCycle /> },
+  { path: "/issue-retest-report", element: <RetestReport /> },
+  { path: "/issue-prioritization-guide", element: <IPMatrix /> },
+  
+  // 🏫 Technical Issue Attachments
+  { path: "/kb-technical-issue-attachments", element: <KBIssueAttachments /> },
   { path: "/issue-screen-shots", element: <ScreenShot /> },
-  { path: "/issue-screen-shots-advanced", element: <ScreenShotAdvanced /> },
+  { path: "/issue-screen-shots-advanced-1", element: <SSAdv1 /> },
+  { path: "/issue-screen-shots-advanced-2", element: <SSAdv2 /> },
   { path: "/issue-videos", element: <IssueVideos /> },
   { path: "/issue-logs-files", element: <AttachLogFiles /> },
   { path: "/issue-data-prereq", element: <DataPreReq /> },
-  { path: "/issue-retest-report", element: <RetestReport /> },
-  { path: "/issue-life-cycle", element: <IssueLifeCycle /> },
-  { path: "/issue-prioritization-guide", element: <IPMatrix /> },
+  
 
   // 🏫  Product Based Check Case Design
   { path: "/kb-check-case", element: <CheckCaseKB /> },

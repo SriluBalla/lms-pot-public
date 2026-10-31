@@ -6,7 +6,7 @@ import PrsnUttar from "@/components/Course/PrsnUttar";
 import "@styles/Perm/Print.css";
 import { memo } from "react";
 
-function ScreenshotsCheatSheetAdvanced() {
+function SSAdv1CheatSheet() {
   return (
     <>
       <PrintButton
@@ -438,4 +438,4 @@ function ScreenshotsCheatSheetAdvanced() {
   );
 }
 
-export default memo(ScreenshotsCheatSheetAdvanced);
+export default memo(SSAdv1CheatSheet);
