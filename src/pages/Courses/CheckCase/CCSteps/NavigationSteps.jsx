@@ -312,7 +312,7 @@ function NavigationSteps() {
       />
 
       <PrsnUttar
-        heading="Navigation Steps Master Inquiries"
+        heading="Navigation Steps"
         id="qa-navigation-steps"
         qaPairs={qaPairs}
       />

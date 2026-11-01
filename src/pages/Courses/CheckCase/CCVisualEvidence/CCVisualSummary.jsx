@@ -158,7 +158,7 @@ function CCVisualSummary() {
       </CourseContent>
 
       <PrsnUttar
-        heading="Readiness Audit Architectural Inquiries"
+        heading="Audit Architectural"
         id="final-summary-qa"
         qaPairs={qaPairs}
       />

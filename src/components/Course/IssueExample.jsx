@@ -1,20 +1,20 @@
 // components/IssueExample.jsx
-import React from "react";
+import React, { memo } from "react";
 
-export default function IssueExample({
-  heading,           // optional title
+function IssueExample({
+  heading,
   headingLevel = "h4",
-  status,            // NEW: optional status string (e.g., "In Testing (Pending PO)")
-  assignedTo,        // NEW: optional owner string (e.g., "Srilu Balla")
+  status,
+  assignedTo,
   symptom,
-  evidence,          // string | node | array
+  evidence,
   impact,
   why,
   attach,
   issueTitle,
-  expectedActual,    // string | { expected, actual }
+  expectedActual,
   className = "bullet-no",
-  labels = {},       // custom label overrides
+  labels = {},
   imageSrc,
   imageAlt,
   imagePosition = "right",
@@ -31,14 +31,15 @@ export default function IssueExample({
     expectedActual: labels.expectedActual || "Expected vs Actual:",
   };
 
-  const HeadingTag = headingLevel;
+  const tagNum = String(headingLevel).toLowerCase().replace(/[^1-6]/g, "") || "4";
+  const HeadingTag = `h${tagNum}`;
 
   const renderBlock = (label, value) => {
     if (!value) return null;
     if (Array.isArray(value)) {
       return (
         <li>
-          <strong>{label}</strong>{" "}
+          <strong>{label}</strong>
           <ul>
             {value.map((v, i) => (
               <li key={i}>{v}</li>
@@ -49,7 +50,7 @@ export default function IssueExample({
     }
     return (
       <li>
-        <strong>{label}</strong> {value}
+        <strong>{label}</strong> <span>{value}</span>
       </li>
     );
   };
@@ -59,7 +60,7 @@ export default function IssueExample({
     if (typeof expectedActual === "string") {
       return (
         <li>
-          <strong>{L.expectedActual}</strong> {expectedActual}
+          <strong>{L.expectedActual}</strong> <span>{expectedActual}</span>
         </li>
       );
     }
@@ -67,16 +68,16 @@ export default function IssueExample({
     if (!expected && !actual) return null;
     return (
       <li>
-        <strong>{L.expectedActual}</strong>{" "}
+        <strong>{L.expectedActual}</strong>
         <ul>
           {expected && (
             <li>
-              <strong>Expected:</strong> {expected}
+              <strong>Expected:</strong> <span>{expected}</span>
             </li>
           )}
           {actual && (
             <li>
-              <strong>Actual:</strong> {actual}
+              <strong>Actual:</strong> <span>{actual}</span>
             </li>
           )}
         </ul>
@@ -86,31 +87,40 @@ export default function IssueExample({
 
   const renderImage = () => {
     if (!imageSrc) return null;
+    const fullSrc = imageSrc.startsWith("http")
+      ? imageSrc
+      : `${import.meta.env.BASE_URL}${imageSrc.replace(/^\/+/, "")}`;
+
     return (
-      <div
+      <figure
         style={{
           display: "flex",
           justifyContent: imagePosition === "left" ? "flex-start" : "flex-end",
-          marginBottom: "1rem",
+          margin: "1rem 0",
         }}
       >
         <img
-          src={imageSrc}
-          alt={imageAlt || "Issue screenshot"}
+          src={fullSrc}
+          alt={imageAlt || "Issue reference asset"}
           style={{
-            maxWidth: "400px",
-            borderRadius: "0.5rem",
-            boxShadow: "0 2px 6px rgba(0,0,0,0.15)",
+            maxWidth: "420px",
+            width: "100%",
+            height: "auto",
+            borderRadius: "6px",
+            border: "1px solid #e2e8f0",
+            boxShadow: "0 2px 6px rgba(0,0,0,0.08)",
           }}
         />
-      </div>
+      </figure>
     );
   };
 
   return (
-    <div className="issue-example">
+    <article className="issue-example">
       {heading && <HeadingTag>{heading}</HeadingTag>}
+
       {imagePosition === "top" && renderImage()}
+
       <ul className={className}>
         {renderBlock(L.status, status)}
         {renderBlock(L.assignedTo, assignedTo)}
@@ -122,7 +132,10 @@ export default function IssueExample({
         {renderBlock(L.issueTitle, issueTitle)}
         {renderExpectedActual()}
       </ul>
+
       {(imagePosition === "left" || imagePosition === "right") && renderImage()}
-    </div>
+    </article>
   );
 }
+
+export default memo(IssueExample);

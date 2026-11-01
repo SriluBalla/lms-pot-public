@@ -47,7 +47,8 @@ import ScreenShot from "@courses/IssueAttachements/ScreenShots/01_ScreenShots.js
 import SSAdv1 from "@courses/IssueAttachements/ScreenShotAdv1/01_SSAdv1.jsx";
 import SSAdv2 from "@courses/IssueAttachements/ScreenShotAdv2/01_SSAdv2.jsx";
 import IssueVideos from "@courses/IssueAttachements/Video/01_IssueVideos.jsx";
-import AttachLogFiles from "@courses/IssueAttachements/LogsFiles/01_LogFiles.jsx";
+import FilesData from "@courses/IssueAttachements/FilesData/01_FilesData.jsx";
+import FileDesign from "@/pages/Courses/IssueAttachements/FileDesign/01_FileDesign";
 import DataPreReq from "@courses/IssueAttachements/DataPreReq/01_DataPreReq.jsx";
 
 
@@ -102,6 +103,7 @@ import ProjectAssessment from "@pages/Consulting/ProjectAssessment/01_ProjectAss
 
 
 
+
 // =========================================================================
 // 🗺️ ROUTE DEFINITIONS
 // =========================================================================
@@ -146,7 +148,8 @@ const routes = [
   { path: "/issue-screen-shots-advanced-1", element: <SSAdv1 /> },
   { path: "/issue-screen-shots-advanced-2", element: <SSAdv2 /> },
   { path: "/issue-videos", element: <IssueVideos /> },
-  { path: "/issue-logs-files", element: <AttachLogFiles /> },
+  { path: "/issue-files-data", element: <FilesData /> },
+  { path: "/issue-files-design", element: <FileDesign /> },
   { path: "/issue-data-prereq", element: <DataPreReq /> },
   
 

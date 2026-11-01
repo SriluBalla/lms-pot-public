@@ -12,25 +12,18 @@ const wrap = (
 };
 
 const AttachFiles = lazy(() => import("./AttachFiles"));
-const ExportedData = lazy(() => import("./ExportedData"));
-const ConfigEnvFiles = lazy(() => import("./ConfigEnvFiles"));
+
 const DBSnapshots = lazy(() => import("./DBSnapshots"));
 const APIReqResp = lazy(() => import("./APIReqResp"));
 const CrashDumps = lazy(() => import("./CrashDump"));
-const DesignReferences = lazy(() => import("./DesignReferences"));
-const OtherArtifacts = lazy(() => import("./OtherArtifacts"));
-const LogCheatSheet = lazy(() => import("./LogCheatSheet"));
+const FilesDataCheatSheet = lazy(() => import("./01_FilesDataCheatSheet"));
 
 
-export const LogFilesAllFiles = [
+export const FilesDataAllFiles = [
   
   wrap(AttachFiles), 
-  wrap(ExportedData), 
-  wrap(ConfigEnvFiles), 
   wrap(DBSnapshots), 
   wrap(APIReqResp),
   wrap(CrashDumps),
-  wrap(DesignReferences),
-  wrap(OtherArtifacts), 
-  wrap(LogCheatSheet), 
+  wrap(FilesDataCheatSheet), 
 ];

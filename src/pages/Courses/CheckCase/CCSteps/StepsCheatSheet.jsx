@@ -238,7 +238,7 @@ function StepsCheatSheet() {
         </CourseContent>
 
         <PrsnUttar
-          heading="Navigation &amp; Action Inquiries"
+          heading="Navigation Action"
           id="qa-nav-action-cheat"
           qaPairs={qaPairs}
         />

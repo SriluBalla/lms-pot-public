@@ -338,7 +338,7 @@ function SSDevTools() {
       {/* 9. Seeker-to-Expert Dialogue */}
       <PrsnUttar
         id="qa-devtools"
-        heading="Side-by-Side Browser DevTools: Practitioner Inquiries"
+        heading="Side-by-Side Browser DevTools"
         headingLevel="h3"
         qaPairs={qaPairs}
       />

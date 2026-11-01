@@ -202,7 +202,7 @@ function SSAdvancedIntro() {
       {/* 7. Inquisitive Seeker-to-Expert Dialogue */}
       <PrsnUttar
         id="adv-screenshots-qa"
-        heading="Advanced Visual Forensics: Deep-Dive Inquiries"
+        heading="Advanced Visual Forensics"
         headingLevel="h3"
         qaPairs={qaPairs}
       />

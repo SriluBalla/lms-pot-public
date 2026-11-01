@@ -1,365 +1,71 @@
 /* =========================================================
-   src/styles/Course/IssueCheckcase.css (or Issue.css)
-   Issue & Check Case Form, Card & Step Layouts
+   .issue-example — Diagnostic Specimen Container
    ========================================================= */
-
-/* 1. Issue & Checkcase Base Grid Containers */
-.issue-card {
-  box-sizing: border-box;
-  display: grid;
-  gap: 1.25rem;
-  grid-template-areas:
-    "title title"
-    "description issue-img"
-    "expected-result actual-result"
-    "env review"
-    "issue-msg issue-msg";
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin: 0 auto 3.5rem auto;
-  max-width: 1200px;
-  width: 100%;
-}
-
-.checkcase-card {
-  box-sizing: border-box;
-  display: grid;
-  gap: 1.25rem;
-  grid-template-areas:
-    "title title"
-    "description issue-img"
-    "checkcase-steps checkcase-steps"
-    "env review"
-    "issue-msg issue-msg";
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin: 0 auto 3.5rem auto;
-  max-width: 1200px;
-  width: 100%;
-}
-
-.issue-form {
-  box-sizing: border-box;
-  display: grid;
-  gap: 1.25rem;
-  grid-template-areas:
-    "title title"
-    "description env"
-    "description issue-img"
-    "expected-result actual-result"
-    "submit submit"
-    "issue-msg issue-msg";
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin: 0 auto 3.5rem auto;
-  max-width: 1200px;
-  width: 100%;
-}
-
-.checkcase-form {
-  box-sizing: border-box;
-  display: grid;
-  gap: 1.25rem;
-  grid-template-areas:
-    "title title"
-    "description description"
-    "checkcase-steps checkcase-steps"
-    "issue-img submit"
-    "checkcase-msg checkcase-msg";
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin: 0 auto 3.5rem auto;
-  max-width: 1200px;
-  width: 100%;
-}
-
-/* 2. Grid Areas & Content Containers */
-.title {
-  box-sizing: border-box;
-  grid-area: title;
-  padding: 1rem 1.5rem;
-}
-
-.description {
-  box-sizing: border-box;
-  grid-area: description;
-  min-width: 0;
-  padding: 1.25rem 1.5rem;
-}
-
-.env {
-  box-sizing: border-box;
-  grid-area: env;
-  min-width: 0;
-  padding: 1.25rem 1.5rem;
-}
-
-.issue-img {
-  align-items: center;
-  box-sizing: border-box;
-  display: flex;
-  grid-area: issue-img;
-  justify-content: center;
-  min-width: 0;
-  padding: 1.25rem 1.5rem;
-}
-
-.issue-img img {
+.issue-example {
+  background-color: #fafbfc;
+  border: 1px solid #d97706;
+  border: 6px solid #d97706; /* High-contrast anchor stripe */
   border-radius: var(--radius-sm, 6px);
-  display: block;
-  height: auto;
-  max-width: 100%;
-  object-fit: contain;
-  width: auto;
+  box-shadow: 0 2px 8px -2px rgba(217, 119, 6, 0.12);
+  box-sizing: border-box;
+  color: var(--text-main, #0f172a);
+  margin: 1.5rem 0;
+  padding: 1.5rem 1.75rem;
 }
 
-.review {
-  box-sizing: border-box;
-  grid-area: review;
-  min-width: 0;
-  padding: 1.25rem 1.5rem;
-}
-
-.actual-result {
-  box-sizing: border-box;
-  grid-area: actual-result;
-  min-width: 0;
-  padding: 1.25rem 1.5rem;
-}
-
-.expected-result {
-  box-sizing: border-box;
-  grid-area: expected-result;
-  min-width: 0;
-  padding: 1.25rem 1.5rem;
-}
-
-.submit {
-  align-items: center;
-  box-sizing: border-box;
-  display: flex;
-  grid-area: submit;
-  justify-content: center;
-  padding: 1.5rem;
+/* Centered, high-contrast specimen heading */
+.issue-example h1,
+.issue-example h2,
+.issue-example h3,
+.issue-example h4,
+.issue-example h5,
+.issue-example h6 {
+  color: #92400e;
+  font-family: var(--font-heading, inherit);
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+  margin: 0 0 1.25rem 0;
+  padding-bottom: 0.75rem;
   text-align: center;
+  border-bottom: 1px dashed #fde68a;
+  width: 100%;
 }
 
-/* 3. Check Case Steps & Rows */
-.checkcase-steps {
-  box-sizing: border-box;
+/* Metadata labels */
+.issue-example strong {
+  color: #b45309;
+  font-size: 0.825rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-right: 0.35rem;
+}
+
+/* Clean list spacing */
+.issue-example ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
-  grid-area: checkcase-steps;
-  min-width: 0;
-  padding: 1rem 1.5rem;
-  width: 100%;
+  gap: 0.65rem;
 }
 
-.step-row {
-  align-items: center;
-  box-sizing: border-box;
-  display: grid;
-  gap: 0.75rem;
-  grid-template-areas: "text-field text-field delete-step-btn";
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
-  width: 100%;
-}
-
-.delete-step-btn {
-  align-self: center;
-  background: transparent;
-  border: none;
-  border-radius: var(--radius-sm, 4px);
-  color: var(--slate-500, #64748b);
-  cursor: pointer;
-  display: inline-flex;
-  font-size: 1.5rem;
-  line-height: 1;
-  padding: 0.25rem 0.5rem;
-  transition: color 0.15s ease, background-color 0.15s ease;
-}
-
-.delete-step-btn:hover {
-  background-color: #fee2e2;
-  color: #991b1b;
-}
-
-.group-steps {
-  border-radius: var(--radius-sm, 6px);
-  box-sizing: border-box;
-  display: flex;
-  overflow: hidden;
-  width: 100%;
-}
-
-.step-default {
-  background-color: #f0fdf4;
-  border-left: 4px solid #16a34a;
-  box-sizing: border-box;
-  flex: 1;
-  padding: 1rem 1.25rem;
-}
-
-.step-alt {
-  background-color: #dcfce7;
-  border-left: 4px solid #15803d;
-  box-sizing: border-box;
-  flex: 1;
-  padding: 1rem 1.25rem;
-}
-
-/* 4. Issue Row & Key-Value Display */
-.issue-row {
-  align-items: center;
-  box-sizing: border-box;
-  display: grid;
-  gap: 0.75rem;
-  grid-template-areas: "issue-label issue-value";
-  grid-template-columns: minmax(100px, 1fr) 2fr;
-  padding: 0.35rem 0;
-}
-
-.issue-label {
-  color: var(--slate-600, #475569);
-  font-size: 0.9rem;
-}
-
-.issue-value {
-  color: var(--slate-900, #0f172a);
+.issue-example li {
+  line-height: 1.55;
   font-size: 0.95rem;
-  font-weight: 700;
-  overflow-wrap: anywhere;
-  word-break: break-word;
+  color: #1e293b;
 }
 
-/* 5. Hashtags & Selector */
-.hashtag-selector {
-  box-sizing: border-box;
-  margin-top: 1rem;
-  width: 100%;
-}
-
-.tag-options {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.tag-label {
-  align-items: center;
-  background-color: var(--slate-100, #f1f5f9);
-  border: 1px solid var(--slate-200, #e2e8f0);
-  border-radius: var(--radius-sm, 4px);
-  box-sizing: border-box;
-  color: var(--slate-700, #334155);
-  cursor: pointer;
-  display: inline-flex;
-  font-size: 0.85rem;
-  padding: 0.3rem 0.65rem;
-  transition: background-color 0.15s ease, border-color 0.15s ease;
-  user-select: none;
-}
-
-.tag-label:hover {
-  background-color: #e2e8f0;
-  border-color: #cbd5e1;
-}
-
-.custom-tag-input {
-  align-items: center;
-  display: inline-flex;
-}
-
-.custom-tag-input input {
-  border: 1px solid var(--slate-300, #cbd5e1);
-  border-radius: var(--radius-sm, 4px);
-  box-sizing: border-box;
-  font-size: 0.85rem;
-  margin-right: 0.5rem;
-  padding: 0.35rem 0.65rem;
-}
-
-.selected-tags {
-  color: var(--slate-700, #334155);
-  font-size: 0.875rem;
-  line-height: 1.5;
-  margin-top: 0.75rem;
-}
-
-/* 6. Responsive Mobile View */
-@media screen and (max-width: 768px) {
-  .issue-card,
-  .checkcase-card,
-  .issue-form,
-  .checkcase-form {
-    gap: 1rem;
-    grid-template-columns: 1fr;
-    margin-bottom: 2rem;
-  }
-
-  .issue-card {
-    grid-template-areas:
-      "title"
-      "description"
-      "issue-img"
-      "expected-result"
-      "actual-result"
-      "env"
-      "review"
-      "issue-msg";
-  }
-
-  .checkcase-card {
-    grid-template-areas:
-      "title"
-      "description"
-      "issue-img"
-      "checkcase-steps"
-      "env"
-      "review"
-      "issue-msg";
-  }
-
-  .issue-form {
-    grid-template-areas:
-      "title"
-      "description"
-      "env"
-      "issue-img"
-      "expected-result"
-      "actual-result"
-      "submit"
-      "issue-msg";
-  }
-
-  .checkcase-form {
-    grid-template-areas:
-      "title"
-      "description"
-      "checkcase-steps"
-      "issue-img"
-      "submit"
-      "checkcase-msg";
-  }
-
-  .title,
-  .description,
-  .issue-img,
-  .expected-result,
-  .actual-result,
-  .env,
-  .review,
-  .checkcase-steps {
-    padding: 0.75rem 1rem;
-  }
-
-  .step-row {
-    grid-template-areas:
-      "text-field text-field"
-      "delete-step-btn delete-step-btn";
-    grid-template-columns: 1fr auto;
-  }
-
-  .issue-row {
-    grid-template-columns: 1fr;
-    gap: 0.25rem;
-  }
+/* Code tokens */
+.issue-example code {
+  background-color: #fef3c7;
+  border: 1px solid #fde68a;
+  border-radius: 4px;
+  color: #78350f;
+  font-size: 0.875em;
+  font-weight: 600;
+  padding: 0.15rem 0.35rem;
 }

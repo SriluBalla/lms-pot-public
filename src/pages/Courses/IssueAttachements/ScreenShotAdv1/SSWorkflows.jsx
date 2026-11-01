@@ -346,7 +346,7 @@ function SSWorkflows() {
       {/* 9. Inquisitive Seeker-to-Expert Dialogue */}
       <PrsnUttar
         id="qa-workflow"
-        heading="Workflow Collage: Architectural Inquiries"
+        heading="Workflow Collage"
         headingLevel="h3"
         qaPairs={qaPairs}
       />

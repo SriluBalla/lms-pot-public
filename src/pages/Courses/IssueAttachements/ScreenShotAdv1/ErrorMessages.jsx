@@ -353,7 +353,7 @@ function ErrorMessages() {
       {/* 9. Seeker-to-Expert Dialogue */}
       <PrsnUttar
         id="qa-error-messages"
-        heading="Error Message Screenshots: Practitioner Inquiries"
+        heading="Error Message Screenshots"
         headingLevel="h3"
         data-testid="qacontent--error-messages"
         qaPairs={qaPairs}

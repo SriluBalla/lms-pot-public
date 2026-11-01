@@ -464,7 +464,7 @@ function SSPage() {
       {/* 12. Seeker-to-Expert Dialogue */}
       <PrsnUttar
         id="qa-ss-screenshots"
-        heading="Single and Multiple Page Screenshots: Practitioner Inquiries"
+        heading="Single and Multiple Page Screenshotss"
         headingLevel="h3"
         qaPairs={qaPairs}
       />

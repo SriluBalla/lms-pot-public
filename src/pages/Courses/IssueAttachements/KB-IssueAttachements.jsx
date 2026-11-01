@@ -108,11 +108,25 @@ const KBIssueAttachments = () => {
           {/* Module 7: Files and Logs */}
           <HeroSimple
             heading="Files & Logs"
-            imageHref="/issue-logs-files"
+            imageHref="/issue-files-logs"
             imageSrc="images/lms/issue/kb/LogsFiles.png"
             dataTestId="course-files-logs"
             colorClass="issue-course"
-            onClick={() => handleClick("/issue-logs-files")}
+            onClick={() => handleClick("/issue-files-log")}
+          >
+            <p>
+              A calm frontend interface often conceals backend service collapse. Forensic defect investigation extracts raw HAR files, unhandled console stack traces, API response bodies, and server execution logs—providing engineering with the exact broken HTTP contract instead of subjective speculation.
+            </p>
+          </HeroSimple>
+
+           {/* Module 7: Files and Logs */}
+          <HeroSimple
+            heading="Files & Design Documents"
+            imageHref="/issue-files-design"
+            imageSrc="images/lms/issue/kb/LogsDesign.png"
+            dataTestId="course-files-design"
+            colorClass="issue-course"
+            onClick={() => handleClick("/issue-logs-design")}
           >
             <p>
               A calm frontend interface often conceals backend service collapse. Forensic defect investigation extracts raw HAR files, unhandled console stack traces, API response bodies, and server execution logs—providing engineering with the exact broken HTTP contract instead of subjective speculation.

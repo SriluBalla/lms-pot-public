@@ -646,7 +646,7 @@ function SSHighlight() {
         id="annotation-text-qa"
         dataTestId="annotation-text-qa"
         ariaLabel="Questions and answers about highlighting and annotation in screenshots"
-        heading="Highlighting Issues in Screenshots: Practitioner Inquiries"
+        heading="Highlighting Issues in Screenshots"
         headingLevel="h3"
         qaPairs={qaPairs}
       />

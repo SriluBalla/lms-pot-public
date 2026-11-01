@@ -445,7 +445,7 @@ function SSBest() {
       {/* 9. Inquisitive Seeker-to-Expert Dialogue */}
       <PrsnUttar
         id="qa-advanced-all"
-        heading="Master Forensic Screenshot Standards: Practitioner Inquiries"
+        heading="Screenshot Standards"
         headingLevel="h3"
         qaPairs={qaPairs}
       />
