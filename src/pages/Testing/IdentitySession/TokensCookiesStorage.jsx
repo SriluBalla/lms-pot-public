@@ -61,7 +61,7 @@ function TokensCookiesStorage() {
       </Callout>
 
       <PrsnUttar
-        heading="Real Talk: Tokens & Storage"
+        heading="Tokens & Storage"
         id="prsn-tokens-storage"
         qaPairs={[
           {

@@ -66,7 +66,7 @@ function ContractDriftMaskedErrors() {
       </Callout>
 
       <PrsnUttar
-        heading="Real Talk: Unmasking the Seam"
+        heading="Unmasking the Seam"
         id="prsn-contract-drift"
         qaPairs={[
           {

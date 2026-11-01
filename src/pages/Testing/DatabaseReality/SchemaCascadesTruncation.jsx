@@ -66,7 +66,7 @@ function SchemaCascadesTruncation() {
       </Callout>
 
       <PrsnUttar
-        heading="Real Talk: Schema & Cascade Audits"
+        heading="Schema & Cascade Audits"
         id="prsn-schema-cascades"
         qaPairs={[
           {

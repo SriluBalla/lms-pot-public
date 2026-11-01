@@ -105,7 +105,7 @@ function ElementsCheatSheet() {
       >
         <Heading
           id="elements-cheatsheet-title"
-          heading="Elements of a Check Case: Executive Reference"
+          heading="Elements of a Check Case"
           headingLevel="h2"
         />
 
@@ -176,7 +176,7 @@ function ElementsCheatSheet() {
 
         <PrsnUttar
           id="qa-elements-cheatsheet"
-          heading="Elements of a Check Case: Executive Reference"
+          heading="Elements of a Check Case"
           qaPairs={qaPairs}
         />
       </article>

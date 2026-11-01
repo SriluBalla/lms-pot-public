@@ -8,21 +8,21 @@ import { memo } from "react";
 
 const BASE = import.meta.env.BASE_URL;
 
-function ZombiePassCheatSheet() {
+function BlindPassCheatSheet() {
   return (
     <>
       <PrintButton
-        target="#cheat-zombie-pass"
-        label="🖨 Print 360° Audit & Zombie Pass Checklist"
+        target="#cheat-Blind-pass"
+        label="🖨 Print 360° Audit & Blind Pass Checklist"
       />
 
-      <article className="pcs-content" id="cheat-zombie-pass">
+      <article className="pcs-content" id="cheat-Blind-pass">
         <CourseContent
-          heading="📑 The 360° Audit & Zombie Pass Cheat Sheet"
-          id="zombie-pass-cheatsheet"
+          heading="📑 The 360° Audit & Blind Pass Cheat Sheet"
+          id="Blind-pass-cheatsheet"
         >
           <p>
-            A green user interface is only cosmetic proof. A <strong>Zombie Pass</strong> occurs 
+            A green user interface is only cosmetic proof. A <strong>Blind Pass</strong> occurs 
             when the screen declares victory while the network, database, or backend services drop, 
             truncate, or reject the data. Use this cheat sheet as your operational checklist 
             to audit software reality across the entire 360° stack.
@@ -59,7 +59,7 @@ function ZombiePassCheatSheet() {
           heading="⚙️ The 4 Layers of Audit Matrix"
           id="cheatsheet-four-layers"
           colorClass="blue"
-          headers={["Layer", "Audit Surface", "Target Inspection", "Zombie Pass Warning Sign"]}
+          headers={["Layer", "Audit Surface", "Target Inspection", "Blind Pass Warning Sign"]}
           accessors={["col1", "col2", "col3", "col4"]}
           rows={[
             {
@@ -96,17 +96,17 @@ function ZombiePassCheatSheet() {
         </Callout>
 
         <PrsnUttar
-          heading="Quick Reference: The Zombie Pass"
+          heading="The Blind Pass"
           
-          id="cheatsheet-zombie-qacontent"
+          id="cheatsheet-Blind-qacontent"
           qaPairs={[
             {
-              question: "What exactly is a Zombie Pass?",
+              question: "What exactly is a Blind Pass?",
               answer:
-                "A Zombie Pass is a test check that looks completely successful on the surface (green UI toast, passing automation assertion) while the underlying system failed such as a dropped database record, truncated text, or swallowed 500 API call.",
+                "A Blind Pass is a test check that looks completely successful on the surface (green UI toast, passing automation assertion) while the underlying system failed such as a dropped database record, truncated text, or swallowed 500 API call.",
             },
             {
-              question: "Why do automated tests frequently produce Zombie Passes?",
+              question: "Why do automated tests frequently produce Blind Passes?",
               answer:
                 "Most automation checks only assert DOM presence (e.g., `expect(page.getByText('Saved')).toBeVisible()`). If a developer's catch block renders that toast on an error, the automated test passes on a broken feature.",
             },
@@ -127,4 +127,4 @@ function ZombiePassCheatSheet() {
   );
 }
 
-export default memo(ZombiePassCheatSheet);
+export default memo(BlindPassCheatSheet);

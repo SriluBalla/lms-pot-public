@@ -91,7 +91,7 @@ function DatabaseRealityCheatSheet() {
         </Callout>
 
         <PrsnUttar
-          heading="Quick Reference: Database Reality"
+          heading="Database Reality"
           
           id="cheatsheet-db-qacontent"
           qaPairs={[

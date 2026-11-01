@@ -61,7 +61,7 @@ function InspectingRealPayloads() {
       </Callout>
 
       <PrsnUttar
-        heading="Real Talk: Bypassing the UI"
+        heading="Bypassing the UI"
         id="prsn-inspecting-payloads"
         qaPairs={[
           {

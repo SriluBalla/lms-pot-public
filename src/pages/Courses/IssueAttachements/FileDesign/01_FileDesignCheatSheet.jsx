@@ -4,6 +4,7 @@ import CourseContent from "@/components/Course/CourseContent";
 import HeroTable from "@/components/Course/Table";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
+import Heading from "@/components/Course/Heading";
 
 function FileDesignCheatSheet() {
   const exportedDataHeaders = [
@@ -212,13 +213,16 @@ function FileDesignCheatSheet() {
     <>
       <PrintButton
         target="#cheat-file-design"
-        label="🖨 Print State Discrepancy & Auxiliary Artifacts Cheat Sheet"
+        label="🖨 Print State & Auxiliary Artifacts Cheat Sheet"
       />
 
       <article className="pcs-content" id="cheat-file-design">
+        <Heading
+          id="file-design-cheatsheet-head"
+          heading="📑 State & Auxiliary Artifacts Cheat Sheet"
+        />
         <CourseContent
-          heading="📑 State Discrepancy & Auxiliary Artifacts Cheat Sheet"
-          headingLevel="h1"
+
           id="file-design-cheatsheet"
         >
           <p>
@@ -325,7 +329,7 @@ function FileDesignCheatSheet() {
 
         {/* 6. Capstone Inquiry Dialogue */}
         <PrsnUttar
-          heading="State Discrepancy & Auxiliary Evidence: Practitioner Inquiries"
+          heading="State & Auxiliary Artifacts"
           id="cheatsheet-filedesign-qa"
           qaPairs={qaPairs}
         />

@@ -74,7 +74,7 @@ function FourAuditLayers() {
       </Callout>
 
       <PrsnUttar
-        heading="Real Talk: The 4 Layers of Audit"
+        heading="The 4 Layers of Audit"
         id="prsn-four-layers"
         qaPairs={[
           {

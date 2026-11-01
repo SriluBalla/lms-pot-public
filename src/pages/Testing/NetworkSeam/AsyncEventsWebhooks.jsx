@@ -57,7 +57,7 @@ function AsyncEventsWebhooks() {
       </Callout>
 
       <PrsnUttar
-        heading="Real Talk: Auditing Asynchronous Flows"
+        heading="Auditing Asynchronous Flows"
         id="prsn-async-webhooks"
         qaPairs={[
           {

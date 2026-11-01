@@ -21,7 +21,7 @@ function CCDataCheatSheet() {
         aria-labelledby="data-prereq-cheat-sheet"
       >
         <Heading
-          heading="Data & State Construction: Executive Reference"
+          heading="Data & State Construction"
           headingLevel="h2"
           id="data-prereq-cheat-sheet"
         />
@@ -148,7 +148,7 @@ function CCDataCheatSheet() {
 
         {/* SECTION 4: INQUIRY DIALOGUE */}
         <PrsnUttar
-          heading="PrsnUttar: Data Sheets, State & Infrastructure"
+          heading="Data Sheets, State & Infrastructure"
           id="qa-data-cheat-sheet"
           qaPairs={[
             {

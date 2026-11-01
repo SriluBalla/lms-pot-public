@@ -96,7 +96,7 @@ function IdentitySessionCheatSheet() {
         </Callout>
 
         <PrsnUttar
-          heading="Quick Reference: Identity & Sessions"
+          heading="Identity & Sessions"
           
           id="cheatsheet-auth-qacontent"
           qaPairs={[

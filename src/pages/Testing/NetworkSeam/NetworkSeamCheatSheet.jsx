@@ -101,7 +101,7 @@ function NetworkSeamCheatSheet() {
         </Callout>
 
         <PrsnUttar
-          heading="Quick Reference: Network & API Seams"
+          heading="Network & API Seams"
           
           id="cheatsheet-network-qacontent"
           qaPairs={[

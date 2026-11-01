@@ -57,7 +57,7 @@ function FastStateManipulation() {
       </Callout>
 
       <PrsnUttar
-        heading="Real Talk: State Manipulation"
+        heading="State Manipulation"
         id="prsn-state-manipulation"
         qaPairs={[
           {

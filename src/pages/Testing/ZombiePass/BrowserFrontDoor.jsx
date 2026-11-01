@@ -61,7 +61,7 @@ function BrowserFrontDoor() {
       </Callout>
 
       <PrsnUttar
-        heading="Real Talk: The Browser Front Door"
+        heading="The Browser Front Door"
         id="prsn-browser-front-door"
         qaPairs={[
           {

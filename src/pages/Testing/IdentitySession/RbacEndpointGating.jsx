@@ -62,7 +62,7 @@ function RbacEndpointGating() {
             </Callout>
 
             <PrsnUttar
-                heading="Real Talk: Auditing RBAC"
+                heading="Auditing RBAC"
                 id="prsn-rbac-gating"
                 qaPairs={[
                     {

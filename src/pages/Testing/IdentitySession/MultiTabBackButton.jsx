@@ -66,7 +66,7 @@ function MultiTabBackButton() {
       </Callout>
 
       <PrsnUttar
-        heading="Real Talk: Multi-Tab & Session Testing"
+        heading="Multi-Tab & Session Testing"
         id="prsn-session-dilemma"
         qaPairs={[
           {

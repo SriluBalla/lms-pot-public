@@ -61,7 +61,7 @@ function DatabaseNeverLies() {
       </Callout>
 
       <PrsnUttar
-        heading="Real Talk: Direct SQL Audits"
+        heading="Direct SQL Audits"
         id="prsn-db-never-lies"
         qaPairs={[
           {

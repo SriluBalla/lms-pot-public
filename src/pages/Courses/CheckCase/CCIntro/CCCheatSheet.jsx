@@ -116,7 +116,7 @@ function CCCheatSheet() {
         data-testid="checkcase-cheatsheet-root"
       >
         <Heading
-          heading="Check Case Reference"
+          heading="Check Case Cheat Sheet"
           headingLevel="h2"
           id="cc-cheatsheet-heading"
         />
@@ -270,7 +270,7 @@ function CCCheatSheet() {
 
         <PrsnUttar
           id="cc-cheatsheet-prsn"
-          heading="Check Case Reference"
+          heading="Check Case CheatSheet"
           
           qaPairs={prsnUttarPairs}
         />

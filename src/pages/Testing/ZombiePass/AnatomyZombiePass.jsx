@@ -66,7 +66,7 @@ function AnatomyZombiePass() {
       </Callout>
 
       <PrsnUttar
-        heading="Real Talk: Diagnosing the Zombie"
+        heading="Diagnosing the Zombie"
         id="prsn-zombie-pass"
         qaPairs={[
           {
