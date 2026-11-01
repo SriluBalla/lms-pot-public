@@ -4,484 +4,460 @@ import Heading from "@/components/Course/Heading";
 import IssueExample from "@/components/Course/IssueExample";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
-const BASE = import.meta.env.BASE_URL;
 
 function SetTicketStatus() {
   return (
     <>
-      
-      <Heading
-        heading="Set Ticket Status"
-        headingLevel="h1"
-        id="set-ticket-head"
-      />
+      <Heading heading="Set Ticket Status" id="set-ticket-head" />
+
       <CourseContent
-        imageSrc={`images/lms/issue/retest/FixStatus.png`}
+        imageSrc="images/lms/issue/retest/FixStatus.png"
         imageAlt="Fix Status for Retested Tickets"
+        colorClass="lite-blue-r"
         id="set-ticket-status"
       >
-        <section aria-labelledby="set-ticket-status">
-          <p>
-            Setting the right ticket status during retesting is not just an
-            administrative step  it’s a signal of product health, team
-            accountability, and release readiness. Each scenario in regression
-            handling requires a disciplined choice: whether to re-open, keep in
-            testing, mark fixed, or leave open for linked regressions. Clear,
-            evidence-backed status updates prevent confusion, reduce politics,
-            and ensure that everyone from developers to product owners
-            understands exactly where an issue stands.
-          </p>
-        </section>
+        <p>
+          Assigning ticket status during retest execution is an operational
+          certification of runtime health, deployment integrity, and release
+          readiness. Regression workflows demand deterministic state
+          transitions: returning tickets to active development, maintaining an
+          investigative hold, or confirming permanent resolution.
+          Evidence-backed status updates eliminate triage debate, bypass team
+          friction, and align engineering and product leadership on empirical
+          software state.
+        </p>
       </CourseContent>
-      
+
       <CourseContent
-        heading="Closed in a Lower Environment"
+        heading="Closed in Lower Environment"
+        colorClass="lite-blue"
         id="final-closure-lower-env"
-        imageSrc={`images/lms/issue/retest/CloseLower.png`}
-        imageAlt="Closing an issue after verification in a lower (non-production) environment"
-        data-testid="final-closure-lower-env"
+        imageSrc="images/lms/issue/retest/CloseLower.png"
+        imageAlt="Closing an issue after verification in a lower environment"
       >
-        <section
-          aria-labelledby="final-closure-lower-env"
-          data-testid="final-closure-lower-env-section"
-        >
-          <p>
-            Closing an issue in a lower environment without promoting it to the
-            next stage is a standard and efficient practice when the scope of
-            the issue is limited. This approach saves time and resources by
-            avoiding unnecessary deployments and re-verification in environments
-            where the fix isn&apos;t needed.
-          </p>
+        <p>
+          Terminating an issue cycle within an isolated lower environment without
+          pipeline promotion is an established procedure when defect blast
+          radius is strictly bounded. This protocol eliminates unnecessary build
+          churn and redundant verification cycles in environments where the
+          defect never manifested.
+        </p>
 
-          <p>
-            <strong>The Rationale</strong>
-          </p>
-          <p>
-            This decision is made based on the origin and scope of the issue.
-            The core principle is simple: if a problem was found and fixed in a
-            specific, contained environment (like a development or QA server)
-            and was never present in higher environments (like staging or
-            production), there is no need to push the fix further up the
-            pipeline.
-          </p>
+        <h4>Operational Rationale</h4>
+        <p>
+          Closure boundaries depend on origin and architectural scope. When a
+          defect is isolated and remediated within a feature branch or sandbox
+          environment and never contaminated staging or production binaries,
+          promotion up the release pipeline is redundant.
+        </p>
 
-          <p>
-            <strong>Example:</strong> A developer is working on a new feature
-            and discovers a minor bug in the QA environment that was introduced
-            during their current development cycle. This bug does not exist in
-            the live production version of the software. Once the bug is fixed
-            and verified by a tester in the QA environment, the ticket can be
-            closed immediately. Promoting this fix to staging or production
-            would be redundant, as those environments were never impacted by the
-            issue.
-          </p>
+        <p>
+          <strong>Field Scenario:</strong> An in-flight development cycle
+          introduces a regression caught within a transient QA sandbox. The
+          production release candidate contains no trace of the faulty branch.
+          Once remediated and verified within that sandbox, the ticket reaches
+          closure immediately. Promoting the commit independently adds pipeline
+          overhead without addressing real deployment risk.
+        </p>
 
-          <p>
-            <strong>Decision Factors</strong>
-          </p>
-          <ul data-testid="final-closure-factors">
+        <h4>Evaluation Criteria</h4>
+        <ul>
+          <li>
+            <strong>Origin Point:</strong> Discrepancies logged against isolated
+            development branches qualify for immediate local closure once
+            remediated.
+          </li>
+          <li>
+            <strong>Impact Radius:</strong> Confirmation that higher
+            environments (Staging, UAT, Production) contain zero exposure to the
+            defective logic.
+          </li>
+          <li>
+            <strong>Deployment Risk:</strong> Eliminating extraneous hotfix
+            promotions protects settled release branches from unintended code
+            churn.
+          </li>
+        </ul>
+
+        <Callout type="tip" title="Lower Environment Closure Checklist">
+          <ul>
             <li>
-              <strong>Origin of the Issue:</strong> Where was the bug first
-              reported? If it was logged against a lower environment, it&apos;s
-              a strong indicator that it can be closed there.
+              Remediation confirmed in the exact environment where the failure
+              was identified.
             </li>
             <li>
-              <strong>Impact:</strong> Did the issue ever exist in higher,
-              customer-facing environments? If the answer is no, it&apos;s a
-              candidate for immediate closure.
+              Immutable telemetry attached: execution path, seed data,
+              timestamped payloads, and build hash.
             </li>
             <li>
-              <strong>Risk:</strong> The risk of a failed deployment or
-              introducing a new bug is eliminated by not promoting the fix.
+              Ticket notes document origin boundaries and formal rationale for
+              halting promotion.
+            </li>
+            <li>
+              Metadata tags updated (e.g., <code>env:QA</code>,{" "}
+              <code>scope:feature-branch</code>, <code>no-prod-impact</code>).
             </li>
           </ul>
+        </Callout>
 
-          <p>
-            This process is a streamlined way to manage issues that are part of
-            the normal development flow, ensuring that teams focus on resolving
-            defects that directly impact the product as it exists in the live
-            environment.
-          </p>
-
-          <Callout
-            type="tip"
-            title="Close-in-Lower-Env Checklist"
-            data-testid="final-closure-checklist"
-          >
-            <ul aria-label="Close in lower environment checklist">
-              <li>
-                Fix verified in the same lower environment where it was found.
-              </li>
-              <li>
-                Evidence attached: steps, data, screenshots/video, logs,
-                build/version.
-              </li>
-              <li>
-                Ticket note includes origin/scope and rationale for not
-                promoting.
-              </li>
-              <li>
-                Labels/tags updated (e.g., env:QA, scope:feature-branch,
-                no-prod-impact).
-              </li>
-            </ul>
-          </Callout>
-
-          <Callout
-            type="danger"
-            title="Do Not Close Here If…"
-            data-testid="final-closure-caution"
-          >
-            <ul aria-label="Caution conditions for final closure">
-              <li>The bug was seen in UAT or Production at any point.</li>
-              <li>
-                Shared code paths are affected across environments or services.
-              </li>
-              <li>
-                There are pending merges/promotions that could reintroduce the
-                issue.
-              </li>
-              <li>
-                Evidence is incomplete or not reproducible by a second tester.
-              </li>
-            </ul>
-          </Callout>
-        </section>
+        <Callout type="danger" title="Halt Local Closure If">
+          <ul>
+            <li>
+              The defect reproduced in UAT, Staging, or Production at any point.
+            </li>
+            <li>
+              Remediated logic modifies shared libraries, database schemas, or
+              microservice API contracts.
+            </li>
+            <li>
+              Pending branch merges could reintroduce the failure pattern upstream.
+            </li>
+            <li>
+              Verification telemetry is incomplete or unrepeatable by an
+              independent engineer.
+            </li>
+          </ul>
+        </Callout>
       </CourseContent>
 
       <PrsnUttar
-        heading="Final Closure in a Lower Environment"
+        heading="Closed in Lower Environment"
         id="final-closure-lower-env-qa"
-        data-testid="final-closure-lower-env-qa"
         qaPairs={[
           {
             question:
-              "When is it acceptable to close in QA/Dev without promoting?",
+              "When is closing an issue in a lower environment without promotion valid?",
             answer:
-              "When the defect was introduced and fixed only in a lower environment, never existed in UAT/Production, and has been verified with clear evidence.",
+              "When the failure was introduced, identified, and remediated strictly within an isolated lower tier, never existed in release candidates or production, and carries complete verification telemetry.",
           },
           {
             question:
-              "What should be documented on the ticket when closing here?",
+              "What metadata must accompany a lower environment closure?",
             answer:
-              "Origin environment, build/version, verification steps and artifacts, rationale for non-promotion, and labels indicating no impact to higher environments.",
+              "Origin environment, exact commit or build hash, execution steps, runtime logs, explicit non-promotion rationale, and tags confirming zero upstream impact.",
           },
           {
-            question: "What are the risks of promoting unnecessarily?",
+            question: "What risks stem from promoting localized fixes?",
             answer:
-              "Wasted deployments, potential regressions, and noise in pipelines. If higher environments were never affected, promotion adds cost without benefit.",
+              "Redundant CI/CD builds, pipeline noise, merge overhead, and the risk of introducing unintended regressions into settled branches.",
           },
           {
-            question: "What if the bug later appears in staging or production?",
+            question:
+              "How is an unexpected resurfacing in higher tiers addressed?",
             answer:
-              "Reopen or create a new ticket linked to the original, promote the fix appropriately, and verify in the environment where the defect was observed.",
+              "A fresh ticket is logged with reproduction telemetry from the affected environment and cross-linked to the historical ticket to track branch divergence.",
           },
           {
-            question: "How do we ensure auditability months later?",
+            question:
+              "How is long-term auditability preserved for early closures?",
             answer:
-              "Keep time-stamped evidence, note the exact environment/build, and record the closure rationale and approver in the ticket history.",
+              "Maintain immutable timestamps, exact build identifiers, linked pull requests, and explicit sign-off rationale in the ticket history.",
           },
         ]}
       />
 
-      
       <CourseContent
-        imageSrc={`images/lms/issue/retest/NoFix.png`}
+        imageSrc="images/lms/issue/retest/NoFix.png"
         imageAlt="Issue reproducing as originally described"
-        heading="Issue is Not Resolved"
+        heading="Issue Not Resolved"
+        colorClass="lite-blue-r"
         id="retest-not-fixed"
-        data-testid="retest-not-fixed"
       >
-        <section aria-labelledby="retest-not-fixed">
+        <p>
+          When a card enters <strong>Ready for Retest</strong> without functional
+          remediation, the ticket transitions immediately to{" "}
+          <strong>Re-Open / Not Fixed</strong> supported by fresh empirical
+          telemetry proving the persistence of the failure. Even when runtime
+          symptoms appear identical to the initial report, verification mandates
+          recording targeted build hashes, test payloads, and updated stack
+          traces. Tagging the assigned developer ensures immediate triage and
+          halts sprint drift.
+        </p>
+
+        <IssueExample
+          heading="Symptom Persistence: Open to DEV"
+          status="Not Fixed / Open to DEV"
+          assignedTo="Non-Reporter Tester"
+          symptom="Checkout fails when applying discount voucher."
+          evidence="Network waterfall and application log displaying HTTP 500 on discount submission with current timestamp."
+          impact="Transaction flow terminates abruptly on valid coupon entry."
+          why="Validation service logic was not updated in the deployed backend build."
+          attach={["Discount_Error_500.mp4", "server-log-snippet.txt"]}
+          expectedActual={{
+            expected: "Discount applies and order total recalculates.",
+            actual: "System returns HTTP 500 Internal Server Error modal.",
+          }}
+        />
+
+        <Callout type="tip" title="Verification Protocol">
+          <ul>
+            <li>
+              Re-execute the baseline failure path and capture current
+              telemetry artifacts.
+            </li>
+            <li>
+              Transition state to Re-Open / Not Fixed with complete execution
+              context.
+            </li>
+            <li>
+              Directly mention the owning engineer to restore implementation
+              focus.
+            </li>
+          </ul>
+        </Callout>
+
+        <Callout type="danger" title="Unsubstantiated Rejections">
           <p>
-            Sometimes a ticket is set to <strong>Testing Ready</strong> even
-            though no attempt was made to fix the issue. In this case, the
-            ticket should be marked <strong>Re-Open / Not Fixed</strong> with
-            fresh evidence attached to prove that the failure still occurs. Even
-            if the outcome looks identical to the original, retesters must
-            document the environment, data used, and updated artifacts so there
-            is no ambiguity about what was verified. Tagging the developer
-            ensures immediate visibility and avoids wasted cycles.
+            Vague assertions such as <strong>“Still broken”</strong> or{" "}
+            <strong>“Not fixed”</strong> lack engineering validity. Without fresh
+            runtime artifacts, verification cannot be defended. Telemetry,
+            network traces, and application logs establish an auditable record
+            confirming the target build was evaluated.
           </p>
-
-          <IssueExample
-            heading="Issue reproducing as originally described - Not Fixed / Open to DEV"
-            status="Not Fixed / Open to DEV"
-            assignedTo="Non-Reporter Tester"
-            symptom="Checkout still fails when applying a discount code."
-            evidence="Video and logs showing error 500 on discount apply with current date time stamp."
-            impact="Users cannot complete purchases with discount codes."
-            why="Underlying validation logic not updated in backend service."
-            attach={["Discount_Error_500.mp4", "server-log-snippet.txt"]}
-            expectedActual={{
-              expected: "Discount applied and checkout succeeds",
-              actual: "System returns error 500",
-            }}
-          />
-
-          <Callout type="tip" title="Good Practice">
-            <ul>
-              <li>
-                Reproduce the original failure and capture fresh artifacts.
-              </li>
-              <li>Mark status as Re-Open / Not Fixed with full context.</li>
-              <li>Tag the developer for visibility.</li>
-            </ul>
-          </Callout>
-
-          <Callout type="danger" title="What Not to Do">
-            <p>
-              Never close the loop with vague comments like{" "}
-              <strong>“Still failing”</strong>
-              or <strong>“Not Fixed”</strong> on their own. Without fresh,
-              time-stamped artifacts, there is no proof the retest occurred.
-              Always attach updated evidence  screenshots, logs, or videos  so
-              the audit trail is clear, reproducible, and defensible months
-              later.
-            </p>
-            <ul>
-              <li>Do not assume old evidence is sufficient.</li>
-              <li>
-                Do not leave vague comments without details or attachments.
-              </li>
-            </ul>
-          </Callout>
-        </section>
+          <ul>
+            <li>Never rely on historical logs to reject a current build.</li>
+            <li>
+              Never transition ticket status without attaching updated evidence.
+            </li>
+          </ul>
+        </Callout>
       </CourseContent>
 
       <PrsnUttar
-        heading="Issue is Not Resolved"
-        id="retest-not-fixed-qacontent"
-        data-testid="retest-not-fixed-qa"
+        heading="Issue Not Resolved"
+        id="retest-not-fixed-qa"
         qaPairs={[
           {
-            question: "When should a ticket be marked Re-Open / Not Fixed?",
+            question: "Under what conditions is a ticket marked Re-Open / Not Fixed?",
             answer:
-              "When the original failure still reproduces on the target build and environment, or when no fix attempt was actually deployed.",
+              "When the failure path reproduces on the targeted deployment build, or when code investigation reveals the remediation pull request was omitted from the release.",
           },
           {
-            question: "What must be attached to support Not Fixed?",
+            question: "What artifacts are mandatory to substantiate Not Fixed?",
             answer:
-              "Fresh artifacts captured at verification time: screenshots, short video, logs or DB queries (with sensitive data redacted), plus timestamps and environment/build identifiers.",
+              "Fresh runtime telemetry captured during execution: console stack traces, network payloads with status codes, database state snapshots, environment build hashes, and execution timestamps.",
           },
           {
-            question: "What details should the retest note include?",
+            question: "What information must the retest entry contain?",
             answer:
-              "Exact steps executed, precise test data/identifiers used, target environment and build/commit, expected vs actual results, and links to related issues/PRs.",
+              "Executed sequence, test account IDs, targeted environment, build hash, side-by-side Expected vs Actual outcomes, and links to relevant commits.",
           },
           {
-            question: "Why are old artifacts insufficient?",
+            question: "Why are original report artifacts insufficient?",
             answer:
-              "They do not prove today's validation on the current build or configuration. Fresh evidence confirms the retest actually occurred and is reproducible.",
+              "Original artifacts document past failures. Fresh captures confirm the current build was interrogated and prove the defect survived code remediation.",
           },
           {
-            question: "Who should be notified when reopening?",
+            question: "Who receives notification when a ticket reopens?",
             answer:
-              "Tag the owning developer or team channel so the status change and evidence are immediately visible and next actions can be planned.",
+              "The implementing developer or primary engineering channel, ensuring immediate visibility into the failed verification and preventing lost sprint cycles.",
           },
           {
-            question: "What common pitfalls should be avoided?",
+            question: "What common documentation errors degrade retest tickets?",
             answer:
-              "Vague comments like “Still failing,” missing environment/build info, relying on prior evidence, or neglecting to link supporting artifacts.",
+              "Omitting build identifiers, posting comments without payload evidence, and failing to record the exact seed data used during re-execution.",
           },
           {
-            question: "What strengthens the audit trail?",
+            question: "How is an immutable audit trail established?",
             answer:
-              "Clear, time-stamped artifacts, explicit environment/build and feature toggle states, and concise rationale for the Not Fixed decision.",
+              "Through dated and timestamped artifacts, explicit environment configurations, recorded feature toggle flags, and definitive failure traces.",
           },
         ]}
       />
 
-      
       <CourseContent
-        imageSrc={`images/lms/issue/retest/FixChanged.png`}
+        imageSrc="images/lms/issue/retest/FixChanged.png"
         imageAlt="Feature works but behavior is different than before"
-        heading="Issue is Resolved, But Behavior Has Changed"
+        heading="Behavior Changed After Fix"
+        colorClass="lite-blue"
         id="retest-behavior-changed"
-        data-testid="retest-behavior-changed"
       >
-        <section aria-labelledby="retest-behavior-changed">
-          <p>
-            Sometimes a defect is fixed, but the resulting behavior is not the
-            same as before. The ticket should be marked{" "}
-            <strong>In Testing</strong>, and the change escalated to both the
-            developer and the Product Owner (or POT) for review. The decision on
-            whether the new behavior is acceptable belongs to product leadership
-             not to the individual tester. Product knowledge, organizational
-            context, and software practice standards must guide the call.
-          </p>
+        <p>
+          When an engineering fix resolves the reported failure but alters
+          adjacent user workflows, system interactions, or layout behavior, the
+          ticket transitions to <strong>In Testing</strong>. The mutation is
+          escalated immediately to the developer and the Product Owner (or POT)
+          for formal architectural review. Determining whether altered behavior
+          constitutes an acceptable enhancement or an unapproved regression
+          belongs to product authority, not the individual tester.
+        </p>
 
-          <IssueExample
-            heading="Issue is Resolved, But Behavior Has Changed - In Testing"
-            status="In Testing"
-            assignedTo="Product Owner"
-            symptom="Notifications now appear as a full-width bar instead of the original snack bar."
-            evidence="Side-by-side screenshots comparing snack bar vs notification bar after fix."
-            impact="The change alters user experience and may disrupt consistency with existing UI guidelines."
-            why="Developer replaced snack bar component with a notification bar during refactor."
-            attach={["SnackBar_Before.png", "NotificationBar_After.png"]}
-            expectedActual={{
-              expected:
-                "Snack bar appears briefly at the bottom as per original design.",
-              actual:
-                "Notification bar spans across the top of the screen instead.",
-            }}
-          />
+        <IssueExample
+          heading="Workflow Deviation Under Evaluation"
+          status="In Testing"
+          assignedTo="Product Owner"
+          symptom="Feedback notification renders as a full-width header banner instead of the baseline snackbar alert."
+          evidence="Side-by-side comparative UI captures displaying legacy snackbar alongside modified banner layout."
+          impact="Alters UI hierarchy and diverges from established platform component patterns."
+          why="Notification service component was refactored during bug remediation."
+          attach={["SnackBar_Before.png", "NotificationBar_After.png"]}
+          expectedActual={{
+            expected:
+              "Transient snackbar displays at viewport base as specified.",
+            actual:
+              "Persistent notification banner displays across top viewport boundary.",
+          }}
+        />
 
-          <Callout type="tip" title="Good Practice">
-            Always capture a side-by-side comparison of{" "}
-            <strong>Old Behavior vs New Behavior</strong>. This helps
-            decision-makers quickly judge whether the change is acceptable.
-          </Callout>
+        <Callout type="tip" title="Side-by-Side Verification">
+          Always capture side-by-side comparative evidence contrasting{" "}
+          <strong>Baseline Behavior vs New Behavior</strong>. Clear visual and
+          telemetry comparisons allow stakeholders to make informed product
+          decisions quickly.
+        </Callout>
 
-          <Callout type="danger" title="What Not to Do">
-            <ul>
-              <li>
-                Tag both the developer and Product Owner (POT) for review.
-              </li>
-              <li>Attach side-by-side artifacts of old vs new behavior.</li>
-              <li>
-                Mark the ticket as In Testing until product acceptance is given.
-              </li>
-              <li>Do not decide on your own if the change is acceptable.</li>
-              <li>
-                Do not move the issue to Fixed without Product Owner input.
-              </li>
-            </ul>
-          </Callout>
-        </section>
+        <Callout type="danger" title="Unilateral Acceptance Traps">
+          <ul>
+            <li>
+              Notify both the implementing engineer and Product Owner for
+              formal review.
+            </li>
+            <li>Attach side-by-side comparative captures of both states.</li>
+            <li>
+              Hold ticket in In Testing status until formal product acceptance is
+              recorded.
+            </li>
+            <li>
+              Never assume behavioral deviations are acceptable without product
+              sign-off.
+            </li>
+            <li>
+              Never mark tickets Fixed while behavioral drift remains unresolved.
+            </li>
+          </ul>
+        </Callout>
       </CourseContent>
+
       <PrsnUttar
         heading="Behavior Changed After Fix"
-        id="retest-behavior-changed-qacontent"
-        data-testid="retest-behavior-changed-qa"
+        id="retest-behavior-changed-qa"
         qaPairs={[
           {
-            question: "What should be done if behavior changes after a fix?",
+            question:
+              "What action is taken when system behavior alters following a fix?",
             answer:
-              "Mark the ticket as In Testing, capture clear evidence, and escalate to the developer and Product Owner for review.",
+              "Set ticket status to In Testing, record comparative evidence of old vs new behavior, and escalate to engineering and product ownership for review.",
           },
           {
-            question: "Who decides if the new behavior is acceptable?",
+            question: "Who holds authority to approve behavioral changes?",
             answer:
-              "The Product Owner or product leadership team makes that call, not the individual tester.",
+              "The Product Owner or designated product leadership team. Testers illuminate discrepancies but do not decide business acceptance unilaterally.",
           },
           {
-            question: "What evidence is most effective?",
+            question: "What form of evidence accelerates decision-making?",
             answer:
-              "Side-by-side artifacts showing Old Behavior vs New Behavior, with screenshots, logs, or short videos where possible.",
+              "Side-by-side comparative artifacts: UI screenshots, payload contracts, or execution recordings highlighting the behavioral shift.",
           },
           {
-            question: "What is the tester’s responsibility in this case?",
+            question: "What is the primary responsibility of the verifier here?",
             answer:
-              "To document the difference clearly, tag the right stakeholders, and hold the ticket in In Testing until acceptance is given.",
+              "Document the exact delta between expected and modified behavior, inform the proper stakeholders, and hold status progression pending formal sign-off.",
           },
           {
-            question: "What common mistake must be avoided?",
+            question: "What operational mistake must be avoided?",
             answer:
-              "Moving the issue directly to Fixed without product owner input, or deciding independently whether the change is acceptable.",
+              "Prematurely closing or marking the issue Fixed based on personal assumptions regarding whether the new behavior is 'good enough.'",
           },
         ]}
       />
 
-      
-
       <CourseContent
-        imageSrc={`images/lms/issue/retest/IssueFixed.png`}
+        imageSrc="images/lms/issue/retest/IssueFixed.png"
         imageAlt="Fix verified with no regression issues found"
-        heading="Issue Resolved without Issues"
+        heading="Issue Resolved"
+        colorClass="lite-blue-r"
         id="resolved-no-issues"
-        data-testid="resolved-no-issues"
       >
-        <section aria-labelledby="resolved-no-issues">
-          <p>
-            When the defect is fixed and all dependent features behave as
-            expected, the ticket can be marked <strong>Fixed</strong>. Attach
-            all retest notes and evidence to show exactly what was verified.
-            With proof in place, the issue is ready to move confidently into the
-            next environment.
-          </p>
+        <p>
+          When the reported discrepancy no longer reproduces and all integrated
+          subsystems behave according to specification, the ticket transitions to{" "}
+          <strong>Fixed</strong>. Attaching comprehensive retest telemetry
+          proves verified system stability across UI, network, and database
+          tiers. With verifiable proof in place, the ticket promotes to upstream
+          deployment environments.
+        </p>
 
-          <IssueExample
-            heading="Issue Resolved without Issues - Fixed"
-            status="Fixed / Ready for next ENV deploy"
-            assignedTo="Self"
-            symptom="Checkout button now submits order successfully."
-            evidence="Video of checkout flow, logs showing successful transaction, and screenshot of final order confirmation."
-            impact="Customers can complete purchases without error."
-            why="Developer corrected the checkout button’s click handler logic."
-            attach={[
-              "Checkout_Success_Video.mp4",
-              "Server_Log_Success.txt",
-              "Order_Confirmation.png",
-            ]}
-            expectedActual={{
-              expected:
-                "Clicking checkout submits the order and generates confirmation.",
-              actual:
-                "Clicking checkout submits the order and generates confirmation (no errors).",
-            }}
-          />
+        <IssueExample
+          heading="Remediation Confirmed"
+          status="Fixed / Ready for Next ENV Deploy"
+          assignedTo="Self"
+          symptom="Checkout submission executes without failure."
+          evidence="End-to-end execution capture, HTTP 200 order payload, and database transaction record confirming order generation."
+          impact="Transaction flow completes cleanly across the 360° stack."
+          why="Checkout click handler logic and validation pipeline corrected."
+          attach={[
+            "Checkout_Success_Video.mp4",
+            "Server_Log_Success.txt",
+            "Order_Confirmation.png",
+          ]}
+          expectedActual={{
+            expected:
+              "Clicking Checkout submits the order and renders confirmation page.",
+            actual:
+              "Order submits cleanly; confirmation page loads and DB record commits (HTTP 200).",
+          }}
+        />
 
-          <Callout type="tip" title="Good Practice">
-            <ul>
-              <li>
-                Mark status as Fixed only when the defect and dependent features
-                pass.
-              </li>
-              <li>
-                Attach retest notes, screenshots, logs, or videos as supporting
-                evidence.
-              </li>
-              <li>
-                Move the ticket forward to the next environment with confidence.
-              </li>
-            </ul>
-          </Callout>
+        <Callout type="tip" title="Resolution Standards">
+          <ul>
+            <li>
+              Mark status as Fixed only after primary failure and dependent
+              workflows pass verification.
+            </li>
+            <li>
+              Attach retest logs, screen recordings, network payloads, or
+              database outputs as durable proof.
+            </li>
+            <li>
+              Promote the ticket to downstream deployment stages with confirmed
+              telemetry.
+            </li>
+          </ul>
+        </Callout>
 
-          <Callout type="danger" title="What Not to Do">
-            <ul>
-              <li>Do not close tickets without attaching artifacts.</li>
-              <li>Do not assume “Fixed” is self-explanatory without proof.</li>
-            </ul>
-          </Callout>
-        </section>
+        <Callout type="danger" title="Unsubstantiated Closures">
+          <ul>
+            <li>Never advance a ticket to Fixed without attached artifacts.</li>
+            <li>
+              Never assume a status transition is self-explanatory without
+              runtime evidence.
+            </li>
+          </ul>
+        </Callout>
       </CourseContent>
+
       <PrsnUttar
-        heading="Issue Resolved without Issues"
-        id="resolved-no-issues-qacontent"
-        data-testid="resolved-no-issues-qa"
+        heading="Issue Resolved"
+        id="resolved-no-issues-qa"
         qaPairs={[
           {
-            question: "When is it safe to mark an issue Fixed?",
+            question: "When is it safe to transition an issue to Fixed?",
             answer:
-              "Only when the defect no longer reproduces and all dependent features behave as expected, with evidence attached.",
+              "Only when the reported failure no longer reproduces on the deployed build, adjacent workflows exhibit zero regression, and telemetry artifacts are attached.",
           },
           {
-            question: "What evidence should always be attached?",
+            question: "What evidence must accompany a Fixed status update?",
             answer:
-              "Screenshots, logs, videos, or queries captured at the moment of verification  paired with clear retest notes.",
+              "Timestamped screenshots or execution recordings, HTTP status codes and payloads, database commit snapshots, and concise retest notes.",
           },
           {
-            question: "Why is evidence required if the fix works?",
+            question: "Why is empirical evidence required if the fix works?",
             answer:
-              "Because without proof, 'Fixed' is just an opinion. Evidence makes the result reproducible, auditable, and defensible months later.",
+              "Without artifacts, 'Fixed' is an unsubstantiated assertion. Telemetry provides an auditable, reproducible record that stands up under compliance or regression audits.",
           },
           {
             question:
-              "What is the tester’s responsibility when closing a Fixed ticket?",
+              "What is the verifier's operational responsibility when signing off?",
             answer:
-              "To document what was tested, attach artifacts, note the environment/build, and ensure dependent features were also validated.",
+              "Verify the target build, execute core and boundary paths, attach multi-tier evidence, and confirm upstream readiness.",
           },
           {
-            question: "What common mistakes should be avoided?",
+            question: "What anti-patterns must be avoided when closing tickets?",
             answer:
-              "Closing without artifacts, vague notes like 'works now,' or assuming 'Fixed' is self-explanatory without proof.",
+              "Writing brief remarks like 'works now,' failing to link build hashes, and omitting verification of adjacent functional areas.",
           },
         ]}
       />
-
-      
     </>
   );
 }

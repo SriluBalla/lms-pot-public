@@ -25,7 +25,7 @@ const SegragatedTeams = lazy(() => import("./SegragatedTeams"));
 const SetTicketStatus = lazy(() => import("./SetTicketStatus"));
 const SetTicketStatus2 = lazy(() => import("./SetTicketStatus2"));
 const SetTicketStatus3 = lazy(() => import("./SetTicketStatus3"));
-const RetestCheatSheet = lazy(() => import("./RetestCheatSheet"));
+const RetestCheatSheet = lazy(() => import("./01_RetestCheatSheet"));
 
 
 export const RetestAllFiles = [

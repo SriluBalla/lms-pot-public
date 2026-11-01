@@ -1,275 +1,326 @@
 import Callout from "@/components/Course/Callout";
+import Columns from "@/components/Course/Columns";
 import CourseContent from "@/components/Course/CourseContent";
 import Heading from "@/components/Course/Heading";
 import PrsnUttar from "@/components/Course/PrsnUttar";
+import Table from "@/components/Course/Table";
 import { memo } from "react";
 
-const BASE = import.meta.env.BASE_URL;
-
 function SegragatedTeams() {
+  const segregatedColumns = [
+    {
+      title: "Siloed Clerical Pass (The Fragile Habit)",
+      colorClass: "red-c",
+      itemsAs: "ul",
+      marker: "dash",
+      items: [
+        "Passively accepts terse developer notes ('fixed null check') as absolute system truth.",
+        "Executes a superficial check on whatever unverified test data happens to exist in QA.",
+        "Fails to inspect PR commit diffs, database migrations, or touched microservice boundaries.",
+        "Waits for a developer walkthrough before touching running builds, falling into the waiting trap.",
+        "Triggers 'The Blind Pass' where tickets are marked fixed while adjacent integration seams crash.",
+      ],
+    },
+    {
+      title: "POT Diagnostic Investigation (The 360° Standard)",
+      colorClass: "green-c",
+      itemsAs: "ul",
+      marker: "check",
+      items: [
+        "Treats developer notes, commit messages, and PRs as diagnostic clues, not conclusions.",
+        "Audits the full stack: UI presentation, network JSON payloads, and relational database state.",
+        "Independently reconstructs operational scope and targets peripheral blast radius zones.",
+        "Seeds deterministic preconditions using decoupled test data and verified SQL queries.",
+        "Authors durable Check Cases that preserve verified system truth for long-term auditability.",
+      ],
+    },
+  ];
+
+  const translationMatrixHeaders = [
+    "Engineering Artifact",
+    "Developer Shorthand",
+    "Operational Product Translation",
+    "360° Stack Verification Seam",
+  ];
+
+  const translationMatrixAccessors = [
+    "artifact",
+    "shorthand",
+    "translation",
+    "seam",
+  ];
+
+  const translationMatrixRows = [
+    {
+      artifact: "Pull Request (PR) Diff",
+      shorthand: "Added null check to customer profile controller.",
+      translation: "Prevent unhandled application crashes when mandatory form fields submit empty strings.",
+      seam: "Inspect browser network tab for clean HTTP 400 validation JSON instead of 500 server dumps.",
+    },
+    {
+      artifact: "Database Migration Script",
+      shorthand: "ALTER TABLE billing_orders ADD COLUMN tax_cents INT NOT NULL DEFAULT 0;",
+      translation: "Historical and new transactions must calculate and display regional tax without integer overflow.",
+      seam: "Execute SQL SELECT across legacy pre-migration records to confirm default backfill integrity.",
+    },
+    {
+      artifact: "Feature Toggle / Flag",
+      shorthand: "Toggled checkout_v2 to true in staging manifest.",
+      translation: "Routing directs sessions to the new microservice gateway; fallback routes remain protected.",
+      seam: "Verify runtime feature flag payload and inspect ingress headers in network response frames.",
+    },
+    {
+      artifact: "Unit / Integration Test",
+      shorthand: "Updated test_calculate_discount for edge percentages.",
+      translation: "Extreme discount boundaries (0%, 100%, negative decimals) must enforce pricing invariants.",
+      seam: "Simulate concurrent checkout submissions and verify ledger balance rows in database tables.",
+    },
+    {
+      artifact: "Commit Log Note",
+      shorthand: "Handled async queue timeout exception in worker.",
+      translation: "Network drops or service lag during settlement must trigger retries without duplicate charges.",
+      seam: "Inspect message broker dead-letter queues and confirm absence of duplicate debit records.",
+    },
+  ];
+
+  const qaPairs = [
+    {
+      question: "What is the primary role of a verifier in segregated team topologies?",
+      answer:
+        "The verifier acts as an autonomous investigator and translator. In segregated setups, handoffs are terse and fragmented. The practitioner deconstructs engineering notes, maps changes back to user and business workflows, and executes full-stack verification across UI, API, and database layers.",
+    },
+    {
+      question: "Why should developer documentation be challenged rather than trusted as absolute truth?",
+      answer:
+        "Developers document changes from their local code lens, often highlighting what was intentionally altered while remaining blind to side effects. Specifications reflect human intent; only running binaries dictate empirical truth. Challenging documentation exposes unhandled edge cases, missing schema migrations, and adjacent regressions.",
+    },
+    {
+      question: "How does code literacy bridge the communication gap between segregated developers and testers?",
+      answer:
+        "Reviewing pull request diffs, database migrations, and touched API routes reveals the exact architectural perimeter of a fix. Communicating with line numbers, cURL commands, HTTP payloads, and SQL constraints transforms adversarial friction into a high-signal engineering partnership.",
+    },
+    {
+      question: "What operational risk arises from relying on unverified seeded data in lower environments?",
+      answer:
+        "A fix often appears operational in dev because local data satisfies unstated preconditions. If those seed rows, configuration flags, or tenant settings are missing in QA or Stage, the application will fail in production. Verifying data prerequisites independently ensures results hold across clean environments.",
+    },
+    {
+      question: "How does the POT avoid falling into 'The Waiting Trap' in segregated organizations?",
+      answer:
+        "The Waiting Trap occurs when testing stalls because acceptance criteria are sparse or a developer has not provided a feature walkthrough. A POT does not wait for an answer key. The running build, API routes, and database schemas are opened directly, using exploratory testing to establish how the software actually operates.",
+    },
+    {
+      question: "What constitutes 'The Blind Pass' in segregated team handoffs?",
+      answer:
+        "A Blind Pass occurs when a verifier accepts a green UI notification or toast without inspecting underlying layers. In segregated setups, a frontend button may show 'Saved' while the backend service throws an unhandled 500 error or quietly drops database writes, leading to false certifications of broken code.",
+    },
+    {
+      question: "How should configuration drift between Dev, QA, and Stage be audited?",
+      answer:
+        "Never assume staging environments mirror developer sandboxes. Audit active commit SHAs, query runtime configuration endpoints, check feature toggle providers, and verify database migration table states to guarantee software parity before execution begins.",
+    },
+    {
+      question: "What is the procedure when developer deploy notes lack navigation or input instructions?",
+      answer:
+        "Inspect the route declarations and controller endpoints in the pull request diff. Trace the entry point directly through UI breadcrumbs or API gateway paths. If prerequisites remain locked behind third-party access, use the central data sheet protocols to resolve environmental dependencies.",
+    },
+    {
+      question: "Why must retest notes quote specific lines from developer PRs or deploy guides?",
+      answer:
+        "Quoting specific PR commits and deployment parameters ties empirical findings directly to the code change. When future audits or regressions occur, the unbroken chain from code commit to test telemetry proves exactly which build version and code delta was evaluated.",
+    },
+    {
+      question: "How does independent scope reconstruction protect release stability?",
+      answer:
+        "Developer notes typically focus on the direct symptom that was patched. Independently reconstructing scope analyzes upstream data providers, downstream consumers, and shared database models, ensuring that secondary ripple effects are discovered before code merges to production.",
+    },
+  ];
+
   return (
     <>
-      
-
       <Heading
-        heading="Segregated Teams  Mindset Matters"
-        headingLevel="h1"
+        heading="Segregated Teams – Mindset Matters"
         id="why-mindset-head"
-        data-testid="segregated-head"
       />
 
       <CourseContent
-        imageSrc={`images/lms/issue/retest/SegragatedTeams.png`}
+        imageSrc="images/lms/issue/retest/SegragatedTeams.png"
         imageAlt="Bridging the gap between development and testing"
+        colorClass="lite-blue-r"
         id="why-mindset-matters"
-        data-testid="segregated-mindset"
       >
-        <section aria-labelledby="why-mindset-matters">
-          <p>
-            When development and testing happen in separate silos, the handoff is
-            rarely clean. Developers document what they changed in their own
-            shorthand, while testers must figure out what it means for users,
-            environments, and business rules. This gap is where quality can either
-            be lost or strengthened.
-          </p>
-          <p>
-            Segregated setups demand more than box-ticking. Testers are not simply
-            verifying a checklist  they are translators and investigators. Every
-            pull request, commit note, and deploy guide is a clue, not a
-            conclusion. The real job is to turn these fragments into a coherent
-            story:
-          </p>
-          <ul>
-            <li>What was broken?</li>
-            <li>Why was it fixed now?</li>
-            <li>How could the fix ripple into other parts of the system?</li>
-            <li>What proof will show future readers that the outcome matched the intent?</li>
-          </ul>
-          <p>
-            In this model, effective testing is less about trusting documentation
-            and more about <strong>challenging</strong> it. The tester becomes the
-            narrator of the issue’s journey  from symptom → fix → validation →
-            verified outcome  leaving behind evidence that builds trust across teams.
-          </p>
-        </section>
+        <p>
+          When software engineering and quality verification operate in
+          separate silos, delivery handoffs are rarely seamless. Developers
+          document changes in technical shorthand focused on code logic, while
+          verifiers must establish what those modifications mean for user
+          journeys, system integrations, and business invariants. This
+          operational gap represents the exact seam where software integrity is
+          either compromised or fortified.
+        </p>
+
+        <p>
+          Segregated setups demand more than ticking administrative boxes.
+          Practitioners operate as translators and diagnostic investigators.
+          Every pull request diff, commit message, and deployment guide serves as
+          an investigative clue rather than an established conclusion.
+          Verification deconstructs these fragments into an auditable reality:
+        </p>
+
+        <ul>
+          <li>What architectural condition failed in the baseline build?</li>
+          <li>Why was this remediation prioritized in the current sprint?</li>
+          <li>
+            How does the code change ripple into adjacent microservices,
+            asynchronous queues, and persistent schemas?
+          </li>
+          <li>
+            What multi-layer telemetry will prove to future reviewers that the
+            running binary satisfies structural specifications?
+          </li>
+        </ul>
+
+        <p>
+          In this operating paradigm, verification does not mean trusting static
+          notes—it means <strong>challenging</strong> them against running
+          software. The practitioner documents the complete lifecycle: symptom
+          &rarr; code remediation &rarr; full-stack evaluation &rarr; durable
+          certification, establishing auditable truth across organizational
+          boundaries.
+        </p>
       </CourseContent>
 
-      {/* Step 1 */}
-      <CourseContent
-        colorClass="blue"
-        heading="🔍 Step 1. Read the Dev’s Documentation"
-        id="step-1-read-dev-docs"
-        data-testid="segregated-step1"
-      >
-        <section aria-labelledby="step-1-read-dev-docs">
-          <ul>
-            <li><strong>PR (pull request):</strong> what changed and why.</li>
-            <li><strong>Files touched:</strong> surface area (UI, API, DB).</li>
-            <li><strong>Tests added/modified:</strong> what the dev thought was critical.</li>
-            <li><strong>Comments/reviews:</strong> risks reviewers flagged.</li>
-            <li><strong>Commit messages:</strong> edge conditions or debt addressed.</li>
-            <li><strong>Deploy notes:</strong> configs, feature toggles, migrations, rollouts.</li>
-          </ul>
-          <Callout type="tip" title="Why this matters">
-            Devs write from their lens. Translate dev-language (“fixed null
-            check”) into user/business impact (“app no longer crashes when input
-            left blank”).
-          </Callout>
-        </section>
-      </CourseContent>
+      <Columns
+        heading="Operating Mindsets in Segregated Setups"
+        id="segregated-mindsets-breakdown"
+        colorClass="lite-blue"
+        columns={segregatedColumns}
+      />
 
-      {/* Step 2 */}
       <CourseContent
+        heading="Core Protocols for Siloed Handoffs"
         colorClass="lite-blue-r"
-        heading="🗂 Step 2. Reconstruct the Scope Yourself"
-        headingLevel="h2"
-        id="step-2-reconstruct-scope"
-        data-testid="segregated-step2"
+        id="protocols-siloed-handoffs"
       >
-        <section aria-labelledby="step-2-reconstruct-scope">
-          <p>Do not take notes at face value. Build an independent scope map:</p>
-          <ul>
-            <li><strong>Expected outcome:</strong> how behavior should now differ.</li>
-            <li><strong>Blast radius:</strong> realistic adjacent breakages by module.</li>
-            <li><strong>Environment/data hooks:</strong> migrations, schema changes, toggles, cache/CDN steps.</li>
-          </ul>
-          <Callout type="info" title="Why this matters">
-            Relying only on dev notes risks blind spots. Testers add value by
-            bridging code-level detail with product-level behavior.
-          </Callout>
-        </section>
+        <h4>1. Deconstruct Engineering Documentation</h4>
+        <p>
+          Developer notes reflect a code-level perspective. Inspect pull request
+          diffs, touched files (UI components, API routes, database models),
+          modified automated unit tests, and CI/CD deployment configurations.
+          Translate technical entries (e.g., &quot;added null check to
+          handler&quot;) into observable operational constraints (e.g.,
+          &quot;application returns structured HTTP 400 validation without
+          crashing when fields submit blank&quot;).
+        </p>
+
+        <h4>2. Reconstruct Scope Independently</h4>
+        <p>
+          Never accept ticket summaries at face value. Reconstruct an
+          independent scope map detailing expected functional mutations,
+          secondary ripple zones across peripheral modules, and infrastructure
+          hooks (database migration scripts, feature toggles, CDN invalidation
+          rules).
+        </p>
+
+        <h4>3. Audit the Path to the Remediated Behavior</h4>
+        <p>
+          Isolate the exact prerequisites needed to reach the altered logic.
+          Verify whether target endpoints require distinct user permission roles,
+          unreleased feature toggles, or specifically seeded database rows.
+          Establish clarity early to eliminate wasted reproduction cycles.
+        </p>
+
+        <h4>4. Align with Root Operational Purpose</h4>
+        <p>
+          Identify the underlying driver behind the remediation: application
+          stability, regulatory compliance, relational data integrity, or user
+          friction. A compliance fix requires verification across multiple
+          regional roles; a data integrity patch demands inspecting database
+          tables and financial ledger records.
+        </p>
+
+        <h4>5. Treat Documentation as Hypotheses, Not Truth</h4>
+        <p>
+          Deployment notes and Jira descriptions are inputs to be verified, not
+          sacred text. If developer notes state a patch &quot;affects only module
+          X,&quot; deliberately probe adjacent module Y to confirm shared
+          services and database constraints remain intact. Running binaries are
+          the sole source of system truth.
+        </p>
+
+        <h4>6. Codify the Resulting Product Asset</h4>
+        <p>
+          Ensure the retest record stands on its own. Reference specific commit
+          SHAs and PR links, attach side-by-side full-stack telemetry (UI
+          captures, network HARs, database snapshots), and codify the verified
+          behavior into the permanent Check Case catalog.
+        </p>
+
+        <Callout type="tip" title="The Translation Discipline">
+          The core discipline in segregated teams is translation: converting
+          terse developer shorthand into user and business impacts, translating
+          deployment guides into environmental reality, and translating fix
+          parameters into targeted regression audits.
+        </Callout>
       </CourseContent>
 
-      {/* Step 3 */}
-      <CourseContent
-        colorClass="blue"
-        heading="🧭 Step 3. Validate the Path to the Fix"
-        headingLevel="h2"
-        id="step-3-validate-path"
-        data-testid="segregated-step3"
-      >
-        <section aria-labelledby="step-3-validate-path">
-          <p>Half the battle is reaching the changed behavior:</p>
-          <ul>
-            <li>Does the deploy note explain how to reach the feature in the UI/API?</li>
-            <li>Are special roles, flags, or seeded data required?</li>
-            <li>If details are missing, ask early  avoid guessing cycles.</li>
-          </ul>
-          <Callout type="note" title="Why this matters">
-            Expect enough clarity to reproduce conditions. A quick clarifying
-            question early saves time for everyone.
-          </Callout>
-        </section>
-      </CourseContent>
+      <Table
+        heading="Artifact Translation Matrix"
+        id="artifact-translation-matrix"
+        colorClass="lite-blue"
+        headers={translationMatrixHeaders}
+        accessors={translationMatrixAccessors}
+        rows={translationMatrixRows}
+      />
 
-      {/* Step 4 */}
       <CourseContent
-        colorClass="lite-blue-r"
-        heading="🧪 Step 4. Align with the “Why” of the Fix"
-        headingLevel="h2"
-        id="step-4-align-why"
-        data-testid="segregated-step4"
+        imageSrc="images/lms/issue/retest/SRightEnv.png"
+        imageAlt="Story about segregated communication breakdowns"
+        heading="Story: The Siloed Assumption Breakdown"
+        colorClass="story-course"
+        id="story-segregated-communication"
       >
-        <section aria-labelledby="step-4-align-why">
-          <p>Ask: Why was this issue fixed? Crash, compliance, data integrity, or UX?</p>
-          <ul>
-            <li><strong>Compliance:</strong> test across multiple environments/roles.</li>
-            <li><strong>Data integrity:</strong> verify fix and downstream reporting/exports.</li>
-            <li><strong>User experience:</strong> validate both new and old flows for consistency.</li>
-          </ul>
-          <Callout type="tip" title="Why this matters">
-            Knowing the “why” sharpens where to invest deep vs shallow testing.
-          </Callout>
-        </section>
-      </CourseContent>
+        <p>
+          In a segregated enterprise environment, a backend engineer patched an
+          issue where customer account activations intermittently dropped. The
+          developer marked the ticket <strong>Ready for Test</strong> with a
+          three-word note: &quot;Fixed state transition.&quot;
+        </p>
+        <p>
+          The assigned verifier worked from an offshore pod with no direct
+          communication channel to the engineer. Reading the note, the verifier
+          navigated to the QA web portal, registered a standard customer
+          account, saw the activation success message on screen, and marked the
+          ticket <strong>Fixed</strong>.
+        </p>
+        <p>
+          Following the production release, thousands of enterprise user
+          activations stalled. The engineer had added a mandatory foreign key
+          requiring a specific organization identifier—a parameter present in
+          the engineer&apos;s local sandbox but absent in standard QA seed
+          records. Because the verifier never inspected the database migration
+          diff or checked SQL persistence, an unhandled database exception was
+          masked behind a cheerful frontend notification, forcing a major
+          production rollback.
+        </p>
 
-      {/* Step 5 */}
-      <CourseContent
-        colorClass="blue"
-        heading="📎 Step 5. Retest with Documentation as Evidence, not Truth"
-        headingLevel="h2"
-        id="step-5-retest-evidence"
-        data-testid="segregated-step5"
-      >
-        <section aria-labelledby="step-5-retest-evidence">
-          <ul>
-            <li>Treat PR/deploy notes as inputs  not gospel.</li>
-            <li>Validate in action: does the fix behave as described?</li>
-            <li>If notes say “affects only module X,” probe adjacent module Y for silent change.</li>
-          </ul>
-          <Callout type="warning" title="Why this matters">
-            Documentation can be outdated or incomplete. Actual behavior is the source of truth.
-          </Callout>
-        </section>
-      </CourseContent>
+        <Callout type="warning" title="The Unverified Handoff">
+          Accepting terse developer notes without auditing database schemas and
+          code diffs creates &quot;The Blind Pass,&quot; allowing catastrophic
+          data corruptions to slip into production environments.
+        </Callout>
 
-      {/* Step 6 */}
-      <CourseContent
-        colorClass="lite-blue-r"
-        heading="📝 Step 6. Close the Loop with Clear Tester Notes"
-        headingLevel="h2"
-        id="step-6-close-loop"
-        data-testid="segregated-step6"
-      >
-        <section aria-labelledby="step-6-close-loop">
-          <p>Make validation auditable:</p>
-          <ul>
-            <li>Quote relevant lines from PR/deploy notes in the retest record.</li>
-            <li>Attach artifacts (screenshots, logs, queries) at the validation point.</li>
-            <li>State what matched expectations and what diverged.</li>
-          </ul>
-          <Callout type="info" title="Why this matters">
-            Clear notes build transparency and a durable audit trail across releases.
-          </Callout>
-        </section>
-      </CourseContent>
-
-      {/* Common Drawbacks */}
-      <CourseContent
-        colorClass="drawback"
-        heading="Drawbacks in Segragated Teams"
-        headingLevel="h2"
-        id="common-drawbacks"
-        data-testid="segregated-drawbacks"
-      >
-        <section aria-labelledby="common-drawbacks">
-          <ul>
-            <li><strong>Lost context:</strong> assuming notes cover everything and missing regressions.</li>
-            <li><strong>Assumed data state:</strong> fix only works with undocumented seeded data.</li>
-            <li><strong>Config drift:</strong> works in Dev but not QA due to flags/toggles/configs.</li>
-            <li><strong>Rubber-stamp risk:</strong> marking Fixed because development “did their part.”</li>
-          </ul>
-          <Callout type="tip" title="Habits that mitigate the drawbacks">
-            <ul>
-              <li>Rebuild scope from artifacts; never assume notes are complete.</li>
-              <li>Document required data, roles, and toggles explicitly in the retest.</li>
-              <li>Cross-check environment differences before declaring success.</li>
-              <li>Hold the line on evidence  Fixed requires proof.</li>
-            </ul>
-          </Callout>
-        </section>
-      </CourseContent>
-
-      {/* Key Insight */}
-      <CourseContent
-        colorClass="green"
-        heading="🌟 Key Insight"
-        headingLevel="h2"
-        id="key-insight"
-        data-testid="segregated-key-insight"
-      >
-        <section aria-labelledby="key-insight">
-          <p>
-            In segregated setups, the tester’s role is <strong>translation</strong>:
-          </p>
-          <ul>
-            <li>Translate dev-language into user/business impact.</li>
-            <li>Translate deploy notes into environment reality.</li>
-            <li>Translate fix scope into a targeted regression strategy.</li>
-          </ul>
-          <Callout type="tip" title="The tester as narrator">
-            The strongest testers are narrators  reconstructing the story of the
-            issue → fix → validation → outcome and leaving a trail of evidence others can trust.
-          </Callout>
-        </section>
+        <Callout type="info" title="Operational Takeaway">
+          In segregated setups, actual system behavior across the full 360°
+          stack—UI, API, and Database—is the sole authoritative source of truth.
+          Independent investigation protects software integrity.
+        </Callout>
       </CourseContent>
 
       <PrsnUttar
-        heading="Segregated Teams Retest"
+        heading="Segregated Teams – Mindset Matters"
         id="segregated-teams-qacontent"
-        data-testid="segregated-qa"
-        qaPairs={[
-          {
-            question: "What is the tester’s role in segregated setups?",
-            answer:
-              "Translator, investigator, and narrator  turning dev artifacts into a coherent validation story with reproducible evidence."
-          },
-          {
-            question: "How should scope be established?",
-            answer:
-              "Independently reconstruct scope from PRs, commits, and deploy notes; document expected outcomes, blast radius, and environment/data hooks."
-          },
-          {
-            question: "Why challenge documentation rather than trust it?",
-            answer:
-              "Notes can be incomplete or stale. Actual behavior is the source of truth; documentation is an input to verify."
-          },
-          {
-            question: "What evidence belongs in the retest record?",
-            answer:
-              "Quoted PR/deploy snippets for context, artifacts captured at the validation point (screenshots, logs, queries), and clear statements of matched vs. diverged behavior."
-          },
-          {
-            question: "What common pitfalls should be avoided?",
-            answer:
-              "Assuming notes cover everything, relying on undocumented seeded data, ignoring config drift across environments, and rubber-stamping Fixed without proof."
-          },
-          {
-            question: "What habits strengthen outcomes?",
-            answer:
-              "Rebuild scope, document required data/roles/toggles, cross-check environment differences, and require evidence for Fixed."
-          }
-        ]}
+        qaPairs={qaPairs}
       />
     </>
   );

@@ -93,20 +93,6 @@ const KBIssueRequired = () => {
             </p>
           </HeroSimple>
 
-          {/* Module 9: Re-Test & Report */}
-          <HeroSimple
-            heading="Re-Test and Report"
-            imageHref="/issue-retest-report"
-            imageSrc="images/lms/issue/retest/ConfirmScope.png"
-            dataTestId="course-retest-report"
-            colorClass="issue-course"
-            onClick={() => handleClick("/issue-retest-report")}
-          >
-            <p>
-              Marking an issue &quot;Fixed&quot; in a tracker represents developer intent, not proven system stability. Thorough verification tests the original failure vector, evaluates regression ripple effects across adjacent features, inspects database persistence, and produces definitive sign-off documentation.
-            </p>
-          </HeroSimple>
-
           {/* Module 10: Issue Life Cycle */}
           <HeroSimple
             heading="Issue Life Cycle"
@@ -132,6 +118,20 @@ const KBIssueRequired = () => {
           >
             <p>
               Defect management stalls when every ticket is inflated to &quot;Urgent.&quot; Implement an objective Severity versus Priority matrix based on actual business risk, architectural blast radius, and available workarounds—ensuring engineering capacity is directed toward what matters most.
+            </p>
+          </HeroSimple>
+
+          {/* Module 9: Re-Test & Report */}
+          <HeroSimple
+            heading="Re-Test and Report"
+            imageHref="/issue-retest-report"
+            imageSrc="images/lms/issue/retest/ConfirmScope.png"
+            dataTestId="course-retest-report"
+            colorClass="issue-course"
+            onClick={() => handleClick("/issue-retest-report")}
+          >
+            <p>
+              Marking an issue &quot;Fixed&quot; in a tracker represents developer intent, not proven system stability. Thorough verification tests the original failure vector, evaluates regression ripple effects across adjacent features, inspects database persistence, and produces definitive sign-off documentation.
             </p>
           </HeroSimple>
         </div>
