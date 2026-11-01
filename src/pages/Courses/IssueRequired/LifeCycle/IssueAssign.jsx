@@ -1,321 +1,353 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
 import { memo } from "react";
-
-const BASE = import.meta.env.BASE_URL;
+import Heading from "@/components/Course/Heading";
+import CourseContent from "@/components/Course/CourseContent";
+import Callout from "@/components/Course/Callout";
+import Columns from "@/components/Course/Columns";
+import Table from "@/components/Course/Table";
+import PrsnUttar from "@/components/Course/PrsnUttar";
 
 function IssueAssignStage() {
+  const assignmentFactorColumns = [
+    {
+      title: "Technical Skill & Stack Layer",
+      colorClass: "blue-c",
+      content: (
+        <ul>
+          <li>Matches defect domain directly to specialized engineering capabilities.</li>
+          <li>Routes backend database deadlocks and API contract failures to core platform engineers.</li>
+          <li>Directs CSS specificity conflicts and responsive layout breaks to frontend engineers.</li>
+        </ul>
+      ),
+    },
+    {
+      title: "Current Sprint Capacity",
+      colorClass: "purple-c",
+      content: (
+        <ul>
+          <li>Evaluates active workload commitments to prevent burnout and development bottlenecks.</li>
+          <li>Weighs sprint commitments against high-severity blockers requiring immediate context switching.</li>
+          <li>Guarantees sufficient engineering runway for root-cause isolation.</li>
+        </ul>
+      ),
+    },
+    {
+      title: "Subsystem Domain Depth",
+      colorClass: "green-c",
+      content: (
+        <ul>
+          <li>Assigns defects to developers familiar with historical subsystem design decisions.</li>
+          <li>Reduces initial code navigation time across complex legacy codebases.</li>
+          <li>Accelerates identification of hidden architectural dependencies.</li>
+        </ul>
+      ),
+    },
+    {
+      title: "Active Release Availability",
+      colorClass: "lite-blue-c",
+      content: (
+        <ul>
+          <li>Verifies engineering availability within the active sprint or hotfix window.</li>
+          <li>Ensures uninterrupted attention from local reproduction through pull request creation.</li>
+          <li>Prevents tickets from languishing in assigned states due to competing commitments.</li>
+        </ul>
+      ),
+    },
+  ];
+
+  const inProgressPhasesHeaders = [
+    "Investigation Phase",
+    "Primary Objective",
+    "Operational Movement",
+    "Empirical Verification Proof",
+  ];
+  const inProgressPhasesAccessors = ["phase", "objective", "movement", "proof"];
+  const inProgressPhasesRows = [
+    {
+      phase: "01. Local Reproduction",
+      objective: "Confirm symptom truth locally",
+      movement:
+        "Execute documented reproduction steps against local container or sandbox environment.",
+      proof:
+        "Observed behavior replicates the reported discrepancy with identical inputs and preconditions.",
+    },
+    {
+      phase: "02. Root-Cause Isolation",
+      objective: "Pinpoint failure mechanism",
+      movement:
+        "Trace execution stacks, set IDE breakpoints, and inspect database state mutations.",
+      proof:
+        "Exact faulty logic, database constraint conflict, or null pointer identified in codebase.",
+    },
+    {
+      phase: "03. Code & Schema Fix",
+      objective: "Remediate core contradiction",
+      movement:
+        "Refactor faulty logic, patch schema constraints, and write defensive unit tests.",
+      proof:
+        "Automated unit suite passes locally; target failure condition resolves without breaking adjacent tests.",
+    },
+  ];
+
+  const dodTableHeaders = [
+    "Checkpoint Dimension",
+    "Required Engineering Standard",
+    "Failure Prevention Impact",
+  ];
+  const dodTableAccessors = ["dimension", "standard", "impact"];
+  const dodTableRows = [
+    {
+      dimension: "Root-Cause Summary",
+      standard:
+        "Concise 1–3 sentence architectural explanation documented directly on the ticket record.",
+      impact:
+        "Eliminates ambiguity and provides essential context for future code reviews and retrospectives.",
+    },
+    {
+      dimension: "Test Suite Fortification",
+      standard:
+        "Unit or integration tests added or updated to cover the failure scenario directly.",
+      impact:
+        "Prevents regressions from silently returning during subsequent feature development or refactoring.",
+    },
+    {
+      dimension: "Side-Effect Assessment",
+      standard:
+        "Review database migrations, environment configurations, feature flags, and API payloads.",
+      impact:
+        "Stops downstream service disruptions and unexpected behavior in adjacent integrated modules.",
+    },
+    {
+      dimension: "Self-Retest Verification",
+      standard:
+        "Re-run original reporter steps using identical seed data against the local build artifact.",
+      impact:
+        "Catches incomplete fixes and eliminates back-and-forth ticket bounces between development and QA.",
+    },
+    {
+      dimension: "Telemetry Scrubbing",
+      standard:
+        "Inspect runtime console logs and server traces for new warnings or unhandled exceptions.",
+      impact:
+        "Guarantees that fixing the targeted bug does not generate background runtime errors or memory leaks.",
+    },
+  ];
+
+  const handoffTableHeaders = [
+    "Handoff Dimension",
+    "Required Artifact / Value",
+    "Operational Purpose",
+  ];
+  const handoffTableAccessors = ["dimension", "artifact", "purpose"];
+  const handoffTableRows = [
+    {
+      dimension: "Environment Target",
+      artifact: "Base URL, container tag, and deployed commit SHA.",
+      purpose: "Prevents testing against stale builds or misconfigured test instances.",
+    },
+    {
+      dimension: "Configuration & Flags",
+      artifact: "Active feature flag keys, environment variables, seed IDs.",
+      purpose: "Ensures the runtime verification matches the exact execution state of the fix.",
+    },
+    {
+      dimension: "Verification Scope",
+      artifact: "Short verification steps and clear definition of success.",
+      purpose: "Directs verification focus to the specific defect without ambiguity.",
+    },
+    {
+      dimension: "Regression Blast Radius",
+      artifact: "List of adjacent services, shared schemas, or UI forms.",
+      purpose: "Guides exploratory regression testing toward high-risk neighboring workflows.",
+    },
+    {
+      dimension: "Telemetry References",
+      artifact: "Direct links to log dashboards, Datadog traces, or SQL tables.",
+      purpose: "Enables immediate evidence collection across UI, network, and persistence layers.",
+    },
+  ];
+
+  const qaPairs = [
+    {
+      question: "Why is marking a ticket Fixed upon pull request merge considered an anti-pattern?",
+      answer:
+        "A merged pull request represents static code merged into a repository, not running software in an environment. Marking an issue Fixed before the artifact builds, deploys, and settles in an integrated test environment triggers premature re-testing against stale binaries, resulting in false failures and wasted effort.",
+    },
+    {
+      question: "What primary risk emerges when an issue is assigned without domain consideration?",
+      answer:
+        "Assigning defects strictly based on open developer capacity without domain context inflates cycle time. Engineers unfamiliar with the underlying architectural patterns or database relationships spend excessive time deciphering intent, increasing the risk of introducing unintended side effects in adjacent modules.",
+    },
+    {
+      question: "Why must a developer document the root cause on the ticket before handoff?",
+      answer:
+        "Documenting the root cause in plain technical terms bridges code modifications and quality verification. It provides verification teams with the exact technical seam that changed, pinpointing where adjacent functional checks must focus to uncover potential regression ripple effects.",
+    },
+    {
+      question: "What differentiates local unit tests from the QA Retest phase?",
+      answer:
+        "Unit tests check discrete functions in complete isolation using mocked dependencies. The Retest phase evaluates integrated runtime software against live databases, microservice networks, and third-party gateways to verify that the defect is remediated across the entire full stack.",
+    },
+    {
+      question: "How should an engineer handle a defect that cannot be reproduced locally?",
+      answer:
+        "When an issue fails to reproduce locally, the developer must not immediately close or reject the ticket. Instead, the developer cross-references environment discrepancies, seed data differences, user permission roles, and browser storage states documented in the original report.",
+    },
+    {
+      question: "What happens if a developer marks an issue Fixed without noting deployment details?",
+      answer:
+        "Verification teams have no way of confirming whether the environment contains the new build or the previous failing version. This ambiguity leads to invalid re-test results, redundant bug reports, and friction between development and testing disciplines.",
+    },
+  ];
+
   return (
     <>
+      <Heading heading="Issue Assignment & Development" id="issue-assign-stage-title" />
+
       <CourseContent
-        heading="📂 Open to Dev"
-        headingLevel="h1"
         id="issue-open-to-dev"
-        data-testid="issue-open-to-dev"
-        imageSrc={`images/lms/issue/lifecycle/IssueOpen.png`}
+        imageSrc="images/lms/issue/lifecycle/IssueOpen.png"
         imageAlt="Open for DEV in the issue life cycle"
+        colorClass="lite-blue-r"
+        heading="Open to Dev Stage"
       >
-        <section
-          aria-labelledby="issue-open-to-dev"
-          data-testid="issue-open-to-dev-section"
-        >
-          <p>
-            The <strong>"Open to Dev"</strong> stage is the critical transition
-            where a triaged and prioritized issue is formally handed over to a
-            developer for resolution. This is a crucial step that moves the
-            issue from a general task on the backlog to an actionable item for a
-            specific individual or team.
-          </p>
+        <p>
+          The <strong>Open to Dev</strong> stage represents the formal handover of a
+          triaged, prioritized defect to engineering for remediation. This transition
+          moves an issue from an evaluated backlog item to an accountable task with a
+          designated owner.
+        </p>
 
-          <p>
-            <strong>The Decision-Making Process</strong>
-            <br />
-            The assignment is typically made by a team lead, project manager, or
-            product owner during the triage meeting. They consider several
-            factors to ensure the best possible match for the task.
-          </p>
+        <p>
+          Assignment occurs during or immediately following triage review, guided by
+          engineering and product leadership. The process matches defect complexity with
+          available technical capabilities to ensure rapid, sustainable resolution.
+        </p>
 
-          <ul data-testid="open-to-dev-decision-factors">
-            <li>
-              <strong>Skills and Experience:</strong> An issue is assigned to a
-              developer with the specific skills required for the fix (e.g., a
-              backend issue goes to a backend developer).
-            </li>
-            <li>
-              <strong>Current Workload:</strong> The developer&apos;s current
-              workload is assessed to prevent burnout and ensure a timely fix. A
-              high-priority issue may override existing work.
-            </li>
-            <li>
-              <strong>Domain Knowledge:</strong> An issue related to a specific
-              product area is often assigned to a developer with deep knowledge
-              of that area. This reduces the time needed for investigation and
-              reproduction.
-            </li>
-            <li>
-              <strong>Availability:</strong> The assignee must be available to
-              work on the issue in the current sprint or release cycle.
-            </li>
-          </ul>
-
-          <Callout
-            type="tip"
-            title="Decision Factors"
-            data-testid="open-to-dev-decision-callout"
-          >
-            <p aria-label="Open to Dev decision factors quick recap">
-              👥 Skills & Experience → 📊 Current Workload → 🧠 Domain Knowledge
-              → ⏰ Availability → ✅ Assign owner
-            </p>
-          </Callout>
-
-          <p>
-            <strong>The Goal</strong>
-            <br />
-            The primary goal of the <strong>"Open to Dev"</strong> stage is to
-            clearly define ownership and accountability. When an issue is opened
-            for development, there&apos;s no ambiguity about who is responsible
-            for the investigation and fix. This is a formal signal that work has
-            officially begun.
-          </p>
-        </section>
+        <p>
+          The primary objective is the elimination of organizational ambiguity. With a
+          single accountable owner assigned, investigation proceeds without confusion
+          regarding engineering responsibility.
+        </p>
       </CourseContent>
 
+      <Columns
+        id="open-to-dev-decision-factors"
+        heading="Assignment Decision Factors"
+        colorClass="lite-blue"
+        columns={assignmentFactorColumns}
+      />
+
+      <Callout type="tip" title="Assignment Process">
+        <p>
+          👥 Skills &amp; Experience → 📊 Current Workload → 🧠 Domain Knowledge → ⏰ Availability → ✅ Assign Owner
+        </p>
+      </Callout>
+
       <CourseContent
-        heading="👩‍💻 In Progress / In Development"
         id="issue-in-progress"
-        imageSrc={`images/lms/issue/lifecycle/InDev.png`}
+        imageSrc="images/lms/issue/lifecycle/InDev.png"
         imageAlt="In Progress stage where a developer is actively resolving an assigned issue"
-        data-testid="issue-in-progress"
+        colorClass="lite-blue-r"
+        heading="In Progress Stage"
       >
-        <section
-          aria-labelledby="issue-in-progress"
-          data-testid="issue-in-progress-section"
-        >
-          {/* Intro (kept intact) */}
-          <p>
-            This stage is the core of the issue life cycle, where the actual
-            work to resolve the defect takes place. Once an issue is assigned
-            and its status is updated to <strong>In Progress</strong> or{" "}
-            <strong>In Development</strong>, the developer takes ownership and
-            begins their investigation.
-          </p>
+        <p>
+          The <strong>In Progress</strong> stage represents the core technical remediation
+          cycle. Once assigned, the developer claims active ownership and initiates
+          forensic investigation within the codebase.
+        </p>
 
-          <p>
-            <strong>The Three Phases</strong>
-          </p>
-
-          <p>
-            <strong>Investigation and Reproduction:</strong> The developer's
-            first task is to reproduce the issue on their local machine. They
-            follow the steps provided in the original issue report. If they
-            can't reproduce it, they'll often ask the reporter for more
-            information or a live demonstration. This step is critical because a
-            developer can't fix a problem they can't see.
-          </p>
-
-          <p>
-            <strong>Debugging and Root Cause Analysis:</strong> Once the issue
-            is reproduced, the developer's detective work begins. They dive into
-            the codebase to find the source of the bug. Using debugging tools
-            and their knowledge of the system, they trace the code's execution
-            to identify the exact line or block of code causing the incorrect
-            behavior. This is often the most time-consuming part of the process,
-            as the cause isn't always obvious.
-          </p>
-
-          <p>
-            <strong>Implementation of the Fix:</strong> With the root cause
-            identified, the developer implements a solution. This could involve
-            writing new code, refactoring existing code, or simply correcting a
-            logical error or typo. The goal is not just to fix the immediate
-            problem but to do so in a way that is clean, efficient, and doesn't
-            introduce new issues. The developer will also write unit tests to
-            confirm their fix and prevent the bug from reappearing in the
-            future.
-          </p>
-
-          {/* Helpful additions */}
-          <Callout
-            type="tip"
-            title="Developer Workflow (at a glance)"
-            data-testid="in-progress-workflow-callout"
-          >
-            <p aria-label="Developer workflow quick recap">
-              🧪 Reproduce → 🧭 Trace & isolate → 🛠️ Implement fix → ✅ Unit
-              tests → 🔁 Self-retest → 📦 Commit & open PR
-            </p>
-          </Callout>
-
-          <Callout
-            type="tip"
-            title="Definition of Done before marking Fixed / Ready for Retest"
-            data-testid="in-progress-dod-callout"
-          >
-            <ul aria-label="DoD checklist before Fixed">
-              <li>Reproduction proven and documented on the ticket.</li>
-              <li>Root cause described in 1–3 sentences (plain language).</li>
-              <li>
-                Unit tests added/updated; run locally and pass. Consider
-                component/integration tests if relevant.
-              </li>
-              <li>
-                Side-effects assessed (feature flags, migrations, configs,
-                performance, security).
-              </li>
-              <li>
-                Self-retest with the reporter’s exact data and environment.
-              </li>
-              <li>
-                Logs/telemetry checked for residual errors or new warnings.
-              </li>
-              <li>
-                PR linked to the ticket with concise summary and risk notes.
-              </li>
-            </ul>
-          </Callout>
-        </section>
+        <p>
+          Remediation follows a disciplined technical path: replicating the observable
+          symptom locally, isolating the responsible architectural line or database constraint,
+          and applying a durable fix backed by automated tests.
+        </p>
       </CourseContent>
 
+      <Table
+        id="table-in-progress-phases"
+        heading="Technical Phases of Development Remediation"
+        colorClass="lite-blue"
+        headers={inProgressPhasesHeaders}
+        accessors={inProgressPhasesAccessors}
+        rows={inProgressPhasesRows}
+      />
+
+      <Callout type="tip" title="Development Remediation Flow">
+        <p>
+          🧪 Reproduce Locally → 🧭 Trace &amp; Isolate Root Cause → 🛠️ Implement Fix → ✅ Automate Unit Tests → 🔁 Self-Retest → 📦 Commit &amp; Open PR
+        </p>
+      </Callout>
+
+      <Table
+        id="table-dev-dod"
+        heading="Definition of Done: Prior to Fixed Status"
+        colorClass="lite-blue-r"
+        headers={dodTableHeaders}
+        accessors={dodTableAccessors}
+        rows={dodTableRows}
+      />
+
       <CourseContent
-        heading="✅ Fixed / Ready for Retest"
-        
         id="issue-fixed-ready"
-        imageSrc={`images/lms/issue/lifecycle/IssueReady.png`}
+        imageSrc="images/lms/issue/lifecycle/IssueReady.png"
         imageAlt="Code marked fixed and deployed to test environment for QA retest"
-        data-testid="issue-fixed-ready"
+        colorClass="lite-blue"
+        heading="Fixed Stage"
       >
-        <section
-          aria-labelledby="issue-fixed-ready"
-          data-testid="issue-fixed-ready-section"
-        >
-          <p>
-            This stage is the culmination of the development effort. Once the
-            developer has investigated, debugged, and implemented a fix, they
-            update the issue&apos;s status. This is a formal declaration that
-            the problem has been resolved from the development perspective.
-          </p>
+        <p>
+          The <strong>Fixed</strong> stage represents the culmination of development
+          effort. Code remediation is complete, verified locally, and committed to the
+          version control pipeline.
+        </p>
 
-          <p>
-            <strong>Key Actions</strong>
-          </p>
-          <ul data-testid="fixed-key-actions">
-            <li>
-              <strong>Code Check-in:</strong> The developer commits their
-              changes to the version control system. This is a critical step
-              that makes the new, corrected code available to the rest of the
-              team.
-            </li>
-            <li>
-              <strong>Status Update:</strong> The developer changes the
-              issue&apos;s status to &quot;Fixed&quot; or &quot;Ready for
-              Retest.&quot; This signals that their work is complete and the
-              issue is ready for the next phase.
-            </li>
-            <li>
-              <strong>Deployment to the Correct Environment:</strong> The
-              corrected code is deployed to a specific testing environment. This
-              is a separate, isolated location from the live production server.
-              It allows the QA team to test the fix without affecting the real
-              application or its users. This is a vital step in preventing bugs
-              from making it to the live version of the software.
-            </li>
-          </ul>
+        <p>
+          <strong>Deployment Isolation:</strong> Merged pull requests must be deployed to
+          a dedicated, production-isolated testing environment before verification can
+          begin. Marking an issue Fixed signifies that the new software build is running
+          and ready for full-stack validation.
+        </p>
 
-          <p>
-            Once these actions are complete, the developer&apos;s responsibility
-            for the issue is temporarily concluded. It is now in a holding
-            state, waiting for the QA team to take over and verify the fix.
-          </p>
-
-          <Callout
-            type="tip"
-            title="Developer “Fixed” Checklist"
-            data-testid="fixed-ready-dev-checklist"
-          >
-            <ul aria-label="Developer fixed checklist">
-              <li>
-                PR linked to the ticket with a concise summary of the root cause
-                and fix.
-              </li>
-              <li>
-                All unit tests pass locally and in CI; relevant tests updated or
-                added.
-              </li>
-              <li>
-                Build is green; artifact/version noted on the ticket (commit
-                hash or build number).
-              </li>
-              <li>
-                Feature flags, migrations, and configs documented with expected
-                states.
-              </li>
-              <li>
-                Fix smoke-tested in the target environment using reporter’s
-                data/steps.
-              </li>
-              <li>
-                Logs/telemetry checked for lingering errors or new warnings
-                around the fix.
-              </li>
-              <li>
-                Rollback/mitigation path identified if the change must be
-                reverted.
-              </li>
-            </ul>
-          </Callout>
-
-          <Callout
-            type="tip"
-            title="QA Retest Hand-off Info"
-            data-testid="fixed-ready-qa-handoff"
-          >
-            <ul aria-label="QA retest hand-off">
-              <li>Exact environment URL and build/version to validate.</li>
-              <li>
-                Test data or seed state to use; any credentials or feature flags
-                to toggle.
-              </li>
-              <li>
-                Short verify steps and what success looks like (expected
-                result).
-              </li>
-              <li>Areas at risk for regression to sanity-check.</li>
-              <li>
-                Links to relevant logs/dashboards for quick evidence gathering.
-              </li>
-            </ul>
-            <p aria-label="Fixed to retest flow recap">
-              🔧 Dev fix → ✅ CI green → 🚚 Deployed to TEST → 🏷️ Marked
-              Fixed/Ready → 🔍 QA retest
-            </p>
-          </Callout>
-        </section>
+        <p>
+          Completing deployment marks a temporary pause in engineering activity. The ticket
+          enters an awaiting state where quality verification independently re-executes
+          reproduction criteria.
+        </p>
       </CourseContent>
+
+      <Table
+        id="table-fixed-handoff"
+        heading="Verification Hand-off Specifications"
+        colorClass="lite-blue-r"
+        headers={handoffTableHeaders}
+        accessors={handoffTableAccessors}
+        rows={handoffTableRows}
+      />
+
+      <Callout type="tip" title="Deployment Hand-off Flow">
+        <p>
+          🔧 Developer Fix → ✅ CI Pipeline Green → 🚚 Deployed to Verification Environment → 🏷️ Marked Fixed / Ready for Retest → 🔍 Quality Verification
+        </p>
+      </Callout>
 
       <CourseContent
-        heading="🔍 ReTest & Report"
-        headingLevel="h1"
         id="retest-report-brief"
-        data-testid="retest-report-brief"
-        colorClass="green"
+        heading="Retest & Verification Transition"
+        colorClass="lite-blue"
       >
-        <section
-          aria-labelledby="retest-report-brief"
-          data-testid="retest-report-brief-section"
-        >
-          <p>
-            After a fix is deployed, the tester re-executes the original steps
-            with the same data and environment to confirm behavior. Capture
-            clear evidence (before/after screenshots or video, logs,
-            build/version, environment) and record the result. If it passes,
-            mark
-            <strong> Verified</strong> and note any side effects; if it fails,
-            add concise reproduction proof and reopen. See the detailed flow in{" "}
-            <a href="/issue-retest-report">ReTest &amp; Report</a>.
-          </p>
-        </section>
+        <p>
+          Following successful deployment, testing practitioners re-execute the original
+          reproduction steps using identical data seeds, environment tiers, and user roles.
+        </p>
+
+        <p>
+          Empirical evidence is captured across UI, API, and database layers. If the failure
+          no longer occurs and adjacent flows show zero regression, the ticket advances to{" "}
+          <strong>Verified</strong>. If the failure persists or introduces new regressions,
+          the ticket is updated with fresh telemetry and reopened.
+        </p>
       </CourseContent>
+
+      <PrsnUttar id="issue-assign-qa" qaPairs={qaPairs} />
     </>
   );
 }

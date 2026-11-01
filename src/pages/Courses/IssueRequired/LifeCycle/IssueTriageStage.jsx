@@ -1,368 +1,397 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";
-
-const BASE = import.meta.env.BASE_URL;
+import Heading from "@/components/Course/Heading";
+import CourseContent from "@/components/Course/CourseContent";
+import Callout from "@/components/Course/Callout";
+import Columns from "@/components/Course/Columns";
+import Table from "@/components/Course/Table";
+import PrsnUttar from "@/components/Course/PrsnUttar";
 
 function IssueTriageStage() {
+  const stakeholderColumns = [
+    {
+      title: "Product & Business Leadership",
+      colorClass: "blue-c",
+      content: (
+        <ul>
+          <li>Facilitates evaluation against delivery roadmap milestones.</li>
+          <li>Weighs market urgency, contract SLAs, and user sentiment.</li>
+          <li>Owns the commercial business risk of shipping versus holding.</li>
+        </ul>
+      ),
+    },
+    {
+      title: "Engineering Architecture Leads",
+      colorClass: "purple-c",
+      content: (
+        <ul>
+          <li>Assesses underlying codebase complexity and remediation effort.</li>
+          <li>Identifies architectural blast radius and side-effect risks.</li>
+          <li>Flags dependencies across microservices and shared libraries.</li>
+        </ul>
+      ),
+    },
+    {
+      title: "Testing & Forensic Specialists",
+      colorClass: "green-c",
+      content: (
+        <ul>
+          <li>Presents deterministic reproduction steps and data seeds.</li>
+          <li>Supplies runtime evidence: console logs, HAR traces, DB rows.</li>
+          <li>Clarifies failure boundaries across browsers and viewports.</li>
+        </ul>
+      ),
+    },
+    {
+      title: "Customer & Support Operations",
+      colorClass: "lite-blue-c",
+      content: (
+        <ul>
+          <li>Provides empirical metrics on real-world customer incident rates.</li>
+          <li>Identifies customer friction points and operational workarounds.</li>
+          <li>Assesses visibility on high-traffic public interfaces.</li>
+        </ul>
+      ),
+    },
+  ];
+
+  const triageMeetingStepsHeaders = [
+
+    "Phase",
+    "Operational Movement",
+    "Expected Output",
+  ];
+  const triageMeetingStepsAccessors = ["phase", "movement", "output"];
+  const triageMeetingStepsRows = [
+    {
+
+      phase: "Pre-Filter",
+      movement:
+        "Triage lead queries incoming queue for duplicates, missing data, and invalid requests.",
+      output:
+        "Clear queue; unvetted or incomplete tickets bounced back before the meeting.",
+    },
+    {
+
+      phase: "Empirical Review",
+      movement:
+        "The defect is introduced in 30–60s: observable failure, target environment, and log proof.",
+      output:
+        "Shared understanding of the defect mechanism without speculative solution debate.",
+    },
+    {
+
+      phase: "Severity & Priority",
+      movement:
+        "Evaluate technical blast radius (Severity) and business urgency (Priority) independently.",
+      output:
+        "Dual-matrix rating assigned (e.g., High Severity / Low Priority).",
+    },
+    {
+
+      phase: "Disposition & Routing",
+      movement:
+        "Assign an explicit status (Assigned, Deferred, Duplicate, Won't Fix, or Rejected) and owner.",
+      output:
+        "Ticket updated immediately with decision rationale, milestone tag, and owner.",
+    },
+  ];
+
+  const severityVsPriorityHeaders = [
+    "Dimension",
+    "Measurement Focus",
+    "High Rating Example",
+    "Low Rating Example",
+  ];
+  const severityVsPriorityAccessors = ["dimension", "focus", "high", "low"];
+  const severityVsPriorityRows = [
+    {
+      dimension: "Severity",
+      focus: "Technical impact, data integrity, and system stability.",
+      high: "Unhandled server crash, deadlocked database pool, memory leak.",
+      low: "Misaligned text banner, minor CSS padding discrepancy.",
+    },
+    {
+      dimension: "Priority",
+      focus: "Business urgency, release scheduling, and operational delivery.",
+      high: "Typo on primary marketing checkout button during high-traffic campaign.",
+      low: "Severe crash in deprecated legacy feature scheduled for sunset.",
+    },
+  ];
+
+  const outcomesTableHeaders = [
+    "Status Outcome",
+    "Criteria for Assignment",
+    "Immediate Action Step",
+    "Audit & Documentation Rule",
+  ];
+  const outcomesTableAccessors = ["status", "criteria", "action", "rule"];
+  const outcomesTableRows = [
+    {
+      status: "❌ Rejected",
+      criteria:
+        "Not a valid defect: user operation error, intended functionality, or out of scope.",
+      action: "Close ticket with explanation of actual system behavior.",
+      rule: "Document reference requirements, user documentation, or architectural spec.",
+    },
+    {
+      status: "🚫 Won't Fix",
+      criteria:
+        "Confirmed defect, but remediation cost, regression risk, or upcoming deprecation overrides value.",
+      action: "Retire ticket from development backlog.",
+      rule: "Record commercial and architectural rationale signed off by leads.",
+    },
+    {
+      status: "📑 Duplicate",
+      criteria:
+        "Identical symptom or shared root cause already logged in an active or historical ticket.",
+      action: "Migrate unique logs/steps to original ticket; close duplicate.",
+      rule: "Cross-link ticket IDs to consolidate technical context and prevent split effort.",
+    },
+    {
+      status: "⏸️ Deferred",
+      criteria:
+        "Confirmed valid defect, but postponed due to sprint capacity, low severity, or external blockers.",
+      action: "Move ticket to backlog milestone review.",
+      rule: "Assign revisit milestone and note specific prerequisite blockers.",
+    },
+    {
+      status: "📂 Assigned",
+      criteria:
+        "Reproducible, high-priority defect scoped with complete logs, environment parameters, and steps.",
+      action: "Route to development pod with milestone tag and assignee.",
+      rule: "Ensure clear acceptance criteria and verifiable reproduction instructions.",
+    },
+  ];
+
+  const qaPairs = [
+    {
+      question: "What is triage and why does it matter?",
+      answer:
+        "Triage is the focused evaluation and prioritization of reported issues so engineering teams work on the most impactful problems first. It preserves team capacity, keeps the product backlog healthy, and improves time-to-fix for high-value issues.",
+    },
+    {
+      question: "Who should attend the triage review?",
+      answer:
+        "The Project or Product Manager facilitates and aligns decisions with the product roadmap. Lead developers assess implementation complexity and technical risk. QA and testing leads provide context on reproduction steps and user impact. Customer support representatives share customer frequency and sentiment.",
+    },
+    {
+      question: "How often should triage be scheduled?",
+      answer:
+        "A weekly cadence serves regular operations. The frequency increases to daily or ad-hoc sessions during high intake, active release stabilization windows, or following major production incidents.",
+    },
+    {
+      question: "What inputs are needed before triage begins?",
+      answer:
+        "A complete ticket requires a clear title, problem statement, numbered reproduction steps, expected versus actual results, target environment, data used, evidence files (screenshots, video, console logs), and affected software versions.",
+    },
+    {
+      question: "What does reproducible mean in triage?",
+      answer:
+        "Following documented steps using the specified data and environment consistently triggers the reported behavior. If an issue cannot be reproduced, it cannot be reliably fixed.",
+    },
+    {
+      question: "How should non-reproducible issues be handled?",
+      answer:
+        "Request missing details from the reporter, gather server telemetry or console logs, test alternate environments or timing windows, add diagnostics, or mark the ticket as Deferred with specific data requests and a recheck date.",
+    },
+    {
+      question: "What is the difference between severity and priority?",
+      answer:
+        "Severity measures technical impact, such as a full crash versus a cosmetic defect. Priority measures business urgency and scheduling. A high-severity crash in a rare edge case may carry low priority, while a low-severity typo on an active marketing homepage can require high priority.",
+    },
+    {
+      question: "What are the standard triage outcomes?",
+      answer:
+        "The primary outcomes are Rejected, Won't Fix, Duplicate, Deferred, and Assigned (Ready for Development). Each reflects a definitive decision and next action.",
+    },
+    {
+      question: "When is an issue Rejected?",
+      answer:
+        "When investigation confirms the report is not a valid defect, such as operator error, intended software behavior, a duplicate of an existing ticket, or an out-of-scope scenario.",
+    },
+    {
+      question: "When is an issue marked Won't Fix?",
+      answer:
+        "When an issue is a confirmed defect, but remediation is not justified due to high risk, excessive complexity, disproportionate cost, or an upcoming redesign that renders the feature obsolete.",
+    },
+    {
+      question: "How should duplicate reports be managed?",
+      answer:
+        "Link the new report directly to the primary ticket, migrate any unique evidence or logs to that primary record, and close the duplicate to consolidate knowledge and eliminate split effort.",
+    },
+    {
+      question: "What qualifies an issue as Deferred?",
+      answer:
+        "A confirmed defect not prioritized for the active sprint or release due to lower impact, external dependencies, or higher-priority deliverables. Deferrals require written rationale and a target milestone.",
+    },
+    {
+      question: "What must be confirmed before marking an issue Assigned?",
+      answer:
+        "The defect must be reproducible, scoped for implementation, assigned explicit severity and priority, verified against a target environment, and linked to an accountable owner with acceptance criteria.",
+    },
+    {
+      question: "What is the expected sequence inside the triage meeting?",
+      answer:
+        "Pre-filter obvious invalids and duplicates prior to the call, review each ticket with a 30- to 60-second summary of observable facts, agree on severity and priority, assign the outcome and owner, and update the ticket immediately.",
+    },
+    {
+      question: "Which fields must be updated after a triage decision?",
+      answer:
+        "Status outcome, owner, severity, priority, target environments, affected versions, component labels, recheck dates, and a concise decision note for auditability.",
+    },
+    {
+      question: "How are intermittent issues evaluated?",
+      answer:
+        "Intermittent issues receive lower priority unless the failure mode causes critical data loss. Teams attach diagnostic logging, gather further runtime telemetry, and schedule follow-up reviews once patterns emerge.",
+    },
+    {
+      question: "How should client-visible or time-critical defects be handled?",
+      answer:
+        "Escalate priority, establish explicit resolution SLAs, alert impacted stakeholders, fast-track engineering assignment, and document communication checkpoints on the ticket record.",
+    },
+    {
+      question: "What common triage anti-patterns should be avoided?",
+      answer:
+        "Debating speculative code patches instead of deciding next steps, leaving outcomes ambiguous, failing to assign clear owners, bypassing evidence verification, and allowing duplicate tickets to fragment information.",
+    },
+    {
+      question: "What metrics indicate a healthy triage process?",
+      answer:
+        "Time-to-triage, percentage of reproducible tickets at intake, duplicate discovery rate, ratio of outcomes, and rework rates caused by ambiguous decisions.",
+    },
+    {
+      question: "How are triage decisions communicated across teams?",
+      answer:
+        "Update the ticket with the final disposition, technical justification, assigned owner, and next steps. High-impact blockers are summarized directly in shared engineering channels.",
+    },
+  ];
+
   return (
     <>
+      <Heading heading="Issue Triage" id="issue-triage-title" />
+
       <CourseContent
         id="issue-stage-triage"
-        imageSrc={`images/lms/issue/lifecycle/IssueTriage.png`}
+        imageSrc="images/lms/issue/lifecycle/IssueTriage.png"
         imageAlt="Triage stage in the issue life cycle"
-        data-testid="issue-stage-triage"
-        heading="📝 Triage"
-        headingLevel="h1"
+        colorClass="lite-blue-r"
       >
-        <section
-          aria-labelledby="issue-stage-triage"
-          data-testid="issue-stage-triage-section"
-        >
-          <p>
-            Triage is the crucial process of evaluating and prioritizing issues
-            after they have been reported. It is the gatekeeper that determines
-            the fate of every issue, ensuring that development teams focus on
-            the most important and impactful problems first. Instead of a linear
-            process, triage is a dynamic meeting or workflow where key
-            stakeholders analyze an issue and make a collective decision on how
-            to handle it. This process is essential for effective resource
-            management and maintaining a healthy product backlog.
-          </p>
+        <p>
+          Triage is the evaluation and prioritization gate for issues after
+          initial reporting. Rather than following an ad-hoc path, triage operates
+          as a structured review where key stakeholders analyze incoming defects
+          and establish explicit next steps. This gatekeeper mechanism protects
+          engineering capacity, maintains backlog health, and directs focus
+          toward critical system issues.
+        </p>
 
-          <p>
-            <strong>The Triage Meeting</strong>
-            <br />
-            The triage meeting is a regular, often weekly, gathering of key
-            personnel who are responsible for the product's quality and
-            direction. The attendees are carefully selected to represent all
-            relevant perspectives.
-          </p>
+        <p>
+          The triage session is a recurring evaluation, typically held weekly or
+          daily during release crunches, bringing together leads responsible for
+          product quality and delivery milestones.
+        </p>
 
-          <p>
-            <strong>👥 Who is Available:</strong>
-          </p>
-          <ul>
-            <li>
-              The Project or Product Manager is typically the facilitator. They
-              have the most comprehensive view of the product roadmap and
-              priorities.
-            </li>
-            <li>
-              Lead Developers (or representatives from each development team)
-              provide technical insights. They can quickly assess the complexity
-              of fixing an issue and the potential risks involved.
-            </li>
-            <li>
-              QA/Testing Leads provide the most detailed context on the issue,
-              including their ability to reproduce it and its impact on the user
-              experience.
-            </li>
-            <li>
-              Customer Support Representatives may also be present to provide
-              context on how frequently an issue is reported by customers and
-              its level of frustration.
-            </li>
-          </ul>
-
-          <p>
-            <strong>⌛ The Process:</strong>
-          </p>
-          <ul>
-            <li>
-              Issues are typically pre-filtered by the QA team to remove obvious
-              duplicates or invalid reports before the meeting.
-            </li>
-            <li>
-              Each issue is reviewed one by one, with the team lead or QA lead
-              presenting the details.
-            </li>
-            <li>
-              A quick group discussion determines the severity (how bad is it?)
-              and priority (how soon do we need to fix it?).
-            </li>
-            <li>
-              A final decision is made and the issue's status is updated
-              accordingly.
-            </li>
-          </ul>
-
-          <p>
-            <strong>🔃 Reproducing the Issue</strong>
-            <br />
-            The ability to reproduce an issue is fundamental to the triage
-            process. Before any decision can be made, the team must confirm that
-            the issue is real and not a one-off anomaly.
-          </p>
-
-          <p>
-            <strong>🚨 Why It's Critical:</strong> When an issue cannot be
-            reproduced, it cannot be fixed. The steps provided by the reporter
-            are tested to ensure the same outcome occurs consistently. If a bug
-            is intermittent or hard to reproduce, it may be a lower priority or
-            require a longer investigation.
-          </p>
-
-          <p>
-            <strong>💼 Case-by-Case Basis:</strong> The reproducibility of a bug
-            can be a decisive factor. A bug that crashes the entire application
-            but only happens once a year for a single user might be deferred,
-            while a minor visual bug that happens every time for all users might
-            be assigned for a quick fix.
-          </p>
-
-          <p>
-            <strong>📶 Decision Making Per Issue</strong>
-            <br />
-            The triage team decides the fate of each issue on a case-by-case
-            basis, guided by the following criteria.
-          </p>
-
-          <p>
-            <strong>⚖️ Severity vs. Priority:</strong>
-          </p>
-          <ul>
-            <li>
-              Severity is the technical impact of the issue. A critical bug that
-              crashes the system has a high severity.
-            </li>
-            <li>
-              Priority is the business impact and urgency of the fix. A
-              high-priority issue must be fixed immediately because it affects
-              key business functionality or a major client.
-            </li>
-            <li>
-              A high-severity bug might be low-priority when it's very rare.
-              Conversely, a low-severity bug (like a typo) can be a high
-              priority when it's on the homepage of a major marketing campaign.
-            </li>
-          </ul>
-        </section>
-        <Callout
-          type="tip"
-          title="Triage Process"
-          data-testid="triage-process-recap"
-        >
-          <p aria-label="Triage process visual recap">
-            🔎 Pre-filter → 🗂️ Review → ⚖️ Severity & Priority → ✅ Decision &
-            Update
-          </p>
-        </Callout>
+        <p>
+          Reproducibility is mandatory before assigning engineering effort. If an
+          issue cannot be reproduced, it cannot be deterministically resolved.
+          Documented reproduction steps are executed against target environments
+          to confirm identical failure outcomes. Intermittent or unverified
+          issues require diagnostic instrumentation rather than immediate code
+          churn.
+        </p>
       </CourseContent>
+
+      <Columns
+        id="triage-stakeholder-roles"
+        heading="Triage Core Disciplines"
+        colorClass="lite-blue"
+        columns={stakeholderColumns}
+      />
+
+      <Table
+        id="table-triage-meeting-steps"
+        heading="The Four-Step Triage Meeting Cadence"
+        colorClass="lite-blue-r"
+        headers={triageMeetingStepsHeaders}
+        accessors={triageMeetingStepsAccessors}
+        rows={triageMeetingStepsRows}
+      />
+
+      <Table
+        id="table-severity-vs-priority"
+        heading="Severity vs. Priority Matrix"
+        colorClass="lite-blue"
+        headers={severityVsPriorityHeaders}
+        accessors={severityVsPriorityAccessors}
+        rows={severityVsPriorityRows}
+      />
+
+      <Callout type="tip" title="Triage Process">
+        <p>
+          🔎 Pre-filter → 🗂️ Review → ⚖️ Severity &amp; Priority → ✅ Decision
+          &amp; Update
+        </p>
+      </Callout>
 
       <CourseContent
         id="issue-triage-outcomes"
-        imageSrc={`images/lms/issue/lifecycle/TOutcomes.png`}
-        imageAlt="Triage stage in the issue life cycle"
-        data-testid="issue-triage-outcomes"
-        heading="📝 Triage Outcomes"
+        imageSrc="images/lms/issue/lifecycle/TOutcomes.png"
+        imageAlt="Triage outcomes in the issue life cycle"
+        colorClass="lite-blue-r"
+        heading="Triage Outcomes"
       >
-        <section
-          aria-labelledby="issue-triage-outcomes"
-          data-testid="issue-stage-triage-outcomes"
-        >
-          <p>
-            <strong>✅ Specific Decisions Explained</strong>
-            <br />
-            Each status is decided based on a unique set of factors.
-          </p>
+        <p>
+          Every evaluated ticket exits triage with a distinct, auditable status.
+          Decisions balance technical impact, system safety, and customer
+          delivery commitments:
+        </p>
 
-          <ul>
-            <li>
-              <strong>❌ Rejected:</strong> An issue is rejected when it's
-              determined not to be a valid defect. This could be because:
-              <ul>
-                <li>It's a "Won't Fix" issue (see below).</li>
-                <li>
-                  It's user error. The user was not following the correct steps
-                  or misunderstood the functionality.
-                </li>
-                <li>
-                  It's a duplicate of a valid ticket already in the system.
-                </li>
-                <li>
-                  It's a feature, not a bug. The reported behavior is the
-                  intended functionality of the software.
-                </li>
-              </ul>
-            </li>
-            <li>
-              <strong>🚫 Won't Fix:</strong> This is a more nuanced decision. An
-              issue is a confirmed bug, but the team decides against fixing it.
-              This might happen because:
-              <ul>
-                <li>
-                  The issue is too insignificant to justify the development
-                  effort (e.g., a minor cosmetic issue on a rarely-used page).
-                </li>
-                <li>
-                  The fix is too complex or risky and could introduce more
-                  serious bugs.
-                </li>
-                <li>
-                  The issue will be made obsolete by a planned feature redesign.
-                </li>
-                <li>The cost of fixing the issue outweighs the benefit.</li>
-              </ul>
-            </li>
-            <li>
-              <strong>📑 Duplicate:</strong> The team finds that an identical or
-              very similar issue has already been reported. The new report is a
-              duplicate. The team links the new issue to the existing one and
-              closes the new report to avoid redundant work. This ensures all
-              relevant information is consolidated into a single ticket for the
-              team.
-            </li>
-            <li>
-              <strong>⏸️ Deferred:</strong> An issue is deferred when it's
-              confirmed to be a bug but is not a priority for the current sprint
-              or release. This is a common practice for:
-              <ul>
-                <li>Issues with low severity and low priority.</li>
-                <li>
-                  Known issues that the team has decided can wait until a later
-                  release.
-                </li>
-                <li>
-                  Issues that require external resources that are not currently
-                  available.
-                </li>
-                <li>
-                  Minor issues that are overshadowed by more critical tasks.
-                </li>
-              </ul>
-            </li>
-            <li>
-              <strong>📂 Assign (Open / Ready for Dev):</strong> When an issue
-              is confirmed to be a valid, high-priority defect that needs to be
-              fixed, it is assigned to a developer. This is the goal of the
-              triage process for most issues, as it signals that the issue is
-              ready to enter the development pipeline. The issue is assigned a
-              new status, such as "Ready for Development" or "In Progress".
-            </li>
-          </ul>
-        </section>
-
-        <Callout
-          type="tip"
-          title="Traige Ourcomes"
-          data-testid="triage-outcomes-recap"
-        >
-          <p aria-label="Triage outcomes visual recap">
-            ❌ Rejected → 🚫 Won’t Fix → 📑 Duplicate → ⏸️ Deferred → 🧑‍💻
-            Assigned
-          </p>
-        </Callout>
+        <ul>
+          <li>
+            <strong>❌ Rejected:</strong> Confirmed not to be a valid defect,
+            including operator error, intended software behavior, or duplicate
+            tickets.
+          </li>
+          <li>
+            <strong>🚫 Won't Fix:</strong> Confirmed defects where remediation
+            is declined due to disproportionate complexity, excessive regression
+            risk, or imminent architectural deprecation.
+          </li>
+          <li>
+            <strong>📑 Duplicate:</strong> An identical root cause or symptom
+            matches an existing tracking record. Unique logs are migrated and the
+            secondary ticket is closed.
+          </li>
+          <li>
+            <strong>⏸️ Deferred:</strong> Confirmed valid defects postponed to a
+            future milestone due to lower priority, external vendor dependencies,
+            or sprint capacity limits.
+          </li>
+          <li>
+            <strong>📂 Assigned (Open / Ready for Dev):</strong> Confirmed
+            reproducible, prioritized, and scoped defects transition into active
+            development queues with complete technical evidence.
+          </li>
+        </ul>
       </CourseContent>
 
-      <PrsnUttar
-        heading="Issue Triage – Q&A"
-        id="issue-triage-qa"
-        qaPairs={[
-          {
-            question: "What is triage and why does it matter?",
-            answer:
-              "Triage is the focused evaluation and prioritization of reported issues so teams work on the most impactful problems first. It preserves team capacity, keeps the backlog healthy, and improves time-to-fix for high-value issues.",
-          },
-          {
-            question: "Who should attend triage?",
-            answer:
-              "Project/Product Manager (facilitates and aligns to roadmap), Lead Developers (complexity, risk, dependencies), QA/Testing Leads (reproducibility and impact), and Customer Support (volume, sentiment, SLA/client commitments).",
-          },
-          {
-            question: "How often should we run triage?",
-            answer:
-              "At least weekly for regular cadence; increase to daily or ad-hoc when intake is high, during releases, or after major incidents.",
-          },
-          {
-            question: "What inputs are needed before triage?",
-            answer:
-              "A complete ticket with clear title, problem statement, steps to reproduce, expected vs actual result, environment, data used, evidence (screenshots/video/logs), and affected versions.",
-          },
-          {
-            question: "What does reproducible mean in triage?",
-            answer:
-              "Following the provided steps, using the same data and environment, consistently yields the reported behavior. If it cannot be reproduced, the issue cannot be reliably fixed.",
-          },
-          {
-            question: "How do we handle non-reproducible issues?",
-            answer:
-              "Request missing details, gather logs/telemetry, try alternate environments or timing, add diagnostics, or park as Deferred/Needs-More-Info with specific data requests and a recheck date.",
-          },
-          {
-            question: "What is the difference between severity and priority?",
-            answer:
-              "Severity is technical impact (e.g., crash vs cosmetic). Priority is business urgency (e.g., key workflow, major client, campaign). High severity can be low priority if rare; low severity can be high priority if highly visible.",
-          },
-          {
-            question: "What are the standard triage outcomes?",
-            answer:
-              "Rejected, Won’t Fix, Duplicate, Deferred, Assigned (Open/Ready for Dev). These reflect the decision and next action for the issue.",
-          },
-          {
-            question: "When is an issue Rejected?",
-            answer:
-              "When it is not a valid defect: user error, intended behavior, a duplicate of a valid ticket, or otherwise out of scope.",
-          },
-          {
-            question: "When do we mark an issue as Won’t Fix?",
-            answer:
-              "When it is a confirmed bug but the benefit of fixing is outweighed by risk, complexity, cost, or imminent redesign that will remove the issue.",
-          },
-          {
-            question: "How do we manage Duplicates?",
-            answer:
-              "Link the new report to the primary ticket, migrate any unique details to the primary, and close the duplicate to consolidate knowledge and avoid split effort.",
-          },
-          {
-            question: "What qualifies an issue as Deferred?",
-            answer:
-              "Confirmed but not prioritized for the current sprint/release (low impact, external dependency, or overshadowed by higher-value work). Include rationale and a revisit target.",
-          },
-          {
-            question: "What must be true to Assign (Open/Ready for Dev)?",
-            answer:
-              "Reproducible, scoped enough to start, severity/priority set, environment known, and a clear owner. Add acceptance criteria and any constraints before handoff.",
-          },
-          {
-            question: "What is the expected triage flow inside the meeting?",
-            answer:
-              "QA pre-filters obvious invalids/duplicates → each issue gets a 30–60s summary (what, where, how often, who’s affected, evidence) → agree on severity and priority → set outcome, owner, and update the ticket immediately.",
-          },
-          {
-            question: "Which fields should be updated after triage?",
-            answer:
-              "Status/outcome, owner, severity, priority, environment(s), affected version(s), labels/module tags, due/recheck date, and a short decision note for auditability.",
-          },
-          {
-            question: "How are intermittent issues treated?",
-            answer:
-              "They often receive lower priority unless impact is severe. Add logging/telemetry, capture more evidence, and schedule a follow-up review with new data.",
-          },
-          {
-            question:
-              "How should time-critical or client-visible issues be handled?",
-            answer:
-              "Escalate priority, set explicit SLAs, notify stakeholders, and fast-track assignment. Document the communication and deadlines on the ticket.",
-          },
-          {
-            question: "What are common triage anti-patterns to avoid?",
-            answer:
-              "Debating solutions instead of deciding next steps, vague outcomes, missing owners, skipping evidence checks, and letting duplicates fragment information.",
-          },
-          {
-            question: "What metrics indicate healthy triage?",
-            answer:
-              "Time-to-triage, percent reproducible at intake, duplicate rate, ratio of outcomes, and rework rate (issues bouncing back due to unclear decisions).",
-          },
-          {
-            question: "How do we communicate triage results?",
-            answer:
-              "Update the ticket with the decision, rationale, owner, and next action. For high-impact items, send a brief summary to relevant channels or stakeholders.",
-          },
-        ]}
+      <Table
+        id="table-triage-outcomes"
+        heading="Triage Outcome Specifications"
+        colorClass="lite-blue"
+        headers={outcomesTableHeaders}
+        accessors={outcomesTableAccessors}
+        rows={outcomesTableRows}
       />
+
+      <Callout type="tip" title="Triage Outcomes">
+        <p>
+          ❌ Rejected → 🚫 Won’t Fix → 📑 Duplicate → ⏸️ Deferred → 🧑‍💻
+          Assigned
+        </p>
+      </Callout>
+
+      <PrsnUttar id="issue-triage-qa" qaPairs={qaPairs} />
     </>
   );
 }

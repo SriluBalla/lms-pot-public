@@ -8,7 +8,8 @@ export default function Heading({
   icon,
   tag,
   description,
-  align = "center", 
+  align = "center", // "left" | "center" | "right"
+  colorClass = "",
   className = "",
   dataTestId,
   ariaLabel,
@@ -29,6 +30,7 @@ export default function Heading({
   const containerClasses = [
     "hero-heading-block",
     `hero-heading--align-${safeAlign}`,
+    colorClass,
     className,
   ].filter(Boolean).join(" ");
 

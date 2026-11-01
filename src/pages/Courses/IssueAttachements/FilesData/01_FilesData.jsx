@@ -38,7 +38,7 @@ const FilesData = () => {
               </aside>
 
               <main className="course-content">
-                {LogsDataAllFiles.map((Group, i) => (
+                {FilesDataAllFiles.map((Group, i) => (
                   <Group key={i} />
                 ))}
               </main>

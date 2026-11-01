@@ -14,7 +14,7 @@ const IssueLifeCycle = lazy(() => import("./IssueCycle"));
 const IssueTriageStage = lazy(() => import("./IssueTriageStage"));
 const IssueAssignStage = lazy(() => import("./IssueAssign"));
 const IssueVerifiedReady = lazy(() => import("./IssueVerified"));
-const IssueLifeCycleCheatSheet = lazy(() => import("./CycleCheatSheet"));
+const IssueLifeCycleCheatSheet = lazy(() => import("./01_CycleCheatSheet"));
 
 
 export const LifeCycleFiles = [

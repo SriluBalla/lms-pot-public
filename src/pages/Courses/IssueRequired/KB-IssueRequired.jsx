@@ -41,7 +41,7 @@ const KBIssueRequired = () => {
           aria-labelledby="knowledge-paths"
         >
           <Heading
-            heading="🛠️ Technical Issue Reporting (Part 1)"
+            heading="Part 1: Technical Issue Reporting"
             id="technical-issue-heading"
             dataTestId="heading-technical-issue"
           />
@@ -52,7 +52,7 @@ const KBIssueRequired = () => {
 
           {/* Module 1: Test, Search, Report */}
           <HeroSimple
-            imageSrc="images/lms/issue/kb/KB-Issue.png"
+            imageSrc="images/lms/issue/search/RetraceSteps.png"
             imgAlt="Test Search and Backlog Investigation"
             colorClass="issue-course"
             heading="Test, Search, Report"
@@ -97,7 +97,7 @@ const KBIssueRequired = () => {
           <HeroSimple
             heading="Re-Test and Report"
             imageHref="/issue-retest-report"
-            imageSrc="images/lms/issue/kb/ReTest.png"
+            imageSrc="images/lms/issue/retest/ConfirmScope.png"
             dataTestId="course-retest-report"
             colorClass="issue-course"
             onClick={() => handleClick("/issue-retest-report")}

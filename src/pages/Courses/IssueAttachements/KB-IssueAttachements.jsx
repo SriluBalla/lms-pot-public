@@ -41,7 +41,7 @@ const KBIssueAttachments = () => {
           aria-labelledby="knowledge-paths"
         >
           <Heading
-            heading="🛠️ Technical Issue Reporting (Part 2) - Attachments"
+            heading="Part 2: Technical Issue Reporting: Attachments"
             id="technical-issue-heading"
             dataTestId="heading-technical-issue"
           />
@@ -60,11 +60,11 @@ const KBIssueAttachments = () => {
             onClick={() => handleClick("/issue-screen-shots")}
           >
             <p>
-              Pasting raw, uncropped desktop captures introduces noise and delays triage. Forensic reporting captures focused visual proof: isolating the failure zone while preserving essential breadcrumbs, environment banners, viewports, and system dialogs. Make runtime defects unmistakably obvious within three seconds of visual inspection.
+              Pasting uncropped desktop captures introduces noise and delays triage. Learn to capture disciplined visual evidence: isolating the defect area while preserving critical environment headers, browser address bars, viewport geometry, and canonical file naming conventions that make runtime defects obvious within seconds.
             </p>
           </HeroSimple>
 
-          {/* Module 5: Advanced Screenshots */}
+          {/* Module 5: Advanced Screenshots 1 */}
           <HeroSimple
             heading="Screenshots Advanced 1"
             imageHref="/issue-screen-shots-advanced-1"
@@ -74,20 +74,22 @@ const KBIssueAttachments = () => {
             onClick={() => handleClick("/issue-screen-shots-advanced-1")}
           >
             <p>
-              Multidimensional failures demand layered forensic evidence. Learn how to combine visual layout defects with DevTools console exceptions, network inspection panels, and side-by-side state comparisons in a unified, annotated capture that leaves zero room for debate.
+              Surface rendering flaws often stem from deeper runtime exceptions. Connect visual UI failures directly with low-level telemetry by docking DevTools console exceptions, network response panels, and structured bounding annotations into a single high-signal capture that eliminates triage debate.
             </p>
           </HeroSimple>
 
-           <HeroSimple
+          {/* Module 5: Advanced Screenshots 2 */}
+          <HeroSimple
             heading="Screenshots Advanced 2"
             imageHref="/issue-screen-shots-advanced-2"
-            imageSrc="images/lms/issue/screenshot/SS-Annotated.png"
-            dataTestId="course-screenshots-advanced"
+            imageSrc="images/lms/issue/screenshot/MB-Examples.png"
+            imageAlt="Examples of issues across multiple browsers"
+            dataTestId="course-screenshots-advanced-2"
             colorClass="issue-course"
             onClick={() => handleClick("/issue-screen-shots-advanced-2")}
           >
             <p>
-              Multidimensional failures demand layered forensic evidence. Learn how to combine visual layout defects with DevTools console exceptions, network inspection panels, and side-by-side state comparisons in a unified, annotated capture that leaves zero room for debate.
+              Cross-platform rendering defects require rigorous parity evidence. Master side-by-side comparative framing across browser rendering engines and mobile operating systems, locking viewport dimensions, device pixel ratios, and browser shell versions to isolate CSS engine and OS inset divergences.
             </p>
           </HeroSimple>
 
@@ -101,35 +103,35 @@ const KBIssueAttachments = () => {
             onClick={() => handleClick("/issue-videos")}
           >
             <p>
-              Certain defects manifest only in motion: microsecond race conditions, focus shifts, layout recalculation jumps, or multi-step wizard state resets. When static captures cannot convey runtime progression, concise, targeted recordings preserve the exact sequence and timing that broke the execution path.
+              Certain defects exist only in motion: microsecond race conditions, focus loops, CSS keyframe stutter, or transient toast dismissals. Learn the 30-second bounded recording standard, combining input cues, pre-roll/post-roll buffers, and system clocks to capture the deterministic interaction chain.
             </p>
           </HeroSimple>
 
           {/* Module 7: Files and Logs */}
           <HeroSimple
             heading="Files & Logs"
-            imageHref="/issue-files-logs"
-            imageSrc="images/lms/issue/kb/LogsFiles.png"
-            dataTestId="course-files-logs"
+            imageHref="/issue-files-data"
+            imageSrc="images/lms/issue/fileslogs/SS-Attach.png"
+            dataTestId="issue-files-data"
             colorClass="issue-course"
-            onClick={() => handleClick("/issue-files-log")}
+            onClick={() => handleClick("/issue-files-data")}
           >
             <p>
-              A calm frontend interface often conceals backend service collapse. Forensic defect investigation extracts raw HAR files, unhandled console stack traces, API response bodies, and server execution logs—providing engineering with the exact broken HTTP contract instead of subjective speculation.
+              A calm frontend interface often conceals backend service collapse. Extract raw HAR archives, unhandled JavaScript console stack traces, API response payloads, and server logs—arming engineering with the exact broken HTTP status codes and backend stack traces instead of subjective speculation.
             </p>
           </HeroSimple>
 
-           {/* Module 7: Files and Logs */}
+          {/* Module 7: Files and Design Documents */}
           <HeroSimple
             heading="Files & Design Documents"
             imageHref="/issue-files-design"
-            imageSrc="images/lms/issue/kb/LogsDesign.png"
+            imageSrc="images/lms/issue/fileslogs/Exported-Data.png"
             dataTestId="course-files-design"
             colorClass="issue-course"
-            onClick={() => handleClick("/issue-logs-design")}
+            onClick={() => handleClick("/issue-files-design")}
           >
             <p>
-              A calm frontend interface often conceals backend service collapse. Forensic defect investigation extracts raw HAR files, unhandled console stack traces, API response bodies, and server execution logs—providing engineering with the exact broken HTTP contract instead of subjective speculation.
+              Prove calculation regressions and UI contract violations at the source. Master the delivery of machine-readable export files (CSV, XLSX, JSON) to expose raw data discrepancies, paired with precise design spec links, configuration diffs, and database query results that verify persistence.
             </p>
           </HeroSimple>
 
@@ -143,7 +145,7 @@ const KBIssueAttachments = () => {
             onClick={() => handleClick("/issue-data-prereq")}
           >
             <p>
-              Vague instructions like &quot;use existing account&quot; create dead-end reports. High-signal issue reporting isolates exact database states, customer account flags, and idempotent seed scripts required to recreate the failure. Without deterministic data conditions, defects cannot be reliably reproduced or resolved.
+              Vague placeholders like &quot;valid account&quot; create dead-end reports. Eliminate reproduction friction by isolating exact starting states, SQL query locators, environment-specific feature flags, and centralized Product Data Sheet seeds required to reconstruct the exact failure deterministically.
             </p>
           </HeroSimple>
 

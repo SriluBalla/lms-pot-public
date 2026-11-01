@@ -12,7 +12,7 @@ const wrap = (
 
 const IPGuide = lazy(() => import("./IPGuide"));
 const FinalPriority = lazy(() => import("./FinalPriority"));
-const IPCheatSheet = lazy(() => import("./IPCheatSheet"));
+const IPCheatSheet = lazy(() => import("./01_IPCheatSheet"));
 
 
 export const IPMatrixAllFiles = [

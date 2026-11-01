@@ -313,27 +313,15 @@ function SSMultiBrowser() {
       </CourseContent>
 
       {/* 7. Concrete Case Studies */}
-      <CourseContent
-        id="multi-browser-examples"
-        dataTestId="course-content--multi-browser-examples"
-        ariaLabel="Case studies illustrating multi-browser evidence patterns"
-        heading="Empirical Examples and Case Studies"
-        
-        colorClass="lite-blue-r"
-        
-        imageSrc="images/lms/issue/screenshot/MB-Examples.png"
-        imageAlt="Examples of issues across multiple browsers"
-      >
         <Table
           id="table-browser-case-studies"
-          heading="Cross-Browser Diagnostic Case Studies"
+        heading="Empirical Examples and Case Studies"
           headingLevel="h4"
-          colorClass="lite-blue"
+          colorClass="lite-blue-r"
           headers={caseStudyHeaders}
           accessors={caseStudyAccessors}
           rows={caseStudyRows}
         />
-      </CourseContent>
 
       {/* 8. Operational Pitfalls and Risks */}
       <CourseContent

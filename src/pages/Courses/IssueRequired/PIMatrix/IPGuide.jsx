@@ -1,425 +1,363 @@
-import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/Table";
-
 import { memo } from "react";
-const BASE = import.meta.env.BASE_URL;
+import Heading from "@/components/Course/Heading";
+import CourseContent from "@/components/Course/CourseContent";
+import Callout from "@/components/Course/Callout";
+import Columns from "@/components/Course/Columns";
+import Table from "@/components/Course/Table";
+import PrsnUttar from "@/components/Course/PrsnUttar";
 
 function IPGuide() {
+  const matrixHeaders = [
+    "Scope Dimension",
+    "Minor",
+    "Average",
+    "Major",
+    "Critical",
+    "Blocker",
+  ];
+  const matrixAccessors = [
+    "scope",
+    "minor",
+    "average",
+    "major",
+    "critical",
+    "blocker",
+  ];
+  const matrixRows = [
+    {
+      scope: <strong>UI (Presentation)</strong>,
+      minor: "Low",
+      average: "Low",
+      major: "Medium",
+      critical: "High",
+      blocker: "High",
+    },
+    {
+      scope: <strong>UX (Interaction)</strong>,
+      minor: "Low",
+      average: "Medium",
+      major: "Medium",
+      critical: "High",
+      blocker: "High",
+    },
+    {
+      scope: <strong>Data (Integrity)</strong>,
+      minor: "Medium",
+      average: "Medium",
+      major: "High",
+      critical: "High",
+      blocker: "High",
+    },
+    {
+      scope: <strong>Function (Business Logic)</strong>,
+      minor: "Medium",
+      average: "Medium",
+      major: "High",
+      critical: "High",
+      blocker: "High",
+    },
+    {
+      scope: <strong>System (Infrastructure)</strong>,
+      minor: "Medium",
+      average: "High",
+      major: "High",
+      critical: "High",
+      blocker: "High",
+    },
+  ];
+
+  const scopeColumns = [
+    {
+      title: "UI (Presentation)",
+      colorClass: "blue-c",
+      content: (
+        <ul>
+          <li>Cosmetic or surface-level anomalies affecting visual polish.</li>
+          <li>Misaligned containers, typography overflows, or missing icons.</li>
+          <li>Does not block task completion or trigger network errors.</li>
+        </ul>
+      ),
+    },
+    {
+      title: "UX (Interaction)",
+      colorClass: "purple-c",
+      content: (
+        <ul>
+          <li>Friction points impeding navigation flow or task efficiency.</li>
+          <li>Mobile viewport unresponsiveness or jarring modal layout shifts.</li>
+          <li>Unclear validation prompts causing repeated user retry cycles.</li>
+        </ul>
+      ),
+    },
+    {
+      title: "Data (Integrity)",
+      colorClass: "red-c",
+      content: (
+        <ul>
+          <li>Silent data loss, schema corruption, or ledger calculation drift.</li>
+          <li>Failed persistence, dropped foreign keys, or stale dirty reads.</li>
+          <li>Threatens legal compliance, reporting accuracy, and customer trust.</li>
+        </ul>
+      ),
+    },
+    {
+      title: "Function (Logic)",
+      colorClass: "green-c",
+      content: (
+        <ul>
+          <li>Failures in core workflows that deliver primary product value.</li>
+          <li>Broken checkout buttons, payment processing stops, dead routes.</li>
+          <li>Prevents users from concluding primary commercial transactions.</li>
+        </ul>
+      ),
+    },
+    {
+      title: "System (Runtime)",
+      colorClass: "lite-blue-c",
+      content: (
+        <ul>
+          <li>Infrastructure outages, database connection pool exhaustion.</li>
+          <li>Widespread authentication failures or unhandled container crashes.</li>
+          <li>Demands immediate cross-pod engineering intervention.</li>
+        </ul>
+      ),
+    },
+  ];
+
+  const scopeTableHeaders = [
+    "Scope Layer",
+    "Affected Subsystem",
+    "Observable Breakdown",
+    "Baseline Operational Impact",
+  ];
+  const scopeTableAccessors = ["layer", "subsystem", "breakdown", "impact"];
+  const scopeTableRows = [
+    {
+      layer: "UI",
+      subsystem: "Presentation Canvas",
+      breakdown: "Text clipping, favicon 404s, layout spacing collision.",
+      impact: "Preserves underlying state; impacts visual polish and brand credibility.",
+    },
+    {
+      layer: "UX",
+      subsystem: "Interaction Flow",
+      breakdown: "Multi-step wizard reset, ambiguous error banner, sluggish transitions.",
+      impact: "Creates user friction; inflates churn, drop-off rates, and support volume.",
+    },
+    {
+      layer: "Data",
+      subsystem: "Persistence & Schemas",
+      breakdown: "Incorrect invoice rounding, dropped database rows, unmasked records.",
+      impact: "Compromises financial ledgers, audit integrity, and regulatory compliance.",
+    },
+    {
+      layer: "Function",
+      subsystem: "Core Feature Engines",
+      breakdown: "Submit action unhandled exception, export generation produces empty file.",
+      impact: "Directly blocks revenue-generating user transactions.",
+    },
+    {
+      layer: "System",
+      subsystem: "Runtime Infrastructure",
+      breakdown: "Gateway 502/504 errors, API deadlocks, application crash on startup.",
+      impact: "Service-wide unavailability across all active client sessions.",
+    },
+  ];
+
+  const severityLevelsHeaders = [
+    "Severity Rating",
+    "Technical Impact Definition",
+    "Observable Runtime Symptom",
+    "Workaround Viability",
+  ];
+  const severityLevelsAccessors = ["rating", "definition", "symptom", "workaround"];
+  const severityLevelsRows = [
+    {
+      rating: "Minor",
+      definition: "Aesthetic flaws or negligible anomalies.",
+      symptom: "Sub-pixel misalignment, misplaced tooltip, theme contrast drift.",
+      workaround: "Workaround unnecessary; system proceeds normally.",
+    },
+    {
+      rating: "Average",
+      definition: "Light functional defect causing minor friction.",
+      symptom: "Unsorted list output, extra refresh needed to clear state.",
+      workaround: "Simple user action clears state (page reload, re-click).",
+    },
+    {
+      rating: "Major",
+      definition: "Non-critical feature broken or data operation failed.",
+      symptom: "CSV export generates incomplete rows; receipt emails fail to send.",
+      workaround: "Requires complex manual workarounds or external intervention.",
+    },
+    {
+      rating: "Critical",
+      definition: "Core transactional capability unavailable.",
+      symptom: "Payment gateway stalls; search index returns zero records.",
+      workaround: "Zero viable workaround; primary user path blocked.",
+    },
+    {
+      rating: "Blocker",
+      definition: "Total runtime failure or security vulnerability.",
+      symptom: "System-wide crash on load, database offline, exposed credentials.",
+      workaround: "None; immediate hotfix deployment mandatory.",
+    },
+  ];
+
+  const probabilityHeaders = [
+    "Probability Tier",
+    "Occurrence Frequency",
+    "Observable Reproducibility",
+    "Priority Modulation Rule",
+  ];
+  const probabilityAccessors = ["tier", "frequency", "reproducibility", "modulation"];
+  const probabilityRows = [
+    {
+      tier: "High (Deterministic)",
+      frequency: "Always occurs (100% of attempts)",
+      reproducibility: "Every execution of the documented steps produces the failure.",
+      modulation: "Maintains or elevates baseline matrix rating; immediate backlog priority.",
+    },
+    {
+      tier: "Medium (Intermittent)",
+      frequency: "Conditional (10% – 50% under load/timing)",
+      reproducibility: "Requires specific concurrency timing, cache states, or browser viewports.",
+      modulation: "Maintains matrix priority but requires telemetry tracing before code assignment.",
+    },
+    {
+      tier: "Low (Edge Condition)",
+      frequency: "Rare (< 1% of transactions)",
+      reproducibility: "Requires deprecated hardware, extreme edge-data seeds, or obsolete OS.",
+      modulation: "De-escalates baseline priority by one tier unless Scope is Data or System.",
+    },
+  ];
+
+  const qaPairs = [
+    {
+      question: "Why does the matrix decouple Scope from Severity when computing Priority?",
+      answer:
+        "Conflating where an issue occurs with how destructive it is leads to misallocated engineering effort. A catastrophic crash in an unreleased internal admin page has high severity but isolated scope, whereas a low-severity typo on an active holiday checkout campaign carries extreme business urgency.",
+    },
+    {
+      question: "Why do Data and System issues start at Medium priority even for Minor severity?",
+      answer:
+        "Data persistence and infrastructure layers govern the foundational trust of the entire software application. Minor inconsistencies in relational databases or microservice boundaries can cascade into database lockups, silent corruption, or reporting non-compliance.",
+    },
+    {
+      question: "How does probability modulate the baseline matrix score?",
+      answer:
+        "Probability acts as an operational multiplier. A Critical severity defect occurring deterministically on 100% of checkouts demands immediate Blocker intervention. That same failure occurring exclusively under rare clock skew configurations on obsolete browsers de-escalates to an edge investigation without halting release pipelines.",
+    },
+    {
+      question: "How does the Priority Guide prevent subjective arguments during triage?",
+      answer:
+        "The matrix provides an objective decision grid cross-referencing observable technical failure with system architecture. Instead of debating subjective frustration, the triage team identifies the affected architectural layer, verifiable runtime severity, and reproduction frequency to establish priority.",
+    },
+    {
+      question: "When should Danger (Security) override standard matrix calculation?",
+      answer:
+        "Security vulnerabilities bypass standard triage priority rules. A plaintext database password printed in a DevTools console may not halt active user journeys, but the systemic risk of data exfiltration demands immediate remediation outside routine scheduling.",
+    },
+    {
+      question: "What differentiates a Blocker from a Critical defect in this matrix?",
+      answer:
+        "A Critical defect disables a primary advertised feature with zero workaround (e.g., checkout returns 500 errors). A Blocker halts the entire application ecosystem, preventing login, taking down database pools, or introducing exploited remote execution vulnerabilities across all users.",
+    },
+  ];
+
   return (
     <>
-      <HeroTable
+      <Heading heading="Probability & Impact Prioritization Guide" id="priority-guide-title" />
+
+      <Table
         id="priority-guide-table"
-        data-testid="priority-guide-table"
-        aria-label="Scope by Severity priority table"
-        headers={[" ", "Minor", "Average", "Major", "Critical", "Blocker"]}
-        accessors={[
-          "scope",
-          "minor",
-          "average",
-          "major",
-          "critical",
-          "blocker",
-        ]}
-        rows={[
-          {
-            scope: <strong data-testid="row-scope-ui">UI</strong>,
-            minor: <span data-testid="pm-ui-minor">Low</span>,
-            average: <span data-testid="pm-ui-average">Low</span>,
-            major: <span data-testid="pm-ui-major">Medium</span>,
-            critical: <span data-testid="pm-ui-critical">High</span>,
-            blocker: <span data-testid="pm-ui-blocker">High</span>,
-          },
-          {
-            scope: <strong data-testid="row-scope-ux">UX</strong>,
-            minor: <span data-testid="pm-ux-minor">Low</span>,
-            average: <span data-testid="pm-ux-average">Medium</span>,
-            major: <span data-testid="pm-ux-major">Medium</span>,
-            critical: <span data-testid="pm-ux-critical">High</span>,
-            blocker: <span data-testid="pm-ux-blocker">High</span>,
-          },
-          {
-            scope: <strong data-testid="row-scope-data">Data</strong>,
-            minor: <span data-testid="pm-data-minor">Medium</span>,
-            average: <span data-testid="pm-data-average">Medium</span>,
-            major: <span data-testid="pm-data-major">High</span>,
-            critical: <span data-testid="pm-data-critical">High</span>,
-            blocker: <span data-testid="pm-data-blocker">High</span>,
-          },
-          {
-            scope: <strong data-testid="row-scope-function">Function</strong>,
-            minor: <span data-testid="pm-func-minor">Medium</span>,
-            average: <span data-testid="pm-func-average">Medium</span>,
-            major: <span data-testid="pm-func-major">High</span>,
-            critical: <span data-testid="pm-func-critical">High</span>,
-            blocker: <span data-testid="pm-func-blocker">High</span>,
-          },
-          {
-            scope: <strong data-testid="row-scope-system">System</strong>,
-            minor: <span data-testid="pm-sys-minor">Medium</span>,
-            average: <span data-testid="pm-sys-average">High</span>,
-            major: <span data-testid="pm-sys-major">High</span>,
-            critical: <span data-testid="pm-sys-critical">High</span>,
-            blocker: <span data-testid="pm-sys-blocker">High</span>,
-          },
-        ]}
+        heading="Scope by Severity Priority Matrix"
+        colorClass="lite-blue-r"
+        headers={matrixHeaders}
+        accessors={matrixAccessors}
+        rows={matrixRows}
       />
 
       <CourseContent
-        imageSrc={`images/lms/issue/ipg/Issue-Priority-Guide.png`}
+        id="priority-guide-overview"
+        imageSrc="images/lms/issue/ipg/Issue-Priority-Guide.png"
         imageAlt="Software Issue Prioritization Guide"
+        colorClass="lite-blue"
+        heading="Prioritization Framework"
       >
         <p>
-          The Software Issue Prioritization Guide is intended as a{" "}
-          <strong> suggested framework</strong> only, particularly if your team
-          doesn't yet have a formalized system in place. When applying this
-          guide, always exercise
-          <strong> informed judgment</strong> based on your deep understanding
-          of the software and the specific application under test. By
-          consistently applying this guide while factoring in your experience,
-          teams can effectively triage the backlog and ensure resources are
-          focused on problems that pose the greatest risk to users or the
-          business." By consistently applying this guide, teams can effectively
-          triage the backlog and focus resources on problems that pose the
-          greatest risk to <strong> users or the business.</strong>
+          The Software Issue Prioritization Guide establishes a deterministic,
+          repeatable framework for defect triage. Triage decisions must rely on
+          system architecture realities and observable facts rather than personal
+          frustration or subjective opinion.
         </p>
-        
+
         <p>
-          This guide defines the categories used in the Software Issue
-          Prioritization guide to ensure consistent decision-making across
-          development, QA, and product teams. The final priority (
-          <strong>Low, Medium, High</strong>) is determined by cross-referencing
-          the <strong>Issue Scope</strong> (the area of the application
-          affected) against the <strong>Issue Severity</strong> (the technical
-          impact of the problem).
+          Final priority (<strong>Low, Medium, High</strong>) is derived by
+          cross-referencing the <strong>Issue Scope</strong> (the system
+          architecture layer affected) against the <strong>Issue Severity</strong>{" "}
+          (the technical disruption of the failure) modulated by <strong>Probability</strong>{" "}
+          (how frequently the issue manifests).
         </p>
       </CourseContent>
 
-      <CourseContent
-        heading="1. Issue Scope (What is Affected?)"
-        id="issue-scope"
-        data-testid="issue-scope"
-        aria-label="Issue Scope"
-      >
+      <Columns
+        id="issue-scope-columns"
+        heading="System Scope Architecture"
+        colorClass="lite-blue-r"
+        columns={scopeColumns}
+      />
+
+      <Table
+        id="table-scope-subsystems"
+        heading="Scope Subsystem Specifications"
+        colorClass="lite-blue"
+        headers={scopeTableHeaders}
+        accessors={scopeTableAccessors}
+        rows={scopeTableRows}
+      />
+
+      <Callout type="note" title="Issue Severity Assessment">
         <p>
-          This axis defines the <strong>component or area of the system</strong>{" "}
-          experiencing the issue. Issues in core functional or data layers
-          generally receive higher priority because their failure can undermine
-          the core value proposition of the software.
+          Severity measures technical impact and operational disruption
+          independently of business urgency. It quantifies system damage, failure
+          depth, and workaround viability across running binaries.
         </p>
+      </Callout>
 
-        <h3>UI (User Interface)</h3>
+      <Table
+        id="table-severity-levels"
+        heading="Technical Severity Tiers"
+        colorClass="lite-blue"
+        headers={severityLevelsHeaders}
+        accessors={severityLevelsAccessors}
+        rows={severityLevelsRows}
+      />
+
+      <Callout type="tip" title="Probability & Reproducibility Frequency">
         <p>
-          UI issues are cosmetic or surface-level errors that affect the{" "}
-          <strong>look and feel</strong> of the product but typically do not
-          block functionality. While these do not stop users from completing
-          their tasks, they impact the professionalism and polish of the
-          software.
+          Probability evaluates failure frequency and consistency. Grounding
+          occurrence rates in observable execution prevents over-indexing on rare
+          edge cases while ensuring deterministic blockers receive immediate resources.
         </p>
-        <ul>
-          <li>Visual errors, spacing, or alignment issues</li>
-          <li>Broken links or missing favicon</li>
-          <li>Typos or inconsistent fonts</li>
-          <li>Images or icons not loading correctly</li>
-          <li>
-            Example: An unaligned button or missing logo  cosmetic but not
-            blocking
-          </li>
-        </ul>
+      </Callout>
 
-        <h3>UX (User Experience)</h3>
+      <Table
+        id="table-probability-tiers"
+        heading="Reproducibility & Probability Modifiers"
+        colorClass="lite-blue-r"
+        headers={probabilityHeaders}
+        accessors={probabilityAccessors}
+        rows={probabilityRows}
+      />
+
+      <Callout type="tip" title="Triage Calculation Formula">
         <p>
-          UX issues affect the <strong>ease and efficiency</strong> of using the
-          product. The functionality may technically work, but poor interaction
-          design or confusing flows create friction that frustrates users and
-          may drive abandonment.
+          <strong>Scope Layer</strong> (Where it breaks) × <strong>Technical Severity</strong> (How bad it breaks) → <strong>Baseline Priority</strong> modulated by <strong>Probability Frequency</strong>.
         </p>
-        <ul>
-          <li>Confusing flow or unintuitive navigation paths</li>
-          <li>Poor responsiveness on different devices</li>
-          <li>Excessively slow loading of modals or pages</li>
-          <li>Ambiguous or unhelpful error messages</li>
-          <li>
-            Example: A checkout process that works but is so confusing that
-            users give up midway
-          </li>
-        </ul>
+      </Callout>
 
-        <h3>Data</h3>
-        <p>
-          Data issues compromise the{" "}
-          <strong>accuracy, trustworthiness, or integrity</strong> of the
-          information shown or stored by the system. These are critical because
-          they can lead to compliance violations, financial loss, or serious
-          user mistrust.
-        </p>
-        <ul>
-          <li>Incorrect values displayed to the user</li>
-          <li>Faulty calculations (e.g., financial totals, grades)</li>
-          <li>Corrupted or missing data records</li>
-          <li>Failures when saving or loading user data</li>
-          <li>
-            Example: Account balances displaying incorrectly  immediate
-            compliance and trust concerns
-          </li>
-        </ul>
-
-        <h3>Function</h3>
-        <p>
-          Functional issues impact the <strong>core features</strong> that
-          deliver the software’s value. These are failures in the intended
-          behavior of application logic and usually affect a user’s ability to
-          complete their primary tasks.
-        </p>
-        <ul>
-          <li>Critical form submissions that fail to process</li>
-          <li>Document generation producing empty or corrupted files</li>
-          <li>Search filters returning irrelevant or no results</li>
-          <li>Feature logic behaving inconsistently</li>
-          <li>
-            Example: “Submit Order” button not working  prevents
-            revenue-critical task completion
-          </li>
-        </ul>
-
-        <h3>System</h3>
-        <p>
-          System issues affect the{" "}
-          <strong>infrastructure, stability, or security</strong> of the
-          application. These failures tend to be widespread and urgent, often
-          impacting all users. They usually require immediate engineering
-          attention.
-        </p>
-        <ul>
-          <li>Performance degradation across modules</li>
-          <li>Database or API connection failures</li>
-          <li>Server crashes or outages</li>
-          <li>Widespread login/authentication failures</li>
-          <li>High-severity security vulnerabilities</li>
-          <li>
-            Example: Entire application down or accounts exposed  demands
-            immediate engineering response
-          </li>
-        </ul>
-      </CourseContent>
-
-      <CourseContent
-        heading="2. Issue Severity (How Bad is it?)"
-        id="issue-severity-guide"
-        data-testid="issue-severity-guide"
-        aria-label="Issue Severity Guide"
-      >
-        <p data-testid="severity-intro" aria-label="Severity Introduction">
-          This axis defines the <strong>technical seriousness or impact</strong>{" "}
-          of the issue, regardless of which area of the application it occurs
-          in. It quantifies the level of disruption caused to users, business,
-          or both.
-        </p>
-
-        <h3 data-testid="severity-minor-heading" aria-label="Minor Severity">
-          Minor
-        </h3>
-        <p
-          data-testid="severity-minor-desc"
-          aria-label="Minor Severity Description"
-        >
-          Aesthetic issues or negligible glitches that do not meaningfully
-          impact function or progress. Workarounds are always easy, obvious, or
-          unnecessary, and end-users may ignore them entirely.
-        </p>
-        <ul
-          data-testid="severity-minor-list"
-          aria-label="Minor Severity Examples"
-        >
-          <li>Minor typos or text alignment issues</li>
-          <li>Redundant or misplaced tooltip</li>
-          <li>Slight color mismatch in theme</li>
-          <li>Negligible performance lag on non-critical pages</li>
-          <li>
-            Example: A help icon using the wrong shade of blue  noticeable but
-            harmless
-          </li>
-        </ul>
-
-        <h3
-          data-testid="severity-average-heading"
-          aria-label="Average Severity"
-        >
-          Average
-        </h3>
-        <p
-          data-testid="severity-average-desc"
-          aria-label="Average Severity Description"
-        >
-          Small inconsistencies or light functional defects that cause minor
-          annoyance but do not block progress. Workarounds exist and are
-          relatively simple, such as refreshing a page or adding an extra step.
-        </p>
-        <ul
-          data-testid="severity-average-list"
-          aria-label="Average Severity Examples"
-        >
-          <li>Trailing decimal points in financial values</li>
-          <li>Minor data display issues that don’t affect totals</li>
-          <li>Functionality works but requires an extra click/refresh</li>
-          <li>Localized performance slowness without business impact</li>
-          <li>
-            Example: Pagination resets unexpectedly but reloading resolves it
-          </li>
-        </ul>
-
-        <h3 data-testid="severity-major-heading" aria-label="Major Severity">
-          Major
-        </h3>
-        <p
-          data-testid="severity-major-desc"
-          aria-label="Major Severity Description"
-        >
-          Significant but non-critical functionality is broken, or important
-          data operations fail. Users are forced into customer service
-          interactions or non-trivial workarounds. The business impact starts to
-          become measurable.
-        </p>
-        <ul
-          data-testid="severity-major-list"
-          aria-label="Major Severity Examples"
-        >
-          <li>Exporting reports produces incomplete data sets</li>
-          <li>Critical form submissions intermittently failing</li>
-          <li>Important calculation errors (e.g., wrong tax totals)</li>
-          <li>Workarounds require switching tools or browsers</li>
-          <li>
-            Example: Payment succeeds but confirmation receipts do not generate
-          </li>
-        </ul>
-
-        <h3
-          data-testid="severity-critical-heading"
-          aria-label="Critical Severity"
-        >
-          Critical
-        </h3>
-        <p
-          data-testid="severity-critical-desc"
-          aria-label="Critical Severity Description"
-        >
-          Core, advertised functionality is unavailable, or performance/data
-          degradation substantially compromises primary value delivery. This
-          requires escalated engineering and clear user communication.
-        </p>
-        <ul
-          data-testid="severity-critical-list"
-          aria-label="Critical Severity Examples"
-        >
-          <li>Major data loss or corruption risk</li>
-          <li>Search or checkout process completely failing</li>
-          <li>Severe performance degradation across key modules</li>
-          <li>Multi-user feature unavailable to most users</li>
-          <li>Example: Order processing stops working for all customers</li>
-        </ul>
-
-        <h3
-          data-testid="severity-blocker-heading"
-          aria-label="Blocker Severity"
-        >
-          Blocker
-        </h3>
-        <p
-          data-testid="severity-blocker-desc"
-          aria-label="Blocker Severity Description"
-        >
-          The system is effectively <strong>down</strong>. The application or a
-          mission-critical feature is completely unusable with no workaround.
-          This demands immediate team-wide attention until resolution.
-        </p>
-        <ul
-          data-testid="severity-blocker-list"
-          aria-label="Blocker Severity Examples"
-        >
-          <li>System-wide crash on login or startup</li>
-          <li>Database completely offline</li>
-          <li>Authentication failures for all users</li>
-          <li>Critical security vulnerability actively exploited</li>
-          <li>
-            Example: SaaS platform is inaccessible for all customers worldwide
-          </li>
-        </ul>
-      </CourseContent>
-
-      <CourseContent
-        heading="Extended Prioritizations"
-        id="extended-prioritizations"
-        
-        data-testid="extended-prioritizations"
-        aria-label="Extended Prioritization Categories"
-      >
-        <p
-          data-testid="extended-prioritizations-intro"
-          aria-label="Extended Prioritizations Introduction"
-        >
-          In addition to the standard Low, Medium, and High categories, some
-          teams apply two extra prioritizations to capture edge cases:{" "}
-          <strong>Trivial</strong> for very minor cosmetic items, and{" "}
-          <strong>Danger (Security)</strong> for vulnerabilities that may not
-          block users immediately but pose significant long-term risk.
-        </p>
-
-        <h3
-          data-testid="priority-trivial-heading"
-          aria-label="Trivial Priority"
-        >
-          Trivial
-        </h3>
-        <p
-          data-testid="priority-trivial-desc"
-          aria-label="Trivial Priority Description"
-        >
-          Cosmetic or very minor inconsistencies that do not affect usability or
-          function but reflect poorly on professionalism and brand standards.
-          These issues are low risk but should still be addressed for polish and
-          credibility.
-        </p>
-        <ul
-          data-testid="priority-trivial-list"
-          aria-label="Trivial Priority Examples"
-        >
-          <li>Organization's name misspelled</li>
-          <li>Misalignment of crucial UI components</li>
-          <li>Missing favicon or low-resolution logo</li>
-          <li>
-            Example: A Older organization's logo showing after the organization
-            is acquired and renamed
-          </li>
-        </ul>
-
-        <h3
-          data-testid="priority-danger-heading"
-          aria-label="Danger Security Priority"
-        >
-          Danger (Security)
-        </h3>
-        <p
-          data-testid="priority-danger-desc"
-          aria-label="Danger Security Priority Description"
-        >
-          Security vulnerabilities or unsafe practices must be prioritized
-          regardless of current user impact. Even if functionality appears
-          unaffected, the risk of data exposure, credential leaks, or
-          exploitation demands immediate triage and a proactive fix.
-        </p>
-        <ul
-          data-testid="priority-danger-list"
-          aria-label="Danger Security Priority Examples"
-        >
-          <li>Passwords or API keys stored in plain text</li>
-          <li>Unencrypted sensitive data in transit or at rest</li>
-          <li>Publicly accessible debug endpoints or admin tools</li>
-          <li>Cross-site scripting (XSS) or SQL injection risks</li>
-          <li>
-            Example: Error logs exposing stack traces with database credentials
-             urgent security patch required
-          </li>
-        </ul>
-      </CourseContent>
+      <PrsnUttar id="priority-guide-qa" qaPairs={qaPairs} />
     </>
   );
 }

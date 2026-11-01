@@ -32,7 +32,6 @@ function resolveColumnTheme(col) {
   if (cls.includes("brown-c")) {
     return PALETTE.brown;
   }
-  // Default to system brand blue
   return PALETTE.blue;
 }
 
@@ -82,6 +81,9 @@ export default function HeroColumn({
     className,
   ].filter(Boolean).join(" ");
 
+  // When count > 3, flag grid as 2x2 layout
+  const gridLayoutClass = columns.length > 3 ? "cols-grid-2" : `cols-${columns.length}`;
+
   return (
     <section
       id={sectionId}
@@ -98,14 +100,13 @@ export default function HeroColumn({
           </HeadingTag>
         )}
 
-        <div className={`comparison-columns cols-${columns.length}`}>
+        <div className={`comparison-columns ${gridLayoutClass}`}>
           {columns.map((col, idx) => {
             const theme = resolveColumnTheme(col);
             const isStandard = col.colorClass?.includes("green-c") || col.title?.includes("Required");
             const displayContent = col.content ? col.content : renderItems(col);
 
             const cardStyle = {
-              flex: 1,
               display: "flex",
               flexDirection: "column",
               padding: "2rem",

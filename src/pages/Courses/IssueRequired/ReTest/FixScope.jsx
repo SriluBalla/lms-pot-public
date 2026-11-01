@@ -11,7 +11,7 @@ function FixScope() {
       
 
       <CourseContent
-        imageSrc={`images/lms/issue/retest/ConfirmScope.png`}
+        imageSrc="images/lms/issue/retest/ConfirmScope.png"
         imageAlt="Confirming scope of a fix before retesting"
         heading="Confirm Fix Scope"
         headingLevel="h1"
