@@ -20,10 +20,10 @@ function SSAccessibility() {
         imageSrc="images/lms/issue/screenshot/SS-Accessibility.png"
         imageAlt="High-contrast mode and screen reader speech output displayed with the application interface"
         heading="Visual Verification Across Assistive Modalities"
-        headingLevel="h3"
+        
         id="ss-accessibility"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <p>
           Documenting accessibility failures requires empirical visual proof of
@@ -57,7 +57,7 @@ function SSAccessibility() {
         id="ss-accessibility-why"
         colorClass="lite-blue"
         heading="Operational Value of Accessibility Visual Evidence"
-        headingLevel="h3"
+        
         imagePosition="left"
       >
         <ul>
@@ -91,10 +91,10 @@ function SSAccessibility() {
       {/* 4. Strategic Verification Domains */}
       <CourseContent
         heading="Primary Failure Modes Across Assistive Interfaces"
-        headingLevel="h3"
+        
         id="ss-accessibility-watch-for"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -131,7 +131,7 @@ function SSAccessibility() {
       {/* 5. Best Practices & Traceability Standards */}
       <CourseContent
         heading="Best Practices for Capturing Accessibility Evidence"
-        headingLevel="h3"
+        
         id="ss-accessibility-best-practices"
         colorClass="lite-blue"
         imagePosition="left"
@@ -182,10 +182,10 @@ function SSAccessibility() {
         imageSrc="images/lms/issue/screenshot/SS-Accessibility-Examples.png"
         imageAlt="Empirical examples of missing alt text, keyboard traps, and contrast collapses"
         heading="Empirical Examples and Remediation Paths"
-        headingLevel="h3"
+        
         id="ss-accessibility-examples"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -254,7 +254,7 @@ function SSAccessibility() {
       {/* 7. Anti-Patterns & Risk Controls */}
       <CourseContent
         heading="Visual Anti-Patterns in Accessibility Evidence"
-        headingLevel="h3"
+        
         id="ss-accessibility-drawbacks"
         colorClass="lite-blue"
         imagePosition="left"
@@ -299,7 +299,7 @@ function SSAccessibility() {
       {/* 8. Structural Comparison Matrix */}
       <HeroTable
         heading="Accessibility Evidence Standards vs. Common Anti-Patterns"
-        headingLevel="h3"
+        
         id="table-accessibility-matrix"
         colorClass="lite-blue"
         headers={["Anti-Pattern ❌", "Professional Standard ✅", "Operational Impact"]}
@@ -338,10 +338,10 @@ function SSAccessibility() {
         imageSrc="images/lms/issue/screenshot/SS-Accessibility-Examples.png"
         imageAlt="Checklist verification for accessibility visual evidence"
         heading="Accessibility Evidence Verification Checklist"
-        headingLevel="h3"
+        
         id="ss-accessibility-checklist"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -379,7 +379,7 @@ function SSAccessibility() {
       <PrsnUttar
         id="qa-accessibility"
         heading="Accessibility and Assistive Technology Visual Evidence"
-        headingLevel="h3"
+        
         qaPairs={[
           {
             question:

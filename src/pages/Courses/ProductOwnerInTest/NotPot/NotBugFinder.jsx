@@ -119,7 +119,7 @@ function NotBugFinder() {
         id="bug-finder-narrative"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/not-pot/NotBugCatcher.png"
-        imagePosition="right"
+        
         imageAlt="Not a Reactive bug hunter"
       >
         <p>
@@ -142,7 +142,7 @@ function NotBugFinder() {
       <Columns
         id="qa-pot-comparison"
         heading="Mindset Contrast"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={comparisonColumns}
       />
@@ -150,7 +150,7 @@ function NotBugFinder() {
       <Table
         id="qa-vs-pot-table"
         heading="Operational Differences"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={forensicTableHeaders}
         accessors={forensicTableAccessors}

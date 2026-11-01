@@ -16,7 +16,7 @@ function StoryAutocompleteStateLeak() {
 
       <CourseContent
         imageSrc="images/story/BrowserAutofill.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Browser autofill mechanism populating unrendered or collapsed input elements across an HR profile form"
       >
@@ -63,7 +63,7 @@ function StoryAutocompleteStateLeak() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -91,7 +91,7 @@ function StoryAutocompleteStateLeak() {
       <PrsnUttar
         id="prsn-autocomplete-state-leak"
         heading="The Hidden Autofill Overwrite"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Why does browser autofill affect inputs that are hidden or collapsed?",

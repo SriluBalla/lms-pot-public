@@ -15,11 +15,11 @@ function AgileScrumFactory() {
 
       <CourseContent
         heading="The Toyota System: Small Batches, Kanban, and Takt Time"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="toyota-lean-origins"
         imageSrc="images/lms/pot-why/manufacturing/SDLC-Agile.png"
-        imagePosition="right"
+        
         imageAlt="The Agile Chimera: disparate tickets passing in isolation while breaking system consistency"
       >
         <p>
@@ -40,7 +40,7 @@ function AgileScrumFactory() {
 
       <CourseContent
         heading="The 1986 HBR Study: Car Plants and Copiers: 'Scrum'"
-        headingLevel="h3"
+        
         id="takeuchi-nonaka-scrum"
       >
         <p>
@@ -59,7 +59,7 @@ function AgileScrumFactory() {
 
       <CourseContent
         heading="The 1995 Software Translation: Factory Batches into Sprints"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="scrum-formalization-1995"
       >
@@ -80,7 +80,7 @@ function AgileScrumFactory() {
 
       <CourseContent
         heading="Sprints: Mini-Waterfalls: Micro-Conveyor Belts"
-        headingLevel="h3"
+        
         id="mini-waterfalls-trap"
       >
         <p>
@@ -102,7 +102,7 @@ function AgileScrumFactory() {
 
       <CourseContent
         heading="The Ticket Trap: 100% Sprint Velocity: Broken Product"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="ticket-trap-chimera"
       >
@@ -123,7 +123,7 @@ function AgileScrumFactory() {
       <Columns
         colorClass="lite-blue"
         heading="Story-Ticket Verification vs. Integrated Product Stewardship"
-        headingLevel="h3"
+        
         notes="Optimizing for ticket sign-offs creates isolated features. Real quality requires stewarding the integrated system."
         columns={[
           {

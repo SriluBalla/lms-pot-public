@@ -30,11 +30,11 @@ function ArtifactsAndData() {
 
       <CourseContent
         heading="The Check Case Library"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="artifacts-and-data-narrative"
         imageSrc="images/lms/checkcase/steps/ActionSteps.png"
-        imagePosition="right"
+        
         imageAlt="The Check Case Library as the authoritative blueprint of the product"
       >
         <p>
@@ -47,7 +47,7 @@ function ArtifactsAndData() {
 
       <CourseContent
         heading="The Anatomy of a Check Case"
-        headingLevel="h3"
+        
         colorClass="blue"
         id="anatomy-of-check-case"
       >

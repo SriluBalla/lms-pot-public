@@ -21,7 +21,7 @@ function SSTime() {
         dataTestId="time-evidence"
         ariaLabel="Time and timing evidence in screenshots and tickets"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-Time.png"
         imageAlt="Screenshot annotated with visible clock, timezone, and timestamps"
       >
@@ -97,7 +97,7 @@ function SSTime() {
         colorClass="lite-blue"
         imagePosition="left"
         heading="Best Practices for Timing Evidence"
-        headingLevel="h3"
+        
       >
         <ul>
           <li>
@@ -146,9 +146,9 @@ function SSTime() {
         dataTestId="time-examples"
         ariaLabel="Examples of time-sensitive defects and how to capture them"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         heading="Time-Sensitive Defect Scenarios"
-        headingLevel="h3"
+        
         imageSrc="images/lms/issue/screenshot/T-Scenarios.png"
         imageAlt="Examples for capturing timestamps in screenshots"
       >
@@ -240,7 +240,7 @@ function SSTime() {
         colorClass="lite-blue"
         imagePosition="left"
         heading="Drawbacks and Common Mistakes"
-        headingLevel="h3"
+        
       >
         <ul>
           <li>
@@ -274,7 +274,7 @@ function SSTime() {
       {/* 6. Systematic Verification Checklist */}
       <HeroTable
         heading="Timestamp Evidence Checklist"
-        headingLevel="h3"
+        
         id="table-time-checklist"
         colorClass="lite-blue"
         headers={["Element to Include ✅", "Operational Specification"]}
@@ -312,7 +312,7 @@ function SSTime() {
         dataTestId="time-checklist-notes"
         ariaLabel="Checklist guidance notes"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -339,7 +339,7 @@ function SSTime() {
         dataTestId="time-qacontent"
         ariaLabel="Questions and answers about timestamp evidence"
         heading="Capture Date and Time in Screenshots"
-        headingLevel="h3"
+        
         qaPairs={[
           {
             question:

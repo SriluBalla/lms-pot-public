@@ -9,7 +9,7 @@ export default function HeroTable({
   headers = [],
   rows = [],
   accessors,
-  colorClass = "lite-blue-r",
+  colorClass = "lite-blue",
   caption,
   captionHidden = false,
   ariaLabel,

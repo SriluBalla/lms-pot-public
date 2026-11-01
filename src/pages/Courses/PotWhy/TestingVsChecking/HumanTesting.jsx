@@ -62,7 +62,7 @@ function HumanTesting() {
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot-why/checking/POT-Inquiries.png"
         imageAlt="The two foundational Inquires of Testing"
-        imagePosition="right"
+        
       >
         <p>
           Checking off test cases on a ticket feels like administrative data entry: enter string, click button, confirm toast, repeat until five o'clock.
@@ -92,7 +92,7 @@ function HumanTesting() {
       <CourseContent
         id="the-two-inquiries"
         heading="The Two Foundational Inquiries"
-        headingLevel="h3"
+        
       >
         <p>
           When approaching working software deployed in an environment, the Product Owner in Test brings two fundamental inquiries:
@@ -111,7 +111,7 @@ function HumanTesting() {
         id="timeboxing-discovery"
         heading="Timeboxing Over Factory Assembly Estimates"
         colorClass="lite-blue-r"
-        headingLevel="h3"
+        
       >
         <p>
           In traditional project management, managers frequently ask: <em>"How many hours will it take to test this feature?"</em>
@@ -135,7 +135,7 @@ function HumanTesting() {
       <Columns
         id="testing-vs-checking-columns"
         heading="The Operational Contrast"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={explorationVsCheckingColumns}
       />

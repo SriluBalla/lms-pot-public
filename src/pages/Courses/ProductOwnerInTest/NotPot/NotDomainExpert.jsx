@@ -104,7 +104,7 @@ function NotDomainExpert() {
         id="domain-narrative"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/not-pot/NotDomainExpert.png"
-        imagePosition="right"
+        
         imageAlt="Focusing on software behavior and system integrity over specialized domain lore"
       >
         <p>
@@ -121,7 +121,7 @@ function NotDomainExpert() {
       <CourseContent
         id="hands-off-unveiling"
         heading="The Hands-Off Stance & The Empirical Mirror"
-        headingLevel="h3"
+        
         colorClass="blue"
       >
         <p>
@@ -138,7 +138,7 @@ function NotDomainExpert() {
       <Columns
         id="domain-columns"
         heading="Separation of Concerns: Domain Lore vs. Technical Truth"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={comparisonColumns}
       />
@@ -146,7 +146,7 @@ function NotDomainExpert() {
       <Table
         id="technical-evaluation-matrix"
         heading="Evaluation Boundaries: SME Business Focus vs. POT System Exploration"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={technicalEvaluationTableHeaders}
         accessors={technicalEvaluationTableAccessors}

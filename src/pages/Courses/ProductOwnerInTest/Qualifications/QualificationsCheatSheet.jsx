@@ -201,7 +201,7 @@ function QualificationsCheatSheet() {
       <article className="pcs-content" id="cheat-qualifications">
         <Heading
           heading="Qualifications & Core Competencies: Cheat Sheet"
-          headingLevel="h3"
+          
           id="qualifications-cheatsheet-heading"
         />
 
@@ -215,7 +215,7 @@ function QualificationsCheatSheet() {
         <Columns
           id="quick-glance-summary"
           heading="Core Qualifications & AI Operating Guardrails"
-          headingLevel="h3"
+          
           colorClass="lite-blue"
           columns={quickRefColumns}
         />
@@ -223,7 +223,7 @@ function QualificationsCheatSheet() {
         <Table
           id="competency-deliverables-matrix"
           heading="Competency Domains, Daily Deliverables & AI Verification Matrix"
-          headingLevel="h3"
+          
           colorClass="lite-blue-r"
           headers={compHeaders}
           accessors={["domain", "standard", "aiUse", "humanAudit"]}
@@ -233,7 +233,7 @@ function QualificationsCheatSheet() {
         <Table
           id="candidate-archetypes-matrix"
           heading="Candidate Archetype Evaluation: Technical Depth vs. Surface Roles"
-          headingLevel="h3"
+          
           colorClass="lite-blue"
           headers={candidateArchetypesHeaders}
           accessors={["role", "verdict", "alignment", "risk"]}
@@ -250,7 +250,7 @@ function QualificationsCheatSheet() {
         <PrsnUttar
           id="prsn-qualifications-capstone"
           heading="Qualifications & Core Competencies"
-          headingLevel="h3"
+          
           qaPairs={summaryQA}
         />
       </article>

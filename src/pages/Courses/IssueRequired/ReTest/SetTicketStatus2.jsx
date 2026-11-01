@@ -53,7 +53,6 @@ function SetTicketStatus() {
       </CourseContent>
       <PrsnUttar
         heading="Regression Issues After a Fix"
-        headingLevel="h2"
         id="issue-regression-found-qacontent"
         data-testid="issue-regression-found-qa"
         qaPairs={[
@@ -224,7 +223,6 @@ function SetTicketStatus() {
 
       <PrsnUttar
         heading="Environment Drift Failures"
-        headingLevel="h2"
         id="retest-env-drift-qacontent"
         data-testid="retest-env-drift-qa"
         qaPairs={[
@@ -346,7 +344,6 @@ function SetTicketStatus() {
 
       <PrsnUttar
         heading="Performance/Usability Impact After a Fix"
-        headingLevel="h2"
         id="retest-performance-impacted-qacontent"
         qaPairs={[
           {

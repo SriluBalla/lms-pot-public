@@ -101,7 +101,7 @@ function DocumentTheProduct() {
         id="documenting-product-context"
         colorClass="lite-blue-r"
         imageSrc={`images/lms/checkcase/intro/CCLifeCycle.png`}
-        imagePosition="right"
+        
         imageAlt="Structured functional Check Case blueprint displaying Type-First syntax and decoupled data wikis"
       >
         <p>
@@ -115,7 +115,7 @@ function DocumentTheProduct() {
       <Columns
         id="documenting-product-comparison"
         heading="Documentation Standards: Disposable Scripts vs. Living Blueprints"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastColumns}
       />
@@ -127,7 +127,7 @@ function DocumentTheProduct() {
       <Table
         id="check-case-pillars-table"
         heading="The Four Pillars of a Professional Check Case"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={checkCasePillarsHeaders}
         accessors={checkCasePillarsAccessors}
@@ -137,7 +137,7 @@ function DocumentTheProduct() {
       <PrsnUttar
         id="prsn-documenting-product"
         heading="Inquiries: Documenting the Product"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

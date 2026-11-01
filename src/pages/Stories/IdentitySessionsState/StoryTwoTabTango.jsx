@@ -16,7 +16,7 @@ function StoryTwoTabTango() {
 
       <CourseContent
         imageSrc="images/story/MultiTab.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Multiple browser tabs sharing un-namespaced browser storage and overwriting financial draft state"
       >
@@ -62,7 +62,7 @@ function StoryTwoTabTango() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -90,7 +90,7 @@ function StoryTwoTabTango() {
       <PrsnUttar
         id="prsn-two-tab-tango"
         heading="The Multi-Tab Draft Collision"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Why do standard automated test suites fail to catch cross-tab storage collisions?",

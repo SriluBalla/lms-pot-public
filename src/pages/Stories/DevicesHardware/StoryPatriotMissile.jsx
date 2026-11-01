@@ -16,7 +16,7 @@ function StoryPatriotMissile() {
 
       <CourseContent
         imageSrc="images/story/PatriotMissile.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Patriot missile battery radar tracking display showing spatial drift"
       >
@@ -83,7 +83,7 @@ function StoryPatriotMissile() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking ",
@@ -111,7 +111,7 @@ function StoryPatriotMissile() {
       <PrsnUttar
         id="prsn-patriot-missile"
         heading="The 100-Hour Drift"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Why couldn't a 24-bit computer represent something as simple as one-tenth (0.1)?",

@@ -20,7 +20,7 @@ function ScreenshotsIntro() {
         dataTestId="screenshots-intro"
         ariaLabel="Screenshots introduction"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/Screenshot.png"
         imageAlt="Screenshots"
       >
@@ -78,7 +78,7 @@ function ScreenshotsIntro() {
         colorClass="lite-blue"
         imagePosition="left"
         heading="Why Include Screenshots"
-        headingLevel="h3"
+        
         imageSrc="images/lms/issue/screenshot/SS-ui.png"
         imageAlt="Why Include Screenshots"
       >
@@ -119,9 +119,9 @@ function ScreenshotsIntro() {
         dataTestId="when-screenshot-helps"
         ariaLabel="When a screenshot helps most"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         heading="When a Screenshot Helps Most"
-        headingLevel="h3"
+        
         imageSrc="images/lms/issue/screenshot/SS-CrossDevice.png"
         imageAlt="When a Screenshot Helps Most"
       >
@@ -164,7 +164,7 @@ function ScreenshotsIntro() {
         colorClass="lite-blue"
         imagePosition="left"
         heading="Illustrative Examples"
-        headingLevel="h3"
+        
         imageSrc="images/lms/issue/screenshot/SS-Intermittent.png"
         imageAlt="Illustrative Examples"
       >
@@ -227,7 +227,7 @@ function ScreenshotsIntro() {
       <PrsnUttar
         id="screenshots-intro-qacontent"
         heading="Screenshots in Issue Evidence"
-        headingLevel="h3"
+        
         qaPairs={[
           {
             question:

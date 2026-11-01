@@ -16,7 +16,7 @@ function StoryATTNetwork() {
 
       <CourseContent
         imageSrc="images/story/ATTNetwork.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Cascading telecommunication switch reboot storm across map"
       >
@@ -61,7 +61,7 @@ function StoryATTNetwork() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -89,7 +89,7 @@ function StoryATTNetwork() {
       <PrsnUttar
         id="prsn-att-network"
         heading=" The Cascading Recovery Trap"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Q: Why are self-healing routines often more dangerous than the original bugs?",

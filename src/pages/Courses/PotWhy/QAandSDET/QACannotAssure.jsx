@@ -63,7 +63,7 @@ function QACannotAssure() {
       <CourseContent
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot-why/qa-sdet/QAnotQA.png"
-        imagePosition="right"
+        
         imageAlt="Quality Assurance is not set up to Assure Quality"
       >
         <p>
@@ -82,7 +82,7 @@ function QACannotAssure() {
       <Table
         id="semantic-deconstruction-table"
         heading="Deconstructing 'Quality Assurance'"
-        headingLevel="h3"
+        
         headers={["Term", "Corporate Promise", "Day-to-Day Engineering Reality"]}
         rows={[
           [
@@ -110,7 +110,7 @@ function QACannotAssure() {
       <CourseContent
         id="the-handoff-hazard"
         heading="The Danger of the Psychological Handoff"
-        headingLevel="h3"
+        
       >
         <p>
           When an organization designates a group of people as &quot;The Quality Department,&quot; it unintentionally undermines the engineering culture. Developers subconsciously think: <em>&quot;My job is to write the code and meet the Acceptance Criteria; QA&apos;s job is to catch the bugs.&quot;</em>

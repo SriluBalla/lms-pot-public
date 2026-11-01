@@ -20,7 +20,7 @@ function CheckCaseIntro() {
         id="testing-vs-checking"
         imageSrc="images/lms/checkcase/intro/CheckvsTest.png"
         imageAlt="Checking contrasted with human exploratory testing"
-        imagePosition="right"
+        
         colorClass="lite-blue-r"
       >
         <p>
@@ -109,7 +109,7 @@ function CheckCaseIntro() {
       <Table
         id="lifecycle-comparison-table"
         heading="Evolution of Efficiency: Traditional TC vs. POT Life Cycle"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         headers={["Phase", "Traditional TC Approach", "POT Life Cycle Approach"]}
         accessors={["phase", "traditional", "pot"]}
@@ -153,7 +153,7 @@ function CheckCaseIntro() {
         heading="The Critique: Why Traditional TCs Fail"
         imageSrc="images/lms/checkcase/intro/CheckvsTest2.png"
         imageAlt="Deconstructing traditional test case failure modes"
-        imagePosition="right"
+        
         colorClass="lite-blue-r"
       >
         <p>
@@ -195,7 +195,7 @@ function CheckCaseIntro() {
       <Table
         id="requirement-trap-vs-solution"
         heading="The Requirement Trap vs. The Product Belonging Solution"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         headers={["Feature", 'The "Requirement" Trap (TC)', "The Product Belonging Solution (CC)"]}
         accessors={["feature", "trap", "solution"]}

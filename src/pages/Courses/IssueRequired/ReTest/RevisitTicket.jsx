@@ -59,7 +59,6 @@ function RevisitTicket() {
 
       <PrsnUttar
         heading="Revisit the Ticket"
-        headingLevel="h2"
         id="revisit-ticket"
         qaPairs={[
           {
@@ -94,7 +93,7 @@ function RevisitTicket() {
         imageSrc={`images/lms/issue/retest/Story_WrongThing.png`}
         imageAlt="Cautionary tale about verifying the wrong thing"
         heading="Story: When the Wrong Thing Gets Verified"
-        headingLevel="h3"
+        
         colorClass="purple"
         id="story-wrong-thing-verified"
       >

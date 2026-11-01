@@ -258,7 +258,6 @@ function IssueTriageStage() {
 
       <PrsnUttar
         heading="Issue Triage – Q&A"
-        headingLevel="h2"
         id="issue-triage-qa"
         qaPairs={[
           {

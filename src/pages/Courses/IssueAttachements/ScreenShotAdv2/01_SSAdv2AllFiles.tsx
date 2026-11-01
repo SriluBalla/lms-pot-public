@@ -17,7 +17,7 @@ const SSBrowserDevice = lazy(() => import("./SSBrowserDevice"));
 const SSMobileResponsive = lazy(() => import("./SSMobileResponsive"));
 const SSAccessibility = lazy(() => import("./SSAccessibility"));
 const Localization = lazy(() => import("./Localization"));
-const SSAdv2CheatSheet = lazy(() => import("./SSAdv2CheatSheet"))
+const SSAdv2CheatSheet = lazy(() => import("./01_SSAdv2CheatSheet"))
 
 // Optional: grouped exports for sectioned rendering or a sidebar TOC
 export const SSAdv2AllFiles = [

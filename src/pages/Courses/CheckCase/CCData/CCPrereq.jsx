@@ -194,7 +194,7 @@ function CCPrereq() {
                 id="eliminating-passive-prerequisites"
                 colorClass="lite-blue-r"
                 imageSrc="images/lms/checkcase/data/Data-Sheets.png"
-                imagePosition="right"
+                
                 imageAlt="Prerequisites in Check Cases are part of the steps"
             >
                 <p>
@@ -209,7 +209,7 @@ function CCPrereq() {
             <Columns
                 id="state-construction-pillars"
                 heading="The Three Pillars of Active State Construction"
-                headingLevel="h3"
+                
                 colorClass="green"
                 columns={constructionPillars}
             />
@@ -298,7 +298,7 @@ function CCPrereq() {
             <CourseContent
                 id="headings-as-criteria-anchors"
                 heading="Headings as Boundary Anchors, Not Prerequisites"
-                headingLevel="h3"
+                
                 colorClass="lite-blue-r"
             >
                 <p>
@@ -318,8 +318,8 @@ function CCPrereq() {
             <Table
                 id="logic-transformation"
                 heading="Passive Assumptions vs. Active Functional Logic"
-                headingLevel="h3"
-                colorClass="course-color"
+                
+                colorClass="lite-blue-r"
                 headers={[
                     "Functional Scenario",
                     "Traditional TC (Blocked by Assumptions)",

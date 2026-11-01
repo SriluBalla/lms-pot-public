@@ -94,7 +94,7 @@ function CCVisualEvidenceIntro() {
       <CourseContent
         imageSrc="images/lms/issue/screenshot/Screenshot.png"
         imageAlt="Visual evidence serving as a functional blueprint for test execution"
-        imagePosition="right"
+        
         colorClass="lite-blue-r"
         id="visuals-strategy"
       >
@@ -177,7 +177,7 @@ function CCVisualEvidenceIntro() {
 
       <Table
         heading="Strategic Placement: Where Visuals Deliver Maximum Fidelity"
-        headingLevel="h3"
+        
         id="visual-instances-table"
         colorClass="lite-blue"
         headers={strategicPlacementHeaders}
@@ -188,10 +188,10 @@ function CCVisualEvidenceIntro() {
       <CourseContent
         imageSrc="images/lms/checkcase/visual/Anchoring.png"
         imageAlt="Anchoring visual evidence with environment and identity context"
-        imagePosition="right"
+        
         colorClass="lite-blue-r"
         heading="Anchoring Visual Evidence in System Reality"
-        headingLevel="h3"
+        
         id="environment-anchors"
       >
         <p>

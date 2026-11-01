@@ -16,7 +16,7 @@ function StoryCollidingRouteGuards() {
 
       <CourseContent
         imageSrc="images/story/RedirectLoop.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Single Page Application routing engine bouncing between conflicting middleware checks in an infinite loop"
       >
@@ -63,7 +63,7 @@ function StoryCollidingRouteGuards() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -91,7 +91,7 @@ function StoryCollidingRouteGuards() {
       <PrsnUttar
         id="prsn-colliding-route-guards"
         heading="The Middleware Deadlock"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Why do automated acceptance tests frequently miss redirect loops caused by route guards?",

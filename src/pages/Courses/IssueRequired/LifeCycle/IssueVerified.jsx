@@ -242,7 +242,6 @@ function IssueVerifiedReady() {
 
       <PrsnUttar
         heading="In Production / Closed  Q&A"
-        headingLevel="h2"
         id="issue-in-production-closed-qa"
         data-testid="issue-in-production-closed-qa"
         qaPairs={[
@@ -400,7 +399,6 @@ function IssueVerifiedReady() {
 
       <PrsnUttar
         heading="Reopened  Q&A"
-        headingLevel="h2"
         id="issue-reopened-qa"
         data-testid="issue-reopened-qa"
         qaPairs={[

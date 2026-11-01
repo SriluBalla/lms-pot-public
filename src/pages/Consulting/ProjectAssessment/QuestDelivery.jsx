@@ -41,7 +41,7 @@ function QuestDelivery() {
       <Heading
         id="heading-delivery-cadence"
         heading="Product Lifecycle Stage"
-        headingLevel="h3"
+        
       />
 
       {/* <CourseContent

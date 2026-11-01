@@ -40,7 +40,7 @@ function DatabaseNeverLies() {
         colorClass="lite-blue-r"
         id="database-never-lies"
         imageSrc="images/why/redGreen.png"
-        imagePosition="right"
+        
         imageAlt="Direct SQL inspection vs superficial UI checks"
       >
         <p>

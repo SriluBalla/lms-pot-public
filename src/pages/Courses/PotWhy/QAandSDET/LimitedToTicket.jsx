@@ -103,7 +103,7 @@ function LimitedToTicket() {
       <Table
         id="ticket-vs-reality-gaps"
         heading="The Blindspot: What the Ticket Sees vs. What Breaks the Product"
-        headingLevel="h3"
+        
         headers={["Quality Dimension", "The Acceptance Criteria Check (Pass)", "The System Breakdown Left Behind"]}
         rows={gapsTableRows}
       />

@@ -143,7 +143,7 @@ function NotPotCheatSheet() {
         <Columns
           id="cheat-boundaries-columns"
           heading="Core Posture: Rejection vs. Delivery"
-          headingLevel="h3"
+          
           colorClass="lite-blue"
           columns={summaryColumns}
         />
@@ -151,7 +151,7 @@ function NotPotCheatSheet() {
         <Table
           id="not-pot-matrix-table"
           heading="Summary Matrix: The Structural Non-Responsibilities"
-          headingLevel="h3"
+          
           colorClass="lite-blue-r"
           headers={boundaryHeaders}
           accessors={boundaryAccessors}
@@ -164,7 +164,7 @@ function NotPotCheatSheet() {
 
         <PrsnUttar
           heading="Not responsibility of POT"
-          headingLevel="h3"
+          
           qaPairs={capstoneQA}
         />
       </article>

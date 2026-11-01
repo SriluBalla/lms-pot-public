@@ -179,7 +179,7 @@ function CCVisualEvidenceCheatSheet() {
         <section aria-labelledby="visual-categories-title">
           <Table
             heading="Verification Layers: Multi-Tier Inspection"
-            headingLevel="h3"
+            
             id="visual-categories-table"
             colorClass="lite-blue"
             headers={verificationLayersHeaders}
@@ -191,7 +191,7 @@ function CCVisualEvidenceCheatSheet() {
         <section aria-labelledby="visual-legend-title" className="mt-8">
           <Columns
             heading="Mandatory Highlighting Legend: Movement vs. Truth"
-            headingLevel="h3"
+            
             id="visual-legend-columns"
             colorClass="lite-blue"
             columns={highlightingColumns}
@@ -201,7 +201,7 @@ function CCVisualEvidenceCheatSheet() {
         <section aria-labelledby="naming-pattern-title" className="mt-8">
           <Table
             heading="Canonical Naming Architecture: The Functional Coordinate"
-            headingLevel="h3"
+            
             id="naming-pattern-table"
             colorClass="lite-blue-r"
             headers={namingReferenceHeaders}
@@ -213,7 +213,7 @@ function CCVisualEvidenceCheatSheet() {
         <CourseContent
           colorClass="lite-blue-r"
           heading="Final Readiness Audit Checklist"
-          headingLevel="h3"
+          
           id="visual-final-checklist"
         >
           <ul>

@@ -37,7 +37,7 @@ function SSAdv1CheatSheet() {
         <HeroTable
           heading="1️⃣ Capture Domains (Part 1 Scope)"
           id="ss-adv1-domains"
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           headers={["Forensic Scenario", "What to Capture (at a glance)"]}
           accessors={["scenario", "evidence"]}
           rows={[
@@ -78,7 +78,7 @@ function SSAdv1CheatSheet() {
         <HeroTable
           heading="2️⃣ Capture Patterns (Choose the Right Pattern)"
           id="ss-adv1-patterns"
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           headers={["Pattern", "Use When", "Operational Rules"]}
           accessors={["pattern", "useWhen", "rules"]}
           rows={[
@@ -124,7 +124,7 @@ function SSAdv1CheatSheet() {
         <HeroTable
           heading="3️⃣ Environmental Context & Traceability Signals"
           id="ss-adv1-signals"
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           headers={["Diagnostic Signal", "Operational Value", "Location"]}
           accessors={["signal", "value", "location"]}
           rows={[
@@ -178,7 +178,7 @@ function SSAdv1CheatSheet() {
         <HeroTable
           heading="4️⃣ Standardized Visual Markup Legend"
           id="ss-adv1-legend"
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           headers={["Visual Marking", "Semantic Meaning", "Operational Application"]}
           accessors={["marking", "meaning", "application"]}
           rows={[
@@ -223,7 +223,7 @@ function SSAdv1CheatSheet() {
 
         {/* 5. Canonical Filename Pattern */}
         <CourseContent
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           heading="5️⃣ Canonical File Naming Standard"
           headingLevel="h2"
           id="ss-adv1-naming"

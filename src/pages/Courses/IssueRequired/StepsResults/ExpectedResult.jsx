@@ -121,7 +121,7 @@ function ExpectedResult() {
       {/* Why Expected Results Matter */}
       <CourseContent
         heading="Why Expected Results Matter"
-        headingLevel="h3"
+        
         id="why-expected-results-matter"
         colorClass="lite-blue-r"
       >
@@ -178,7 +178,7 @@ function ExpectedResult() {
       <CourseContent
         colorClass="lite-blue"
         heading="Common Drawbacks in Documenting Expected Results"
-        headingLevel="h3"
+        
         id="drawbacks-expected-results"
       >
         <section aria-labelledby="drawbacks-expected-results">
@@ -375,7 +375,7 @@ function ExpectedResult() {
       <CourseContent
         colorClass="lite-blue-r"
         heading="Recommended Examples of Expected Results"
-        headingLevel="h3"
+        
         id="expected-results-examples"
       >
         <section>

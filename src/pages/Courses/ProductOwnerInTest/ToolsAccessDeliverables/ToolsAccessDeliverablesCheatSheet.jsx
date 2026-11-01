@@ -44,7 +44,7 @@ function ToolsAccessDeliverablesCheatSheet() {
                 <Heading
                     id="cheatsheet-heading"
                     heading="Tools, Access & Deliverables: Cheat Sheet"
-                    headingLevel="h3"
+                    
                 />
 
                 <Callout type="tip" id="cheatsheet-summary">
@@ -74,7 +74,7 @@ function ToolsAccessDeliverablesCheatSheet() {
                 <PrsnUttar
                     id="cheatsheet-review-qa"
                     heading="Tools Access Deliverables"
-                    headingLevel="h3"
+                    
                     qaPairs={reviewQaPairs}
                 />
             </article>

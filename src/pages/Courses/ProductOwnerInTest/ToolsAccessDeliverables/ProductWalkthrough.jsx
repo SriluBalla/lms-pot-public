@@ -68,7 +68,7 @@ function ProductWalkthrough() {
         id="walkthrough-foundations"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/access/Walkthrough.png"
-        imagePosition="right"
+        
         imageAlt="Prodcut Walkthrough | Techncial Walkthrough"
       >
         <p>
@@ -82,7 +82,7 @@ function ProductWalkthrough() {
       <CourseContent
         id="ai-codebase-comprehension"
         heading="Accelerating Orientation: Feeding Source Code to AI"
-        headingLevel="h3"
+        
       >
         <p>
           Before scheduling walkthrough sessions with product and tech leads, a practitioner can dramatically accelerate onboarding by feeding the application source code directly into an AI model. Modern language models excel at reading raw codebases, tracing directory structures, and summarizing what an unfamiliar application is built to accomplish.
@@ -95,7 +95,7 @@ function ProductWalkthrough() {
       <CourseContent
         id="po-walkthrough"
         heading="The Product Owner Walkthrough: Business Intent & Desired Features"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
       >
         <p>
@@ -109,7 +109,7 @@ function ProductWalkthrough() {
       <CourseContent
         id="tech-lead-walkthrough"
         heading="The Tech Lead Walkthrough: Code, APIs, and Database Architecture"
-        headingLevel="h3"
+        
       >
         <p>
           The Tech Lead walkthrough shifts the focus to the machinery beneath the surface. Code, API routes, database schemas, and background integrations are unrolled to show how data actually moves across system boundaries.
@@ -122,7 +122,7 @@ function ProductWalkthrough() {
       <CourseContent
         id="documentation-vs-team"
         heading="The Documentation Trap & Legacy Realities"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
       >
         <p>

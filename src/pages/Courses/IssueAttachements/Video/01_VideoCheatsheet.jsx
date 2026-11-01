@@ -225,7 +225,7 @@ function VideoCheatsheet() {
         <Table
           id="table-video-vs-gif"
           heading="Format Decision Matrix: MP4 Video vs. Animated GIF"
-          headingLevel="h3"
+          
           colorClass="purple"
           headers={["Technical Dimension", "Animated GIF", "MP4 Video (H.264)", "Operational Impact"]}
           accessors={["dimension", "gif", "mp4", "impact"]}
@@ -236,7 +236,7 @@ function VideoCheatsheet() {
         <Table
           id="table-video-specs"
           heading="Technical Specifications & Hardware Settings"
-          headingLevel="h3"
+          
           colorClass="green-r"
           headers={["Parameter", "Standard Specification", "Diagnostic Requirement"]}
           accessors={["parameter", "specification", "requirement"]}
@@ -302,7 +302,7 @@ function VideoCheatsheet() {
         <PrsnUttar
           id="prsn-video-cheatsheet"
           heading="Video & Motion Verification"
-          headingLevel="h3"
+          
           qaPairs={videoQaPairs}
         />
       </article>

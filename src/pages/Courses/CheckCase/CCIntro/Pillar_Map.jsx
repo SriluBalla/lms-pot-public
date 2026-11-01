@@ -186,7 +186,7 @@ function PillarMap() {
       <PrsnUttar
         id="the-map-prsn"
         heading="The Map"
-        headingLevel="h3"
+        
         qaPairs={prsnUttarPairs}
       />
     </>

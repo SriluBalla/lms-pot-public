@@ -96,7 +96,7 @@ function PrintProject() {
         <Heading
           id="heading-engagement-sizing"
           heading="Project Assessment &amp; Engagement Recommendation"
-          headingLevel="h3"
+          
         />
 
         {hasStarted && (
@@ -123,7 +123,7 @@ function PrintProject() {
           <CourseContent
             id="operational-mismatch-content"
             heading="Operational Mismatch: Independent Advisory Model Not Recommended"
-            headingLevel="h3"
+            
             colorClass="red-r"
           >
             <p>
@@ -144,7 +144,7 @@ function PrintProject() {
           <CourseContent
             id="anveshana-recommendation-content"
             heading="Product Foundational Audit — Anveṣaṇa"
-            headingLevel="h3"
+            
             colorClass="green-r"
           >
             <p><strong>Cadence: 4-Week Targeted Diagnostic Sprint</strong></p>
@@ -161,7 +161,7 @@ function PrintProject() {
           <CourseContent
             id="anupalana-recommendation-content"
             heading="Product Integrity Retainer — Anupālana"
-            headingLevel="h3"
+            
             colorClass="green-r"
           >
             <p><strong>Cadence: 3 to 6-Month Ongoing Advisory Retainer</strong></p>
@@ -178,7 +178,7 @@ function PrintProject() {
           <Heading
             id="heading-submitted-dimensions"
             heading="Evaluated System Dimensions"
-            headingLevel="h3"
+            
           />
 
           {Object.entries(answeredGroups).map(([sectionTitle, items]) => (

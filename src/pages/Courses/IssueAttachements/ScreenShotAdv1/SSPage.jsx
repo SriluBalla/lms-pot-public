@@ -168,10 +168,10 @@ function SSPage() {
         ariaLabel="Single Page Screenshot Overview"
         colorClass="lite-blue-r"
         imageSrc="images/lms/issue/screenshot/SS-Page.png"
-        imagePosition="right"
+        
         imageAlt="Single Page Screenshot showing complete window context"
         heading="Single Page Screenshot: Contextual Anchoring"
-        headingLevel="h3"
+        
       >
         <p>
           When an issue is specific to a single view, capturing the <strong>entire context</strong> is non-negotiable: the full-page view, the <strong>URL address bar</strong>, and the <strong>browser tab</strong>. These anchors establish undeniable proof of page identity, active routing parameters, and deployment environment tier (DEV, QA, STAGING, PROD).
@@ -200,7 +200,7 @@ function SSPage() {
       <Columns
         id="page-evidence-contrast"
         heading="Visual Evidence Paradigms: Superficial Crops vs. Anchored Forensics"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastPanels}
       />
@@ -209,7 +209,7 @@ function SSPage() {
       <Table
         id="table-page-forensics"
         heading="Page Capture Scopes & Forensic Targets"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={pageForensicsHeaders}
         accessors={pageForensicsAccessors}
@@ -223,7 +223,7 @@ function SSPage() {
         ariaLabel="Single-page screenshot examples with URL and tab anchors"
         colorClass="lite-blue"
         heading="Single Page Screenshots — Examples"
-        headingLevel="h3"
+        
         imagePosition="left"
         imageSrc="images/lms/issue/screenshot/SS-Page-Example.png"
         imageAlt="Single-page screenshot examples with URL/tab anchors visible"
@@ -266,8 +266,8 @@ function SSPage() {
         ariaLabel="Best practices for single page screenshots"
         colorClass="lite-blue-r"
         heading="Best Practices (Single Page)"
-        headingLevel="h3"
-        imagePosition="right"
+        
+        
       >
         <ul>
           <li>
@@ -332,8 +332,8 @@ function SSPage() {
         ariaLabel="Multi-page composite examples arranged in user-flow order"
         colorClass="lite-blue-r"
         heading="Multiple Pages Screenshots — Examples"
-        headingLevel="h3"
-        imagePosition="right"
+        
+        
         imageSrc="images/lms/issue/screenshot/SS-MultiPage.png"
         imageAlt="Multi-page composite examples arranged in user-flow order"
       >
@@ -379,7 +379,7 @@ function SSPage() {
         ariaLabel="Best practices for multiple pages screenshots"
         colorClass="lite-blue"
         heading="Best Practices (Multiple Pages)"
-        headingLevel="h3"
+        
         imagePosition="left"
       >
         <ul>
@@ -415,7 +415,7 @@ function SSPage() {
       <Table
         id="table-page-case-studies"
         heading="Forensic Summary: Single & Multi-Page Case Studies"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={caseStudyHeaders}
         accessors={caseStudyAccessors}
@@ -429,7 +429,7 @@ function SSPage() {
         ariaLabel="Quick capture checklist for single and multiple pages"
         colorClass="lite-blue"
         heading="Quick Capture Checklist"
-        headingLevel="h3"
+        
         imagePosition="left"
       >
         <ul>
@@ -465,7 +465,7 @@ function SSPage() {
       <PrsnUttar
         id="qa-ss-screenshots"
         heading="Single and Multiple Page Screenshotss"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

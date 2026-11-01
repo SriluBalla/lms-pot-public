@@ -175,7 +175,6 @@ function FilesDataCheatSheet() {
       <article className="pcs-content" id="cheat-files-data">
         <CourseContent
           heading="📑 Technical Evidence & Telemetry Cheat Sheet"
-          headingLevel="h1"
           id="technical-evidence-cheatsheet"
         >
           <p>
@@ -189,7 +188,7 @@ function FilesDataCheatSheet() {
         <HeroTable
           heading="📡 Network & Telemetry Artifacts (AttachFiles)"
           id="table-cheat-attach"
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           headers={attachMatrixHeaders}
           accessors={attachMatrixAccessors}
           rows={attachMatrixRows}
@@ -209,7 +208,7 @@ function FilesDataCheatSheet() {
         <HeroTable
           heading="🛢️ Persistence Layer Audits (DBSnapshots)"
           id="table-cheat-db"
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           headers={dbMatrixHeaders}
           accessors={dbMatrixAccessors}
           rows={dbMatrixRows}
@@ -229,7 +228,7 @@ function FilesDataCheatSheet() {
         <HeroTable
           heading="🧩 API Contracts & Payload Integrity (APIReqResp)"
           id="table-cheat-api"
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           headers={apiMatrixHeaders}
           accessors={apiMatrixAccessors}
           rows={apiMatrixRows}
@@ -249,7 +248,7 @@ function FilesDataCheatSheet() {
         <HeroTable
           heading="💥 Low-Level Process & Crash Dumps (CrashDumps)"
           id="table-cheat-crash"
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           headers={crashMatrixHeaders}
           accessors={crashMatrixAccessors}
           rows={crashMatrixRows}
@@ -269,7 +268,7 @@ function FilesDataCheatSheet() {
         <HeroTable
           heading="✅ Technical Evidence: Do’s & Don’ts"
           id="cheat-evidence-dodonts"
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           headers={["Operational Do", "Ineffective Don’t"]}
           accessors={["col1", "col2"]}
           rows={[

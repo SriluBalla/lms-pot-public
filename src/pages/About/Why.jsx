@@ -37,7 +37,7 @@ const Why = () => {
             id="rethink-role"
             dataTestId="rethink-role"
             imageSrc="images/why/qcBefore.png"
-            imagePosition="right"
+            
             colorClass="lite-blue-r"
             imageAlt="Quality Control in manufacturing and other sectors"
             heading="Rethinking the Testing Role in Software Development"
@@ -97,7 +97,7 @@ const Why = () => {
             id="standardization"
             dataTestId="standardization"
             imageSrc="images/why/tc_confusion.png"
-            imagePosition="right"
+            
             colorClass="lite-blue-r"
             imageAlt="It is hard to understand someone else's test cases or bug reports"
             heading="Lack of Standardization"
@@ -132,7 +132,7 @@ const Why = () => {
             id="final-step"
             dataTestId="final-step"
             imageSrc="images/why/finalStep.png"
-            imagePosition="right"
+            
             colorClass="lite-blue-r"
             imageAlt="QA is seen as bug catchers and a final step"
             heading="“Bug Finders” and “Final Step”"
@@ -165,7 +165,7 @@ const Why = () => {
             id="marginalized"
             dataTestId="marginalized"
             imageSrc="images/why/testBefore.png"
-            imagePosition="right"
+            
             colorClass="lite-blue-r"
             imageAlt="We are still expected to document test cases to something that is not yet built"
             heading="QA Role Is Marginalized"
@@ -199,7 +199,7 @@ const Why = () => {
             id="org-understanding"
             dataTestId="org-understanding"
             imageSrc="images/why/bomb.png"
-            imagePosition="right"
+            
             colorClass="lite-blue-r"
             imageAlt="No one listens to the Tester"
             heading="Lack of Organizational Understanding about Testing"
@@ -232,7 +232,7 @@ const Why = () => {
             id="new-role"
             dataTestId="new-role"
             imageSrc="images/why/HappyPots_Blue.png"
-            imagePosition="right"
+            
             colorClass="lite-blue-r"
             imageAlt="The answer is Product Owner in Test"
             heading="A new Testing Role  With a Singular Focus on the PRODUCT"

@@ -83,7 +83,6 @@ function NonFunctionalQuickPass() {
 
       <PrsnUttar
         heading="Non-Functional Validation"
-        headingLevel="h2"
         id="retest-nonfunctional-qacontent"
         qaPairs={[
           {

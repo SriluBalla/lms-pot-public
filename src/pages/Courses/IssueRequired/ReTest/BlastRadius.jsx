@@ -86,7 +86,6 @@ function BlastRadiusDependencies() {
 
       <PrsnUttar
         heading="Blast Radius & Dependencies"
-        headingLevel="h2"
         id="retest-blast-radius-qacontent"
         qaPairs={[
           {

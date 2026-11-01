@@ -255,7 +255,7 @@ function SearchCheatSheet() {
         >
           <Table
             heading="1️⃣ Gather Evidence Early"
-            headingLevel="h3"
+            
             id="cheat-gather-evidence"
             colorClass="lite-blue-r"
             headers={["Action", "Why It Matters"]}
@@ -271,7 +271,7 @@ function SearchCheatSheet() {
         >
           <Table
             heading="2️⃣ Retrace & Document Steps"
-            headingLevel="h3"
+            
             id="cheat-retrace-steps"
             colorClass="lite-blue"
             headers={["What to Capture", "Details"]}
@@ -287,7 +287,7 @@ function SearchCheatSheet() {
         >
           <Table
             heading="3️⃣ Reproduce the Issue"
-            headingLevel="h3"
+            
             id="cheat-reproduce"
             colorClass="lite-blue-r"
             headers={["Outcome", "Action"]}
@@ -303,7 +303,7 @@ function SearchCheatSheet() {
         >
           <Table
             heading="4️⃣ Reduce Human Error"
-            headingLevel="h3"
+            
             id="cheat-human-error"
             colorClass="lite-blue"
             headers={["Risk", "Prevention"]}
@@ -319,7 +319,7 @@ function SearchCheatSheet() {
         >
           <Table
             heading="5️⃣ Search Before Logging"
-            headingLevel="h3"
+            
             id="cheat-search"
             colorClass="lite-blue-r"
             headers={["Correct", "Incorrect"]}
@@ -335,7 +335,7 @@ function SearchCheatSheet() {
         >
           <Table
             heading="6️⃣ Audience Awareness"
-            headingLevel="h3"
+            
             id="cheat-audience"
             colorClass="lite-blue"
             headers={["Audience", "What They Need"]}
@@ -359,7 +359,7 @@ function SearchCheatSheet() {
 
         <PrsnUttar
           heading="Test Search Report"
-          headingLevel="h3"
+          
           id="qa-test-search-report"
           qaPairs={qaPairs}
         />

@@ -125,7 +125,7 @@ function TestFrameworksCheatSheet() {
         <Table
           id="framework-architectural-matrix"
           heading="Comparative Master Matrix: Fragile Scripting vs. POT Framework Architecture"
-          headingLevel="h3"
+          
           headers={masterMatrixHeaders}
           rows={masterMatrixRows}
         />
@@ -133,7 +133,7 @@ function TestFrameworksCheatSheet() {
         <Table
           id="framework-breakdown-scenarios"
           heading="Framework Realities: Green Checks vs. System Truth"
-          headingLevel="h3"
+          
           colorClass="lite-blue"
           headers={[
             "Scenario & Trap",

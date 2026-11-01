@@ -156,7 +156,7 @@ function SuggestedResult() {
       {/* Suggested Result Guidance */}
       <CourseContent
         heading="Suggested Result"
-        headingLevel="h3"
+        
         id="suggested-result-guidance"
         colorClass="lite-blue"
       >
@@ -217,7 +217,7 @@ function SuggestedResult() {
       <CourseContent
         colorClass="lite-blue-r"
         heading="Examples of Suggested Results"
-        headingLevel="h3"
+        
         id="suggested-results-examples"
       >
         <section aria-labelledby="suggested-results-examples">
@@ -284,7 +284,7 @@ function SuggestedResult() {
         imageSrc="images/lms/issue/elements/IssueQ.png"
         imageAlt="Card illustrating a clarifying question in place of an expected result"
         heading="Question"
-        headingLevel="h3"
+        
         id="question"
         colorClass="lite-blue"
         imagePosition="left"
@@ -339,7 +339,7 @@ function SuggestedResult() {
       <CourseContent
         colorClass="lite-blue-r"
         heading="Examples of Well-Written Questions"
-        headingLevel="h3"
+        
         id="question-examples"
       >
         <section aria-labelledby="question-examples">

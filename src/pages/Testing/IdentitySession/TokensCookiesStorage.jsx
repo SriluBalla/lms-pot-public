@@ -40,7 +40,7 @@ function TokensCookiesStorage() {
         colorClass="lite-blue-r"
         id="tokens-cookies-storage"
         imageSrc="images/why/redGreen.png"
-        imagePosition="right"
+        
         imageAlt="Inspecting session cookies, local storage, and auth token headers"
       >
         <p>

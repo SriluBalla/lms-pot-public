@@ -118,7 +118,7 @@ function CCDataCheatSheet() {
 
         {/* SECTION 3: CORE OPERATIONAL RULES */}
         <CourseContent
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           heading="📋 POT Data & Infrastructure Standards"
           headingLevel="h2"
           id="data-final-checklist"
@@ -150,7 +150,6 @@ function CCDataCheatSheet() {
         <PrsnUttar
           heading="PrsnUttar: Data Sheets, State & Infrastructure"
           id="qa-data-cheat-sheet"
-          headingLevel="h2"
           qaPairs={[
             {
               question: "Why should environment hostnames and passwords never appear inside Check Cases?",

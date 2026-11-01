@@ -83,7 +83,6 @@ function IssueAssignStage() {
 
       <CourseContent
         heading="👩‍💻 In Progress / In Development"
-        headingLevel="h1"
         id="issue-in-progress"
         imageSrc={`images/lms/issue/lifecycle/InDev.png`}
         imageAlt="In Progress stage where a developer is actively resolving an assigned issue"
@@ -180,7 +179,7 @@ function IssueAssignStage() {
 
       <CourseContent
         heading="✅ Fixed / Ready for Retest"
-        headingLevel="h1"
+        
         id="issue-fixed-ready"
         imageSrc={`images/lms/issue/lifecycle/IssueReady.png`}
         imageAlt="Code marked fixed and deployed to test environment for QA retest"

@@ -97,7 +97,7 @@ function DocumentOpportunities() {
         id="documenting-opportunities-context"
         colorClass="lite-blue-r"
         imageSrc={`images/lms/issue/elements/IssueParts.png`}
-        imagePosition="right"
+        
         imageAlt="Reframing software defects into architectural improvements and systemic refinements"
       >
         <p>
@@ -111,7 +111,7 @@ function DocumentOpportunities() {
       <Columns
         id="opportunities-comparison"
         heading="Mindset Shift: Defect Blame vs. Product Improvement"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastColumns}
       />
@@ -123,7 +123,7 @@ function DocumentOpportunities() {
       <Table
         id="issue-taxonomy-table"
         heading="System Opportunity Classification Matrix"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={issueTaxonomyHeaders}
         accessors={issueTaxonomyAccessors}
@@ -133,7 +133,7 @@ function DocumentOpportunities() {
       <PrsnUttar
         id="prsn-documenting-opportunities"
         heading="Inquiries: Documenting Opportunities"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

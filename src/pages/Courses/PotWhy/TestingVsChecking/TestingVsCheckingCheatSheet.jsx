@@ -29,7 +29,7 @@ function TestingVsCheckingCheatSheet() {
 
         <Table
           heading="Comparison Matrix: Checking (Deterministic Assertion) vs. Testing (Empirical Exploration)"
-          headingLevel="h3"
+          
           id="cheatsheet-checking-vs-testing"
           colorClass="blue"
           headers={[
@@ -74,7 +74,7 @@ function TestingVsCheckingCheatSheet() {
 
         <Table
           heading="The Reality Breakdown: Paper Check vs. Integrated Runtime Breakdown"
-          headingLevel="h3"
+          
           id="cheatsheet-four-reality-gaps"
           colorClass="red"
           headers={[
@@ -135,7 +135,7 @@ function TestingVsCheckingCheatSheet() {
 
         <PrsnUttar
           heading="Testing vs. Checking"
-          headingLevel="h3"
+          
           id="cheatsheet-prsn-testing-checking"
           qaPairs={[
             {

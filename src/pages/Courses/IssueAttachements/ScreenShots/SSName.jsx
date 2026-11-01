@@ -20,7 +20,7 @@ function SSName() {
         dataTestId="screenshot-file-names"
         ariaLabel="How to create descriptive evidence file names"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-NameGood.png"
         imageAlt="Annotated example showing how a descriptive filename maps to UI context"
       >
@@ -54,7 +54,7 @@ function SSName() {
         dataTestId="system-generated-names"
         ariaLabel="System generated screenshot file names"
         heading="System-Generated File Names"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
         imageSrc="images/lms/issue/screenshot/SS-Name.png"
@@ -107,9 +107,9 @@ function SSName() {
         dataTestId="file-names-guidance"
         ariaLabel="Evidence file naming guidance"
         heading="Best Practices for Naming Screenshots"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -160,7 +160,7 @@ function SSName() {
         dataTestId="descriptive-file-names"
         ariaLabel="How to create descriptive evidence file names"
         heading="Descriptive File Names: What to Include"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
       >
@@ -211,9 +211,9 @@ function SSName() {
         dataTestId="example-issue-names"
         ariaLabel="Examples mapping issue names to evidence file names"
         heading="Examples: Issue Name → Evidence File Name"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -257,7 +257,7 @@ function SSName() {
       <PrsnUttar
         id="screenshot-file-naming-qacontent"
         heading="File Names for Screenshots"
-        headingLevel="h3"
+        
         qaPairs={[
           {
             question: "Why are system-generated screenshot names problematic?",

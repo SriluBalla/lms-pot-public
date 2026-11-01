@@ -96,7 +96,7 @@ function OrderOfExecution() {
         colorClass="lite-blue-r"
         imageSrc="images/lms/checkcase/elements/OrderOfExecution.png"
         imageAlt="Order of Execution functional journey diagram"
-        imagePosition="right"
+        
       >
         <p>
           In the Product Owner in Test framework, the Order of Execution is not an administrative suggestion—it is a <strong>Core Element</strong>. It transforms an ad-hoc collection of isolated checks into a <strong>Functional Journey</strong>. Defining the execution sequence ensures software progresses through its lifecycle logically, where the verified outcome of one check establishes the <strong>Product Truth</strong> for the next.
@@ -109,7 +109,7 @@ function OrderOfExecution() {
       <CourseContent
         id="functional-narrative"
         heading="The Purpose: Creating a Functional Narrative"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
       >
         <p>
@@ -128,7 +128,7 @@ function OrderOfExecution() {
       <Table
         id="sorting-dos-avoids"
         heading="Sorting Strategy: Standards vs. Anti-Patterns"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={["The Goal (Standards)", "The Anti-Pattern (Avoid)"]}
         accessors={["dos", "avoids"]}
@@ -138,7 +138,7 @@ function OrderOfExecution() {
       <CourseContent
         id="sorting-mechanisms"
         heading="Sorting Mechanisms & Workarounds"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
       >
         <p>
@@ -149,7 +149,7 @@ function OrderOfExecution() {
       <Table
         id="sorting-workarounds-table"
         heading="Execution Sorting Workarounds"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={["Alternative", "Implementation Strategy"]}
         accessors={["alt", "how"]}
@@ -159,7 +159,7 @@ function OrderOfExecution() {
       <CourseContent
         id="sorting-exceptions"
         heading="The Exceptions: When the Sequence Breaks"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
       >
         <p>

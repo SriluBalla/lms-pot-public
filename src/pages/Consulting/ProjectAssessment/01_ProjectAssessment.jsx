@@ -30,7 +30,7 @@ const ProjectDetails = () => {
           <div className="main-body">
             <Heading
               colorClass=""
-              heading="📋 Project &amp; Product Assessment Questionaire"
+              heading="📋 Project & Product Assessment Questionaire"
             />
 
             <div className="course-content-toc">

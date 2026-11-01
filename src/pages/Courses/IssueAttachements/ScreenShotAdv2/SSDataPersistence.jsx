@@ -182,7 +182,7 @@ function SSDataPersistence() {
         ariaLabel="Data persistence visual verification overview"
         colorClass="lite-blue-r"
         imageSrc="images/lms/issue/screenshot/SS-DataPersistence.png"
-        imagePosition="right"
+        
         imageAlt="Before and after states of a form save showing missing persisted data"
       >
         <p>
@@ -218,7 +218,7 @@ function SSDataPersistence() {
       <Columns
         id="persistence-contrast"
         heading="Visual Evidence Paradigms: Superficial UI Captures vs. Full-Stack Persistence Telemetry"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastPanels}
       />
@@ -227,7 +227,7 @@ function SSDataPersistence() {
       <Table
         id="table-persistence-layers"
         heading="Architectural Layers & Persistence Verification Signals"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={layerHeaders}
         accessors={layerAccessors}
@@ -240,7 +240,7 @@ function SSDataPersistence() {
         dataTestId="ss-data-best"
         ariaLabel="Best practices for data persistence evidence"
         heading="Best Practices for Data Persistence Evidence"
-        headingLevel="h3" />
+         />
          <CourseContent
         id="ss-data-best"
         dataTestId="ss-data-best"
@@ -385,7 +385,7 @@ function SSDataPersistence() {
       <Table
         id="table-persistence-case-studies"
         heading="Forensic Summary: Persistence Case Studies"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         headers={caseStudyHeaders}
         accessors={caseStudyAccessors}
@@ -433,10 +433,10 @@ function SSDataPersistence() {
         dataTestId="ss-data-checklist"
         ariaLabel="Checklist for data persistence evidence"
         heading="Checklist for Data Persistence Evidence"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         imageSrc="images/lms/issue/screenshot/SS-Data-Check.png"
-        imagePosition="right"
+        
         imageAlt="Before and after states of a form save showing missing persisted data"
       >
         <section aria-labelledby="ss-data-checklist">
@@ -480,7 +480,7 @@ function SSDataPersistence() {
       <PrsnUttar
         id="qa-data"
         heading="Data Persistence"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

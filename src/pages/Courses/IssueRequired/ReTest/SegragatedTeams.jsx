@@ -236,7 +236,6 @@ function SegragatedTeams() {
 
       <PrsnUttar
         heading="Segregated Teams Retest"
-        headingLevel="h2"
         id="segregated-teams-qacontent"
         data-testid="segregated-qa"
         qaPairs={[

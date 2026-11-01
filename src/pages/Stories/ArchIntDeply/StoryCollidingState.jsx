@@ -16,7 +16,7 @@ function StoryCollidingState() {
 
       <CourseContent
         imageSrc="images/story/CollidingState.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="User trapped in infinite browser redirect between password reset and past-due warning"
       >
@@ -60,7 +60,7 @@ function StoryCollidingState() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -88,7 +88,7 @@ function StoryCollidingState() {
       <PrsnUttar
         id="prsn-colliding-state"
         heading=" The Middleware Deadlock"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Q: Why do modern web apps suffer from redirect loops so frequently?",

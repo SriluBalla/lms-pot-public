@@ -109,7 +109,7 @@ function TDDDelusion() {
       <CourseContent
         id="the-management-perception-gap"
         heading="The Dashboard Comfort Trap: The Metric Disconnect"
-        headingLevel="h3"
+        
       >
         <p>
           The core organizational tension of TDD lives in the perception gap between leadership and the engineering team:
@@ -125,7 +125,7 @@ function TDDDelusion() {
       <Table
         id="tdd-perception-matrix"
         heading="Management Perception vs. Scripted Assertion vs. Live System Breakdown"
-        headingLevel="h3"
+        
         headers={[
           "Architectural Layer",
           "Management Perception",
@@ -142,7 +142,7 @@ function TDDDelusion() {
       <CourseContent
         id="tdd-system-limits"
         heading="Why 100% TDD Coverage Cannot Replace Whole-Product Exploration"
-        headingLevel="h3"
+        
       >
         <p>
           When organizations rely on high TDD metrics to eliminate exploratory testing, they fall into the trap of assuming clean components equal a working system.

@@ -13,11 +13,11 @@ function ManufacturingHangover() {
       />
       <CourseContent
         heading="The Manufacturing Hangover: QA Imitates QC"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="manufacturing-hangover"
         imageSrc="images/lms/pot-why/softwareUnique/POT-QC.png"
-        imagePosition="right"
+        
         imageAlt="Factory caliper inspection versus exploring dynamic software reality"
       >
         <p>
@@ -39,7 +39,7 @@ function ManufacturingHangover() {
 
       <CourseContent
         heading="The Checklist Blindfold"
-        headingLevel="h3"
+        
         id="checklist-blindfold"
       >
         <p>

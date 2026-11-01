@@ -89,7 +89,7 @@ function ProductResponsibilitiesCheatSheet() {
       <article className="pcs-content" id="cheat-product-responsibilities">
         <Heading
           heading="Product Responsibilities: Cheat Sheet"
-          headingLevel="h3"
+          
           id="cheatsheet-heading"
         />
 
@@ -118,7 +118,7 @@ function ProductResponsibilitiesCheatSheet() {
         <PrsnUttar
           id="prsn-cheat-review"
           heading="Product Responsibilities"
-          headingLevel="h4"
+          
           qaPairs={cheatSheetQa}
         />
       </article>

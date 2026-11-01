@@ -15,7 +15,7 @@ function IndustrialRoots() {
         colorClass="lite-blue-r"
         id="taylorism-division-of-labor"
         imageSrc="images/lms/pot-why/manufacturing/Manufacturing.png"
-        imagePosition="right"
+        
         imageAlt="Frederick Taylor timing industrial workers on the factory floor"
       >
         <p>
@@ -31,7 +31,7 @@ function IndustrialRoots() {
 
       <CourseContent
         heading="Frederick Taylor’s Stopwatch"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="taylorism-stopwatch"
       >
@@ -48,7 +48,7 @@ function IndustrialRoots() {
 
       <CourseContent
         heading="Henry Ford’s Moving Line: Locking Labor to the Conveyor Belt"
-        headingLevel="h3"
+        
         id="ford-conveyor-belt"
       >
         <p>
@@ -64,7 +64,7 @@ function IndustrialRoots() {
 
       <CourseContent
         heading="Walter Shewhart’s Calipers: Statistical Process Control & End-of-Line Inspection"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="shewhart-quality-control"
       >
@@ -86,7 +86,7 @@ function IndustrialRoots() {
 
       <CourseContent
         heading="The 1960s Mainframe Punch Cards"
-        headingLevel="h3"
+        
         id="mainframe-crisis-import"
       >
         <p>

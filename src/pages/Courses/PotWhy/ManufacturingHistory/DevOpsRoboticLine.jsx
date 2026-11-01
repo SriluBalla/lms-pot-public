@@ -14,11 +14,11 @@ function DevOpsRoboticLine() {
 
       <CourseContent
         heading="Optical Sensors and Pneumatic Arms"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="industrial-robotics-origins"
         imageSrc="images/lms/pot-why/manufacturing/SDLC-DevOps.png"
-        imagePosition="right"
+        
         imageAlt="Automated robotic testing arms versus deep human system exploration"
       >
         <p>
@@ -39,7 +39,7 @@ function DevOpsRoboticLine() {
 
       <CourseContent
         heading="The Pipeline: Automated Test Runners, Headless Check Suites"
-        headingLevel="h3"
+        
         colorClass="head-color"
         id="cicd-pipeline-translation"
       >
@@ -65,7 +65,7 @@ function DevOpsRoboticLine() {
 
       <CourseContent
         heading="Automation Tax: Spending Half Week Fixing Selectors"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="script-maintenance-tax"
       >
@@ -90,7 +90,7 @@ function DevOpsRoboticLine() {
 
       <CourseContent
         heading="The Automation Delusion: Green Pipelines Ship Broken Products"
-        headingLevel="h3"
+        
         colorClass="head-color"
         id="automation-delusion"
       >

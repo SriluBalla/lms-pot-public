@@ -140,7 +140,7 @@ function OtherArtifacts() {
       {/* 4. Production Scenarios */}
       <IssueExample
         heading="Production Scenario: Asynchronous Payment Processor Conflict"
-        headingLevel="h3"
+        
         labels={{ evidence: "Auxiliary Artifact:", why: "Investigation Insight:" }}
         symptom={<>Checkout interface renders green confirmation: <em>&ldquo;Payment processed successfully.&rdquo;</em></>}
         evidence={<>Merchant gateway email dispatch and transaction webhook confirm card decline (<code>ERR_CARD_DECLINED_INSUFFICIENT_FUNDS</code>).</>}
@@ -155,7 +155,7 @@ function OtherArtifacts() {
 
       <IssueExample
         heading="Production Scenario: Application Thread Stall via Host Resource Saturation"
-        headingLevel="h3"
+        
         labels={{ evidence: "Auxiliary Artifact:", why: "Investigation Insight:" }}
         symptom={<>Batch ledger PDF report compilation freezes indefinitely at 95% completion.</>}
         evidence={<>Container monitoring dashboard captures worker pod CPU utilization pinned at 100% with memory allocation hitting container hard limits.</>}

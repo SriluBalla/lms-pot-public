@@ -20,10 +20,10 @@ function Localization() {
         imageSrc="images/lms/issue/screenshot/L-Scenarios.png"
         imageAlt="Common localization and internationalization visual issues"
         heading="Visual Verification Across Global Locales"
-        headingLevel="h3"
+        
         id="l10n-i18n"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <p>
           Multilingual systems must execute reliably across disparate{" "}
@@ -60,7 +60,7 @@ function Localization() {
         id="l10n-why"
         colorClass="lite-blue"
         heading="Operational Value of Locale-Specific Visual Evidence"
-        headingLevel="h3"
+        
         imagePosition="left"
       >
         <ul>
@@ -93,10 +93,10 @@ function Localization() {
         imageSrc="images/lms/issue/screenshot/L-KeyScenarios.png"
         imageAlt="Key localization and internationalization failure points"
         heading="Primary Failure Modes in Globalized Interfaces"
-        headingLevel="h3"
+        
         id="l10n-watch-for"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -130,7 +130,7 @@ function Localization() {
       {/* 5. Best Practices & Traceability Standards */}
       <CourseContent
         heading="Best Practices for Capturing Localization Evidence"
-        headingLevel="h3"
+        
         id="l10n-best-practices"
         colorClass="lite-blue"
         imagePosition="left"
@@ -179,10 +179,10 @@ function Localization() {
         imageSrc="images/lms/issue/screenshot/L-Examples.png"
         imageAlt="Empirical examples of localization defects"
         heading="Empirical Examples and Remediation Paths"
-        headingLevel="h3"
+        
         id="l10n-examples"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -244,7 +244,7 @@ function Localization() {
       {/* 7. Anti-Patterns & Risk Controls */}
       <CourseContent
         heading="Visual Anti-Patterns in Localization Evidence"
-        headingLevel="h3"
+        
         id="l10n-drawbacks"
         colorClass="lite-blue"
         imagePosition="left"
@@ -290,7 +290,7 @@ function Localization() {
       {/* 8. Structural Comparison Matrix */}
       <HeroTable
         heading="Localization Visual Standards vs. Common Anti-Patterns"
-        headingLevel="h3"
+        
         id="table-l10n-matrix"
         colorClass="lite-blue"
         headers={["Anti-Pattern ❌", "Professional Standard ✅", "Operational Impact"]}
@@ -329,10 +329,10 @@ function Localization() {
         imageSrc="images/lms/issue/screenshot/SS-Local.png"
         imageAlt="Checklist verification for localized interface captures"
         heading="Localization Evidence Verification Checklist"
-        headingLevel="h3"
+        
         id="l10n-checklist"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -372,7 +372,7 @@ function Localization() {
       <PrsnUttar
         id="l10n-qacontent"
         heading="Localization and Internationalization Visual Evidence"
-        headingLevel="h3"
+        
         qaPairs={[
           {
             question:

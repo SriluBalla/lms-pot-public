@@ -95,7 +95,7 @@ function ShiftLeft() {
         id="automation-illusion-intro"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot-why/testFramework/ShiftLeft.png"
-        imagePosition="right"
+        
         imageAlt="The Testing Pyramid costs to refactor"
       >
         <p>
@@ -114,7 +114,7 @@ function ShiftLeft() {
       <CourseContent
         id="shift-left-rigidity"
         heading="The Rigidity Paradox: Why Shift-Left Freezes Design"
-        headingLevel="h3"
+        
       >
         <p>
           Agile development claims that requirements evolve as working software is explored. Yet the Shift-Left paradigm relies on the opposite: <em>it assumes requirements are crystal clear from the start.</em>
@@ -130,7 +130,7 @@ function ShiftLeft() {
       <Table
         id="checking-tax-matrix"
         heading="The True Cost of Code Evolution vs. Shift-Left Test Overhead"
-        headingLevel="h3"
+        
         headers={[
           "Change Scenario",
           "Source Code Modification",
@@ -148,7 +148,7 @@ function ShiftLeft() {
       <CourseContent
         id="shift-left-reality-gap"
         heading="Checking Knowns and Missing Product Reality"
-        headingLevel="h3"
+        
       >
         <p>
           When an engineer writes a unit check for a calculation helper or component boundary, they define the input, control the environment, and assert the output. That verifies an algorithm in a vacuum, but it is not testing the software.

@@ -94,10 +94,10 @@ function CCVisualSummary() {
       <CourseContent
         imageSrc="images/lms/checkcase/visual/CC-Summary.png"
         imageAlt="Readiness audit checklist for Check Case visual evidence"
-        imagePosition="right"
+        
         colorClass="lite-blue-r"
         heading="The Functional Readiness Audit"
-        headingLevel="h3"
+        
         id="summary-intro"
       >
         <p>
@@ -127,7 +127,7 @@ function CCVisualSummary() {
       <Table
         colorClass="lite-blue"
         heading="Check Case Readiness: The Final Audit Matrix"
-        headingLevel="h3"
+        
         id="readiness-checklist-table"
         headers={checklistHeaders}
         accessors={checklistAccessors}
@@ -136,7 +136,7 @@ function CCVisualSummary() {
 
       <CourseContent
         heading="Maintaining Architectural Currency"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="summary-closing"
       >

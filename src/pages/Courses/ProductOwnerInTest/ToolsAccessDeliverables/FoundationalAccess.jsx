@@ -108,7 +108,7 @@ function FoundationalAccess() {
         id="foundational-access-content"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/access/Access.png"
-        imagePosition="right"
+        
         imageAlt="POT needs to secure access to SourceCode, DB, API, etc."
       >
         <p>
@@ -128,7 +128,7 @@ function FoundationalAccess() {
       <Columns
         id="foundational-access-columns"
         heading="Operational Contrast: Restricted QA vs. Enabled POT"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastColumns}
       />
@@ -140,7 +140,7 @@ function FoundationalAccess() {
       <Table
         id="foundational-access-table"
         heading="The Full-Stack Enablement Matrix"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={accessTableHeaders}
         accessors={accessTableAccessors}

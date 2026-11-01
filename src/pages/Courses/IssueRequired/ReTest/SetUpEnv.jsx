@@ -56,7 +56,6 @@ function SetUpEnv() {
 
 <PrsnUttar
   heading="Environment Verification"
-  headingLevel="h2"
   id="environment-verification-qacontent"
   qaPairs={[
     {

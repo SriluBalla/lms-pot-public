@@ -101,7 +101,7 @@ function RecommendDelegate() {
         id="recommending-delegating-context"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/product-responsibilities/Recommend.png"
-        imagePosition="right"
+        
         imageAlt="POT guiding the testing pyramid across unit, integration, and specialized security disciplines"
       >
         <p>
@@ -115,7 +115,7 @@ function RecommendDelegate() {
       <Columns
         id="delegating-comparison"
         heading="Operational Posture: Administrative Management vs. Technical Enablement"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastColumns}
       />
@@ -127,7 +127,7 @@ function RecommendDelegate() {
       <Table
         id="delegation-matrix-table"
         heading="Architectural Delegation & Recommendation Matrix"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={delegationMatrixHeaders}
         accessors={delegationMatrixAccessors}
@@ -137,7 +137,7 @@ function RecommendDelegate() {
       <PrsnUttar
         id="prsn-recommending-delegating"
         heading="Inquiries: Recommending and Delegating"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

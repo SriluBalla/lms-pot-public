@@ -128,7 +128,7 @@ function QAandSDETCheatSheet() {
         <Table
           id="qa-sdet-comparison-matrix"
           heading="Master Matrix: Traditional QA vs. Modern SDET"
-          headingLevel="h3"
+          
           headers={masterMatrixHeaders}
           rows={masterMatrixRows}
         />
@@ -136,7 +136,7 @@ function QAandSDETCheatSheet() {
         <Table
           id="staffing-and-role-failure-modes"
           heading="Role Archetypes & Failure Modes in Action"
-          headingLevel="h3"
+          
           colorClass="lite-blue"
           headers={[
             "Staffing / Role Model",

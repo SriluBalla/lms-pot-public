@@ -3,7 +3,7 @@ import React, { memo } from "react";
 
 function IssueExample({
   heading,
-  headingLevel = "h4",
+  headingLevel = "h3",
   status,
   assignedTo,
   symptom,

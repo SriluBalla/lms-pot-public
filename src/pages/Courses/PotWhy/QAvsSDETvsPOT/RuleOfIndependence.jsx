@@ -15,7 +15,7 @@ function RuleOfIndependence() {
 
       <CourseContent
         heading="Why Structural Independence Is Mandatory"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="why-independence-mandatory"
       >
@@ -42,7 +42,7 @@ function RuleOfIndependence() {
 
       <CourseContent
         heading="Scaling the Model Across Enterprise Systems"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="enterprise-scaling"
       >
@@ -67,7 +67,7 @@ function RuleOfIndependence() {
 
       <CourseContent
         heading="Scaling Architecture, Not People Management"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="scaling-architecture"
       >
@@ -82,7 +82,7 @@ function RuleOfIndependence() {
       <PrsnUttar
         id="prsn-rule-of-independence"
         heading="The Rule of Independence"
-        headingLevel="h3"
+        
         qaPairs={[
           {
             question: "If a company has six Scrum teams building one product, do they need six POTs?",

@@ -97,7 +97,7 @@ function StandardizingReleases() {
         id="standardizing-releases-intro"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/org-responsiblities/Releases.png"
-        imagePosition="right"
+        
         imageAlt="Predictable release pipeline detailing code freeze, staging rehearsal, and production sign-off"
       >
         <p>
@@ -111,7 +111,7 @@ function StandardizingReleases() {
       <Columns
         id="release-governance-comparison"
         heading="Release Management Disciplines"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastColumns}
       />
@@ -123,7 +123,7 @@ function StandardizingReleases() {
       <Table
         id="release-lifecycle-matrix"
         heading="Standardized Release Lifecycle Protocols"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={releaseProtocolHeaders}
         accessors={releaseProtocolAccessors}
@@ -133,7 +133,7 @@ function StandardizingReleases() {
       <PrsnUttar
         id="prsn-releases"
         heading="Inquiries: Standardizing Releases"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

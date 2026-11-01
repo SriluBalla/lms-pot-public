@@ -144,7 +144,7 @@ function SSWorkflows() {
         dataTestId="ss-workflow-collage"
         ariaLabel="Workflow collage introduction"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-Ap-Ap.png"
         imageAlt="Workflow collage showing multiple application screens arranged with arrows"
       >
@@ -169,7 +169,7 @@ function SSWorkflows() {
       <Columns
         id="workflow-collage-comparison"
         heading="Visual Evidence Paradigms: Disconnected Attachments vs. Forensic Collages"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastColumns}
       />
@@ -181,7 +181,7 @@ function SSWorkflows() {
         ariaLabel="Strategic value of workflow collages"
         colorClass="lite-blue"
         heading="Operational Value of Multi-System Evidence"
-        headingLevel="h3"
+        
         imagePosition="left"
       >
         <ul>
@@ -207,8 +207,8 @@ function SSWorkflows() {
         ariaLabel="Best practices for workflow collages"
         colorClass="lite-blue-r"
         heading="Best Practices for Constructing Workflow Collages"
-        headingLevel="h3"
-        imagePosition="right"
+        
+        
         imageSrc="images/lms/issue/screenshot/Wfl-Best.png"
         imageAlt="Workflow collage best practices with annotations and sequence examples"
       >
@@ -254,7 +254,7 @@ function SSWorkflows() {
       <Table
         id="ss-workflow-examples-table"
         heading="Empirical Case Studies: Multi-System Root-Cause Isolations"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         headers={caseStudyHeaders}
         accessors={caseStudyAccessors}
@@ -268,8 +268,8 @@ function SSWorkflows() {
         ariaLabel="Drawbacks and risks for workflow collages"
         colorClass="lite-blue-r"
         heading="Common Pitfalls and Anti-Patterns"
-        headingLevel="h3"
-        imagePosition="right"
+        
+        
         imageSrc="images/lms/issue/screenshot/Wfl-Bad.png"
         imageAlt="Annotated collage drawbacks and clutter anti-patterns"
       >
@@ -309,7 +309,7 @@ function SSWorkflows() {
         ariaLabel="Checklist before attaching workflow collages"
         colorClass="lite-blue"
         heading="Pre-Flight Verification Checklist"
-        headingLevel="h3"
+        
         imagePosition="left"
       >
         <ul>
@@ -347,7 +347,7 @@ function SSWorkflows() {
       <PrsnUttar
         id="qa-workflow"
         heading="Workflow Collage"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

@@ -16,11 +16,11 @@ function DivisionOfLabor() {
 
       <CourseContent
         heading="The Blender Model Failure"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="blender-model-failure"
         imageSrc="images/pot/lms/qa-sdet/blender-model.png"
-        imagePosition="right"
+        
         imageAlt="Traditional QA blender model trapping testers inside isolated sprint tickets"
       >
         <p>
@@ -37,7 +37,7 @@ function DivisionOfLabor() {
       <Columns
         id="triad-breakdown"
         heading="The Three Roles at a Glance"
-        headingLevel="h3"
+        
         notes="No role replaces another. Each role solves a completely different operational problem and answers to different metrics."
         columns={[
           {
@@ -84,7 +84,7 @@ function DivisionOfLabor() {
 
       <CourseContent
         heading="Quality Assurance: The Requirement Bubble"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="qa-deep-dive"
       >
@@ -98,7 +98,7 @@ function DivisionOfLabor() {
 
       <CourseContent
         heading="SDET: The Automation Platform Harness"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="sdet-deep-dive"
       >
@@ -121,7 +121,7 @@ function DivisionOfLabor() {
 
       <CourseContent
         heading="Product Owner in Test: Custodian of Product Integrity"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="pot-deep-dive"
         imageSrc="images/pot/lms/qa-sdet/pot-custodian.png"
@@ -155,7 +155,7 @@ function DivisionOfLabor() {
       <PrsnUttar
         id="prsn-division-of-labor"
         heading="Division of Labor"
-        headingLevel="h3"
+        
         qaPairs={[
           {
             question: "Why can't an SDET design the Check Cases while writing the automation code?",

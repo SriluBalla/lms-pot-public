@@ -78,7 +78,7 @@ function RequirementIllusion() {
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot-why/checking/4-RealityGaps.png"
         imageAlt="Requirement compliance masking deep software reality failures"
-        imagePosition="right"
+        
       >
         <p>
           A feature can satisfy every single bullet point in a Jira card, turn every automated assertion green, and still fail completely in the hands of a user.
@@ -100,7 +100,7 @@ function RequirementIllusion() {
       <CourseContent
         id="the-four-reality-gaps"
         heading="The Four Reality Gaps Beyond the Requirement"
-        headingLevel="h3"
+        
       >
         <p>
           Requirements capture intent on paper, but software operates in a dynamic runtime environment. Features encounter four primary operational gaps that specifications rarely anticipate:
@@ -124,7 +124,7 @@ function RequirementIllusion() {
       <Table
         id="forensic-breakdown-table"
         heading="Forensic Reality: Requirement Met vs. Live System Reality"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={[
           "Quality Dimension",
@@ -144,7 +144,7 @@ function RequirementIllusion() {
         id="auditing-software-reality"
         heading="Testing Software as Software, Not as Paperwork"
         colorClass="lite-blue"
-        headingLevel="h3"
+        
       >
         <p>
           When teams treat the ticket as the sole definition of quality, developers optimize only for the ticket's text, and testers check off those same lines. Both succeed at the micro-level, but the integrated product disintegrates at the macro-level.

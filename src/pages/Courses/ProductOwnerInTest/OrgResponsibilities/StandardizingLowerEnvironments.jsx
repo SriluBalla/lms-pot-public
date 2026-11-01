@@ -97,7 +97,7 @@ function StandardizingLowerEnvironments() {
         id="standardizing-envs-intro"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/org-responsiblities/LowerEnvs.png"
-        imagePosition="right"
+        
         imageAlt="Hierarchical diagram of software promotion: Dev to QA to Staging to Production"
       >
         <p>
@@ -111,7 +111,7 @@ function StandardizingLowerEnvironments() {
       <Columns
         id="environment-standards-comparison"
         heading="Environment Governance Breakdown"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastColumns}
       />
@@ -123,7 +123,7 @@ function StandardizingLowerEnvironments() {
       <Table
         id="environment-topology-matrix"
         heading="Standardized Organization Environment Tiers"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={environmentHeaders}
         accessors={environmentAccessors}
@@ -133,7 +133,7 @@ function StandardizingLowerEnvironments() {
       <PrsnUttar
         id="prsn-lower-environments"
         heading="Inquiries: Standardizing Lower Environments"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

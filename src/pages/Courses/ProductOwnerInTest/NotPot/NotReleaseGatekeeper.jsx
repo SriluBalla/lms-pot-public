@@ -115,7 +115,7 @@ function NotReleaseGatekeeper() {
         id="gatekeeping-narrative"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/not-pot/NotGatekeeper.png"
-        imagePosition="right"
+        
         imageAlt="POT is an Advisory demonstration role, not a gatekeeper"
       >
         <p>
@@ -139,7 +139,7 @@ function NotReleaseGatekeeper() {
       <CourseContent
         id="advisory-mechanics"
         heading="The Advisory Reality: Unveiling Truth vs. Rubber-Stamping Risk"
-        headingLevel="h3"
+        
         colorClass="blue"
       >
         <p>
@@ -165,7 +165,7 @@ function NotReleaseGatekeeper() {
       <Columns
         id="gatekeeper-columns"
         heading="Role Posture: Tollbooth Gatekeeping vs. Empirical Advisory"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={gatekeeperColumns}
       />
@@ -173,7 +173,7 @@ function NotReleaseGatekeeper() {
       <Table
         id="release-authority-table"
         heading="Release Governance Comparison"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={decisionTableHeaders}
         accessors={decisionTableAccessors}

@@ -13,11 +13,11 @@ function SettledThreshold() {
       />
       <CourseContent
         heading="Exploring Product Reality"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="settled-threshold"
         imageSrc="images/lms/pot-why/softwareUnique/WeighBaby.png"
-        imagePosition="right"
+        
         imageAlt="Software can be tested only after it is built, containerized, and deployed to a lower environment"
       >
         <p>
@@ -33,7 +33,7 @@ function SettledThreshold() {
 
       <CourseContent
         heading="Requirements as Hypotheses, Not Blueprints"
-        headingLevel="h3"
+        
         id="requirements-as-hypotheses"
       >
         <p>
@@ -49,7 +49,7 @@ function SettledThreshold() {
 
       <CourseContent
         heading="The 360° Living View"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="three-sixty-living-view"
       >

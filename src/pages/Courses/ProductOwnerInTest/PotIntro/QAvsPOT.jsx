@@ -116,7 +116,7 @@ function QAvsPOT() {
         id="qa-vs-pot-narrative"
         colorClass="lite-blue-r"
         imageSrc="images/why/HappyPots_Blue.png"
-        imagePosition="right"
+        
         imageAlt="Traditional QA ticket verification contrasted with whole-product custody"
       >
         <p>
@@ -136,7 +136,7 @@ function QAvsPOT() {
       <Columns
         id="ticket-trap-columns"
         heading="The Ticket Keyhole vs. Whole-Product Custody"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={ticketTrapColumns}
       />
@@ -144,7 +144,7 @@ function QAvsPOT() {
       <Table
         id="qa-vs-pot-table"
         heading="Traditional QA vs. Product Owner in Test"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={comparisonTableHeaders}
         accessors={comparisonTableAccessors}
@@ -154,7 +154,7 @@ function QAvsPOT() {
       <CourseContent
         id="unveiling-truth-narrative"
         heading="The Advisory Model"
-        headingLevel="h3"
+        
         colorClass="blue"
       >
         <p>

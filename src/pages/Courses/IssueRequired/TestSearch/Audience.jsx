@@ -143,9 +143,9 @@ function Audience() {
         colorClass="lite-blue-r"
         id="audience-for-issue-ticket"
         heading="Write for Everyone Who Might Read It"
-        headingLevel="h3"
+        
         data-testid="course-content--audience-for-issue-ticket"
-        imagePosition="right"
+        
       >
         <section
           aria-labelledby="audience-for-issue-ticket"
@@ -209,7 +209,7 @@ function Audience() {
       {/* Role & Requirements Table */}
       <Table
         heading="Who Uses an Issue Ticket & What They Need"
-        headingLevel="h3"
+        
         id="issue-ticket-roles"
         colorClass="lite-blue"
         headers={["Role", "Focus / What They Need"]}
@@ -222,7 +222,7 @@ function Audience() {
       <CourseContent
         colorClass="blue"
         heading="🔑 Conclusion"
-        headingLevel="h3"
+        
         id="audience-conclusion"
         data-testid="course-content--audience-conclusion"
       >

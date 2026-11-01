@@ -47,10 +47,10 @@ function CCData() {
 
             <CourseContent
                 id="data-criteria"
-                colorClass="course-color"
+                colorClass="lite-blue-r"
                 imageSrc="images/lms/checkcase/data/Data-Criteria.png"
                 imageAlt="Data Criteria Architecture"
-                imagePosition="right"
+                
             >
                 <p>
                     Data in a Check Case is <strong>never hard-coded</strong>. Dropping a static string—like a specific username, a magic order number, or a fixed database ID—directly into a step is an easy shortcut that turns into instant maintenance debt tomorrow. The moment staging resets, an automated pipeline rotates passwords, or an account locks, that test breaks. Not because the feature broke, but because the test was shackled to a dead record.
@@ -74,7 +74,7 @@ function CCData() {
             <Columns
                 id="data-philosophy-columns"
                 heading="Hard-Coded Values vs. Criteria-Driven Locators"
-                headingLevel="h3"
+                
                 colorClass="lite-blue"
                 columns={contrastColumns}
             />
@@ -160,7 +160,7 @@ function CCData() {
             {/* SECTION 3: HANDLING RESTRICTED ACCESS */}
             <CourseContent
                 heading="Managing Restricted Systems (CRM & Salesforce)"
-                headingLevel="h3"
+                
                 id="restricted-systems"
             >
                 <p>
@@ -221,8 +221,8 @@ function CCData() {
             <Table
                 heading="Data Provision Strategies"
                 id="data-strategies"
-                headingLevel="h3"
-                colorClass="course-color"
+                
+                colorClass="lite-blue-r"
                 headers={["Method", "Standard Procedure", "Example"]}
                 accessors={["method", "procedure", "example"]}
                 rows={[

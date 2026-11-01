@@ -15,7 +15,7 @@ function WaterfallConstruction() {
         colorClass="lite-blue-r"
         id="civil-engineering-origin"
         imageSrc="images/lms/pot-why/manufacturing/SDLC-Waterfall.png"
-        imagePosition="right"
+        
         imageAlt="Waterfall model downstream bottleneck and late defect discovery"
       >
         <strong>Poured Concrete Cannot Be Changed</strong>
@@ -35,7 +35,7 @@ function WaterfallConstruction() {
 
       <CourseContent
         heading="Winston Royces 1970"
-        headingLevel="h3"
+        
         id="royce-paper-misconception"
       >
         <strong>Winston Royce’s 1970 Warning: The Paper Everyone Quoted but Nobody Read.</strong>
@@ -58,7 +58,7 @@ function WaterfallConstruction() {
 
       <CourseContent
         heading="The Downstream: Quarantining Quality to the Finish Line"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="downstream-phase-gate"
       >
@@ -78,7 +78,7 @@ function WaterfallConstruction() {
 
       <CourseContent
         heading="The Late-Discovery: Cost 100x at the End of the Line"
-        headingLevel="h3"
+        
         id="late-discovery-catastrophe"
       >
         <p>

@@ -91,7 +91,7 @@ function RoleBoundaries() {
         id="role-boundaries-narrative"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/not-pot/NotDecisionMaker.png"
-        imagePosition="right"
+        
         imageAlt="Clear role demarcation between POT and surrounding engineering disciplines"
       >
         <p>
@@ -105,14 +105,14 @@ function RoleBoundaries() {
       <Columns
         id="seven-boundaries-columns"
         heading="The 7 Role Demarcations"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={boundaryColumns}
       />
 
       <CourseContent
         heading="The Dual-Track Release Demonstration"
-        headingLevel="h3"
+        
         colorClass="blue"
         id="dual-track-demo"
       >
@@ -132,7 +132,7 @@ function RoleBoundaries() {
       <Table
         id="advisory-vs-gatekeeper-table"
         heading="Traditional Gatekeeper vs. POT Advisory Model"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         headers={advisoryTableHeaders}
         accessors={advisoryTableAccessors}

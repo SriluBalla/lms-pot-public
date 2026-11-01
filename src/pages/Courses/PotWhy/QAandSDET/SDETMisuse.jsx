@@ -96,7 +96,7 @@ function SDETMisuse() {
       <Table
         id="sdet-evolution-table"
         heading="Systems Engineering vs. Agile Automation Misuse"
-        headingLevel="h3"
+        
         headers={["Engineering Dimension", "Original Microsoft Systems Mandate", "Modern Agile Team Misuse"]}
         rows={misuseBreakdownRows}
       />
@@ -108,7 +108,7 @@ function SDETMisuse() {
       <CourseContent
         id="the-automation-trap-deep-dive"
         heading="Automating the Test Case Instead of Protecting the Product"
-        headingLevel="h3"
+        
       >
         <p>
           The core failure of modern SDET utilization is the target of automation. When an SDET is embedded in a delivery squad, management hands them a pile of manual test cases or ticket Acceptance Criteria and demands: <em>&quot;Automate this entire regression suite.&quot;</em>

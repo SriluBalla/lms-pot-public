@@ -104,7 +104,7 @@ function NotDecisionMaker() {
         id="decision-maker-narrative"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/not-pot/NotDecisionMaker.png"
-        imagePosition="right"
+        
         imageAlt="The POT provides objective system facts; Product Owner drives business decisions; Tech lead owne code quality"
       >
         <p>
@@ -133,7 +133,7 @@ function NotDecisionMaker() {
       <Columns
         id="decision-boundary-columns"
         heading="Separation of Concerns"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={comparisonColumns}
       />
@@ -141,7 +141,7 @@ function NotDecisionMaker() {
       <Table
         id="decision-matrix-table"
         heading="Lifecycle Alignment"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={decisionTableHeaders}
         accessors={decisionTableAccessors}

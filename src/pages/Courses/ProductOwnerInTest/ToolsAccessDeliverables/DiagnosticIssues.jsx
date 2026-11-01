@@ -50,7 +50,7 @@ function DiagnosticIssues() {
         id="reframing-defects"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/access/IssueImprove.png"
-        imagePosition="right"
+        
         imageAlt="Bugs are always opportunities for improvement"
         
       >
@@ -65,7 +65,7 @@ function DiagnosticIssues() {
       <CourseContent
         id="prioritizing-telemetry"
         heading="Telemetry Over Complaints"
-        headingLevel="h3"
+        
       >
         <p>
           Issues are framed as opportunities to improve. By evaluating findings collaboratively with engineering and product leadership, the team decides which items require immediate resolution and which inform broader architectural hardening, turning discovered friction into a stronger product.

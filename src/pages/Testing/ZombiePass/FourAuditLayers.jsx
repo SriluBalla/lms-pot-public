@@ -56,7 +56,7 @@ function FourAuditLayers() {
         colorClass="lite-blue-r"
         id="four-audit-layers"
         imageSrc="images/why/chimera.png"
-        imagePosition="right"
+        
         imageAlt="The 4 Layers of Audit: UI, Network, Database, and Code"
       >
         <p>

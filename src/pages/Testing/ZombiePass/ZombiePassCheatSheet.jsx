@@ -97,7 +97,7 @@ function ZombiePassCheatSheet() {
 
         <PrsnUttar
           heading="Quick Reference: The Zombie Pass"
-          headingLevel="h2"
+          
           id="cheatsheet-zombie-qacontent"
           qaPairs={[
             {

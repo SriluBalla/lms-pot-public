@@ -93,7 +93,7 @@ function NotAcceptanceChecker() {
         id="ac-narrative"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/not-pot/NotACChecker.png"
-        imagePosition="right"
+        
         imageAlt="Acceptance criteria validation serves as a baseline, not the finish line"
       >
         <p>
@@ -118,7 +118,7 @@ function NotAcceptanceChecker() {
       <Columns
         id="ac-exploration-columns"
         heading="Baseline vs. Exploration"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={acContrast}
       />
@@ -126,7 +126,7 @@ function NotAcceptanceChecker() {
       <Table
         id="ac-vs-pot-table"
         heading="Scope Comparison"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={acTableHeaders}
         accessors={acTableAccessors}

@@ -27,8 +27,8 @@ const NetworkSeam = () => {
         <div className="lesson-top-heading" style={{ width: "100%", margin: "1.5rem auto" }}>
           <Heading
             align="center"
-            heading="📶 The Network & API Seam"
-            headingLevel="h1"
+            heading="📶 The Network & API Limits"
+            
           />
         </div>
 

@@ -123,7 +123,7 @@ function QAPrereqData() {
                 id="traditional-prereq-intro"
                 colorClass="lite-blue-r"
                 imageSrc="images/lms/checkcase/data/Prereq-DeadEnd.png"
-                imagePosition="right"
+                
                 imageAlt="Traditional test prerequisites acting as an operational dead end"
             >
 
@@ -153,7 +153,7 @@ function QAPrereqData() {
             <Table
                 id="traditional-prereq-matrix"
                 heading="Top Real-World Prerequisite Traps"
-                headingLevel="h3"
+                
                 headers={[
                     "Feature Domain",
                     "Passive Prerequisite",
@@ -174,7 +174,7 @@ function QAPrereqData() {
             <Table
                 id="hardcoding-breakdown-matrix"
                 heading="Hard-Coded Anti-Patterns vs. System Breakdowns"
-                headingLevel="h3"
+                
                 headers={[
                     "Data Dimension",
                     "Hard-Coded in Test Step",
@@ -191,7 +191,7 @@ function QAPrereqData() {
                 id="cost-of-assumptions-summary"
                 heading="⏱️ The Cost of Assumptions"
                 colorClass="red"
-                headingLevel="h3"
+                
             >
                 <p>
                     When traditional QA relies on passive prerequisites and hard-coded values, the organization pays a compounding tax:

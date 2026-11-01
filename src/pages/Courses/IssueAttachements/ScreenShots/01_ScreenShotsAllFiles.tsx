@@ -10,18 +10,16 @@ const wrap = (
   );
 };
 
-// const SSBasics = lazy(() => import("./SSBasics"));
 const ScreenshotIntro = lazy(() => import("./SSIntro"));
 const SSName = lazy(() => import("./SSName"));
 const SSHighlight = lazy(() => import("./SSHighlight"));
 const SSDrawbacks = lazy(() => import("./SSDrawbacks"));
 const SSTime = lazy(() => import("./SSTime"));
-const ScreenshotsCheatSheet = lazy(() => import("./SSCheatSheet"));
+const ScreenshotsCheatSheet = lazy(() => import("./01_SSCheatSheet"));
 
 
 export const ScreenShotsAllFiles = [
 
-  // wrap(SSBasics),
   wrap(ScreenshotIntro),
   wrap(SSName),
   wrap(SSHighlight),
@@ -29,10 +27,3 @@ export const ScreenShotsAllFiles = [
   wrap(SSDrawbacks),
   wrap(ScreenshotsCheatSheet),
 ];
-
-
-// Intro - Intro, Why, When, Examples
-// Issue Name - System Name vs Custom Name, Why, How
-// Highlighting - Intro, Red Box, Red Arrow, Blue Box, Blue Arrow, 
-// // Green Box, Green Arrow, How not to Highlight, Best Practices
-// 

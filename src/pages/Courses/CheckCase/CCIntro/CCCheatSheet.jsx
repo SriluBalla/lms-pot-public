@@ -175,7 +175,7 @@ function CCCheatSheet() {
         {/* 3. Writing Standards Table */}
         <Table
           heading="Writing Standards: The Technical Manual"
-          headingLevel="h3"
+          
           id="cc-writing-standards"
           colorClass="lite-blue-r"
           headers={["Standard", "Operational Rule", "Example"]}
@@ -186,7 +186,7 @@ function CCCheatSheet() {
         {/* 4. The Product Map & Pathing Hierarchy Table */}
         <Table
           heading="The Product Map & Rapid Triage Hierarchy"
-          headingLevel="h3"
+          
           id="cc-map-hierarchy"
           colorClass="lite-blue"
           headers={["Dimension", "Operational Structure", "Systemic Value"]}
@@ -227,7 +227,7 @@ function CCCheatSheet() {
         {/* 6. Lifecycle Management Table */}
         <Table
           heading="Check Case Life Cycle & Gardening"
-          headingLevel="h3"
+          
           id="cc-lifecycle-management"
           colorClass="lite-blue-r"
           headers={["Stage", "Operational Action", "Debt Prevented"]}
@@ -271,7 +271,7 @@ function CCCheatSheet() {
         <PrsnUttar
           id="cc-cheatsheet-prsn"
           heading="Check Case Reference"
-          headingLevel="h3"
+          
           qaPairs={prsnUttarPairs}
         />
       </article>

@@ -139,7 +139,7 @@ function ExportedData() {
       {/* 4. Production Scenarios */}
       <IssueExample
         heading="Production Scenario: Report Aggregation Divergence"
-        headingLevel="h3"
+        
         labels={{ evidence: "Export Evidence (CSV):", why: "Root-Cause Insight:" }}
         symptom={<>Dashboard KPI card displays <em>&ldquo;Total Billed: $10,000.00&rdquo;</em>.</>}
         evidence={<>Applying a <code>=SUM(E2:E101)</code> formula across the exported CSV yields <em>$9,850.00</em>.</>}
@@ -154,7 +154,7 @@ function ExportedData() {
 
       <IssueExample
         heading="Production Scenario: Data Truncation on Export"
-        headingLevel="h3"
+        
         labels={{ evidence: "Export Evidence (XLSX):", why: "Root-Cause Insight:" }}
         symptom={<>Administrative panel lists 25 active users within an enterprise account.</>}
         evidence={<>Exported roster XLSX contains only 20 rows, dropping the last 5 records.</>}
@@ -216,7 +216,7 @@ function ExportedData() {
       {/* 8. Communication Issue Example */}
       <IssueExample
         heading="Production Scenario: Architectural Context from Chat"
-        headingLevel="h3"
+        
         labels={{ evidence: "Chat Excerpt Reference:", why: "Documentation Standard:" }}
         symptom={<>Applying promotional coupon code <em>SPRING20</em> fails at checkout with a generic validation error.</>}
         evidence={<>Pricing service engineer confirmed in Slack: <em>&ldquo;The coupon service rejects category-level discount overrides on bundle entities.&rdquo;</em></>}

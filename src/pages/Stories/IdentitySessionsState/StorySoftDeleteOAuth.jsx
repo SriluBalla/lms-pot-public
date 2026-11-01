@@ -16,7 +16,7 @@ function StorySoftDeleteOAuthZombie() {
 
       <CourseContent
         imageSrc="images/story/OAuthCallback.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="OAuth callback workflow re-authenticating a soft-deleted account into an unrecoverable corrupted state"
       >
@@ -62,7 +62,7 @@ function StorySoftDeleteOAuthZombie() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -90,7 +90,7 @@ function StorySoftDeleteOAuthZombie() {
       <PrsnUttar
         id="prsn-soft-delete-oauth-zombie"
         heading="The OAuth Resurrection Trap"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Why do automated suites fail to catch authentication re-entry on soft-deleted accounts?",

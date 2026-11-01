@@ -42,7 +42,7 @@ function QuestProject() {
       <Heading
         id="heading-product-footprint"
         heading="Product Technical Details"
-        headingLevel="h3"
+        
       />
 
       {/* <CourseContent

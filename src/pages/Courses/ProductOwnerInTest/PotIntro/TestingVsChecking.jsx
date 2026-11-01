@@ -69,7 +69,7 @@ function TestingVsChecking() {
         id="testing-vs-checking-narrative"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot-why/checking/POT-Improve.png"
-        imagePosition="right"
+        
         imageAlt="Comparison between pass/fail checking and deep exploratory testing"
       >
         <p>
@@ -86,7 +86,7 @@ function TestingVsChecking() {
       <Table
         id="testing-vs-checking-table"
         heading="Checking vs. Testing 360°"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={comparisonHeaders}
         accessors={comparisonAccessors}

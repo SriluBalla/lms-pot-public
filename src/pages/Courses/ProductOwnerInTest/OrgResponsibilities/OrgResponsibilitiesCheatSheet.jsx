@@ -89,7 +89,7 @@ function OrgaResponsibilitiesCheatSheet() {
       <article className="pcs-content" id="cheat-organizational-responsibilities">
         <Heading
           heading="Organizational Responsibilities: Executive Reference Sheet"
-          headingLevel="h3"
+          
           id="cheatsheet-heading"
         />
 
@@ -118,7 +118,6 @@ function OrgaResponsibilitiesCheatSheet() {
         <PrsnUttar
           id="prsn-cheat-review"
           heading="Capstone Inquiry Review"
-          headingLevel="h4"
           qaPairs={cheatSheetQa}
         />
       </article>

@@ -40,7 +40,7 @@ function BrowserFrontDoor() {
         colorClass="lite-blue-r"
         id="browser-front-door"
         imageSrc="images/why/redGreen.png"
-        imagePosition="right"
+        
         imageAlt="Looking past the browser window into backend system reality"
       >
         <p>

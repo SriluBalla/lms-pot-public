@@ -91,7 +91,7 @@ function DemoTheProduct() {
         id="demonstrating-product-context"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/product-responsibilities/Demo-Product.png"
-        imagePosition="right"
+        
         imageAlt="Product Owner in Test conducting a dual-screen full-stack live product demonstration"
       >
         <p>
@@ -105,7 +105,7 @@ function DemoTheProduct() {
       <Columns
         id="demonstrating-product-comparison"
         heading="Demo Reality: Scripted Theater vs. Operational Truth"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastColumns}
       />
@@ -117,7 +117,7 @@ function DemoTheProduct() {
       <Table
         id="demo-tracks-table"
         heading="Dual-Track Demonstration Framework"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={demoTrackHeaders}
         accessors={demoTrackAccessors}
@@ -127,7 +127,7 @@ function DemoTheProduct() {
       <PrsnUttar
         id="prsn-demonstrating-product"
         heading="Inquiries: Demonstrating the Product"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

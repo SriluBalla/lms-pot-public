@@ -140,7 +140,7 @@ function ConfigEnvFiles() {
       {/* 4. Production Scenarios */}
       <IssueExample
         heading="Production Scenario: Outdated Gateway URL in Production"
-        headingLevel="h3"
+        
         labels={{ evidence: "Config Evidence:", why: "Investigation Insight:" }}
         symptom={<>Document upload functions as expected in Staging, but returns HTTP 404 in Production.</>}
         evidence={
@@ -160,7 +160,7 @@ function ConfigEnvFiles() {
 
       <IssueExample
         heading="Production Scenario: Missing Feature Flag in QA Tier"
-        headingLevel="h3"
+        
         labels={{ evidence: "Config Evidence:", why: "Investigation Insight:" }}
         symptom={<>Administrative Audit Log panel is accessible in Staging but completely missing from navigation in QA.</>}
         evidence={

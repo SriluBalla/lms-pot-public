@@ -3,6 +3,7 @@ import Heading from "@components/Course/Heading";
 import Layout from "@components/Layout/Layout";
 import HeroTable from "@/components/Course/Table";
 import "@styles/main.css";
+import CourseContent from "@/components/Course/CourseContent";
 
 const QAtoPOT = () => {
   return (
@@ -20,20 +21,22 @@ const QAtoPOT = () => {
       <div className="body__outline">
         <div className="main-body">
           <Heading
-            heading="Quality Assurance vs. Product Owner in Test: What’s the Real Difference?"
-            description={
-              <>
-                Traditional QA came straight out of manufacturing factories checking widgets at the end of an assembly line. 
-                Software does not work like that. The <strong>Product Owner in Test (POT)</strong> drops the factory checklist 
-                and uses <strong>Testing 360°</strong> to explore the running application across the interface, network payloads, 
-                and database tables. Here is how the two approaches compare side by side.
-              </>
-            }
+            heading="Quality Assurance vs. Product Owner in Test"
           />
+          <CourseContent
+            colorClass="lite-blue-r" >
+            <>
+              Traditional QA came straight out of manufacturing factories checking widgets at the end of an assembly line.
+              Software does not work like that. The <strong>Product Owner in Test (POT)</strong> drops the factory checklist
+              and uses <strong>Testing 360°</strong> to explore the running application across the interface, network payloads,
+              and database tables. Here is how the two approaches compare side by side.
+            </>
+
+          </CourseContent>
 
           <HeroTable
             heading="At a Glance: How the Roles Diverge"
-            colorClass="lite-blue"
+
             headers={[
               "Area",
               "Traditional Quality Assurance (QA)",
@@ -97,15 +100,15 @@ const QAtoPOT = () => {
           {/* 1. Purpose & Positioning */}
           <HeroColumn
             heading="Where the Role Sits in the Organization"
-            colorClass="lite-blue"
+            colorClass="lite-blue-r"
             columns={[
               {
                 title: "Traditional QA",
                 colorClass: "red-c",
                 content: (
                   <p>
-                    QA usually sits directly inside a two-week sprint squad. Work starts and ends with Jira tickets. 
-                    The day is spent waiting for a developer to toss a build over the fence, verifying acceptance criteria, 
+                    QA usually sits directly inside a two-week sprint squad. Work starts and ends with Jira tickets.
+                    The day is spent waiting for a developer to toss a build over the fence, verifying acceptance criteria,
                     and logging bugs against the ticket. It is almost entirely reactive.
                   </p>
                 ),
@@ -115,8 +118,8 @@ const QAtoPOT = () => {
                 colorClass: "green-c",
                 content: (
                   <p>
-                    A POT does not report to sprint velocity quotas. Instead of babysitting individual tickets, 
-                    the POT stays focused on the whole product lifecycle. The goal is not to clear a sprint backlog it is 
+                    A POT does not report to sprint velocity quotas. Instead of babysitting individual tickets,
+                    the POT stays focused on the whole product lifecycle. The goal is not to clear a sprint backlog it is
                     to explore, test, and document how the entire product holds together across the UI, API, and DB.
                   </p>
                 ),
@@ -161,15 +164,15 @@ const QAtoPOT = () => {
           {/* 3. Ownership and Independence */}
           <HeroColumn
             heading="Independence and Delivery Pressure"
-            colorClass="lite-blue"
+            colorClass="lite-blue-r"
             columns={[
               {
                 title: "Traditional QA",
                 colorClass: "red-c",
                 content: (
                   <p>
-                    When testers are embedded inside a dev squad, they are judged by whether the sprint finishes on time. 
-                    If a release date is tight, the pressure is on QA to rubber-stamp the ticket. They have little say over 
+                    When testers are embedded inside a dev squad, they are judged by whether the sprint finishes on time.
+                    If a release date is tight, the pressure is on QA to rubber-stamp the ticket. They have little say over
                     architecture or realistic release standards.
                   </p>
                 ),
@@ -179,8 +182,8 @@ const QAtoPOT = () => {
                 colorClass: "green-c",
                 content: (
                   <p>
-                    A POT operates parallel to the engineering squad. Exactly <strong>one POT per product</strong>. 
-                    Without the pressure of sprint velocity burndown charts, evaluations stay objective, unhurried, 
+                    A POT operates parallel to the engineering squad. Exactly <strong>one POT per product</strong>.
+                    Without the pressure of sprint velocity burndown charts, evaluations stay objective, unhurried,
                     and anchored entirely in running software truth.
                   </p>
                 ),
@@ -198,7 +201,7 @@ const QAtoPOT = () => {
                 colorClass: "red-c",
                 content: (
                   <p>
-                    Checking is mechanical and surface-bound. It asks: <em>"Does this button click? Does this field accept 10 digits?"</em> 
+                    Checking is mechanical and surface-bound. It asks: <em>"Does this button click? Does this field accept 10 digits?"</em>
                     It is a binary pass-or-fail exercise against an existing ticket spec. Automation only checks; it never explores.
                   </p>
                 ),
@@ -218,7 +221,7 @@ const QAtoPOT = () => {
           {/* 5. Documentation That People Actually Read */}
           <HeroColumn
             heading="Documentation: Bloated Scripts vs. Living Blueprints"
-            colorClass="lite-blue"
+            colorClass="lite-blue-r"
             notes="If a test case takes ten minutes to decipher, it is already technical debt."
             columns={[
               {
@@ -226,7 +229,7 @@ const QAtoPOT = () => {
                 colorClass: "red-c",
                 content: (
                   <p>
-                    Traditional test cases often mix test data, narrative setup steps, and basic UI clicks into a wall of text. 
+                    Traditional test cases often mix test data, narrative setup steps, and basic UI clicks into a wall of text.
                     The moment a button moves or the sprint finishes, the test case rots and nobody reads it again.
                   </p>
                 ),
@@ -287,7 +290,7 @@ const QAtoPOT = () => {
           {/* 7. Release Involvement: The Gatekeeper Trap */}
           <HeroColumn
             heading="Handling Releases: Gatekeepers vs. Advisors"
-            colorClass="lite-blue"
+            colorClass="lite-blue-r"
             notes="A POT advises with objective data; product and engineering leadership decide when to ship."
             columns={[
               {
@@ -295,8 +298,8 @@ const QAtoPOT = () => {
                 colorClass: "red-c",
                 content: (
                   <p>
-                    QA is routinely put in the role of release gatekeeper. If the release goes well, nobody notices; 
-                    if a bug escapes into production, QA is the convenient scapegoat. Holding sign-off authority creates 
+                    QA is routinely put in the role of release gatekeeper. If the release goes well, nobody notices;
+                    if a bug escapes into production, QA is the convenient scapegoat. Holding sign-off authority creates
                     an adversarial bottleneck.
                   </p>
                 ),
@@ -358,7 +361,7 @@ const QAtoPOT = () => {
           {/* 9. Vocabulary Shift */}
           <HeroColumn
             heading="A Change in Vocabulary"
-            colorClass="lite-blue"
+            colorClass="lite-blue-r"
             notes="Words shape how teams behave. The POT framework swaps defensive jargon for practical reality."
             columns={[
               {

@@ -40,7 +40,7 @@ function InspectingRealPayloads() {
         colorClass="lite-blue-r"
         id="inspecting-real-payloads"
         imageSrc="images/why/automation.png"
-        imagePosition="right"
+        
         imageAlt="Inspecting raw API network requests and bypassing UI validation"
       >
         <p>

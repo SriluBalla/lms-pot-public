@@ -51,9 +51,9 @@ function ACExpectedResult() {
       <CourseContent
         id="expected-results-overview"
         colorClass="lite-blue-r"
-        imageSrc={`${BASE}images/lms/checkcase/steps/ExpectedResults.png`}
+        imageSrc="images/lms/checkcase/steps/ExpectedResults.png"
         imageAlt="Advantages of documenting expected results in check cases"
-        imagePosition="right"
+        
       >
         <p>
           Documenting the <strong>Expected Result</strong> is the central operational mandate of the Check Case architecture. While an issue report documents an expected result merely to highlight an isolated defect, a Check Case uses it to establish the definitive <strong>Product Truth</strong>. It provides an empirical standard that allows developers, release managers, and automation engineers to understand how the system is designed to behave under explicit conditions.
@@ -71,7 +71,7 @@ function ACExpectedResult() {
       <CourseContent
         id="why-expected-results-matter"
         heading="Benefits of Defining Product Truth"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
       >
         <p>
@@ -108,9 +108,9 @@ function ACExpectedResult() {
       <CourseContent
         id="drawbacks-expected-results"
         heading="Common Pitfalls in Documenting Expectations"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <p>
           Subjective or passive language undermines verification. If an outcome cannot be observed and evaluated by an independent third party, it cannot function as product truth:
@@ -170,7 +170,7 @@ function ACExpectedResult() {
       <CourseContent
         id="expected-results-examples"
         heading="Recommended Examples of Observable Truth"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
       >
         <p>

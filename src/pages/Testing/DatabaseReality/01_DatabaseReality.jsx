@@ -29,7 +29,7 @@ const DatabaseReality = () => {
           <Heading
             align="center"
             heading="💾 Database Reality & Data Persistence"
-            headingLevel="h1"
+            
           />
         </div>
 

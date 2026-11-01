@@ -95,7 +95,7 @@ function TestTheProduct() {
         id="testing-product-context"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/product-responsibilities/TestProduct.png"
-        imagePosition="right"
+        
         imageAlt="Product Owner in Test exploring the full stack across UI, API, and Database layers"
       >
         <p>
@@ -109,7 +109,7 @@ function TestTheProduct() {
       <Columns
         id="testing-product-comparison"
         heading="Operational Contrast: Ticket Checking vs. Product Exploration"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastColumns}
       />
@@ -121,7 +121,7 @@ function TestTheProduct() {
       <Table
         id="lifecycle-testing-table"
         heading="Exploratory Strategy Across Product Lifecycle Stages"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={lifecycleStrategyHeaders}
         accessors={lifecycleStrategyAccessors}
@@ -131,7 +131,7 @@ function TestTheProduct() {
       <PrsnUttar
         id="prsn-testing-product"
         heading="Inquiries: Whole-Product Exploration"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

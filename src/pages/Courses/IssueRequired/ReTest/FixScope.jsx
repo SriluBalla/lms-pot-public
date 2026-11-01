@@ -85,7 +85,6 @@ function FixScope() {
 
       <PrsnUttar
         heading="Confirm Fix Scope"
-        headingLevel="h2"
         id="confirm-fix-scope-qacontent"
         qaPairs={[
           {

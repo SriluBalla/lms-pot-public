@@ -41,7 +41,7 @@ export default function HeroColumn({
   heading,
   headingLevel = "h3",
   columns = [],
-  colorClass = "course-color",
+  colorClass = "lite-blue",
   className = "",
   dataTestId,
   ariaLabel,

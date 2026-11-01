@@ -98,7 +98,6 @@ function SignatureMindset() {
 
       <PrsnUttar
         heading="Ownership Mindset"
-        headingLevel="h2"
         id="ownership-mindset"
         qaPairs={[
           {

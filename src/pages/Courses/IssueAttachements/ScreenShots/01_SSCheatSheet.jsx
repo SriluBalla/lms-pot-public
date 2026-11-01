@@ -29,7 +29,7 @@ function ScreenshotsCheatSheet() {
           dataTestId="ss-cheat-intro"
           ariaLabel="Screenshots cheat sheet introduction"
           colorClass="lite-blue-r"
-          imagePosition="right"
+          
         >
           <p>
             This reference consolidates the architectural and operational rules
@@ -57,7 +57,7 @@ function ScreenshotsCheatSheet() {
         {/* 1. When Screenshots Deliver Maximum Diagnostic Value */}
         <HeroTable
           heading="1. Diagnostic Scenarios and Capture Targets"
-          headingLevel="h3"
+          
           id="table-ss-when"
           dataTestId="table-ss-when"
           colorClass="lite-blue"
@@ -112,7 +112,7 @@ function ScreenshotsCheatSheet() {
         {/* 2. Selecting the Proper Scope */}
         <HeroTable
           heading="2. Framing and Scope Boundaries"
-          headingLevel="h3"
+          
           id="table-ss-scope"
           dataTestId="table-ss-scope"
           colorClass="lite-blue-r"
@@ -153,7 +153,7 @@ function ScreenshotsCheatSheet() {
         {/* 3. Visual Annotation Standards */}
         <HeroTable
           heading="3. Visual Markup Standards"
-          headingLevel="h3"
+          
           id="table-ss-markup"
           dataTestId="table-ss-markup"
           colorClass="lite-blue"
@@ -204,7 +204,7 @@ function ScreenshotsCheatSheet() {
           dataTestId="annotation-legend-guidance"
           ariaLabel="Annotation legend rules"
           colorClass="lite-blue-r"
-          imagePosition="right"
+          
         >
           <Callout type="note">
             Pair colored bounding boxes with concise text tags and distinct
@@ -220,7 +220,7 @@ function ScreenshotsCheatSheet() {
           dataTestId="ss-naming-standards"
           ariaLabel="File naming standards for screenshots"
           heading="4. Canonical Asset Naming Standards"
-          headingLevel="h3"
+          
           colorClass="lite-blue"
           imagePosition="left"
         >
@@ -272,7 +272,7 @@ function ScreenshotsCheatSheet() {
         {/* 5. Time & Timing Verification */}
         <HeroTable
           heading="5. Temporal Telemetry Matrix"
-          headingLevel="h3"
+          
           id="table-time-telemetry"
           dataTestId="table-time-telemetry"
           colorClass="lite-blue-r"
@@ -312,7 +312,7 @@ function ScreenshotsCheatSheet() {
           dataTestId="ss-final-checklist"
           ariaLabel="Pre-flight verification checklist for screenshots"
           heading="6. Pre-Flight Verification Checklist"
-          headingLevel="h3"
+          
           colorClass="lite-blue"
           imagePosition="left"
         >
@@ -364,7 +364,7 @@ function ScreenshotsCheatSheet() {
           dataTestId="qa-screenshots"
           ariaLabel="Questions and answers on screenshot evidence standards"
           heading="Screenshots Cheat Sheet: Visual Evidence Standards"
-          headingLevel="h3"
+          
           qaPairs={[
             {
               question:

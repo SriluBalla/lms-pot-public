@@ -56,7 +56,7 @@ function TechnicalKnowHow() {
         id="codebase-literacy"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/qualification/TechnicalLiteracy.png"
-        imagePosition="right"
+        
         imageAlt="Inspecting pull request diffs, database connections, and CI/CD pipelines"
       >
         <p>
@@ -81,7 +81,7 @@ function TechnicalKnowHow() {
       <CourseContent
         id="pipelines-and-deployments"
         heading="CI/CD Pipelines & Deployment Mechanics"
-        headingLevel="h3"
+        
       >
         <p>
           Testing begins only when the build artifact has settled. Understanding the
@@ -108,7 +108,7 @@ function TechnicalKnowHow() {
       <CourseContent
         id="api-network-layer"
         heading="API Contracts & Networking calls"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
       >
         <p>
@@ -135,7 +135,7 @@ function TechnicalKnowHow() {
       <CourseContent
         id="database-persistence"
         heading="Database Connections & State Persistence"
-        headingLevel="h3"
+        
       >
         <p>
           User interfaces are ephemeral; data persistence is permanent. Direct access to
@@ -165,7 +165,7 @@ function TechnicalKnowHow() {
       <CourseContent
         id="cross-product-integrations"
         heading="Multi-Product & Third-Party Integrations"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
       >
         <p>

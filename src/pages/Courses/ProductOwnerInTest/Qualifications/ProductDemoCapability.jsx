@@ -50,7 +50,7 @@ function ProductDemoCapability() {
         id="ownership-and-truth"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/qualification/DemoCapability.png"
-        imagePosition="right"
+        
         imageAlt="Product Owner in Test demonstrating running software across technical layers"
       >
         <p>
@@ -77,7 +77,7 @@ function ProductDemoCapability() {
       <CourseContent
         id="demonstrating-ins-and-outs"
         heading="Demonstrate How the Product Works"
-        headingLevel="h3"
+        
       >
         <p>
           A POT must possess the capability to demonstrate running software
@@ -111,7 +111,7 @@ function ProductDemoCapability() {
       <CourseContent
         id="documenting-how-it-works"
         heading="Documenting How It Works: Living Check Cases"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
       >
         <p>
@@ -143,7 +143,7 @@ function ProductDemoCapability() {
       <CourseContent
         id="documenting-how-it-could-work"
         heading="3. Documenting How It Could Work: Structural Improvement"
-        headingLevel="h3"
+        
       >
         <p>
           Defects and edge-case gaps are not treated as accusations or clerical
@@ -172,7 +172,7 @@ function ProductDemoCapability() {
       <CourseContent
         id="data-processing-and-staging"
         heading="Data Processing Mastery & Regression Setup"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
       >
         <p>

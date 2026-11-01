@@ -16,7 +16,7 @@ function TesterVsACChecker() {
 
       <CourseContent
         heading="Beyond the Requirement Document"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="beyond-requirement-doc"
       >
@@ -34,7 +34,7 @@ function TesterVsACChecker() {
       <Table
         id="tester-vs-checker-matrix"
         heading="Operational Mindset: Tester vs. Acceptance Criteria Checker"
-        headingLevel="h3"
+        
         headers={[
           "Dimension",
           "Acceptance Criteria Checker",
@@ -81,7 +81,7 @@ function TesterVsACChecker() {
 
       <CourseContent
         heading="The Anatomy of Surface vs. Depth"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="surface-vs-depth"
       >
@@ -111,7 +111,7 @@ function TesterVsACChecker() {
       <PrsnUttar
         id="prsn-tester-vs-checker"
         heading="Tester vs. Checker"
-        headingLevel="h3"
+        
         qaPairs={[
           {
             question: "If the product meets all acceptance criteria, isn't that good enough for a release?",

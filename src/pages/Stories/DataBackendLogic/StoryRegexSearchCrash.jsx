@@ -16,7 +16,7 @@ function StoryRegexSearchCrash() {
 
       <CourseContent
         imageSrc="images/story/RegexCrash.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Server CPU graph spiking to 100 percent due to regular expression backtracking"
       >
@@ -59,7 +59,7 @@ function StoryRegexSearchCrash() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -87,7 +87,7 @@ function StoryRegexSearchCrash() {
       <PrsnUttar
         id="prsn-regex-search"
         heading="The Input Complexity Trap"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "What is Regular Expression Denial of Service (ReDoS)?",

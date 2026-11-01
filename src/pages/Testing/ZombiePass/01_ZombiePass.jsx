@@ -27,7 +27,7 @@ const ZombiePass = () => {
           <Heading
             align="center"
             heading="🧟 The 360° Philosophy & The Zombie Pass"
-            headingLevel="h1"
+            
           />
         </div>
 

@@ -16,7 +16,7 @@ function StorySoftKeyboard() {
 
       <CourseContent
         imageSrc="images/story/MobileKeyboard.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Mobile smartphone software keyboard pushing payment button off-screen"
       >
@@ -63,7 +63,7 @@ function StorySoftKeyboard() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -91,7 +91,7 @@ function StorySoftKeyboard() {
       <PrsnUttar
         id="prsn-soft-keyboard-trap"
         heading="The Mobile Viewport Trap"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Why don't responsive desktop browser emulators catch mobile keyboard bugs?",

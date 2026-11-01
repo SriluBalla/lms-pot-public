@@ -162,7 +162,7 @@ function SSMultiApp() {
         dataTestId="course-content--multi-app-issues"
         ariaLabel="Multiple application screenshots overview"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-Ap-Ap.png"
         imageAlt="Collage of multiple applications showing end-to-end issue flow"
       >
@@ -199,7 +199,7 @@ function SSMultiApp() {
       <Columns
         id="multi-app-contrast"
         heading="Visual Evidence Paradigms: Isolated UI Captures vs. Multi-Application Forensics"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastPanels}
       />
@@ -208,7 +208,7 @@ function SSMultiApp() {
       <Table
         id="table-multi-app-seams"
         heading="Architectural Seams & Diagnostic Telemetry"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={architecturalSeamHeaders}
         accessors={architecturalSeamAccessors}
@@ -222,7 +222,7 @@ function SSMultiApp() {
         ariaLabel="Recommended practices for multi-application screenshots"
         colorClass="lite-blue"
         heading="Recommended Practices for Multi-Application Screenshots"
-        headingLevel="h3"
+        
         imagePosition="left"
       >
         <ul>
@@ -284,7 +284,7 @@ function SSMultiApp() {
         dataTestId="course-content--multi-app-pitfalls"
         ariaLabel="Common pitfalls in multi-application evidence"
         heading="Operational Pitfalls to Avoid"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
       >
@@ -325,9 +325,9 @@ function SSMultiApp() {
         dataTestId="course-content--multi-app-checklist"
         ariaLabel="Pre-flight verification checklist for multi-application evidence"
         heading="Pre-Flight Verification Checklist"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -368,7 +368,7 @@ function SSMultiApp() {
       <PrsnUttar
         id="qa-multi-app"
         heading="Multi-Application Screenshots"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

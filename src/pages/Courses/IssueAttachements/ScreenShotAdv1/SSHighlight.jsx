@@ -156,11 +156,11 @@ function SSHighlight() {
         dataTestId="highlighting-guidelines"
         ariaLabel="Guidelines for highlighting issues in screenshots"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-RedBox.png"
         imageAlt="Standardized visual highlighting legend for screenshot issue evidence"
         heading="Visual Verification Through Standardized Grammar"
-        headingLevel="h3"
+        
       >
         <p>
           High-velocity defect triage depends on an unambiguous, predictable
@@ -217,7 +217,7 @@ function SSHighlight() {
       <Columns
         id="highlighting-contrast"
         heading="Visual Evidence Paradigms: Chaotic Markup vs. Standardized Grammar"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastPanels}
       />
@@ -226,7 +226,7 @@ function SSHighlight() {
       <HeroTable
         id="table-visual-grammar"
         heading="POT™ Visual Markup Specification Matrix"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={visualGrammarHeaders}
         accessors={visualGrammarAccessors}
@@ -239,7 +239,7 @@ function SSHighlight() {
         dataTestId="red-boxes"
         ariaLabel="Red boxes - problem areas"
         heading="Red Bounding Boxes: Localized Defect Isolation"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
         imageSrc="images/lms/issue/screenshot/SS-RedBox.png"
@@ -295,7 +295,6 @@ function SSHighlight() {
       {/* 6. Red Boxes Specification Table */}
       <HeroTable
         heading="Red Boxes: Operational Do vs. Don't"
-        headingLevel="h4"
         colorClass="red"
         id="table-red-boxes"
         headers={["Do ✅", "Don’t ❌"]}
@@ -328,9 +327,9 @@ function SSHighlight() {
         dataTestId="blue-boxes"
         ariaLabel="Blue boxes - correct or setup context"
         heading="Blue Bounding Boxes: Environmental & Baseline Anchors"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-BlueBox.png"
         imageAlt="Example blue box highlighting valid total adjacent to red subtotal defect"
       >
@@ -403,7 +402,7 @@ function SSHighlight() {
         dataTestId="red-arrows"
         ariaLabel="Red arrows - cause and effect"
         heading="Red Directional Vectors: Causal Failure Sequences"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
         imageSrc="images/lms/issue/screenshot/SS-RedArrow.png"
@@ -482,9 +481,9 @@ function SSHighlight() {
         dataTestId="green-markup"
         ariaLabel="Green boxes and arrows - expected and verified states"
         heading="Green Markup: Expected Behavior &amp; Verified Remediation"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-GreenBox.png"
         imageAlt="Example green box highlighting corrected subtotal after engineering fix"
       >
@@ -544,7 +543,7 @@ function SSHighlight() {
         dataTestId="annotation-text"
         ariaLabel="Annotation text guidelines"
         heading="Annotation Typography and Geometry Standards"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
         imageSrc="images/lms/issue/screenshot/SS-AnnoText.png"
@@ -597,9 +596,9 @@ function SSHighlight() {
         dataTestId="highlighting-checklist"
         ariaLabel="Pre-flight verification checklist for highlighting"
         heading="Highlighting Pre-Flight Verification Checklist"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-Local.png"
         imageAlt="Checklist verification for screenshot highlighting standards"
       >
@@ -647,7 +646,7 @@ function SSHighlight() {
         dataTestId="annotation-text-qa"
         ariaLabel="Questions and answers about highlighting and annotation in screenshots"
         heading="Highlighting Issues in Screenshots"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

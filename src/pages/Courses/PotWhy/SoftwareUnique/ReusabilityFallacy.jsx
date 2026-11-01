@@ -14,11 +14,11 @@ function ReusabilityFallacy() {
       />
       <CourseContent
         heading="Proven Parts, Unproven Systems"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="reusability-fallacy"
         imageSrc="images/lms/pot-why/softwareUnique/Screw.png"
-        imagePosition="right"
+        
         imageAlt="Static mechanical bolt versus dynamic software component mutating across runtimes"
       >
         <p>
@@ -34,7 +34,7 @@ function ReusabilityFallacy() {
 
       <CourseContent
         heading="The Dynamic Mutation of Software Code"
-        headingLevel="h3"
+        
         id="dynamic-mutation"
       >
         <p>

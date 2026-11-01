@@ -145,7 +145,7 @@ function DesignReferences() {
       {/* 4. Production Scenarios */}
       <IssueExample
         heading="Production Scenario: Primary Button Token Discrepancy"
-        headingLevel="h3"
+        
         labels={{ evidence: "Design Reference:", why: "Investigation Insight:" }}
         symptom={<>Primary &ldquo;Submit Application&rdquo; button renders with 0px sharp corners, neutral gray background, and no cursor hover feedback.</>}
         evidence={<>Design system token sheet defines <code>btn-primary</code> with <code>border-radius: 6px</code>, <code>background: #0284c7</code>, and <code>elevation: 2px</code> on hover.</>}
@@ -160,7 +160,7 @@ function DesignReferences() {
 
       <IssueExample
         heading="Production Scenario: Post-Authentication Workflow Divergence"
-        headingLevel="h3"
+        
         labels={{ evidence: "Design Reference:", why: "Investigation Insight:" }}
         symptom={<>Upon completing user login, the application navigates immediately to the Account Settings page.</>}
         evidence={<>Approved onboarding wireframe flow (v2.4) defines landing target as the main Dashboard overview (/dashboard).</>}

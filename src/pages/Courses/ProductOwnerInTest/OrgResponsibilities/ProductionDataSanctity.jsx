@@ -101,7 +101,7 @@ function ProductionDataSanctity() {
         id="data-sanctity-context"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/org-responsiblities/Data-Sanctity.png"
-        imagePosition="right"
+        
         imageAlt="Sanitization boundary separating production databases from lower testing environments"
       >
         <p>
@@ -115,7 +115,7 @@ function ProductionDataSanctity() {
       <Columns
         id="data-sanctity-comparison"
         heading="Operating Standards: Data Handling"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastColumns}
       />
@@ -127,7 +127,7 @@ function ProductionDataSanctity() {
       <Table
         id="data-sanctity-matrix"
         heading="Environment Data Governance Matrix"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={environmentTableHeaders}
         accessors={environmentTableAccessors}
@@ -137,7 +137,7 @@ function ProductionDataSanctity() {
       <PrsnUttar
         id="prsn-data-sanctity"
         heading="Inquiries: Production Data Sanctity"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

@@ -14,11 +14,11 @@ function ScaledAgileAssembly() {
 
       <CourseContent
         heading="The Multi-Tier Supply Chain: Across Industrial Plants"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="supply-chain-roots"
         imageSrc="images/lms/pot-why/manufacturing/SDLC-Safe.png"
-        imagePosition="right"
+        
         imageAlt="Scaled Agile enterprise complexity and organizational siloing"
       >
         <p>
@@ -34,7 +34,7 @@ function ScaledAgileAssembly() {
 
       <CourseContent
         heading="Release Trains, PI Planning, and Process Bureaucracy"
-        headingLevel="h3"
+        
         id="safe-enterprise-translation"
       >
         <p>
@@ -56,7 +56,7 @@ function ScaledAgileAssembly() {
 
       <CourseContent
         heading="The Agile Theater: Dependencies and Logic Decays"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="agile-theater-planning"
       >
@@ -78,7 +78,7 @@ function ScaledAgileAssembly() {
 
       <CourseContent
         heading="The Siloed Squad: Squad A and Squad B Never Run Together"
-        headingLevel="h3"
+        
         id="siloed-squad-dilemma"
       >
         <p>

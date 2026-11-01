@@ -16,7 +16,7 @@ function StoryMarsOrbiter() {
 
       <CourseContent
         imageSrc="images/story/MarsOrbiter.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Mars Climate Orbiter trajectory burning in the Martian atmosphere"
       >
@@ -61,7 +61,7 @@ function StoryMarsOrbiter() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -89,7 +89,7 @@ function StoryMarsOrbiter() {
       <PrsnUttar
         id="prsn-mars-orbiter"
         heading=" The Cross-Boundary Unit Trap"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Q: Why did both teams pass their verification tests if the math was completely wrong?",

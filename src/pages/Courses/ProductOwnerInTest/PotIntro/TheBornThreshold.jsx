@@ -60,7 +60,7 @@ function TheBornThreshold() {
         id="the-born-threshold-narrative"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot-why/softwareUnique/WeighBaby.png"
-        imagePosition="right"
+        
         imageAlt="Software can be tested only after it is built, containerized, and deployed to a lower environment"
       >
         <p>
@@ -77,7 +77,7 @@ function TheBornThreshold() {
       <Columns
         id="timing-comparison-columns"
         heading="Mid-Sprint Guesswork vs. Focused Evaluation"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={timingColumns}
       />

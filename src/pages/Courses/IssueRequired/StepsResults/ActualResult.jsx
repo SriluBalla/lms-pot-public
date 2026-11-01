@@ -158,7 +158,7 @@ function ActualResult() {
 
           <Heading
             heading="Why Documenting the Actual Result Matters"
-            headingLevel="h3"
+            
             id="why-actual-result-matters"
           />
 
@@ -245,7 +245,7 @@ function ActualResult() {
 
           <Heading
             heading="Tips for Capturing High-Quality Actual Results"
-            headingLevel="h3"
+            
             id="tips-quality-actual-results"
           />
           <ul aria-label="Tips for quality actual results">
@@ -280,7 +280,7 @@ function ActualResult() {
       <CourseContent
         colorClass="lite-blue"
         heading="Common Drawbacks in Documenting Actual Results"
-        headingLevel="h3"
+        
         id="actual-result-drawbacks"
         data-testid="actual-result-drawbacks"
       >
@@ -423,7 +423,7 @@ function ActualResult() {
       <CourseContent
         colorClass="lite-blue-r"
         heading="Recommended Examples of Actual Results"
-        headingLevel="h3"
+        
         id="actual-result-examples"
         data-testid="actual-result-examples"
       >

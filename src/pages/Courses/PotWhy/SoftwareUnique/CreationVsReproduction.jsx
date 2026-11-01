@@ -14,11 +14,11 @@ function CreationVsReproduction() {
       />
       <CourseContent
         heading="The Economic and Mechanical Divide"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="creation-vs-reproduction"
         imageSrc="images/lms/pot-why/softwareUnique/SoftwareCostsZero.png"
-        imagePosition="right"
+        
         imageAlt="Industrial mass reproduction versus continuous software invention"
       >
         <p>
@@ -37,7 +37,7 @@ function CreationVsReproduction() {
 
       <CourseContent
         heading="Scrap Bins vs. Structural Demolition"
-        headingLevel="h3"
+        
         id="scrap-vs-demolition"
       >
         <p>

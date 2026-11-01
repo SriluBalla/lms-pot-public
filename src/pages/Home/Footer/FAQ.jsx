@@ -94,8 +94,6 @@ function FAQ() {
             <PrsnUttar
               id="consulting-procurement-faq"
               heading="Corporate Advisory & Procurement Inquiries"
-              headingLevel="h2"
-              colorClass="prsn"
               qaPairs={consultingFaq}
             />
           </section>
@@ -112,8 +110,6 @@ function FAQ() {
             <PrsnUttar
               id="academy-principles-faq"
               heading="Methodological & Framework Inquiries"
-              headingLevel="h2"
-              colorClass="green"
               qaPairs={academyFaq}
             />
           </section>

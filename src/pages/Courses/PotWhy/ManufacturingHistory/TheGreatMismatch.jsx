@@ -15,11 +15,11 @@ function TheGreatMismatch() {
 
       <CourseContent
         heading="The Economic and Mechanical Divide"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="creation-vs-reproduction"
         imageSrc="images/lms/pot-why/manufacturing/CreationVsReproduction.png"
-        imagePosition="right"
+        
         imageAlt="Physical mass production of stamped parts versus continuous software invention"
       >
         <p>
@@ -38,7 +38,7 @@ function TheGreatMismatch() {
 
       <CourseContent
         heading="The Reusability Myth: Physical Bolts vs. Dynamic Components"
-        headingLevel="h3"
+        
         colorClass="head-color"
         id="reusability-myth"
       >
@@ -59,7 +59,7 @@ function TheGreatMismatch() {
 
       <CourseContent
         heading="Scrap Bins vs. Schema Refactoring: The Brutal Cost of Late Discovery"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="scrap-vs-refactoring"
       >
@@ -77,7 +77,7 @@ function TheGreatMismatch() {
 
       <CourseContent
         heading="Master Matrix: The 4 Borrowed SDLCs and the Testing Collapse"
-        headingLevel="h3"
+        
         colorClass="head-color"
         id="sdlc-master-matrix"
       >

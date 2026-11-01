@@ -69,7 +69,7 @@ function ManufacturingHangover() {
         id="manufacturing-hangover-narrative"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot-why/manufacturing/Manufacturing.png"
-        imagePosition="right"
+        
         imageAlt="Manufacturing Quality Control checklist compared with modern software systems"
       >
         <p>
@@ -86,7 +86,7 @@ function ManufacturingHangover() {
       <Columns
         id="nine-agile-traps-columns"
         heading="The 9 Systemic Traps of Traditional QA"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={nineTrapsColumns}
       />

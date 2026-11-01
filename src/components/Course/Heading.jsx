@@ -4,12 +4,11 @@ import React, { useId } from "react";
 export default function Heading({
   id = "",
   heading = "",
-  headingLevel = "h1",
+  headingLevel = "h2",
   icon,
   tag,
   description,
-  align = "center", // "left" | "center" | "right"
-  colorClass = "",
+  align = "center", 
   className = "",
   dataTestId,
   ariaLabel,
@@ -30,7 +29,6 @@ export default function Heading({
   const containerClasses = [
     "hero-heading-block",
     `hero-heading--align-${safeAlign}`,
-    colorClass,
     className,
   ].filter(Boolean).join(" ");
 

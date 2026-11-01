@@ -108,7 +108,7 @@ function IntroPOTCheatSheet() {
         <Columns
           id="cheat-boundaries-columns"
           heading="Rejection vs. Delivery"
-          headingLevel="h3"
+          
           colorClass="lite-blue"
           columns={summaryColumns}
         />
@@ -116,7 +116,7 @@ function IntroPOTCheatSheet() {
         <Table
           id="terminology-translation-table"
           heading="Terminology Translation Matrix"
-          headingLevel="h3"
+          
           colorClass="lite-blue-r"
           headers={translationHeaders}
           accessors={translationAccessors}
@@ -129,7 +129,7 @@ function IntroPOTCheatSheet() {
 
         <PrsnUttar
           heading="Introduction of Product Owner in Test"
-          headingLevel="h3"
+          
           qaPairs={capstoneQA}
         />
       </article>

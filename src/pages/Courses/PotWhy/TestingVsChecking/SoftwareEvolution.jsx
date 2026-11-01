@@ -63,7 +63,7 @@ function SoftwareEvolution() {
                 colorClass="lite-blue-r"
                 imageSrc="images/lms/pot-why/checking/QA-in-SDLC.png"
                 imageAlt="Software delivery models constantly evolving while quality assurance expectations remain static"
-                // imagePosition="right"
+                // 
             >
                 <p>
                     Over the past four decades, software delivery methods have been continuously rebranded.
@@ -88,7 +88,7 @@ function SoftwareEvolution() {
                 imageSrc="images/lms/pot-why/checking/TC-tax.png"
                 imageAlt="Testers writing test cases for software that does not yet exist"
                 colorClass="lite-blue-r"
-                headingLevel="h3"
+                
             >
                 <p>
                     Watch how an average sprint actually plays out for a tester:
@@ -109,7 +109,7 @@ function SoftwareEvolution() {
 
             <Table
                 heading="The SDLC Evolution vs. The Unchanged QA Trap"
-                headingLevel="h3"
+                
                 colorClass="blue"
                 headers={[
                     "SDLC Era",
@@ -155,7 +155,7 @@ function SoftwareEvolution() {
                 colorClass="lite-blue-r"
                 imageSrc="images/lms/pot-why/checking/ShiftLeftChecks.png"
                 imageAlt="Shift-Left Testing Pyramid"
-                headingLevel="h3"
+                
             >
                 <p>
                     To solve delivery bottlenecks, modern engineering leadership introduced <strong>"Shift-Left"</strong> and embraced the classic <strong>Testing Pyramid</strong>.
@@ -185,7 +185,7 @@ function SoftwareEvolution() {
             <Columns
                 id="frameworks-vs-mandate-columns"
                 heading="The Delivery Paradox"
-                headingLevel="h3"
+                
                 colorClass="lite-blue"
                 columns={evolutionColumns}
             />

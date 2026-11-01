@@ -191,11 +191,11 @@ function CanRepro() {
         imageSrc="images/lms/issue/search/IssueReproduction.png"
         imageAlt="Reproducing the issue across variations"
         heading="Test with Variations"
-        headingLevel="h3"
+        
         id="reproduce-with-different-data"
         data-testid="course-content--reproduce-with-different-data"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <section
           aria-labelledby="reproduce-with-different-data"
@@ -296,7 +296,7 @@ function CanRepro() {
         imageSrc="images/lms/issue/search/EliminateError.png"
         imageAlt="Eliminate human error during testing"
         heading="Eliminate Human Error in Testing"
-        headingLevel="h3"
+        
         id="eliminate-human-error"
         data-testid="course-content--eliminate-human-error"
         colorClass="lite-blue"
@@ -401,7 +401,7 @@ function CanRepro() {
       <Table
         colorClass="lite-blue-r"
         heading="Do's and Don'ts — Minimizing Human Error in Testing"
-        headingLevel="h3"
+        
         id="human-error-dodont"
         headers={["Area", "✅ Do", "⛔ Don’t"]}
         accessors={["area", "do", "dont"]}

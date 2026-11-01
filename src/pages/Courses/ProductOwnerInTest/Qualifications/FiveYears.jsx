@@ -140,7 +140,7 @@ function FiveYears() {
             <CourseContent id="experience-overview"
                 colorClass="lite-blue-r"
                 imageSrc="images/lms/pot/qualification/FiveYears.png"
-                imagePosition="right"
+                
                 imageAlt="5 years of experince as Software Developer, SDET"
 
             >
@@ -165,7 +165,7 @@ function FiveYears() {
             <Columns
                 id="experience-columns"
                 heading="The Foundational Technical Pillars"
-                headingLevel="h3"
+                
                 colorClass="lite-blue"
                 columns={experiencePoints}
             />
@@ -173,7 +173,7 @@ function FiveYears() {
             <Table
                 id="architecture-comparison-table"
                 heading="Architectural Literacy in Daily Operational Practice"
-                headingLevel="h3"
+                
                 colorClass="lite-blue-r"
                 headers={compHeaders}
                 accessors={["dimension", "novice", "pot"]}
@@ -192,7 +192,7 @@ function FiveYears() {
             <Columns
                 id="candidate-roles-columns"
                 heading="Candidate Archetypes: Technical Alignment vs. Surface Roles"
-                headingLevel="h3"
+                
                 colorClass="lite-blue"
                 columns={[
                     {

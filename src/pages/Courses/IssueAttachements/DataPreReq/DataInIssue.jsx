@@ -1,167 +1,303 @@
-import Callout from "@/components/Course/Callout";
-import CourseContent from "@/components/Course/CourseContent";
-import HeroTable from "@/components/Course/Table";
-import PrsnUttar from "@/components/Course/PrsnUttar";
+import Heading from "@components/Course/Heading";
+import CourseContent from "@components/Course/CourseContent";
+import Table from "@components/Course/Table";
+import Callout from "@components/Course/Callout";
+import PrsnUttar from "@components/Course/PrsnUttar";
 import { memo } from "react";
 
 const BASE = import.meta.env.BASE_URL;
 
 function DataInIssue() {
+  const embeddingBenefitsHeaders = ["Role", "Benefit"];
+  const embeddingBenefitsAccessors = ["col1", "col2"];
+  const embeddingBenefitsRows = [
+    {
+      col1: "Product Team",
+      col2: "Evaluates immediate operational blast radius, user impact, and severity without scheduling clarification syncs.",
+    },
+    {
+      col1: "Developer",
+      col2: "Acquires actionable payloads, database keys, and credentials to debug immediately without guesswork.",
+    },
+    {
+      col1: "Reporter",
+      col2: "Eliminates the burden of recalling ephemeral configuration steps months later during release verification.",
+    },
+    {
+      col1: "Independent Tester",
+      col2: "Validates fixes autonomously without tribal knowledge transfers or engineering hand-holding.",
+    },
+  ];
+
+  const dataProvisionHeaders = [
+    "Method",
+    "When to Use",
+    "How to Collect",
+    "Examples",
+  ];
+  const dataProvisionAccessors = ["method", "when", "collect", "examples"];
+  const dataProvisionRows = [
+    {
+      method: "Inline String Literal",
+      when: "Discrete, non-sensitive field inputs and specific boundary values",
+      collect: "Embed directly within the numbered action step",
+      examples: "Coupon = 'EXPIRED2026'; SKU = 'ITEM-8812'",
+    },
+    {
+      method: "API / REST Payload",
+      when: "Asynchronous requests, service-layer failures, or microservice payloads",
+      collect: "Extract cURL or JSON request/response body from DevTools Network panel",
+      examples: "{ 'orderId': 9021, 'status': 'PENDING' }",
+    },
+    {
+      method: "SQL State Query",
+      when: "Backend record validation or proving relational corruption",
+      collect: "Execute read-only SELECT query against the staging database replica",
+      examples: "SELECT status, balance FROM accounts WHERE id = 4521;",
+    },
+    {
+      method: "Check Case Reference",
+      when: "Reproducing against established, standardized user journeys",
+      collect: "Link the canonical Check Case ID from the living product suite",
+      examples: "Check Case #142: Cart with 3 items and expired coupon",
+    },
+    {
+      method: "Product Data Sheet / Wiki",
+      when: "Complex multi-role personas, external sandbox credentials, or large datasets",
+      collect: "Reference the centralized, environment-tagged living data wiki",
+      examples: "Wiki: Sandbox Payment Gateway Test Cards & KYC Personas",
+    },
+  ];
+
+  const multiTierActionStepsHeaders = [
+    "Step",
+    "Layer / Action",
+    "Input Data",
+    "Observable Result",
+  ];
+  const multiTierActionStepsAccessors = ["step", "action", "data", "expected"];
+  const multiTierActionStepsRows = [
+    {
+      step: "Prereq",
+      action: "State Construction",
+      data: "Env: Staging | Account: 94812",
+      expected: "1 expired coupon assigned, Cart balance: $120.00",
+    },
+    {
+      step: "1",
+      action: "Type in field 'Coupon Code'",
+      data: "Coupon Field: 'EXPIRED2026'",
+      expected: "Input reflects entered string without UI layout collapse",
+    },
+    {
+      step: "2",
+      action: "Click button 'Apply Code' (POST /api/v1/cart/apply)",
+      data: "{ 'code': 'EXPIRED2026', 'cartId': 'C-8812' }",
+      expected: "API returns 400 Bad Request; UI displays 'Coupon expired'",
+    },
+    {
+      step: "3",
+      action: "Database Inspection (SQL)",
+      data: "SELECT discount_amt FROM carts WHERE id = 'C-8812';",
+      expected: "discount_amt persists at 0.00 without writing NULL",
+    },
+  ];
+
+  const profileUpdateHeaders = [
+    "Step",
+    "Action Movement",
+    "Input Data",
+    "Integrated Observable Truth",
+  ];
+  const profileUpdateAccessors = ["step", "action", "data", "expected"];
+  const profileUpdateRows = [
+    {
+      step: "1",
+      action: "Navigate to Profile Settings",
+      data: "User Account: 48291",
+      expected: "Profile view loads with existing record attributes",
+    },
+    {
+      step: "2",
+      action: "Type in field 'Phone Number'",
+      data: "Value: '555-999-8888'",
+      expected: "Input masks numeric string to standard regional format",
+    },
+    {
+      step: "3",
+      action: "Click button 'Save Changes'",
+      data: "Payload: PATCH /api/v1/users/48291",
+      expected: "API responds with 200 OK; UI renders 'Saved' confirmation banner",
+    },
+    {
+      step: "4",
+      action: "Execute SQL Persistence Verification",
+      data: "SELECT phone FROM users WHERE id = 48291;",
+      expected: "Database column returns '5559998888' matching payload",
+    },
+  ];
+
+  const qaPairs = [
+    {
+      question: "What differentiates concrete test data from vague placeholders?",
+      answer: "Concrete test data provides selectable, executable strings, valid relational keys, and exact state flags. Placeholders such as 'valid account' or 'admin user' describe conceptual categories without supplying runnable inputs, forcing downstream engineers to guess configurations.",
+    },
+    {
+      question: "Where should extensive payloads or large bulk datasets reside?",
+      answer: "Keep individual issue tickets focused and lightweight. Inline only the minimum reproduction coordinates and keys directly in the action steps. Large payloads, JSON arrays, and extensive multi-tenant setups belong in attached files or the centralized Product Data Sheet.",
+    },
+    {
+      question: "How is customer privacy maintained when reporting issues using production-like data?",
+      answer: "Production Data Sanctity is strictly enforced. Live customer PII, raw passwords, authentication tokens, and payment secrets must never enter tickets. Data must be irreversibly scrubbed, synthetic test personas utilized, or database extracts masked before attachment.",
+    },
+    {
+      question: "How does an issue reporter make data verifiable across the engineering pod?",
+      answer: "Every dataset must be anchored with exact server-side timestamps, timezone offsets, build commits, and target environment tiers. Accompany inputs with verifiable payload contracts and SQL queries so engineers can inspect persistence directly on disk.",
+    },
+    {
+      question: "How is shared test data prevented from rotting over time?",
+      answer: "Tag shared datasets with explicit environment tiers and expiration schedules. Pair shared accounts with automated reset migrations or SQL setup scripts, and map static fixtures to living Check Cases rather than loose tickets.",
+    },
+    {
+      question: "Why is a screenshot of data insufficient for issue reproduction?",
+      answer: "Screenshots cannot be copied and pasted, introducing transcription errors during triage. Furthermore, images conceal invisible runtime attributes such as whitespace padding, character encodings, authorization headers, and raw database GUIDs.",
+    },
+  ];
+
   return (
     <>
-      
+      <Heading
+        heading="Data in Issue Tickets"
+        headingLevel="h2"
+        id="data-in-issue-heading"
+      />
+
       <CourseContent
-        heading="📊 Data in Issue Tickets"
         id="test-data-in-tickets"
+        colorClass="lite-blue-r"
+        data-testid="course-content-test-data"
       >
         <p>
-          Providing <strong>test data</strong> or references to its source
-          directly inside the issue ticket is one of the most effective ways to
-          ensure clarity, speed, and consistency across the entire product
-          lifecycle. A ticket with embedded data becomes a{" "}
-          <strong>single source of truth</strong> for everyone who touches it.
+          Providing <strong>test data</strong> or direct references to its
+          source inside an issue ticket ensures clarity, execution speed, and
+          reproducibility across the product lifecycle. A ticket containing
+          embedded data becomes a <strong>single source of truth</strong> for
+          every engineer, tester, and product owner evaluating the defect.
         </p>
         <p>
-          Without embedded test data, product teams and developers often rely on
-          follow-up questions, assumptions, or memory of past steps. Over time,
-          these details are forgotten or lost, making it harder to reproduce the
-          issue and validate fixes.
+          Without embedded test data, development teams rely on assumptions,
+          speculation, or fragmented conversations across Slack threads. Over
+          time, unrecorded configuration states fade, making it difficult to
+          reproduce defects, isolate root causes, or validate fixes.
         </p>
       </CourseContent>
 
-      <HeroTable
+      <Table
         heading="Why Embedding Test Data Matters"
+        
         id="embedding-test-data"
         colorClass="green"
-        headers={["Role", "Benefit"]}
-        accessors={["col1", "col2"]}
-        rows={[
-          {
-            col1: "Product Team",
-            col2: "Sees immediate context of impact; understands scope and priority of the issue.",
-          },
-          {
-            col1: "Developer",
-            col2: "Has all data, logs, and payloads in one place; avoids wasted time chasing clarification.",
-          },
-          {
-            col1: "Reporter",
-            col2: "Doesn’t need to rely on memory months later; everything is documented for re-test.",
-          },
-          {
-            col1: "New Tester",
-            col2: "Can quickly re-test without handholding; enables independent verification and saves time.",
-          },
-        ]}
+        data-testid="table-embedding-benefits"
+        headers={embeddingBenefitsHeaders}
+        accessors={embeddingBenefitsAccessors}
+        rows={embeddingBenefitsRows}
       />
 
-      <HeroTable
+      <Table
         heading="Ways to Provide Data in an Issue"
         id="data-provision"
-        colorClass="course-color"
-        headers={["Method", "When to Use", "How to Collect", "Examples"]}
-        accessors={["method", "when", "collect", "examples"]}
-        rows={[
-          {
-            method: "String / Inline Data",
-            when: "Simple test values or small inputs",
-            collect: "Paste directly in the ticket",
-            examples: "Username = test_user; Password = P@ssw0rd123",
-          },
-          {
-            method: "SQL Query",
-            when: "To fetch or validate backend state",
-            collect: "Provide read-only SELECT query or output snippet",
-            examples: "SELECT * FROM users WHERE email='test@example.com';",
-          },
-          {
-            method: "Check Cases",
-            when: "When data is tied to a reproducible scenario",
-            collect: "Reference or link to the Check Case in your repo/system",
-            examples: "Check Case #142: Cart with 3 items and expired coupon",
-          },
-          {
-            method: "Wikis / Shared Docs",
-            when: "For large, reusable data sets across teams",
-            collect:
-              "Maintain wiki pages with curated test datasets and keep them updated",
-            examples: "Wiki: Test Credit Cards; Wiki: Sample Users by Role",
-          },
-        ]}
+        colorClass="lite-blue-r"
+        data-testid="table-data-provision"
+        headers={dataProvisionHeaders}
+        accessors={dataProvisionAccessors}
+        rows={dataProvisionRows}
       />
 
       <Callout
         type="tip"
         title="Best Practices for Providing Data"
+        id="callout-data-best-practices"
+        data-testid="callout-data-best-practices"
         listItems={[
-          "Always provide ready-to-use data so devs can test immediately.",
-          "Maintain wikis with curated datasets for consistency across team members.",
-          "For queries, include expected result snippets to guide verification.",
-          "Keep sensitive data anonymized (never use real customer PII).",
+          "Always provide ready-to-use inputs so engineering teams can reproduce failures immediately.",
+          "Maintain centralized wikis with curated datasets to ensure testing consistency across team members.",
+          "For database checks, include runnable queries alongside expected result snippets to guide verification.",
+          "Keep sensitive data masked; production customer PII must never be entered into issue tickets.",
         ]}
       />
 
       <CourseContent
-        colorClass="drawback"
-        heading="🚫 What is Not Test Data"
+        colorClass="red"
+        heading="What is NOT Test Data"
+        
         id="data-not-test-data"
+        imagePosition="left"
+        data-testid="course-content-not-test-data"
       >
         <p>
           Placeholders like <strong>“valid account”</strong>,{" "}
           <strong>“invalid credentials”</strong>, or{" "}
-          <strong>“system admin”</strong> are{" "}
-          <strong>not real test data</strong>. These are categories of data, not
-          actual, usable values. They don’t allow someone else to reproduce the
-          issue without extra work.
+          <strong>“system admin”</strong> are <strong>not test data</strong>.
+          These describe abstract categories rather than concrete, reproducible
+          inputs. They fail to provide downstream engineers with executable
+          values.
         </p>
         <p>
-          A single screenshot or video with the needed data to reproduce the
-          issue is also not the proper way to provide test data to reproduce the
-          issue.{" "}
+          A single screenshot or video containing text values is also{" "}
+          <strong>not sufficient</strong>. Test data must exist as selectable,
+          copy-pasteable text directly associated with the relevant action
+          steps.
         </p>
 
         <p>
-          <strong>Why it’s a problem:</strong>
+          <strong>Why vague placeholders degrade issue reports:</strong>
         </p>
         <ul>
           <li>
-            <strong>Ambiguous:</strong> “Valid account” could mean a basic user,
-            a premium user, or a new account  each may behave differently.
+            <strong>Ambiguous State:</strong> A &quot;valid account&quot; can
+            indicate a free tier, an enterprise tenant, or a suspended user—each
+            branching into different execution paths.
           </li>
           <li>
-            <strong>Not easy to reproduce:</strong> Without data on hand, the
-            developer has to stop and generate or guess the dataset.
+            <strong>Reproduction Bottlenecks:</strong> Developers must interrupt
+            investigations to manufacture test accounts, often failing to
+            recreate the exact edge condition.
           </li>
           <li>
-            <strong>Causes delays:</strong> Leads to back-and-forth questions
-            like “Which account should I use?” or “What exactly is invalid
-            here?”
+            <strong>Clarification Drag:</strong> Leads to repetitive
+            back-and-forth inquiries regarding IDs, roles, or missing payloads.
           </li>
         </ul>
 
-        <Callout type="note" title="Rule of Thumb" compact>
+        <Callout
+          type="note"
+          title="Rule of Thumb"
+          id="callout-rule-of-thumb"
+          data-testid="callout-rule-of-thumb"
+        >
           <p>
-            If someone else has to ask or set up their own data to reproduce
-            your steps, the data has not been provided properly.{" "}
+            If reproducing an issue requires an engineer to invent their own
+            test data or seek setup clarification, the report is incomplete.
           </p>
         </Callout>
       </CourseContent>
 
-      
-
       <CourseContent
-        imageSrc={`images/lms/issue/prereq/Data-InSteps.png`}
+        imageSrc="images/lms/issue/prereq/Data-InSteps.png"
         imageAlt="Test data listed in action steps"
-        heading="🧪 Test Data in Action Steps"
+        heading="Test Data in Action Steps"
         id="data-in-action-steps"
+        colorClass="lite-blue-r"
+        
+        data-testid="course-content-data-action-steps"
       >
         <p>
-          The most effective way to provide data is{" "}
+          The most effective way to document data is{" "}
           <strong>directly inside the action steps</strong> of an issue report
-          or check case. You can also place data in a{" "}
-          <strong>dedicated section or table within the same ticket</strong>, or
-          link to a wiki when it’s large. The key is proximity and
-          copy-paste-ability.
+          or Check Case. Data can also reside in a{" "}
+          <strong>dedicated table within the ticket</strong>, or reference a
+          centralized Product Data Sheet when handling extensive datasets. The
+          requirement is proximity and direct copy-paste execution.
         </p>
 
         <p>This approach works best when:</p>
@@ -172,133 +308,70 @@ function DataInIssue() {
           </li>
           <li>
             The data is <strong>specific to the steps being tested</strong> and
-            doesn’t need to be reused across multiple scenarios.
+            does not require multi-table configuration.
           </li>
           <li>
-            You want the issue to be <strong>immediately reproducible</strong>{" "}
-            by anyone reading it  no extra lookup required.
+            The issue must be <strong>immediately reproducible</strong> by anyone
+            reading it without auxiliary research.
           </li>
         </ul>
 
-        <p>Why this helps:</p>
+        <p>Operational benefits:</p>
         <ul>
           <li>
             Developers and testers can <strong>copy and paste values</strong>{" "}
-            directly into the system, saving time.
+            directly into the target system, eliminating manual entry typos.
           </li>
           <li>
-            It reduces confusion over <strong>which dataset</strong> to use,
-            since the data is tied to the step.
+            Reduces ambiguity concerning <strong>which record set</strong> to
+            use, anchoring the data directly to each step.
           </li>
           <li>
-            It keeps the issue report <strong>self-sufficient</strong> 
-            everything needed is in one place.
+            Maintains the issue report as a <strong>self-sufficient artifact</strong>{" "}
+            where all required parameters are immediately available.
           </li>
         </ul>
       </CourseContent>
 
-      <HeroTable
+      <Table
         heading="Test Data Listed in Action Steps"
+        
         id="data-action-steps"
-        colorClass="examples"
-        headers={["Step", "Action", "Test Data"]}
-        accessors={["step", "action", "data"]}
-        rows={[
-          {
-            step: "1",
-            action: "Login with test credentials",
-            data: "Username: test_user01 | Password: P@ssw0rd123",
-          },
-          {
-            step: "2",
-            action: "Add an item to cart",
-            data: "Product ID: SKU-12345",
-          },
-          {
-            step: "3",
-            action: "Apply coupon code",
-            data: "Coupon: EXPIRED2023",
-          },
-          {
-            step: "4",
-            action: "Proceed to checkout",
-            data: "Expect error: 'Coupon is invalid or expired'",
-          },
-        ]}
+        colorClass="green"
+        data-testid="table-action-steps"
+        headers={multiTierActionStepsHeaders}
+        accessors={multiTierActionStepsAccessors}
+        rows={multiTierActionStepsRows}
       />
 
-      <HeroTable
+      <Table
         heading="Example: Profile Update with Inline Test Data"
         id="data-profile-update"
-        colorClass="examples"
-        headers={["Step", "Action", "Test Data"]}
-        accessors={["step", "action", "data"]}
-        rows={[
-          {
-            step: "1",
-            action: "Navigate to Profile Page",
-            data: "User: demo_account02",
-          },
-          {
-            step: "2",
-            action: "Update phone number",
-            data: "New phone: 555-999-8888",
-          },
-          {
-            step: "3",
-            action: "Save changes",
-            data: "Expected: Profile shows updated number",
-          },
-          {
-            step: "4",
-            action: "Check persistence",
-            data: "DB query: SELECT phone FROM users WHERE id=456 → should return 555-999-8888",
-          },
-        ]}
+        colorClass="lite-blue-r"
+        data-testid="table-profile-update"
+        headers={profileUpdateHeaders}
+        accessors={profileUpdateAccessors}
+        rows={profileUpdateRows}
       />
 
       <Callout
         type="tip"
         title="Best Practices for Test Data in Steps"
+        id="callout-steps-data-practices"
+        data-testid="callout-steps-data-practices"
         listItems={[
-          "Embed test values directly in the steps for clarity.",
-          "Link action steps to Check Cases where test data is standardized.",
-          "Use both UI and DB/API checks to confirm persistence.",
-          "Avoid hardcoding real customer data; use anonymized or seeded test sets.",
+          "Embed test values directly in the action steps for scannability and copy-paste execution.",
+          "Link action steps to living Check Cases where test data standards are formally defined.",
+          "Combine UI verification with API payload and database state checks to confirm end-to-end persistence.",
+          "Avoid hardcoding real customer records; rely exclusively on synthetic or pre-seeded test datasets.",
         ]}
       />
 
       <PrsnUttar
-        heading="Attaching Files and Logs to Issues"
+        heading="Data in Issue Tickets"
         id="qa-intro-data"
-        qaPairs={[
-          {
-            question: "What counts as real test data versus placeholders?",
-            answer:
-              "Concrete values (accounts, IDs, URLs, payloads) tied to the environment/build/role. Phrases like “valid account” or “invalid password” are not actionable.",
-          },
-          {
-            question: "Where should larger datasets live?",
-            answer:
-              "Keep the ticket lightweight and link to curated wikis or Check Cases. Inline the minimum values needed for immediate reproduction.",
-          },
-          {
-            question: "How do I keep sensitive information safe?",
-            answer:
-              "Anonymize or seed data, redact PII/tokens, and never paste secrets. Use read-only outputs and restrict links to approved locations.",
-          },
-          {
-            question: "How do I make data verifiable for engineers?",
-            answer:
-              "Include timestamps (with timezone), environment/build info, and expected-result snippets (e.g., SQL/JSON) so logs and DB state can be correlated.",
-          },
-
-          {
-            question: "How do we keep shared data from going stale?",
-            answer:
-              "Tag by environment, date-stamp updates, include setup/cleanup instructions, and cross-link any Check Cases that depend on the dataset.",
-          },
-        ]}
+        data-testid="qa-section-data"
+        qaPairs={qaPairs}
       />
     </>
   );

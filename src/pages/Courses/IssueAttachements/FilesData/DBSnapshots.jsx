@@ -105,7 +105,7 @@ function DBSnapshots() {
       {/* 4. Production Scenarios */}
       <IssueExample
         heading="Production Scenario: User Profile Mutation Dropped"
-        headingLevel="h3"
+        
         labels={{ evidence: "DB Query Evidence:", why: "Investigation Insight:" }}
         symptom={<>User submits a phone number update and the application renders a green success confirmation.</>}
         evidence={
@@ -124,7 +124,7 @@ function DBSnapshots() {
 
       <IssueExample
         heading="Production Scenario: Duplicate Record Persistence"
-        headingLevel="h3"
+        
         labels={{ evidence: "DB Query Evidence:", why: "Investigation Insight:" }}
         symptom={<>User triggers a single checkout submission, but the account history lists duplicate transactions.</>}
         evidence={

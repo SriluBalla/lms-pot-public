@@ -21,7 +21,7 @@ function SSDrawback() {
         dataTestId="drawbacks-screenshots"
         ariaLabel="Common drawbacks when using screenshots"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <p>
           Poorly captured or carelessly annotated visual assets generate
@@ -54,7 +54,7 @@ function SSDrawback() {
         ariaLabel="Common Mistakes - over-cropping screenshots"
         colorClass="lite-blue"
         heading="Over-Cropping: Removing Identity and Context"
-        headingLevel="h3"
+        
         imagePosition="left"
         imageSrc="images/lms/issue/screenshot/SS-NoContext.png"
         imageAlt="Capturing Only the Problem Element"
@@ -96,8 +96,8 @@ function SSDrawback() {
         ariaLabel="Common Mistakes - cluttered screenshots"
         colorClass="lite-blue-r"
         heading="Desktop Clutter and Scope Selection"
-        headingLevel="h3"
-        imagePosition="right"
+        
+        
         imageSrc="images/lms/issue/screenshot/SS-Clutter.png"
         imageAlt="Cluttered screenshot with unrelated applications in Screenshot"
       >
@@ -151,7 +151,7 @@ function SSDrawback() {
         ariaLabel="Common Mistakes - low-quality screenshots"
         colorClass="lite-blue"
         heading="Low-Quality Assets and Artifact Distortion"
-        headingLevel="h3"
+        
         imagePosition="left"
       >
         <p>
@@ -188,8 +188,8 @@ function SSDrawback() {
         ariaLabel="Screenshots - Common Mistake: Inconsistent Highlighting"
         colorClass="lite-blue-r"
         heading="Inconsistent Highlighting Standards"
-        headingLevel="h3"
-        imagePosition="right"
+        
+        
         imageSrc="images/lms/issue/screenshot/SS-Irrelevant.png"
         imageAlt="Common Mistake: Inconsistent Highlighting"
       >
@@ -235,7 +235,7 @@ function SSDrawback() {
         ariaLabel="Screenshots - Common Mistake: Overuse of Annotations"
         colorClass="lite-blue"
         heading="Over-Annotation and Visual Clutter"
-        headingLevel="h3"
+        
         imagePosition="left"
         imageSrc="images/lms/issue/screenshot/SS-Clutt.png"
         imageAlt="Common Mistake: Overuse of Annotations"
@@ -280,8 +280,8 @@ function SSDrawback() {
         ariaLabel="Screenshots - Common Mistake: System-Generated File Names"
         colorClass="lite-blue-r"
         heading="System-Generated File Names"
-        headingLevel="h3"
-        imagePosition="right"
+        
+        
         imageSrc="images/lms/issue/screenshot/SS-Name.png"
         imageAlt="Common Mistake: System-Generated File Names"
       >
@@ -321,7 +321,7 @@ function SSDrawback() {
         ariaLabel="Screenshots - Common Mistake: Visuals without reference in description"
         colorClass="lite-blue"
         heading="Unreferenced Attachments in Ticket Descriptions"
-        headingLevel="h3"
+        
         imagePosition="left"
       >
         <p>
@@ -354,7 +354,7 @@ function SSDrawback() {
       {/* 10. Summary Matrix */}
       <HeroTable
         heading="Screenshot Anti-Patterns vs. Professional Standards"
-        headingLevel="h3"
+        
         id="table-drawbacks-matrix"
         colorClass="lite-blue"
         headers={["Anti-Pattern ❌", "Professional Standard ✅", "Operational Impact"]}
@@ -404,7 +404,7 @@ function SSDrawback() {
         dataTestId="screenshots-drawbacks-qa"
         ariaLabel="Questions and answers about screenshot drawbacks and anti-patterns"
         heading="Screenshot Pitfalls and Visual Anti-Patterns"
-        headingLevel="h3"
+        
         qaPairs={[
           {
             question:

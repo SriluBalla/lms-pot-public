@@ -16,7 +16,7 @@ function StoryKnightCapital() {
 
       <CourseContent
         imageSrc="images/story/KnightCapital.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="High frequency trading order routing cluster crashing stock market prices"
       >
@@ -60,7 +60,7 @@ function StoryKnightCapital() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -88,7 +88,7 @@ function StoryKnightCapital() {
       <PrsnUttar
         id="prsn-knight-capital"
         heading=" The Dead-Code Trigger"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Q: Why is repurposing existing configuration flags such an anti-pattern?",

@@ -50,7 +50,7 @@ function TestDataArchitecture() {
         id="test-data-foundations"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/access/TestData.png"
-        imagePosition="right"
+        
         imageAlt="Test Data set up and manipulation saves time and increases accuracy"
       >
         <p>
@@ -64,7 +64,7 @@ function TestDataArchitecture() {
       <CourseContent
         id="decoupled-data-wikis"
         heading="The Decoupled Wiki & SQL Seed Model"
-        headingLevel="h3"
+        
       >
         <p>
           Decoupling the execution logic from the underlying data ensures that test documentation remains durable. Check cases describe persistent system behaviors, while volatile accounts and configurations are maintained in centralized wikis that can be updated in a single place without rewriting test suites.

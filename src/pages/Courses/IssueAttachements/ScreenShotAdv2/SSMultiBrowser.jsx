@@ -171,10 +171,10 @@ function SSMultiBrowser() {
         ariaLabel="Multi-browser issue screenshots overview"
         colorClass="lite-blue-r"
         imageSrc="images/lms/issue/screenshot/SS-Browsers.png"
-        imagePosition="right"
+        
         imageAlt="Multi-browser comparison of an issue across Chrome, Safari, and Firefox"
         heading="Cross-Engine Visual Verification"
-        headingLevel="h3"
+        
       >
         <p>
           Multi-browser issues occur when the identical frontend codebase
@@ -208,7 +208,7 @@ function SSMultiBrowser() {
         id="multi-browser-why"
         colorClass="lite-blue"
         heading="Operational Value of Multi-Browser Visual Evidence"
-        headingLevel="h3"
+        
         imagePosition="left"
       >
         <ul>
@@ -243,7 +243,7 @@ function SSMultiBrowser() {
       <Columns
         id="multi-browser-contrast"
         heading="Visual Evidence Paradigms: Isolated Captures vs. Multi-Browser Matrices"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastPanels}
       />
@@ -252,7 +252,7 @@ function SSMultiBrowser() {
       <Table
         id="table-browser-engines"
         heading="Browser Rendering Engines & Diagnostic Targets"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={browserEngineHeaders}
         accessors={browserEngineAccessors}
@@ -266,7 +266,7 @@ function SSMultiBrowser() {
         ariaLabel="Recommended practices for multi-browser screenshots"
         colorClass="lite-blue"
         heading="Best Practices for Multi-Browser Screenshots"
-        headingLevel="h3"
+        
         imagePosition="left"
       >
         <ul>
@@ -318,9 +318,9 @@ function SSMultiBrowser() {
         dataTestId="course-content--multi-browser-examples"
         ariaLabel="Case studies illustrating multi-browser evidence patterns"
         heading="Empirical Examples and Case Studies"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/MB-Examples.png"
         imageAlt="Examples of issues across multiple browsers"
       >
@@ -341,7 +341,7 @@ function SSMultiBrowser() {
         dataTestId="course-content--multi-browser-drawbacks"
         ariaLabel="Drawbacks and operational risks in multi-browser evidence"
         heading="Operational Pitfalls to Avoid"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
       >
@@ -388,9 +388,9 @@ function SSMultiBrowser() {
         dataTestId="course-content--multi-browser-checklist"
         ariaLabel="Pre-flight verification checklist for multi-browser evidence"
         heading="Pre-Flight Verification Checklist"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-Local.png"
         imageAlt="Checklist verification for multi-browser visual evidence"
       >
@@ -434,7 +434,7 @@ function SSMultiBrowser() {
       <PrsnUttar
         id="qa-multi-browser"
         heading="Multi-Browser Issue Screenshots"
-        headingLevel="h3"
+        
         data-testid="qacontent--multi-browser"
         qaPairs={qaPairs}
       />

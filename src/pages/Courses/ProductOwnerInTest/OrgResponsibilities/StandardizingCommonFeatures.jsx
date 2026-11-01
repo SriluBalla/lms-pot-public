@@ -97,7 +97,7 @@ function StandardizingCommonFeatures() {
         id="standardizing-features-intro"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/org-responsiblities/CommonFeatures.png"
-        imagePosition="right"
+        
         imageAlt="Modular, unified software components replacing fractured, disconnected team implementations"
       >
         <p>
@@ -111,7 +111,7 @@ function StandardizingCommonFeatures() {
       <Columns
         id="feature-standardization-breakdown"
         heading="Architectural Impact of Standardization"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastColumns}
       />
@@ -123,7 +123,7 @@ function StandardizingCommonFeatures() {
       <Table
         id="standardized-features-table"
         heading="Enterprise Feature Standardization Matrix"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={standardFeatureHeaders}
         accessors={standardFeatureAccessors}
@@ -133,7 +133,7 @@ function StandardizingCommonFeatures() {
       <PrsnUttar
         id="prsn-common-features"
         heading="Inquiries: Standardizing Common Features"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

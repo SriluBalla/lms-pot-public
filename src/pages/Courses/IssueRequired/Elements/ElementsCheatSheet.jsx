@@ -254,7 +254,7 @@ function ElementsCheatSheet() {
         <section aria-labelledby="core-elements-overview">
           <Table
             heading="1️⃣ Structural Elements at a Glance"
-            headingLevel="h3"
+            
             id="core-elements-overview"
             colorClass="lite-blue-r"
             headers={["Element", "What to Include", "Why It Matters"]}
@@ -266,7 +266,7 @@ function ElementsCheatSheet() {
         <section aria-labelledby="core-name">
           <Table
             heading="2️⃣ Name (Title)"
-            headingLevel="h3"
+            
             id="core-name"
             colorClass="lite-blue"
             headers={["Pattern", "Good Example", "Weak Example"]}
@@ -278,7 +278,7 @@ function ElementsCheatSheet() {
         <section aria-labelledby="core-steps">
           <Table
             heading="3️⃣ Steps to Reproduce"
-            headingLevel="h3"
+            
             id="core-steps"
             colorClass="lite-blue-r"
             headers={["Do", "Don’t"]}
@@ -290,7 +290,7 @@ function ElementsCheatSheet() {
         <section aria-label="Micro-Templates">
           <Columns
             heading="4️⃣ Micro-Templates & Step Guidelines"
-            headingLevel="h3"
+            
             id="core-micro-templates"
             colorClass="lite-blue-r"
             columns={microTemplateColumns}
@@ -300,7 +300,7 @@ function ElementsCheatSheet() {
         <CourseContent
           colorClass="lite-blue"
           heading="📋 Final Structural Checklist"
-          headingLevel="h3"
+          
           id="core-final-checklist"
         >
           <section aria-labelledby="core-final-checklist">
@@ -330,7 +330,7 @@ function ElementsCheatSheet() {
 
         <PrsnUttar
           heading="Elements of an Issue: Name & Steps"
-          headingLevel="h3"
+          
           id="qa-elements-of-issue"
           qaPairs={qaPairs}
         />

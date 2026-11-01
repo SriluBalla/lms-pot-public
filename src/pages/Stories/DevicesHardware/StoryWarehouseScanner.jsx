@@ -16,7 +16,7 @@ function StoryWarehouseScanner() {
 
       <CourseContent
         imageSrc="images/story/ApexScanner.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Ruggedized warehouse handheld scanner dropping barcode data"
       >
@@ -67,7 +67,7 @@ function StoryWarehouseScanner() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -95,7 +95,7 @@ function StoryWarehouseScanner() {
       <PrsnUttar
         id="prsn-warehouse-scanner"
         heading="Apex Hardware Input Blast"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Why didn't automated checks catch the missing characters if they were typing the exact same barcode?",

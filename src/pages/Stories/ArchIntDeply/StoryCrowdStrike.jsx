@@ -16,7 +16,7 @@ function StoryCrowdStrike() {
 
       <CourseContent
         imageSrc="images/story/CrowdstrikeBSOD.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Global blue screen of death outages across airline and hospital terminals"
       >
@@ -60,7 +60,7 @@ function StoryCrowdStrike() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -88,7 +88,7 @@ function StoryCrowdStrike() {
       <PrsnUttar
         id="prsn-crowdstrike"
         heading=" The Dynamic Configuration Blind Spot"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Q: Why are configuration updates often more dangerous than standard software releases?",

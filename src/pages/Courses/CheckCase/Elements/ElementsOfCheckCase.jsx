@@ -116,7 +116,7 @@ function ElementsOfCheckCase() {
       <CourseContent
         id="cc-architecture-overview"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/pot/elements/anatomy.png"
         imageAlt="Anatomy and core architecture of a Check Case"
       >
@@ -131,7 +131,7 @@ function ElementsOfCheckCase() {
       <Columns
         id="cc-elements-architecture"
         heading="Check Case Architecture: Core vs. Supporting"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={elementsArchitectureData}
       />
@@ -139,7 +139,7 @@ function ElementsOfCheckCase() {
       <Table
         id="core-elements-specification-table"
         heading="The Required Core Elements Specification"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         headers={coreSpecificationHeaders}
         accessors={coreSpecificationAccessors}
@@ -153,9 +153,9 @@ function ElementsOfCheckCase() {
       <CourseContent
         id="check-case-purpose-refined"
         heading="The Purpose: Documenting the Product Truth"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/checkcase/elements/CCPurpose.png"
         imageAlt="The Product Owner in Test Purpose"
       >

@@ -16,7 +16,7 @@ function StoryExportOOM() {
 
       <CourseContent
         imageSrc="images/story/ExportOOM.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Server memory spike triggering Out Of Memory container crash on export"
       >
@@ -60,7 +60,7 @@ function StoryExportOOM() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -88,7 +88,7 @@ function StoryExportOOM() {
       <PrsnUttar
         id="prsn-export-oom"
         heading="The In-Memory Trap"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Why is loading records into an in-memory array so dangerous for large exports?",

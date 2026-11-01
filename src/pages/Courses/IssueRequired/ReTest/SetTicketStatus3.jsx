@@ -80,7 +80,6 @@ function SetTicketStatus() {
 
       <PrsnUttar
         heading="UI vs Backend Validation"
-        headingLevel="h2"
         id="retest-ui-backend-qacontent"
         data-testid="qa-ui-backend"
         qaPairs={[
@@ -177,7 +176,6 @@ function SetTicketStatus() {
 
       <PrsnUttar
         heading="Double Validation for Critical Issues"
-        headingLevel="h2"
         id="retest-double-validation-qacontent"
         data-testid="retest-double-validation-qa"
         qaPairs={[

@@ -16,7 +16,7 @@ function StoryCaseSensitiveEmail() {
 
       <CourseContent
         imageSrc="images/story/CaseSensitiveLogin.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Mobile keyboard autocapitalizing first character of email leading to login rejection"
       >
@@ -60,7 +60,7 @@ function StoryCaseSensitiveEmail() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -88,7 +88,7 @@ function StoryCaseSensitiveEmail() {
       <PrsnUttar
         id="prsn-case-sensitive-email"
         heading="The Collation Pitfall"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Isn't email case-insensitivity an established internet standard?",

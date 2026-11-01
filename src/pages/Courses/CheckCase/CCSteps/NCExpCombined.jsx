@@ -155,7 +155,7 @@ function NCExpCombined() {
 
       <Table
         heading="Architectural Separation: Product Truth vs. Execution Context"
-        headingLevel="h3"
+        
         id="truth-vs-context-table"
         colorClass="lite-blue"
         headers={contextHeaders}
@@ -166,10 +166,10 @@ function NCExpCombined() {
       <CourseContent
         imageSrc="images/lms/checkcase/steps/CheckTemplate.png"
         imageAlt="Standard Check Case functional template structure"
-        imagePosition="right"
+        
         colorClass="lite-blue-r"
         heading="The Standard Functional Blueprint Template"
-        headingLevel="h3"
+        
         id="check-case-template"
       >
         <p>
@@ -183,7 +183,7 @@ function NCExpCombined() {
 
       <Table
         heading="Standard Check Case Structural Blueprint"
-        headingLevel="h3"
+        
         id="check-case-blueprint-table"
         colorClass="lite-blue"
         headers={templateBlueprintHeaders}
@@ -194,7 +194,7 @@ function NCExpCombined() {
       <CourseContent
         colorClass="lite-blue-r"
         heading="Standard Blueprint Implementations"
-        headingLevel="h3"
+        
         id="check-case-blueprint-examples"
       >
         <div className="grid-2 gap-4">

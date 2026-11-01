@@ -97,7 +97,7 @@ function StandardizingFoundations() {
         id="foundational-mvp-intro"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/org-responsiblities/Foundations.png"
-        imagePosition="right"
+        
         imageAlt="Laying architectural concrete utilities and pipes before building the skyscraper framing"
       >
         <p>
@@ -111,7 +111,7 @@ function StandardizingFoundations() {
       <Columns
         id="foundational-mvp-comparison"
         heading="Engineering Inception: Foundations vs. Shortcuts"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastColumns}
       />
@@ -123,7 +123,7 @@ function StandardizingFoundations() {
       <Table
         id="foundational-requirements-matrix"
         heading="MVP-1 Foundational Standards Matrix"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={foundationHeaders}
         accessors={foundationAccessors}
@@ -133,7 +133,7 @@ function StandardizingFoundations() {
       <PrsnUttar
         id="prsn-foundational-mvp"
         heading="Inquiries: Foundational Requirements"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

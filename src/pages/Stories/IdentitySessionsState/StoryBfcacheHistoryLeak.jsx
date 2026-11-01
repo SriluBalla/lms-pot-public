@@ -16,7 +16,7 @@ function StoryBfcacheHistoryLeak() {
 
       <CourseContent
         imageSrc="images/story/LogoutBackButton.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Browser Back button retrieving sensitive patient health records directly from local bfcache memory after session logout"
       >
@@ -62,7 +62,7 @@ function StoryBfcacheHistoryLeak() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -90,7 +90,7 @@ function StoryBfcacheHistoryLeak() {
       <PrsnUttar
         id="prsn-bfcache-history-leak"
         heading="The Post-Logout History Exposure"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Why does clicking the browser Back button bypass server-side authentication checks?",

@@ -41,7 +41,7 @@ function QuestProject() {
       <Heading
         id="heading-project-realities"
         heading="Project & Delivery Details"
-        headingLevel="h3"
+        
       />
 
       {/* <CourseContent

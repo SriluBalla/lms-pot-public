@@ -184,7 +184,6 @@ function PillarAutonomous() {
             <PrsnUttar
                 id="autonomy-prsn"
                 heading="Autonomy"
-                headingLevel="h3"
                 qaPairs={prsnUttarPairs}
             />
         </>

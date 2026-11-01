@@ -82,11 +82,11 @@ function SearchBacklog() {
         imageSrc="images/lms/issue/search/Search2.png"
         imageAlt="Search existing tickets before creating a new one"
         heading="Searching the Backlog Before Logging a New Issue"
-        headingLevel="h3"
+        
         id="search-backlog-intro"
         data-testid="course-content--search-backlog-intro"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <section
           aria-labelledby="search-backlog-intro"
@@ -163,7 +163,7 @@ function SearchBacklog() {
         imageSrc="images/lms/issue/search/SearchGood.png"
         imageAlt="Effective backlog search using targeted keywords and filters"
         heading="Examples of an Effective Backlog Search"
-        headingLevel="h3"
+        
         id="search-backlog-effective"
         data-testid="course-content--search-backlog-effective"
         colorClass="lite-blue"
@@ -242,11 +242,11 @@ function SearchBacklog() {
         imageSrc="images/lms/issue/search/SearchBad.png"
         imageAlt="Poor backlog search showing vague keyword results"
         heading="Example of a Poor Backlog Search"
-        headingLevel="h3"
+        
         id="search-backlog-poor"
         data-testid="course-content--search-backlog-poor"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <section
           aria-labelledby="search-backlog-poor"

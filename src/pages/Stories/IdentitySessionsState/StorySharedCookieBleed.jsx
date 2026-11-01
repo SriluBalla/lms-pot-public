@@ -16,7 +16,7 @@ function StorySharedCookieBleed() {
 
       <CourseContent
         imageSrc="images/story/SharedCookie.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Browser cookie stamped with parent domain scope sharing authentication token across staging and production origins"
       >
@@ -65,7 +65,7 @@ function StorySharedCookieBleed() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -93,7 +93,7 @@ function StorySharedCookieBleed() {
       <PrsnUttar
         id="prsn-shared-cookie-bleed"
         heading="The Cross-Subdomain Session Breach"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Why does setting Domain=.domain.com create a security vulnerability across environments?",

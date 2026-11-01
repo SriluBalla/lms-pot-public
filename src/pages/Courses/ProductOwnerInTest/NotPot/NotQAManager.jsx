@@ -115,7 +115,7 @@ function NotQAManager() {
         id="qa-manager-narrative"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/not-pot/NotQAManager.png"
-        imagePosition="right"
+        
         imageAlt="Technical delegation and peer collaboration NOT administrative management"
       >
         <p>
@@ -143,7 +143,7 @@ function NotQAManager() {
       <CourseContent
         id="delegation-and-peers"
         heading="Technical Enablement vs. Herding Resources"
-        headingLevel="h3"
+        
         colorClass="blue"
       >
         <p>
@@ -167,7 +167,7 @@ function NotQAManager() {
       <Columns
         id="manager-vs-peer-columns"
         heading="Operational Models: Hierarchy vs. Peer Collaboration"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={comparisonColumns}
       />
@@ -175,7 +175,7 @@ function NotQAManager() {
       <Table
         id="delegation-breakdown-table"
         heading="Structural Differences: Management vs. Technical Enablement"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={delegationTableHeaders}
         accessors={delegationTableAccessors}

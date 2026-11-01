@@ -16,7 +16,7 @@ function StoryFloatingPenny() {
 
       <CourseContent
         imageSrc="images/story/FloatingPenny.png"
-        imagePosition="right"
+        
         colorClass="purple-c"
         imageAlt="Calculator displaying recurring floating-point rounding errors in financial transactions"
       >
@@ -60,7 +60,7 @@ function StoryFloatingPenny() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -88,7 +88,7 @@ function StoryFloatingPenny() {
       <PrsnUttar
         id="prsn-floating-penny"
         heading="The Binary Penny Leak"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Why does 0.1 + 0.2 equal 0.30000000000000004 in modern programming languages?",

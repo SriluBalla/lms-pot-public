@@ -81,7 +81,6 @@ function PrepareTestData() {
 
       <PrsnUttar
         heading="Test Data Preparation"
-        headingLevel="h2"
         id="retest-prepare-data-qacontent"
         qaPairs={[
           {

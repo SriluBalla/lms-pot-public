@@ -20,7 +20,7 @@ function QATestCase() {
         id="manufacturing-hand-me-down"
         imageSrc="images/lms/checkcase/intro/CCIntro.png"
         imageAlt="Manufacturing Quality Control checklist contrasted with software reality"
-        imagePosition="right"
+        
         colorClass="lite-blue-r"
       >
         <p>
@@ -152,7 +152,7 @@ function QATestCase() {
       <Table
         id="requirement-trap-vs-solution"
         heading="Test Case vs. Check Case"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         headers={[
           "Dimension",

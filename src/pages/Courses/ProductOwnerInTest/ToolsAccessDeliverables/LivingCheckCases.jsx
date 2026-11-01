@@ -50,7 +50,7 @@ function LivingCheckCases() {
         id="check-cases-foundations"
         colorClass="lite-blue-r"
         imageSrc="images/lms/checkcase/steps/ExpectedResults.png"
-        imagePosition="right"
+        
         imageAlt="Living Check Cases move with the product to tell a story"
       >
         <p>
@@ -64,7 +64,7 @@ function LivingCheckCases() {
       <CourseContent
         id="the-check-case-standard"
         heading="The Anatomy of Living Truth"
-        headingLevel="h3"
+        
       >
         <p>
           A Check Case is designed with strict discipline. Using hierarchical addresses, navigation breadcrumbs, Type-First action syntax, decoupled data links, and integrated multi-tier assertions, it captures observable product reality.

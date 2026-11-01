@@ -16,7 +16,7 @@ function StoryAriane5() {
 
       <CourseContent
         imageSrc="images/story/Ariane5.png"
-        imagePosition="right"
+        
         colorClass="purole-r"
         imageAlt="Ariane 5 rocket veering off trajectory 37 seconds after launch"
       >
@@ -61,7 +61,7 @@ function StoryAriane5() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -89,7 +89,7 @@ function StoryAriane5() {
       <PrsnUttar
         id="prsn-ariane-5"
         heading=" The Reusability Illusion"
-        colorClass="prsn"
+
         qaPairs={[
           {
             question: "Q: Why was the calculation even running 37 seconds after launch if it was meant for ground alignment?",

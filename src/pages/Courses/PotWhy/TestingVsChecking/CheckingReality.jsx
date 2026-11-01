@@ -62,7 +62,7 @@ function CheckingReality() {
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot-why/checking/QA-illusion.png"
         imageAlt="The Thermostat Analogy: Checking Cannot Uncover the Unknown"
-        imagePosition="right"
+        
       >
         <p>
           Take a look at how testing normally starts on an average Tuesday:
@@ -84,7 +84,7 @@ function CheckingReality() {
       <CourseContent
         id="the-waiting-trap"
         heading="The Waiting Trap: The 'Nobody Told Me' Excuse"
-        headingLevel="h3"
+        
       >
         <p>
           Notice the hidden dependency in that interaction: the QA feels completely paralyzed until someone else hands them an answer key.
@@ -104,7 +104,7 @@ function CheckingReality() {
         id="why-this-is-checking"
         heading="The Thermostat Analogy: Checking Cannot Uncover the Unknown"
         colorClass="lite-blue-r"
-        headingLevel="h3"
+        
       >
         <p>
           Think of checking like walking up to a digital thermostat on the wall. The screen displays <strong>72°F</strong>. If your rule is: <em>"Does the screen say 72°F? Yes = PASS,"</em> the check is a total success.
@@ -137,7 +137,7 @@ function CheckingReality() {
       <CourseContent
         id="empirical-testing"
         heading="Testing: Human-Centric Empirical Exploration"
-        headingLevel="h3"
+        
       >
         <p>
           Testing does not ask for permission, and it does not wait around for an answer key. Testing is hands-on exploration.
@@ -164,7 +164,7 @@ function CheckingReality() {
       <Columns
         id="checking-vs-testing-breakdown"
         heading="The Foundational Divide"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={checkingVsTestingColumns}
       />

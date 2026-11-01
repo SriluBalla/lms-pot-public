@@ -151,7 +151,6 @@ function SetTicketStatus() {
 
       <PrsnUttar
         heading="Final Closure in a Lower Environment"
-        headingLevel="h2"
         id="final-closure-lower-env-qa"
         data-testid="final-closure-lower-env-qa"
         qaPairs={[
@@ -252,7 +251,6 @@ function SetTicketStatus() {
 
       <PrsnUttar
         heading="Issue is Not Resolved"
-        headingLevel="h2"
         id="retest-not-fixed-qacontent"
         data-testid="retest-not-fixed-qa"
         qaPairs={[
@@ -451,7 +449,6 @@ function SetTicketStatus() {
       </CourseContent>
       <PrsnUttar
         heading="Issue Resolved without Issues"
-        headingLevel="h2"
         id="resolved-no-issues-qacontent"
         data-testid="resolved-no-issues-qa"
         qaPairs={[

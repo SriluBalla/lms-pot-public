@@ -153,7 +153,7 @@ function LeverageAI() {
         id="ai-co-pilot-intro"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/qualification/LeverageAI.png"
-        imagePosition="right"
+        
         imageAlt="Product Owner in Test auditing AI scaffolding against live running software"
       >
         <p>
@@ -182,7 +182,7 @@ function LeverageAI() {
       <Columns
         id="ai-acceleration-vs-trust"
         heading="The AI Operational Balance"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={aiColumns}
       />
@@ -197,7 +197,7 @@ function LeverageAI() {
       <CourseContent
         id="training-the-model"
         heading="Prompting &amp; Training AI on System Contracts"
-        headingLevel="h3"
+        
       >
         <p>
           Unstructured prompts produce generic, superficial outputs. To leverage
@@ -227,7 +227,7 @@ function LeverageAI() {
       <CourseContent
         id="human-auditing-standard"
         heading="The Human Verification Standard: UI, API, and DB"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
       >
         <p>
@@ -261,7 +261,7 @@ function LeverageAI() {
       <Table
         id="ai-workflow-matrix"
         heading="Pragmatic AI Acceleration &amp; Verification Matrix"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={workflowHeaders}
         accessors={["step", "aiWork", "humanAudit"]}

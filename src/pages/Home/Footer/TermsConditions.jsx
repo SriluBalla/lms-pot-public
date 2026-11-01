@@ -75,7 +75,7 @@ function TermsConditions() {
             <Table
               id="ip-matrix-table"
               heading="Intellectual Property Demarcation"
-              headingLevel="h3"
+              
               colorClass="green"
               headers={["Asset Category", "Ownership Entity", "License & Transfer Terms"]}
               accessors={["asset", "owner", "terms"]}

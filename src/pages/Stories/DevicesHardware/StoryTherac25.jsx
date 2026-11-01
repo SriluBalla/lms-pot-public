@@ -16,7 +16,7 @@ function StoryTherac25() {
 
       <CourseContent
         imageSrc="images/story/Therac25.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Therac-25 medical radiation machine console and treatment turntable"
       >
@@ -64,7 +64,7 @@ function StoryTherac25() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -92,7 +92,7 @@ function StoryTherac25() {
       <PrsnUttar
         id="prsn-therac-25"
         heading="The Speed Trap"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "If the code was identical to the Therac-20, why didn't the older machine hurt anyone?",

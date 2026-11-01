@@ -16,7 +16,7 @@ function StoryZeroCoupon() {
 
       <CourseContent
         imageSrc="images/story/ZeroCoupon.png"
-        imagePosition="right"
+        
         colorClass="purple-c"
         imageAlt="Shopping cart showing 100 percent discount trapped at payment gateway"
       >
@@ -59,7 +59,7 @@ function StoryZeroCoupon() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -87,7 +87,7 @@ function StoryZeroCoupon() {
       <PrsnUttar
         id="prsn-zero-coupon"
         heading="The Zero-Dollar Illusion"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Why would a developer let a 400 API error fall through to a success screen?",

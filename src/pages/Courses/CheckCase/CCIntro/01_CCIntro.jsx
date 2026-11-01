@@ -1,4 +1,4 @@
-import HeroHeading from "@components/Course/Heading";
+import Heading from "@components/Course/Heading";
 import TableOfContents from "@components/LMS/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
@@ -25,8 +25,9 @@ const CCIntro = () => {
     >
       <div className="body__outline">
         <div className="main-body">
-          <HeroHeading
+          <Heading
             heading="📘 Introducing the Check Case"
+            headingLevel="h1"
           />
         </div>
 

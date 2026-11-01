@@ -102,7 +102,7 @@ function NetworkSeamCheatSheet() {
 
         <PrsnUttar
           heading="Quick Reference: Network & API Seams"
-          headingLevel="h2"
+          
           id="cheatsheet-network-qacontent"
           qaPairs={[
             {

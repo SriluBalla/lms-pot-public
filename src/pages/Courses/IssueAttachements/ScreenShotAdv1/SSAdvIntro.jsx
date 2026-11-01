@@ -126,7 +126,7 @@ function SSAdvancedIntro() {
         ariaLabel="Advanced Screenshots Introduction"
         colorClass="lite-blue-r"
         imageSrc="images/lms/issue/screenshot/SSAdv.png"
-        imagePosition="right"
+        
         imageAlt="Screenshots for various complex scenarios"
       >
         <p>
@@ -146,7 +146,7 @@ function SSAdvancedIntro() {
       <Columns
         id="adv-screenshots-comparison"
         heading="Visual Evidence Paradigms: Superficial Captures vs. Forensic Telemetry"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastColumns}
       />
@@ -160,7 +160,7 @@ function SSAdvancedIntro() {
       <Table
         id="adv-screenshot-scenarios-table"
         heading="Advanced Capture Methodologies & Diagnostic Targets"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={advancedTechniqueHeaders}
         accessors={advancedTechniqueAccessors}
@@ -173,7 +173,7 @@ function SSAdvancedIntro() {
         dataTestId="adv-screenshots-competencies"
         ariaLabel="Core Competencies in Advanced Visual Reporting"
         heading="Core Competencies in Advanced Visual Forensics"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
       >
@@ -203,7 +203,7 @@ function SSAdvancedIntro() {
       <PrsnUttar
         id="adv-screenshots-qa"
         heading="Advanced Visual Forensics"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

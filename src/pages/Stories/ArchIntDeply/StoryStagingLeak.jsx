@@ -16,7 +16,7 @@ function StoryStagingLeak() {
 
       <CourseContent
         imageSrc="images/story/StagingLeak.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Staging test account updating real customer subscription in live production database"
       >
@@ -60,7 +60,7 @@ function StoryStagingLeak() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -88,7 +88,7 @@ function StoryStagingLeak() {
       <PrsnUttar
         id="prsn-staging-leak"
         heading=" The Environment Illusion"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Q: Why is verifying the database host part of testing if it is managed by DevOps?",

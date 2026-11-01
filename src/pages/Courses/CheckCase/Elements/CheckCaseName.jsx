@@ -239,7 +239,7 @@ function CheckCaseName() {
       <CourseContent
         id="recommended-check-names"
         heading="Recommended Check Case Names"
-        headingLevel="h3"
+        
         colorClass="green-r"
       >
         <p>

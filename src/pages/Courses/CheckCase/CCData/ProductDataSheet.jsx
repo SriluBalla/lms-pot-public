@@ -101,8 +101,8 @@ function ProductDataSheet() {
                     <Table
                         id="system-urls"
                         heading="System URLs & Gateway Coordinates"
-                        headingLevel="h3"
-                        colorClass="course-color"
+                        
+                        colorClass="lite-blue-r"
                         headers={["Environment", "Web URL", "API Gateway", "Database Host"]}
                         accessors={["env", "url", "api", "db"]}
                         rows={[
@@ -156,7 +156,7 @@ function ProductDataSheet() {
                     <Table
                         id="user-table"
                         heading="Test Accounts & Vault Secrets (All Environments)"
-                        headingLevel="h3"
+                        
                         colorClass="green"
                         headers={["User Type", "Criteria (Role ID)", "Login/Username", "Password (Preset)"]}
                         accessors={["type", "role", "user", "pass"]}
@@ -210,7 +210,7 @@ function ProductDataSheet() {
                         id="setup-sql-narrative"
                         colorClass="lite-blue-r"
                         heading="⛁ Setup via SQL (Internal Systems)"
-                        headingLevel="h3">
+                        >
                         <p>
                             Use direct database mutation scripts to simulate time-based expiration, ledger updates, or flag shifts immediately, eliminating the need to wait for nightly cron jobs or natural system decay.
                         </p>
@@ -236,7 +236,7 @@ function ProductDataSheet() {
                         id="setup-ui-narrative"
                         colorClass="lite-blue-r"
                         heading="🖱️ Setup via UI"
-                        headingLevel="h3">
+                        >
                         <p>
                             For complex states governed by asynchronous, event-driven background queues (such as triggering an email delivery webhook or multi-tenant token issue), use internal administrative levers:
                         </p>
@@ -272,7 +272,7 @@ function ProductDataSheet() {
                     <Table
                         id="restricted-poc"
                         heading="Restricted Access Protocols & Escalation Points of Contact"
-                        headingLevel="h3"
+                        
                         colorClass="drawback"
                         headers={["System", "Instructions", "Point of Contact (POC)"]}
                         accessors={["sys", "instr", "poc"]}

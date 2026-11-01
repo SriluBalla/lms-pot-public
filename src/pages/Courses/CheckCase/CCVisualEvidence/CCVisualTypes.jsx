@@ -174,10 +174,10 @@ function CCVisualTypes() {
       <CourseContent
         imageSrc="images/lms/checkcase/visual/visualTypes.png"
         imageAlt="Categories of Check Case visual evidence across technical verification layers"
-        imagePosition="right"
+        
         colorClass="lite-blue-r"
         heading="Diagnostic Depth Beyond Pixel Layouts"
-        headingLevel="h3"
+        
         id="visual-categories-intro"
       >
         <p>
@@ -205,9 +205,9 @@ function CCVisualTypes() {
       </CourseContent>
 
       <Table
-        colorClass="course-color"
+        colorClass="lite-blue-r"
         heading="The Four Pillars of Visual Evidence"
-        headingLevel="h3"
+        
         id="visual-types-table-expanded"
         headers={visualPillarsHeaders}
         accessors={visualPillarsAccessors}
@@ -216,7 +216,7 @@ function CCVisualTypes() {
 
       <Columns
         heading="Static Snapshots vs. Workflow Sequences"
-        headingLevel="h3"
+        
         id="workflow-vs-static"
         colorClass="lite-blue"
         columns={workflowColumns}

@@ -17,7 +17,7 @@ function TestingVsCheckingCheatSheet() {
       <article className="pcs-content" id="cheat-testing-checking">
         <Heading
           heading="Testing vs. Checking: Cheat Sheet"
-          headingLevel="h3"
+          
           id="illusion-of-verification"
         />
 
@@ -29,7 +29,7 @@ function TestingVsCheckingCheatSheet() {
 
         <Table
           heading="Comparative Master Matrix: Checking (Assertion) vs. Testing (Exploration)"
-          headingLevel="h3"
+          
           id="cheatsheet-checking-vs-testing"
           colorClass="blue"
           headers={[
@@ -74,7 +74,7 @@ function TestingVsCheckingCheatSheet() {
 
         <Table
           heading="The Four Reality Gaps: Paper Criteria vs. Live Runtime Breakdown"
-          headingLevel="h3"
+          
           id="cheatsheet-four-reality-gaps"
           colorClass="red"
           headers={[
@@ -135,7 +135,7 @@ function TestingVsCheckingCheatSheet() {
 
         <PrsnUttar
           heading="Testing vs. Checking"
-          headingLevel="h3"
+          
           id="cheatsheet-prsn-testing-checking"
           qaPairs={[
             {

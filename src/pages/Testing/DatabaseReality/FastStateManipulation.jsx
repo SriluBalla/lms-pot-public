@@ -36,7 +36,7 @@ function FastStateManipulation() {
         colorClass="lite-blue-r"
         id="fast-state-manipulation"
         imageSrc="images/why/automation.png"
-        imagePosition="right"
+        
         imageAlt="Fast database state manipulation compared to manual UI form entry"
       >
         <p>

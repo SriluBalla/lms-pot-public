@@ -15,7 +15,7 @@ function StoryGraceMoth() {
 
       <CourseContent
         imageSrc="images/story/GraceBug.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Grace Hopper and the 1947 Mark II relay moth"
       >
@@ -49,7 +49,7 @@ function StoryGraceMoth() {
       <PrsnUttar
         id="prsn-grace-moth"
         heading="The Origin of the Bug"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Did Grace Hopper actually coin the word 'bug' on that September afternoon in 1947?",

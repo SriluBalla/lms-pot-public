@@ -145,7 +145,7 @@ function APIReqResp() {
       {/* 4. Production Scenarios */}
       <IssueExample
         heading="Production Scenario: Missing Required Attribute in Response"
-        headingLevel="h3"
+        
         labels={{ evidence: "Payload Evidence:", why: "Investigation Insight:" }}
         symptom={<>Customer profile view displays <em>&ldquo;Address not available&rdquo;</em> despite existing database records.</>}
         evidence={[
@@ -163,7 +163,7 @@ function APIReqResp() {
 
       <IssueExample
         heading="Production Scenario: HTTP 500 Returned on Duplicate Conflict"
-        headingLevel="h3"
+        
         labels={{ evidence: "Payload Evidence:", why: "Investigation Insight:" }}
         symptom={<>Registering an existing account name displays an unhandled <em>&ldquo;Something went wrong&rdquo;</em> error modal.</>}
         evidence={[

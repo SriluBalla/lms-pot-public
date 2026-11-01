@@ -36,7 +36,7 @@ function AsyncEventsWebhooks() {
         colorClass="lite-blue-r"
         id="async-events-webhooks"
         imageSrc="images/why/chimera.png"
-        imagePosition="right"
+        
         imageAlt="Asynchronous event pipelines, webhooks, and background queues"
       >
         <p>

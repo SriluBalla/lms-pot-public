@@ -106,7 +106,6 @@ function DocumentMeticulously() {
 
       <PrsnUttar
         heading="Meticulous Documentation"
-        headingLevel="h2"
         id="retest-document-meticulously-qacontent"
         qaPairs={[
           {
@@ -339,7 +338,6 @@ function DocumentMeticulously() {
 
       <PrsnUttar
         heading="Share and Progress"
-        headingLevel="h2"
         id="retest-share-progress-qacontent"
         qaPairs={[
           {

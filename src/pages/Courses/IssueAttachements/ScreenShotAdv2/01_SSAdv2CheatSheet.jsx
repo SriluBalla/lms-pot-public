@@ -18,7 +18,6 @@ function SSAdv2CheatSheet() {
         {/* Module Title */}
         <CourseContent
           heading="📸 Advanced Screenshots Reference: Runtime Telemetry & Environmental Variability"
-          headingLevel="h1"
           colorClass="white"
           id="ss-adv2-title"
         >
@@ -37,7 +36,7 @@ function SSAdv2CheatSheet() {
         <HeroTable
           heading="1️⃣ Capture Domains (Part 2 Scope)"
           id="ss-adv2-domains"
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           headers={["Forensic Scenario", "What to Capture (at a glance)"]}
           accessors={["scenario", "evidence"]}
           rows={[
@@ -78,7 +77,7 @@ function SSAdv2CheatSheet() {
         <HeroTable
           heading="2️⃣ Capture Patterns (Choose the Right Pattern)"
           id="ss-adv2-patterns"
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           headers={["Pattern", "Use When", "Operational Rules"]}
           accessors={["pattern", "useWhen", "rules"]}
           rows={[
@@ -131,7 +130,7 @@ function SSAdv2CheatSheet() {
         <HeroTable
           heading="3️⃣ Technical Signals Developers Need"
           id="ss-adv2-signals"
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           headers={["Diagnostic Signal", "Why It Eliminates Guesswork", "Capture Placement"]}
           accessors={["signal", "why", "placement"]}
           rows={[
@@ -184,7 +183,7 @@ function SSAdv2CheatSheet() {
         <HeroTable
           heading="4️⃣ Annotation Legend (Standard Across Teams)"
           id="ss-adv2-legend"
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           headers={["Visual Marking", "Semantic Meaning", "Operational Application"]}
           accessors={["marking", "meaning", "application"]}
           rows={[
@@ -223,7 +222,7 @@ function SSAdv2CheatSheet() {
 
         {/* 5. File Naming Standard */}
         <CourseContent
-          colorClass="course-color"
+          colorClass="lite-blue-r"
           heading="5️⃣ Canonical File Naming Standard"
           headingLevel="h2"
           id="ss-adv2-naming"

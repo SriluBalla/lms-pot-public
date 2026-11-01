@@ -77,7 +77,6 @@ function RetestFix() {
 
       <PrsnUttar
         heading="Verification Mindset"
-        headingLevel="h2"
         id="retest-fix-qacontent"
         qaPairs={[
           {

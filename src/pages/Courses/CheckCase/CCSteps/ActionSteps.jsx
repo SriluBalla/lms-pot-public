@@ -56,7 +56,7 @@ function ActionSteps() {
         colorClass="lite-blue-r"
         imageSrc="images/lms/checkcase/steps/ActionSteps.png"
         imageAlt="Steps involved in executing a check case"
-        imagePosition="right"
+        
       >
         <p>
           To keep Check Cases maintainable and executable, the architecture enforces a strict division between <strong>Navigation</strong> and <strong>Actions</strong>.
@@ -89,7 +89,7 @@ function ActionSteps() {
         id="check-steps"
         heading="Best Practices for Authoring Action Steps"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <p>
           While the canonical name provides the address of a check, the <strong>Action Steps</strong> construct its executable vector. These steps establish a deterministic path for human practitioners and automated runners alike, measuring software behavior against an objective standard.
@@ -144,7 +144,7 @@ function ActionSteps() {
         id="foundation-action-steps"
         heading="The Foundation of Product Knowledge"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <p>
           Structured action steps preserve system knowledge over time. While drafting explicit interactions demands discipline during development, it prevents documentation debt across multi-year product lifecycles.

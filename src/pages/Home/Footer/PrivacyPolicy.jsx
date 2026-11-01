@@ -75,8 +75,8 @@ function PrivacyPolicy() {
             <Table
               id="data-handling-matrix"
               heading="Data Classification & Ingestion Boundaries"
-              headingLevel="h3"
-              colorClass="course-color"
+              
+              colorClass="lite-blue-r"
               headers={["Data Classification", "Environment Tier", "Access Status", "Mandatory Operating Procedure"]}
               accessors={["classification", "tier", "status", "procedure"]}
               rows={[

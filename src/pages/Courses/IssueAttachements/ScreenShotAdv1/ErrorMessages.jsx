@@ -163,10 +163,10 @@ function ErrorMessages() {
         ariaLabel="Error Message Screenshots Overview"
         colorClass="lite-blue-r"
         imageSrc="images/lms/issue/screenshot/ErrMess.png"
-        imagePosition="right"
+        
         imageAlt="Error messages example showing context and placement"
         heading="Contextual Error Forensics"
-        headingLevel="h3"
+        
       >
         <p>
           When capturing an error notification, the diagnostic value is not found in the error text alone—it resides in the <strong>message combined with its surrounding operational context</strong>. Tight crops that isolate a floating dialog or error label destroy vital clues: the input fields that contained invalid values, the button that dispatched the request, and the surrounding UI container.
@@ -198,7 +198,7 @@ function ErrorMessages() {
       <Columns
         id="error-evidence-contrast"
         heading="Visual Evidence Paradigms: Superficial Crops vs. Contextual Telemetry"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastPanels}
       />
@@ -207,7 +207,7 @@ function ErrorMessages() {
       <Table
         id="table-notification-patterns"
         heading="Error Notification Patterns & Diagnostic Targets"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={notificationPatternHeaders}
         accessors={notificationPatternAccessors}
@@ -221,7 +221,7 @@ function ErrorMessages() {
         ariaLabel="Best Practices for Error Message Screenshots"
         colorClass="lite-blue"
         heading="Best Practices for Error Message Screenshots"
-        headingLevel="h3"
+        
         imagePosition="left"
         imageSrc="images/lms/issue/screenshot/GoodError.png"
         imageAlt="Recommended error capture method showing full context"
@@ -259,8 +259,8 @@ function ErrorMessages() {
         ariaLabel="Examples for Error Message Screenshots"
         colorClass="lite-blue-r"
         heading="Examples &amp; Forensic Case Studies"
-        headingLevel="h3"
-        imagePosition="right"
+        
+        
         imageSrc="images/lms/issue/screenshot/BadError.png"
         imageAlt="Ineffective error capture method contrasted with full-stack evidence"
       >
@@ -281,7 +281,7 @@ function ErrorMessages() {
         dataTestId="course-content--error-pitfalls"
         ariaLabel="Common mistakes when capturing error messages"
         heading="Operational Pitfalls in Error Evidence"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
       >
@@ -314,9 +314,9 @@ function ErrorMessages() {
         dataTestId="course-content--error-checklist"
         ariaLabel="Pre-flight verification checklist for error screenshots"
         heading="Pre-Flight Verification Checklist: Error Evidence"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -354,7 +354,7 @@ function ErrorMessages() {
       <PrsnUttar
         id="qa-error-messages"
         heading="Error Message Screenshots"
-        headingLevel="h3"
+        
         data-testid="qacontent--error-messages"
         qaPairs={qaPairs}
       />

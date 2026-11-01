@@ -72,7 +72,7 @@ function FullStackScope() {
         id="full-stack-investigation-narrative"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot-why/checking/4-RealityGaps.png"
-        imagePosition="right"
+        
         imageAlt="Inspecting the UI, network payloads, and database records"
       >
         <p>
@@ -86,7 +86,7 @@ function FullStackScope() {
       <Columns
         id="four-layers-columns"
         heading="The 4 Architectural Layers of Testing 360°"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={fourLayersColumns}
       />
@@ -95,7 +95,7 @@ function FullStackScope() {
         id="exposing-blind-pass-narrative"
         colorClass="blue"
         heading="Exposing The Blind Pass"
-        headingLevel="h3"
+        
       >
         <p>
           A major flaw of surface-level manual checking is <strong>The Blind Pass</strong>. This occurs when a user interface displays a green confirmation message—such as &quot;Settings updated successfully&quot;—giving the illusion that the workflow executed cleanly.

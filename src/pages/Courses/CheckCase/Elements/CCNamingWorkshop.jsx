@@ -176,9 +176,9 @@ function Extra() {
       <CourseContent
         id="naming-philosophy-content"
         heading="From Sentential Prose to Hierarchical Coordinates"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/pot/elements/naming_workshop.png"
         imageAlt="Refactoring legacy test names into standardized architectural addresses"
       >
@@ -197,7 +197,7 @@ function Extra() {
       <Table
         id="naming-formula-table"
         heading="Deconstruction of the Canonical Coordinate"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         headers={namingFormulaHeaders}
         accessors={namingFormulaAccessors}
@@ -207,7 +207,7 @@ function Extra() {
       <Columns
         id="naming-refactor-columns"
         heading="Comparative Workshop: Legacy Titles vs. POT Coordinates"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         columns={namingComparisonColumns}
       />
@@ -215,7 +215,7 @@ function Extra() {
       <Table
         id="refactoring-matrix-table"
         heading="Interactive Refactoring Matrix"
-        headingLevel="h3"
+        
         colorClass="red"
         headers={refactoringMatrixHeaders}
         accessors={refactoringMatrixAccessors}
@@ -225,7 +225,7 @@ function Extra() {
       <Table
         id="naming-sins-table"
         heading="The Five Naming Flaws: Diagnosis & Systemic Correction"
-        headingLevel="h3"
+        
         colorClass="red-r"
         headers={namingSinsHeaders}
         accessors={namingSinsAccessors}
@@ -235,7 +235,7 @@ function Extra() {
       <CourseContent
         id="naming-practice-summary"
         heading="The Architectural Coordinate Standard"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
       >
         <p>

@@ -206,7 +206,7 @@ function StepsCheatSheet() {
           <Table
             heading="Full-Stack Path vs. Truth Mapping"
             id="comparison-examples-table"
-            colorClass="course-color"
+            colorClass="lite-blue-r"
             headers={mappingHeaders}
             accessors={mappingAccessors}
             rows={mappingRows}

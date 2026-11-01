@@ -16,7 +16,7 @@ function StoryTeslaAutopilot() {
 
       <CourseContent
         imageSrc="images/story/TeslaSensor.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Tesla Model S forward camera perception blinded by bright sky glare against a white trailer"
       >
@@ -68,7 +68,7 @@ function StoryTeslaAutopilot() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -96,7 +96,7 @@ function StoryTeslaAutopilot() {
       <PrsnUttar
         id="prsn-tesla-autopilot"
         heading="Tesla Auto Glare Blindspot"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "If the car had both a camera and a radar, why didn't the radar trigger emergency braking?",

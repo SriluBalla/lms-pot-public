@@ -187,11 +187,11 @@ function SSBest() {
         dataTestId="evidence-overview"
         ariaLabel="Best practices for attaching screenshot evidence overview"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-Final.png"
         imageAlt="Full-page capture with URL/tab, DevTools panel, and subtle annotations"
         heading="Visual Verification Across the Full Stack"
-        headingLevel="h3"
+        
       >
         <p>
           High-velocity defect triage depends on empirical, self-explanatory
@@ -222,7 +222,7 @@ function SSBest() {
       <Columns
         id="best-practices-contrast"
         heading="Visual Evidence Paradigms: Superficial Crops vs. Full-Stack Forensics"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastPanels}
       />
@@ -231,7 +231,7 @@ function SSBest() {
       <Table
         id="table-core-forensic-rules"
         heading="Master Visual Evidence Specification Matrix"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={coreRulesHeaders}
         accessors={coreRulesAccessors}
@@ -245,7 +245,7 @@ function SSBest() {
         ariaLabel="Operational standards for screenshot evidence"
         colorClass="lite-blue"
         heading="Forensic Standards: Capturing Actionable Visual Evidence"
-        headingLevel="h3"
+        
         imagePosition="left"
         imageSrc="images/lms/issue/screenshot/SS-DevTools-Best.png"
         imageAlt="Best practices overlay showing Console, Network, and Styles panels captured with the UI"
@@ -313,7 +313,7 @@ function SSBest() {
       <Table
         id="table-best-case-studies"
         heading="Diagnostic Forensic Case Studies Across Domains"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={caseStudyHeaders}
         accessors={caseStudyAccessors}
@@ -326,7 +326,7 @@ function SSBest() {
         dataTestId="course-content--adv-all-drawbacks"
         ariaLabel="Drawbacks and operational risks in advanced screenshot captures"
         heading="Operational Pitfalls to Avoid"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
       >
@@ -392,9 +392,9 @@ function SSBest() {
         dataTestId="best-practices-checklist"
         ariaLabel="Pre-flight verification checklist for screenshots"
         heading="Pre-Flight Verification Checklist: Screenshot Evidence"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-Local.png"
         imageAlt="Checklist verification for screenshot evidence standards"
       >
@@ -446,7 +446,7 @@ function SSBest() {
       <PrsnUttar
         id="qa-advanced-all"
         heading="Screenshot Standards"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

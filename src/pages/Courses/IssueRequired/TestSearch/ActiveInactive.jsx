@@ -22,7 +22,7 @@ function ActiveInactive() {
         imageAlt="Closed tickets list illustrating how to reference past issues"
         colorClass="lite-blue-r"
         heading="Handling Inactive (Closed) Tickets for the Matching Issue"
-        headingLevel="h3"
+        
         id="inactive-tickets"
         data-testid="course-content--inactive-tickets"
       >
@@ -132,7 +132,7 @@ function ActiveInactive() {
         imageAlt="Handling active issue tickets with collaboration and clarity"
         id="active-issue-tickets"
         heading="How to Contribute to Active Tickets"
-        headingLevel="h3"
+        
         data-testid="course-content--active-issue-tickets"
       >
         <section

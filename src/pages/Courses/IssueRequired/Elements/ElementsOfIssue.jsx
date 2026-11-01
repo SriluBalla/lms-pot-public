@@ -93,7 +93,7 @@ function ElementsOfIssue() {
       {/* Columns: Core vs Supporting Elements */}
       <Columns
         heading="Issue Report Elements"
-        headingLevel="h3"
+        
         id="issue-report-elements-columns"
         columns={issueColumns}
       />
@@ -102,7 +102,7 @@ function ElementsOfIssue() {
       <CourseContent
         colorClass="lite-blue-r"
         heading="Minimum Required Elements"
-        headingLevel="h3"
+        
         id="why-elements-are-needed"
         data-testid="course-content--why-elements-are-needed"
       >
@@ -136,9 +136,9 @@ function ElementsOfIssue() {
       <CourseContent
         imageSrc="images/lms/issue/elements/Jira.png"
         imageAlt="Purpose of an issue ticket"
-        imagePosition="right"
+        
         heading="Purpose of an Issue Ticket"
-        headingLevel="h3"
+        
         id="issue-ticket-purpose"
         colorClass="lite-blue"
         data-testid="course-content--issue-ticket-purpose"

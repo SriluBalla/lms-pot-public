@@ -29,7 +29,7 @@ const IdentitySession = () => {
           <Heading
             align="center"
             heading="🔐 Identity, Auth & Session Seams"
-            headingLevel="h1"
+            
           />
         </div>
 

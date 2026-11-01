@@ -31,7 +31,7 @@ function ManufacturingHistoryCheatSheet() {
 
         <Table
           heading="Creation vs. Reproduction: The Fundamental Mismatch"
-          headingLevel="h3"
+          
           id="cheatsheet-creation-reproduction"
           colorClass="red"
           headers={["Physical Manufacturing (Reproduction)", "Software Engineering (Invention)"]}
@@ -57,7 +57,7 @@ function ManufacturingHistoryCheatSheet() {
 
         <Table
           heading="The 4 Borrowed SDLCs: Industrial Origins, Assumptions & Traps"
-          headingLevel="h3"
+          
           id="cheatsheet-sdlc-models"
           colorClass="blue"
           headers={[

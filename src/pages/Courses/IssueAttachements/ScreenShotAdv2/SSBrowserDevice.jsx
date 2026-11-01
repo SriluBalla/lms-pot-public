@@ -20,10 +20,10 @@ function SSBrowserDevice() {
         imageSrc="images/lms/issue/screenshot/SS-Browser.png"
         imageAlt="Comparison of browser rendering engines and physical device runtime discrepancies"
         heading="Cross-Runtime Visual Verification"
-        headingLevel="h3"
+        
         id="browser-device-issues"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <p>
           Browser- and device-specific defects represent divergent execution
@@ -59,7 +59,7 @@ function SSBrowserDevice() {
         id="browser-device-why"
         colorClass="lite-blue"
         heading="Operational Value of Multi-Platform Visual Proof"
-        headingLevel="h3"
+        
         imagePosition="left"
       >
         <ul>
@@ -92,10 +92,10 @@ function SSBrowserDevice() {
         imageSrc="images/lms/issue/screenshot/BD-Examples.png"
         imageAlt="Primary failure modes across browsers and physical devices"
         heading="Primary Failure Modes Across Client Runtimes"
-        headingLevel="h3"
+        
         id="browser-device-watch-for"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -130,7 +130,7 @@ function SSBrowserDevice() {
       {/* 5. Best Practices & Traceability Standards */}
       <CourseContent
         heading="Best Practices for Capturing Cross-Runtime Evidence"
-        headingLevel="h3"
+        
         id="browser-device-best-practices"
         colorClass="lite-blue"
         imagePosition="left"
@@ -177,10 +177,10 @@ function SSBrowserDevice() {
         imageSrc="images/lms/issue/screenshot/BD-Examples.png"
         imageAlt="Annotated case studies of browser and device discrepancies"
         heading="Empirical Examples and Remediation Paths"
-        headingLevel="h3"
+        
         id="browser-device-examples"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -247,7 +247,7 @@ function SSBrowserDevice() {
       {/* 7. Anti-Patterns & Risk Controls */}
       <CourseContent
         heading="Visual Anti-Patterns in Multi-Platform Evidence"
-        headingLevel="h3"
+        
         id="browser-device-drawbacks"
         colorClass="lite-blue"
         imagePosition="left"
@@ -292,7 +292,7 @@ function SSBrowserDevice() {
       {/* 8. Structural Comparison Matrix */}
       <HeroTable
         heading="Platform Evidence Standards vs. Common Anti-Patterns"
-        headingLevel="h3"
+        
         id="table-browser-device-matrix"
         colorClass="lite-blue"
         headers={["Anti-Pattern ❌", "Professional Standard ✅", "Operational Impact"]}
@@ -331,10 +331,10 @@ function SSBrowserDevice() {
         imageSrc="images/lms/issue/screenshot/SS-Local.png"
         imageAlt="Checklist verification for browser and device visual evidence"
         heading="Browser & Device Evidence Verification Checklist"
-        headingLevel="h3"
+        
         id="browser-device-checklist"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -372,7 +372,7 @@ function SSBrowserDevice() {
       <PrsnUttar
         id="qa-browser-device"
         heading="Browser & Device-Specific Issues"
-        headingLevel="h3"
+        
         qaPairs={[
           {
             question:

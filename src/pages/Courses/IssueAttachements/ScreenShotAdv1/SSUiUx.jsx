@@ -172,11 +172,11 @@ function UiUxDiscrepancies() {
         dataTestId="course-content--uiux-intro"
         ariaLabel="UI/UX screenshots overview"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/UI-Annotated.png"
         imageAlt="Annotated UI comparison example showing design discrepancies"
         heading="Visual Verification Against Design Truth"
-        headingLevel="h3"
+        
       >
         <p>
           UI/UX discrepancies represent observable deviations where the rendered
@@ -209,7 +209,7 @@ function UiUxDiscrepancies() {
         id="uiux-why"
         colorClass="lite-blue"
         heading="Operational Value of UI/UX Visual Evidence"
-        headingLevel="h3"
+        
         imagePosition="left"
       >
         <ul>
@@ -240,7 +240,7 @@ function UiUxDiscrepancies() {
       <Columns
         id="uiux-evidence-contrast"
         heading="Visual Evidence Paradigms: Subjective Reports vs. Token-Calibrated Forensics"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastPanels}
       />
@@ -249,7 +249,7 @@ function UiUxDiscrepancies() {
       <Table
         id="table-uiux-categories"
         heading="UI/UX Discrepancy Domains & Diagnostic Targets"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={categoryHeaders}
         accessors={categoryAccessors}
@@ -263,7 +263,7 @@ function UiUxDiscrepancies() {
         ariaLabel="Best practices for UI/UX visual evidence"
         colorClass="lite-blue"
         heading="Forensic Standards: Capturing Actionable UI/UX Evidence"
-        headingLevel="h3"
+        
         imagePosition="left"
       >
         <ul>
@@ -319,8 +319,8 @@ function UiUxDiscrepancies() {
         ariaLabel="Case studies of UI/UX discrepancies"
         colorClass="lite-blue-r"
         heading="Empirical Examples &amp; Case Studies"
-        headingLevel="h3"
-        imagePosition="right"
+        
+        
         imageSrc="images/lms/issue/screenshot/UIUX-Examples.png"
         imageAlt="Examples of UI/UX issues with annotations"
       >
@@ -341,7 +341,7 @@ function UiUxDiscrepancies() {
         dataTestId="course-content--uiux-drawbacks"
         ariaLabel="Pitfalls to avoid in UI/UX evidence"
         heading="Operational Pitfalls to Avoid"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
       >
@@ -392,9 +392,9 @@ function UiUxDiscrepancies() {
         dataTestId="course-content--uiux-checklist"
         ariaLabel="Pre-flight verification checklist for UI/UX screenshots"
         heading="Pre-Flight Verification Checklist"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-Local.png"
         imageAlt="Checklist verification for UI/UX visual evidence"
       >
@@ -441,7 +441,7 @@ function UiUxDiscrepancies() {
       <PrsnUttar
         id="qa-uiux-discrepancies"
         heading="UI/UX Discrepancies: Visual Design Forensics"
-        headingLevel="h3"
+        
         data-testid="qacontent--uiux-discrepancies"
         qaPairs={qaPairs}
       />

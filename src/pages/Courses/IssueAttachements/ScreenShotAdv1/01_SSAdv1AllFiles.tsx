@@ -18,7 +18,7 @@ const SSMultiApp = lazy(() => import("./SSMultiApp"));
 const UiUxDiscrepancies = lazy(() => import("./SSUiUx"));
 const ErrorMessages = lazy(() => import("./ErrorMessages"));
 const SSBest = lazy(() => import("./SSBest"));
-const SSAdv1CheatSheet = lazy(() => import("./SSAdv1CheatSheet"))
+const SSAdv1CheatSheet = lazy(() => import("./01_SSAdv1CheatSheet"))
 
 
 

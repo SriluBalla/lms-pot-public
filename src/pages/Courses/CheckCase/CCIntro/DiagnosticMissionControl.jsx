@@ -219,7 +219,6 @@ function ProductMapAndTriage() {
       <PrsnUttar
         id="product-map-and-triage-prsn"
         heading="The Product Map & Rapid Triage"
-        headingLevel="h3"
         qaPairs={prsnUttarPairs}
       />
     </>

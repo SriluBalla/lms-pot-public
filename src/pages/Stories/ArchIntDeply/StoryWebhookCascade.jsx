@@ -16,7 +16,7 @@ function StoryWebhookCascade() {
 
       <CourseContent
         imageSrc="images/story/WebhookCascade.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Webhook worker flooding partner gateway with duplicate requests"
       >
@@ -59,7 +59,7 @@ function StoryWebhookCascade() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -87,7 +87,7 @@ function StoryWebhookCascade() {
       <PrsnUttar
         id="prsn-webhook-cascade"
         heading=" The Idempotency Imperative"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Q: Why do automated checks miss asynchronous queue bugs so consistently?",

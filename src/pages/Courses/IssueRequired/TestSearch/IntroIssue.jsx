@@ -86,11 +86,11 @@ function IssueIntro() {
         imageSrc="images/lms/issue/search/Screenshot.png"
         imageAlt="Capture clear screenshots that show the behavior"
         heading="Capture Screenshots"
-        headingLevel="h3"
+        
         id="take-a-screenshot"
         data-testid="course-content--take-a-screenshot"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <p>
           Screenshots provide immediate, visual evidence of an issue. They
@@ -109,7 +109,7 @@ function IssueIntro() {
         imageSrc="images/lms/issue/search/ScreenRecord.png"
         imageAlt="Record screen sessions for dynamic or timing-related issues"
         heading="Record Screen Sessions"
-        headingLevel="h3"
+        
         id="screen-recording"
         data-testid="course-content--screen-recording"
         colorClass="lite-blue"
@@ -136,11 +136,11 @@ function IssueIntro() {
         imageSrc="images/lms/issue/search/RetraceSteps.png"
         imageAlt="Retrace and document steps for reproducibility"
         heading="Retrace and Document Steps"
-        headingLevel="h3"
+        
         id="retrace-your-steps"
         data-testid="course-content--retrace-your-steps"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <p>
           A strong reproduction path is the backbone of issue documentation.
@@ -216,7 +216,7 @@ function IssueIntro() {
         imageSrc="images/lms/issue/search/NotReproducible.png"
         imageAlt="Log a ticket even if the issue is not reproducible"
         heading="When the Issue Cannot Be Reproduced"
-        headingLevel="h3"
+        
         id="cannot-repro"
         data-testid="course-content--cannot-repro"
         colorClass="lite-blue"

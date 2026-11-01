@@ -91,9 +91,9 @@ function IssueName() {
         imageSrc="images/lms/issue/elements/BadBug.png"
         imageAlt="Examples of poorly written issue titles shown on a screen"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         heading="Examples of Poor Issue Names"
-        headingLevel="h3"
+        
         id="bad-issue-names"
         data-testid="bad-issue-names"
       >
@@ -141,7 +141,7 @@ function IssueName() {
       {/* Why Are These Poor Issue Names? */}
       <CourseContent
         heading="⁉️ Why Are These Poor Issue Names?"
-        headingLevel="h3"
+        
         id="why-bad-issue-names"
         data-testid="why-bad-issue-names"
         colorClass="lite-blue"
@@ -199,7 +199,7 @@ function IssueName() {
         colorClass="lite-blue-r"
         imagePosition="left"
         heading="Recommended Issue Names and Their Parts"
-        headingLevel="h3"
+        
         id="parts-of-an-issue-name"
         data-testid="parts-of-an-issue-name"
       >
@@ -262,7 +262,7 @@ function IssueName() {
       {/* First Part of the Issue Name */}
       <CourseContent
         heading="First Part of the Issue Name"
-        headingLevel="h3"
+        
         id="first-part-of-issue-name"
         data-testid="first-part-of-issue-name"
         colorClass="lite-blue"
@@ -318,7 +318,7 @@ function IssueName() {
       <CourseContent
         colorClass="lite-blue-r"
         heading="Recommended Issue Names"
-        headingLevel="h3"
+        
         id="recommended-issue-names"
         data-testid="recommended-issue-names"
       >
@@ -367,7 +367,7 @@ function IssueName() {
       {/* Why the Issue Name Matters */}
       <CourseContent
         heading="Why the Issue Name Matters"
-        headingLevel="h3"
+        
         id="why-issue-names"
         data-testid="why-issue-names"
         colorClass="lite-blue"
@@ -407,7 +407,7 @@ function IssueName() {
       <CourseContent
         colorClass="blue"
         heading="🔑 Conclusion"
-        headingLevel="h3"
+        
         id="issue-names-conclusion"
         data-testid="issue-names-conclusion"
       >

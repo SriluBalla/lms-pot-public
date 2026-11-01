@@ -62,7 +62,7 @@ function DefectEvolution() {
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot-why/checking/POT-Improve.png"
         imageAlt="Traditional QA bug counting versus opportunities to improve the product"
-        imagePosition="right"
+        
       >
         <p>
           In most companies, a QA is valued almost entirely as a <strong>bug catcher</strong>.
@@ -84,7 +84,7 @@ function DefectEvolution() {
       <CourseContent
         id="requirements-vs-defects"
         heading="Opportunities to Improve"
-        headingLevel="h3"
+        
       >
         <p>
           In the Product Owner in Test framework, we call this out plainly: <strong>bugs are not the goal of testing</strong>.
@@ -112,7 +112,7 @@ function DefectEvolution() {
         id="concrete-evolution-story"
         heading="A Real Example: Patching vs. Improving"
         colorClass="lite-blue-r"
-        headingLevel="h3"
+        
       >
         <p>
           Here is what this looks like on a normal day:
@@ -145,7 +145,7 @@ function DefectEvolution() {
       <Columns
         id="defect-mindset-columns"
         heading="The Shift in Incentives"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={bugMindsetColumns}
       />

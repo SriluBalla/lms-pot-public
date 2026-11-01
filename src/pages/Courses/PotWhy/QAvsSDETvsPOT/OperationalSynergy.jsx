@@ -16,7 +16,7 @@ function OperationalSynergy() {
 
       <CourseContent
         heading="Eliminating the Friction Points"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="eliminating-friction"
       >
@@ -31,7 +31,7 @@ function OperationalSynergy() {
       <Columns
         id="synergy-handoffs"
         heading="Operational Handoffs in the Triad"
-        headingLevel="h3"
+        
         notes="Clear artifacts eliminate communication guesswork between disciplines."
         columns={[
           {
@@ -75,7 +75,7 @@ function OperationalSynergy() {
 
       <CourseContent
         heading="The Pre-Release System Demonstration"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="system-demonstrations"
       >
@@ -105,7 +105,7 @@ function OperationalSynergy() {
       <PrsnUttar
         id="prsn-operational-synergy"
         heading="Operational Synergy"
-        headingLevel="h3"
+        
         qaPairs={[
           {
             question: "How does having a POT make the SDET more productive?",

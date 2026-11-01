@@ -21,7 +21,7 @@ function SSHighlight() {
         dataTestId="highlighting-guidelines"
         ariaLabel="Guidelines for highlighting issues in screenshots"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <p>
           Disciplined issue evidence relies on an unambiguous, standardized visual grammar. When visual annotations follow uniform conventions, reviewers immediately comprehend the root failure without deciphering arbitrary markup.
@@ -63,9 +63,9 @@ function SSHighlight() {
         dataTestId="red-boxes"
         ariaLabel="Red boxes - problem areas"
         heading="Red Boxes: Problem Areas"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-RedBox.png"
         imageAlt="Example red box highlighting a misaligned button in a form"
       >
@@ -137,9 +137,9 @@ function SSHighlight() {
         dataTestId="blue-boxes"
         ariaLabel="Blue boxes - context or correct reference"
         heading="Blue Boxes: Context and State Anchors"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-BlueBox.png"
         imageAlt="Example blue box highlighting correct total as reference"
       >
@@ -198,7 +198,7 @@ function SSHighlight() {
         dataTestId="red-arrows"
         ariaLabel="Red arrows - cause and effect"
         heading="Red Arrows: Causal Defect Sequences"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
         imageSrc="images/lms/issue/screenshot/SS-RedArrow.png"
@@ -262,9 +262,9 @@ function SSHighlight() {
         dataTestId="green-boxes"
         ariaLabel="Green boxes - expected or resolved state"
         heading="Green Boxes: Expected and Verified States"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-GreenBox.png"
         imageAlt="Example green box highlighting corrected subtotal after fix"
       >
@@ -319,7 +319,7 @@ function SSHighlight() {
         dataTestId="green-arrows"
         ariaLabel="Green arrows - resolution flow"
         heading="Green Arrows: Remediation Workflows"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
         imageSrc="images/lms/issue/screenshot/SS-GreenArrow.png"
@@ -348,9 +348,9 @@ function SSHighlight() {
         dataTestId="annotation-text"
         ariaLabel="Annotation text guidelines"
         heading="Annotation Typography and Geometry"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         imageSrc="images/lms/issue/screenshot/SS-AnnoText.png"
         imageAlt="Annotation Text describing issue"
       >
@@ -382,7 +382,7 @@ function SSHighlight() {
         dataTestId="annotation-text-drawbacks"
         ariaLabel="Drawbacks of annotation text in screenshots"
         heading="Annotation Anti-Patterns and Visual Pitfalls"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
         imageSrc="images/lms/issue/screenshot/SS-AnnoBad.png"
@@ -423,7 +423,7 @@ function SSHighlight() {
         dataTestId="annotation-text-qa"
         ariaLabel="Questions and answers about highlighting and annotation in screenshots"
         heading="Highlighting Issues in Screenshots"
-        headingLevel="h3"
+        
         qaPairs={[
           {
             question: "Why should annotation text strings be restricted to short phrases?",

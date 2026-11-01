@@ -102,7 +102,7 @@ function CrashDumps() {
       {/* 4. Production Scenarios */}
       <IssueExample
         heading="Production Scenario: Mobile Process Termination on Payload Upload"
-        headingLevel="h3"
+        
         labels={{ evidence: "Crash Dump Finding:", why: "Diagnostic Insight:" }}
         symptom={<>iOS application terminates abruptly during large file upload selection.</>}
         evidence={
@@ -121,7 +121,7 @@ function CrashDumps() {
 
       <IssueExample
         heading="Production Scenario: Desktop Client Access Violation During File Generation"
-        headingLevel="h3"
+        
         labels={{ evidence: "Crash Dump Finding:", why: "Diagnostic Insight:" }}
         symptom={<>Desktop management console crashes to desktop when generating billing statements.</>}
         evidence={

@@ -233,7 +233,7 @@ function ACExpCombined() {
 
       <CourseContent
         heading="The Flaw of Intent-Driven Steps"
-        headingLevel="h3"
+        
         id="bad-check-steps"
       >
         <section>
@@ -245,7 +245,7 @@ function ACExpCombined() {
 
       <Table
         heading="Examples of Poor vs. Integrated Steps"
-        headingLevel="h3"
+        
         id="bad-vs-good-comparison"
         colorClass="lite-blue-r"
         headers={comparisonHeaders}

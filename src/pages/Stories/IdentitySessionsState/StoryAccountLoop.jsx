@@ -16,7 +16,7 @@ function StoryZombieAccountLoop() {
 
       <CourseContent
         imageSrc="images/story/ExpiredUsers.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Web browser trapped in an infinite redirect loop between login and authenticated dashboard due to cached 304 responses"
       >
@@ -63,7 +63,7 @@ function StoryZombieAccountLoop() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -91,7 +91,7 @@ function StoryZombieAccountLoop() {
       <PrsnUttar
         id="prsn-zombie-account-loop"
         heading="The Stale Identity Cycle"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "Why did automated end-to-end tests miss this redirect loop entirely?",

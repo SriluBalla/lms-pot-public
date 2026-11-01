@@ -167,7 +167,7 @@ function SSDevTools() {
         ariaLabel="Side-by-side browser DevTools overview"
         colorClass="lite-blue-r"
         imageSrc="images/lms/issue/screenshot/SS-DevTools.png"
-        imagePosition="right"
+        
         imageAlt="UI and Chrome DevTools side by side showing console errors and failed network requests"
       >
         <p>
@@ -187,7 +187,7 @@ function SSDevTools() {
       <Columns
         id="devtools-contrast"
         heading="Visual Evidence Paradigms: Superficial UI Captures vs. Full-Stack Telemetry"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={contrastPanels}
       />
@@ -196,7 +196,7 @@ function SSDevTools() {
       <Table
         id="table-devtools-panels"
         heading="DevTools Diagnostic Panels & Forensic Targets"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={diagnosticPanelsHeaders}
         accessors={diagnosticPanelsAccessors}
@@ -209,7 +209,7 @@ function SSDevTools() {
         dataTestId="ss-devtools-best-practices"
         ariaLabel="Best practices for DevTools visual captures"
         heading="Forensic Standards: Capturing Actionable DevTools Telemetry"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
         imageSrc="images/lms/issue/screenshot/SS-DevTools-Best.png"
@@ -251,7 +251,7 @@ function SSDevTools() {
       <Table
         id="table-devtools-case-studies"
         heading="Forensic Case Studies: UI Symptoms vs. DevTools Reality"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={caseStudyHeaders}
         accessors={caseStudyAccessors}
@@ -264,7 +264,7 @@ function SSDevTools() {
         dataTestId="ss-devtools-drawbacks"
         ariaLabel="Drawbacks and operational risks of DevTools evidence"
         heading="Operational Pitfalls and Telemetry Risks"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         imagePosition="left"
       >
@@ -299,9 +299,9 @@ function SSDevTools() {
         dataTestId="ss-devtools-checklist"
         ariaLabel="Pre-flight verification checklist for DevTools evidence"
         heading="Pre-Flight Verification Checklist: DevTools Evidence"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -339,7 +339,7 @@ function SSDevTools() {
       <PrsnUttar
         id="qa-devtools"
         heading="Side-by-Side Browser DevTools"
-        headingLevel="h3"
+        
         qaPairs={qaPairs}
       />
     </>

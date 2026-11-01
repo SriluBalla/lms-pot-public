@@ -16,7 +16,7 @@ function StoryUnstableSort() {
 
       <CourseContent
         imageSrc="images/story/PaginationGhost.png"
-        imagePosition="right"
+        
         colorClass="purple-r"
         imageAlt="Paginated table showing duplicated rows jumping between pages"
       >
@@ -59,7 +59,7 @@ function StoryUnstableSort() {
 
       <Columns
         heading="The Forensic Divergence"
-        headingLevel="h3"
+        
         columns={[
           {
             title: "QA Checking",
@@ -87,7 +87,7 @@ function StoryUnstableSort() {
       <PrsnUttar
         id="prsn-unstable-sort"
         heading="The Ghost Pagination"
-        colorClass="prsn"
+        
         qaPairs={[
           {
             question: "If a database column is indexed, isn't the sort order automatically consistent?",

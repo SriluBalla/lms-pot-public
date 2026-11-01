@@ -46,10 +46,10 @@ function CCDataSheets() {
 
       <CourseContent
         id="living-data-sheet"
-        colorClass="course-color"
+        colorClass="lite-blue-r"
         imageSrc="images/lms/checkcase/data/Living-Doc.png"
         imageAlt="Living Product Data Sheet Architecture"
-        imagePosition="right"
+        
       >
         <p>
           A Product Data Sheet is not just a spreadsheet with rows of dummy test accounts. It is a centralized, <strong>living operational manual</strong>. It can live in an Excel workbook, a Confluence space, a Notion workspace, or a repository document. 
@@ -62,7 +62,7 @@ function CCDataSheets() {
       <Columns
         id="datasheet-separation-columns"
         heading="Separation of Concerns"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={isolationColumns}
       />
@@ -70,7 +70,7 @@ function CCDataSheets() {
       {/* SECTION 2: THE ROBOT PRINCIPLE & THE ENVIRONMENTS ROOT */}
       <CourseContent
         heading="The 'Robot' Standard: Zero Assumptions"
-        headingLevel="h3"
+        
         id="robot-standard"
       >
         <p>
@@ -87,7 +87,7 @@ function CCDataSheets() {
 
       <CourseContent
         heading="The Environments Master Page: Where Everything Begins"
-        headingLevel="h3"
+        
         id="environments-root"
       >
         <p>
@@ -104,8 +104,8 @@ function CCDataSheets() {
       <Table
         heading="Environments & Infrastructure Master Matrix"
         id="env-matrix-table"
-        headingLevel="h3"
-        colorClass="course-color"
+        
+        colorClass="lite-blue-r"
         headers={["Environment", "Application URL", "Database", "Access POC"]}
         accessors={["tier", "endpoints", "database", "poc"]}
         rows={[
@@ -153,7 +153,7 @@ function CCDataSheets() {
       {/* SECTION 3: TEST SETUP AND RE-SETUP CYCLES */}
       <CourseContent
         heading="Continuous State Setup and Re-Setup"
-        headingLevel="h3"
+        
         id="setup-cycles"
       >
         <p>
@@ -177,7 +177,7 @@ function CCDataSheets() {
       {/* SECTION 4: RESTRICTED ACCESS & THIRD-PARTY SERVICES */}
       <CourseContent
         heading="Documenting Restricted Systems (Salesforce, SAP, CRM)"
-        headingLevel="h3"
+        
         id="restricted-systems-section"
       >
         <p>
@@ -196,8 +196,8 @@ function CCDataSheets() {
       <Table
         heading="Third-Party Protocol & Escalation Matrix"
         id="restricted-protocols-table"
-        headingLevel="h3"
-        colorClass="course-color"
+        
+        colorClass="lite-blue-r"
         headers={["Third-Party Service", "Access Reality", "Data Sheet Protocol", "Responsible Owner / Intake"]}
         accessors={["service", "access", "protocol", "owner"]}
         rows={[
@@ -225,7 +225,7 @@ function CCDataSheets() {
       {/* SECTION 5: THE MAINTENANCE CYCLE */}
       <CourseContent
         heading="The Living Maintenance Cycle"
-        headingLevel="h3"
+        
         id="maintenance-cycle"
       >
         <p>

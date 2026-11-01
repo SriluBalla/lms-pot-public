@@ -348,7 +348,7 @@ function IPGuide() {
       <CourseContent
         heading="Extended Prioritizations"
         id="extended-prioritizations"
-        headingLevel="h3"
+        
         data-testid="extended-prioritizations"
         aria-label="Extended Prioritization Categories"
       >

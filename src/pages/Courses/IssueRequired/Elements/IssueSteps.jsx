@@ -91,10 +91,10 @@ function IssueSteps() {
         imageSrc="images/lms/issue/elements/IssueSteps.png"
         imageAlt="Steps involved in reproducing an issue"
         heading="Best Practices for Writing Issue Steps"
-        headingLevel="h3"
+        
         id="issue-steps"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <section>
           <p>
@@ -145,7 +145,7 @@ function IssueSteps() {
       <CourseContent
         colorClass="lite-blue"
         heading="🚫 Examples of Poor Issue Steps"
-        headingLevel="h3"
+        
         id="bad-issue-steps"
       >
         <section>
@@ -203,7 +203,7 @@ function IssueSteps() {
       {/* Refer to Action Steps */}
       <CourseContent
         heading="Refer to Action Steps"
-        headingLevel="h3"
+        
         id="refer-action-steps"
         colorClass="lite-blue-r"
       >
@@ -239,7 +239,7 @@ function IssueSteps() {
       <CourseContent
         colorClass="lite-blue"
         heading="✅ Recommended Issue Steps"
-        headingLevel="h3"
+        
         id="recommended-issue-steps"
       >
         <section id="repro-steps-guidance">
@@ -368,7 +368,7 @@ function IssueSteps() {
         colorClass="lite-blue-r"
         imagePosition="left"
         heading="📝 Template"
-        headingLevel="h3"
+        
         id="issue-template"
       >
         <section>

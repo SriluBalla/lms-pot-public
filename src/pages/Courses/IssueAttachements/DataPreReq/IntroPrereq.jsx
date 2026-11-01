@@ -13,13 +13,13 @@ function IntroPreReq() {
     <>
       <Heading
         heading="Prerequisites in Issues"
-        headingLevel="h1"
+        headingLevel="h2"
         id="prereq-in-issues-head"
       />
 
       <CourseContent
         imageSrc={`images/lms/issue/prereq/Prerequisites.png`}
-        colorClass="course-color"
+        colorClass="lite-blue-r"
         imageAlt="Test Case Prerequisites"
         heading="⚙️ Managing Preconditions (Prerequisites)"
         id="prerequisites-management"
@@ -69,29 +69,30 @@ function IntroPreReq() {
           and reusable  you eliminate guesswork, preserve knowledge, and speed
           up both initial testing and re-testing.
         </p>
+      </CourseContent>
 
-        {/* BEFORE / AFTER examples kept as paired IssueExamples */}
-        <IssueExample
-          heading="Before: Incomplete Preconditions in Issue"
-          HeadingTag="h3"
-          className="issue-list"
-          symptom="Login loop after password reset reminder."
-          evidence="Screenshot attached (loop.png)."
-          impact="User cannot log in; potential lockout."
-          why="Unknown."
-          attach="loop.png"
-          issueTitle="User stuck in login loop"
-          expected={`User logs in successfully after entering correct credentials.`}
-          actual={`User is redirected back to login screen repeatedly.`}
-        />
+      {/* BEFORE / AFTER examples kept as paired IssueExamples */}
+      <IssueExample
+        heading="Before: Incomplete Preconditions in Issue"
+        HeadingTag="h3"
+        className="issue-list"
+        symptom="Login loop after password reset reminder."
+        evidence="Screenshot attached (loop.png)."
+        impact="User cannot log in; potential lockout."
+        why="Unknown."
+        attach="loop.png"
+        issueTitle="User stuck in login loop"
+        expected={`User logs in successfully after entering correct credentials.`}
+        actual={`User is redirected back to login screen repeatedly.`}
+      />
 
-        <IssueExample
-          heading="After: Clear Preconditions & Copy-Pasteable Data"
-          HeadingTag="h3"
-          imagePosition="left"
-          className="issue-list"
-          symptom="User enters valid credentials and is bounced back to login page (loop)."
-          evidence={`Screenshot: login-loop.png
+      <IssueExample
+        heading="After: Clear Preconditions & Copy-Pasteable Data"
+        HeadingTag="h3"
+        imagePosition="left"
+        className="issue-list"
+        symptom="User enters valid credentials and is bounced back to login page (loop)."
+        evidence={`Screenshot: login-loop.png
 Text Data:
 - URL: https://qa.example.com/auth/login
 - Username: qa_user.looptest@example.com
@@ -102,31 +103,30 @@ Prerequisites:
 - Account created: 2025-03-01 (≈6 months ago)
 - Last password reset: 2025-06-01 (≈3 months ago)
 - Cart preloaded with 3 products (IDs: 100234, 100235, 100236)`}
-          impact={`High: Admin and Support cannot access the account to verify user data; user is effectively locked out.
+        impact={`High: Admin and Support cannot access the account to verify user data; user is effectively locked out.
 Business: Affects users who hit overlapping password-age policies; potential spike in support tickets.`}
-          why={`Likely conflict between two concurrent policies:
+        why={`Likely conflict between two concurrent policies:
 - Force password rotation at 90 days (password_age > 90)
 - Force new-device verification when account_age > 180
 Combined redirect rules appear to create a loop.`}
-          attach={`Artifacts:
+        attach={`Artifacts:
 - Screenshot: login-loop.png
 - HAR file: login-loop.har
 - API payload (POST /auth/login): {"email":"qa_user.looptest@example.com","otp":null}
 - Server log excerpt: auth-qa-2025-09-04T12-15Z.log
 - Wiki (Prereq steps): https://wiki.example.com/prereq/login-policy-overlap`}
-          issueTitle="Login loop when password_age > 90 AND account_age > 180"
-          expected={`After successful credential check, user lands on /dashboard.
+        issueTitle="Login loop when password_age > 90 AND account_age > 180"
+        expected={`After successful credential check, user lands on /dashboard.
 If password rotation required, user is sent to /force-reset ONCE, then proceeds to /dashboard.`}
-          actual={`Observed redirect chain:
+        actual={`Observed redirect chain:
 - /auth/login → /force-reset → /device-check → /auth/login (repeats)
 - HTTP 302 chain confirmed in HAR; no error shown to user.`}
-        />
-      </CourseContent>
+      />
 
       <HeroTable
         heading="🚫 Don'ts for Preconditions"
         id="prerequisites-donts"
-        colorClass="drawback"
+        colorClass="red"
         headers={["Don't", "Why It’s a Problem"]}
         accessors={["col1", "col2"]}
         rows={[
@@ -156,7 +156,7 @@ If password rotation required, user is sent to /force-reset ONCE, then proceeds 
       <HeroTable
         heading="✅ Do’s for Preconditions"
         id="prerequisites-dos"
-        colorClass="green"
+        colorClass="green-r"
         headers={["Do", "Why It Helps"]}
         accessors={["col1", "col2"]}
         rows={[
@@ -185,7 +185,6 @@ If password rotation required, user is sent to /force-reset ONCE, then proceeds 
 
       <PrsnUttar
         heading="Prerequisites in Issues"
-        headingLevel="h2"
         id="prereq-in-issues-qacontent"
         qaPairs={[
           {

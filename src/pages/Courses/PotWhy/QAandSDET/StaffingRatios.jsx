@@ -81,7 +81,7 @@ function StaffingRatios() {
       <CourseContent
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot-why/qa-sdet/QA-Staffing.png"
-        imagePosition="right"
+        
         imageAlt="Engineering staffing ratios collapsing under downstream testing queues"
       >
         <p>
@@ -97,7 +97,7 @@ function StaffingRatios() {
       <Table
         id="staffing-expectation-vs-reality-table"
         heading="Staffing Models: What Management Expects vs. What Actually Happens"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         headers={[
           "Staffing Model",
@@ -110,7 +110,7 @@ function StaffingRatios() {
       <Table
         id="staffing-breakdown-table"
         heading="Staffing Archetypes & Failure Modes"
-        headingLevel="h3"
+        
         headers={[
           "Staffing Model",
           "Presumed Goal",
@@ -146,7 +146,7 @@ function StaffingRatios() {
       <CourseContent
         id="learned-helplessness-intro"
         heading="The Ticket Trap & Learned Helplessness"
-        headingLevel="h3"
+        
       >
         <p>
           Downstream staffing traps don't just create delivery bottlenecks; they fundamentally reshape how testers think. When an entire squad's sprint velocity depends on moving cards from &quot;Ready for QA&quot; to &quot;Done,&quot; the tester's natural curiosity is actively discouraged.

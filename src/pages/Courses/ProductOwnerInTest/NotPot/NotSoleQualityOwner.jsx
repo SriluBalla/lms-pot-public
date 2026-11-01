@@ -126,7 +126,7 @@ function NotSoleQualityOwner() {
         id="quality-owner-narrative"
         colorClass="lite-blue-r"
         imageSrc="images/lms/pot/not-pot/NotSolo.png"
-        imagePosition="right"
+        
         imageAlt="Quality is a collective engineering and lifecycle outcome"
       >
         <p>
@@ -155,7 +155,7 @@ function NotSoleQualityOwner() {
       <Columns
         id="quality-dimensions-grid"
         heading="The Dimensions of Software Quality"
-        headingLevel="h3"
+        
         colorClass="lite-blue"
         columns={qualityDimensions}
       />
@@ -163,7 +163,7 @@ function NotSoleQualityOwner() {
       <Table
         id="lifecycle-responsibility-table"
         heading="Lifecycle Contributions Across SDLC & PDLC"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         headers={lifecycleTableHeaders}
         accessors={lifecycleTableAccessors}

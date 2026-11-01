@@ -232,9 +232,9 @@ function NavigationSteps() {
       <CourseContent
         imageSrc="images/lms/checkcase/steps/NavSteps.png"
         imageAlt="Separation of navigation routing and functional action steps"
-        imagePosition="right"
+        
         heading="Separating Path Routing from Functional Logic"
-        headingLevel="h3"
+        
         colorClass="lite-blue-r"
         id="nav-philosophy"
       >
@@ -273,7 +273,7 @@ function NavigationSteps() {
 
       <Table
         heading="Navigation Standards: Empirical vs. Speculative"
-        headingLevel="h3"
+        
         id="nav-dos-donts"
         colorClass="lite-blue"
         headers={comparisonHeaders}
@@ -283,9 +283,9 @@ function NavigationSteps() {
 
       <CourseContent
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
         heading="The Landing Verification Standard"
-        headingLevel="h3"
+        
         id="nav-examples"
       >
         <p>
@@ -303,9 +303,9 @@ function NavigationSteps() {
 
       <Table
         heading="Navigation Paths with Verified Landings"
-        headingLevel="h3"
+        
         id="nav-examples-table"
-        colorClass="course-color"
+        colorClass="lite-blue-r"
         headers={exampleHeaders}
         accessors={exampleAccessors}
         rows={exampleRows}

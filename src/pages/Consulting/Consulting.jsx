@@ -513,7 +513,6 @@ function Consulting() {
                         <PrsnUttar
                             id="consulting-inquiry"
                             heading="Why you need a Product Owner in Test"
-                            colorClass="prsn"
                             qaPairs={intakeQuestions}
                         />
                     </section>

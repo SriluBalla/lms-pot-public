@@ -92,7 +92,7 @@ function DatabaseRealityCheatSheet() {
 
         <PrsnUttar
           heading="Quick Reference: Database Reality"
-          headingLevel="h2"
+          
           id="cheatsheet-db-qacontent"
           qaPairs={[
             {

@@ -20,10 +20,10 @@ function SSMobileResponsive() {
         imageSrc="images/lms/issue/screenshot/SS-Mobile.png"
         imageAlt="Mobile devices and responsive breakpoint rendering"
         heading="Visual Verification Across Mobile Runtimes"
-        headingLevel="h3"
+        
         id="mobile-responsive"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <p>
           Documenting defects across handheld touchscreens and fluid web viewports
@@ -56,7 +56,7 @@ function SSMobileResponsive() {
         id="mobile-why-matters"
         colorClass="lite-blue"
         heading="Operational Value of Handheld Visual Evidence"
-        headingLevel="h3"
+        
         imagePosition="left"
       >
         <ul>
@@ -90,10 +90,10 @@ function SSMobileResponsive() {
         imageSrc="images/lms/issue/screenshot/M-Best.png"
         imageAlt="Key failure points across mobile and responsive viewports"
         heading="Primary Failure Modes Across Responsive Interfaces"
-        headingLevel="h3"
+        
         id="mobile-watch-for"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -128,7 +128,7 @@ function SSMobileResponsive() {
       {/* 5. Best Practices & Traceability Standards */}
       <CourseContent
         heading="Best Practices for Capturing Mobile Evidence"
-        headingLevel="h3"
+        
         id="mobile-capture-practices"
         colorClass="lite-blue"
         imagePosition="left"
@@ -175,10 +175,10 @@ function SSMobileResponsive() {
         imageSrc="images/lms/issue/screenshot/M-Examples.png"
         imageAlt="Empirical examples of mobile and responsive layout defects"
         heading="Empirical Examples and Remediation Paths"
-        headingLevel="h3"
+        
         id="mobile-examples"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -241,7 +241,7 @@ function SSMobileResponsive() {
       {/* 7. Anti-Patterns & Risk Controls */}
       <CourseContent
         heading="Visual Anti-Patterns in Mobile Evidence"
-        headingLevel="h3"
+        
         id="mobile-drawbacks"
         colorClass="lite-blue"
         imagePosition="left"
@@ -286,7 +286,7 @@ function SSMobileResponsive() {
       {/* 8. Structural Comparison Matrix */}
       <HeroTable
         heading="Mobile Evidence Standards vs. Common Anti-Patterns"
-        headingLevel="h3"
+        
         id="table-mobile-matrix"
         colorClass="lite-blue"
         headers={["Anti-Pattern ❌", "Professional Standard ✅", "Operational Impact"]}
@@ -325,10 +325,10 @@ function SSMobileResponsive() {
         imageSrc="images/lms/issue/screenshot/SS-Local.png"
         imageAlt="Checklist verification for mobile responsive captures"
         heading="Mobile Evidence Verification Checklist"
-        headingLevel="h3"
+        
         id="mobile-checklist"
         colorClass="lite-blue-r"
-        imagePosition="right"
+        
       >
         <ul>
           <li>
@@ -366,7 +366,7 @@ function SSMobileResponsive() {
       <PrsnUttar
         id="qa-mobile-responsive"
         heading="Mobile and Responsive Viewport Visual Evidence"
-        headingLevel="h3"
+        
         qaPairs={[
           {
             question:

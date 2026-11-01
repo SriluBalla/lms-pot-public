@@ -79,7 +79,7 @@ function NonReporter() {
 
       <HeroColumn
         heading="Extra Responsibilities"
-        colorClass="course-color"
+        colorClass="lite-blue-r"
         columns={[
           {
             title: "1️⃣ Re-Document in Your Own Words",
@@ -133,7 +133,7 @@ function NonReporter() {
       <HeroTable
         heading="How to Handle Different Reporter Situations"
         id="non-reporter-scenarios"
-        colorClass="course-color"
+        colorClass="lite-blue-r"
         headers={["Scenario", "What to Do", "Common Drawbacks"]}
         accessors={["scenario", "action", "drawbacks"]}
         rows={[
@@ -217,7 +217,7 @@ function NonReporter() {
       <CourseContent
         id="non-reporter-operational"
         heading="Operational Essentials"
-        headingLevel="h3"
+        
       >
         <ul>
           <li>
@@ -262,7 +262,6 @@ function NonReporter() {
 
       <PrsnUttar
         heading="Non-Reporter Retest"
-        headingLevel="h2"
         id="non-reporter-qacontent"
         qaPairs={[
           {

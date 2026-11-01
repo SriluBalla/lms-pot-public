@@ -202,7 +202,7 @@ function ResultsCheatSheet() {
         <section aria-labelledby="results-overview">
           <Table
             heading="1️⃣ Results at a Glance"
-            headingLevel="h3"
+            
             id="results-overview"
             colorClass="lite-blue-r"
             headers={["Result Type", "What to Include", "Operational Value"]}
@@ -214,7 +214,7 @@ function ResultsCheatSheet() {
         <section aria-labelledby="results-side-by-side">
           <Table
             heading="2️⃣ Side-by-Side: Expected vs. Actual Realities"
-            headingLevel="h3"
+            
             id="results-side-by-side"
             colorClass="lite-blue"
             headers={["Expected (Define Success)", "Actual (Record Reality)"]}
@@ -226,7 +226,7 @@ function ResultsCheatSheet() {
         <section aria-labelledby="results-drawbacks">
           <Table
             heading="3️⃣ Common Pitfalls & High-Signal Replacements"
-            headingLevel="h3"
+            
             id="results-drawbacks"
             colorClass="lite-blue-r"
             headers={["Weak Anti-Pattern", "Why It Fails", "Professional Replacement"]}
@@ -238,7 +238,7 @@ function ResultsCheatSheet() {
         <section aria-label="Result Micro-Templates">
           <Columns
             heading="4️⃣ Micro-Templates & Ambiguity Guidelines"
-            headingLevel="h3"
+            
             id="results-micro-templates"
             colorClass="lite-blue"
             columns={microTemplateColumns}
@@ -248,7 +248,7 @@ function ResultsCheatSheet() {
         <CourseContent
           colorClass="lite-blue-r"
           heading="📋 Final Verification Checklist"
-          headingLevel="h3"
+          
           id="results-final-checklist"
         >
           <section aria-labelledby="results-final-checklist">
@@ -281,7 +281,7 @@ function ResultsCheatSheet() {
 
         <PrsnUttar
           heading="Issue Results Inquiry"
-          headingLevel="h3"
+          
           id="qa-issue-results"
           qaPairs={qaPairs}
         />

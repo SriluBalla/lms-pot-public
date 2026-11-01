@@ -118,7 +118,7 @@ function ElementsCheatSheet() {
         <Table
           id="cheat-core-elements-table"
           heading="The Core Four Elements"
-          headingLevel="h3"
+          
           colorClass="lite-blue"
           headers={["Core Element", "Syntax Standard", "Operational Purpose"]}
           accessors={["element", "syntax", "purpose"]}
@@ -128,7 +128,7 @@ function ElementsCheatSheet() {
         <Table
           id="cheat-naming-table"
           heading="Naming Standards: Hierarchical Addresses vs. Sentential Prose"
-          headingLevel="h3"
+          
           colorClass="lite-blue-r"
           headers={["Coordinate Pattern", "POT Standard Coordinate", "Fragile Sentential Title (Avoid)"]}
           accessors={["pattern", "standard", "avoid"]}
@@ -138,7 +138,7 @@ function ElementsCheatSheet() {
         <Table
           id="cheat-order-table"
           heading="Order of Execution: Path Optimization vs. Alphabetical Fragmentation"
-          headingLevel="h3"
+          
           colorClass="lite-blue"
           headers={["Path Optimization (Standards)", "Execution Fragmentation (Avoid)"]}
           accessors={["dos", "avoids"]}
@@ -148,7 +148,7 @@ function ElementsCheatSheet() {
         <CourseContent
           id="check-case-governance-checklist"
           heading="Core Elements Architectural Checklist"
-          headingLevel="h3"
+          
           colorClass="lite-blue-r"
         >
           <ul>

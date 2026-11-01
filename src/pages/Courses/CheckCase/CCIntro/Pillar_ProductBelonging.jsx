@@ -141,7 +141,7 @@ function PillarProductBelonging() {
             <PrsnUttar
                 id="product-belonging-prsn"
                 heading="Product Belonging"
-                headingLevel="h3"
+                
                 qaPairs={prsnUttarPairs}
             />
         </>
