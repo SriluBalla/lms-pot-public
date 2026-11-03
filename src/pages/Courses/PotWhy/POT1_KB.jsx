@@ -15,7 +15,7 @@ const POT1KB = () => {
 
   return (
     <Layout
-      title="Part 1: The Breakdown   How Existing Models Failed Software Testing | Product Owner in Test"
+      title="Certified Product Owner in Test (Part 1)"
       description="A forensic analysis of how manufacturing-era SDLCs, ticket silos, staffing ratio traps, and brittle automation dogma systematically broke software testing."
       keywords={[
         "Software Testing Failures",
@@ -40,7 +40,7 @@ const POT1KB = () => {
           aria-labelledby="knowledge-paths"
         >
           <Heading
-            heading="Part 1: How Existing Options & Evolutions Failed Software Testing"
+            heading="💻 Certified Product Owner in Test (Part 1)"
             id="product-owner-test-kb"
             dataTestId="heading-product-owner-test-kb"
           />

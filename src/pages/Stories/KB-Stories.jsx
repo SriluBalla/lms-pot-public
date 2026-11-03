@@ -33,7 +33,7 @@ const KBStories = () => {
           aria-labelledby="stories-catalog-heading"
         >
           <Heading
-            heading="📚 Software Stories & Systems Forensics"
+            heading="📚 Software Stories"
             id="stories-catalog-heading"
             dataTestId="heading-stories-catalog"
           />

@@ -117,7 +117,7 @@ function ElementsOfCheckCase() {
         id="cc-architecture-overview"
         colorClass="lite-blue-r"
         
-        imageSrc="images/lms/pot/elements/anatomy.png"
+        imageSrc="images/lms/checkcase/elements/TCvsCC.png"
         imageAlt="Anatomy and core architecture of a Check Case"
       >
         <p>

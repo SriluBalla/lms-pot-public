@@ -12,7 +12,7 @@ const QAandSDET = () => {
 
   return (
     <Layout
-      title="QA and SDET | Product Owner in Test"
+      title="QA and SDET"
       description="Deconstructing why traditional Quality Assurance and SDET models cannot keep pace with modern engineering delivery, from staffing ratio traps to the automation illusion."
       keywords={[
         "QA vs SDET",

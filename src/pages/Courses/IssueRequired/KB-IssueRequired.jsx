@@ -41,7 +41,7 @@ const KBIssueRequired = () => {
           aria-labelledby="knowledge-paths"
         >
           <Heading
-            heading="Part 1: Technical Issue Reporting"
+            heading="🐞 Certified Issue Reporting Professional (CIRP)"
             id="technical-issue-heading"
             dataTestId="heading-technical-issue"
           />

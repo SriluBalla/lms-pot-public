@@ -6,114 +6,130 @@ import Callout from "@components/Course/Callout";
 import "@styles/main.css";
 
 function FAQ() {
-  // Category 1: Executive & Consulting Procurement
-  const consultingFaq = [
+  // Category 1: Systems Stewardship, Autonomy & AI Utilization
+  const operationalFaq = [
     {
-      question: "Why does the advisory engagement forbid test case quotas or upfront bug guarantees?",
+      question:
+        "Why does a POT work parallel to engineering instead of embedding directly inside the two-week Scrum sprint?",
       answer:
-        "Estimating arbitrary ticket quantities before inspecting the running binaries produces fictional paperwork. During Week 1, the POT explores actual system architecture, tests environment routes, and reviews database schemas. Empirical scoping ranges for living Check Cases and seed data wikis are delivered exclusively after this observational baseline is established.",
+        "Embedding testers inside sprint pods forces allegiance to sprint velocity burndown quotas and ticket-closing pressure. When performance is judged on clearing cards, testers face immediate pressure to rubber-stamp broken features. Operating independently allows unhurried, whole-system exploration across UI, network payloads, and database commits without sprint bureaucracy.",
     },
     {
-      question: "How does engaging a POT differ from hiring a traditional QA contractor or SDET firm?",
+      question:
+        "Why is testing forbidden until code reaches the Settled Threshold in a lower environment?",
       answer:
-        "Traditional QA and SDETs operate within isolated sprint ceremonies, verifying narrow acceptance criteria on Jira cards or maintaining fragile UI test scripts. A POT functions parallel to sprint churn, exploring whole-system integrity across UI, APIs, and databases, eliminating feature contradictions, authoring living functional documentation, and conducting weekly 360° runtime demos.",
+        "You cannot weigh a baby before it is born. Code churns every two hours mid-sprint; chasing local branches burns engineering time verifying fluid assumptions that will be rewritten tomorrow. Product managers and engineers are given full autonomy to build and iterate. Deep testing begins only when integrated software lands tangibly in a stable test environment.",
     },
     {
-      question: "Why is direct lower-environment database access an absolute prerequisite?",
+      question:
+        "How should a POT use AI to review codebases and recommend checks?",
       answer:
-        "Software truth resides on disk, not on browser glass. Verifying data sanity, validating foreign key constraints, setting up repeatable test fixtures, and confirming transaction commits require direct database credentials in staging or sandbox environments. A POT does not audit through locked black-box user interfaces.",
+        "Feeding raw repository branches, PR diffs, and database schemas into an LLM allows rapid architectural mapping. AI excels at highlighting unhandled edge branches, tracing complex database relationships, and recommending targeted unit or integration checks across service boundaries. This arms the POT with immediate technical literacy before touching the application.",
     },
     {
-      question: "How is an engagement structured commercially from a procurement standpoint?",
+      question:
+        "Can a POT use AI to generate Check Cases, and why is direct authoring preferred?",
       answer:
-        "Engagements execute as a clean corporate business-to-business agreement with Product Owner in Test Society, LLC (Charlotte, NC). Organizations acquire senior systems stewardship with zero employer payroll tax withholdings, zero benefits administration, and zero headcount overhead. Technology E&O, Cyber Liability, and Commercial General Liability are maintained directly.",
+        "A POT is permitted to prompt AI for initial Check Case drafts, but doing so often proves slower and more tedious than direct authoring. AI models hallucinate non-existent UI locators and cannot observe runtime network seams or database commits. Documenting Check Cases directly while interacting with running software produces far faster, 100% accurate Type-First functional contracts.",
     },
     {
-      question: "What happens to the Check Cases and data wikis when the consulting contract ends?",
+      question:
+        "How does a POT uncover a 'Zombie Pass' that automated tests miss?",
       answer:
-        "Zero knowledge hoarding is an operational mandate. Upon payment completion, all custom Check Cases, seed SQL recipes, modular maps, and demo recordings belong entirely to the client. The internal engineering team is trained to maintain and execute the living baseline autonomously.",
+        "A Zombie Pass occurs when an interface shows a green success toast while the backend API returns a masked error or the database quietly drops the record. A POT conducts 360° inspection: validating the UI presentation, inspecting HTTP status codes and payloads in DevTools, and running direct SQL queries to confirm data landed cleanly on disk.",
     },
   ];
 
-  // Category 2: Academic & Methodological Foundations
-  const academyFaq = [
+  // Category 2: Deliverables, Artifacts & Project Delivery
+  const deliveryFaq = [
     {
-      question: "What is the core distinction between Testing and Checking?",
+      question:
+        "If bug counts are not the primary goal, what is the core asset delivered by a POT?",
       answer:
-        "Checking is deterministic and binary (pass/fail). Automation only checks known parameters. Testing is open-ended exploration, empirical inquiry, and discovering unknown system behavior. Only human practitioners test; algorithms check.",
+        "Bugs are an inevitable byproduct of exploration, not the purpose of the role. The primary asset is the living Check Case library—permanent, environment-agnostic blueprints of software truth written in Type-First syntax. Paired with SQL seed wikis, these contracts serve as the definitive functional manual for developers, stakeholders, and automation scripts.",
     },
     {
-      question: "What is a Check Case and why not call it a Test Case?",
+      question:
+        "What is the difference between human Testing and automated Checking?",
       answer:
-        "Traditional test cases are disposable, prose-heavy tickets that rot in Jira once sprints close. Check Cases are structured, type-first functional contracts that document running system reality across navigation, actions, decoupled data, and observable multi-tier results.",
+        "Testing is an open-ended human empirical inquiry asking how software actually behaves under stress, edge inputs, and architectural contradictions. Checking is binary, deterministic verification of known assertions (pass/fail). Automation tools like Playwright only check; only humans test.",
     },
     {
-      question: "What is the Settled Threshold rule?",
+      question:
+        "How does a POT deliver and demonstrate software health without acting as a release gatekeeper?",
       answer:
-        "You cannot weigh a baby before it is born. Functional verification begins only when integrated code is deployed and functioning in an accessible lower environment. Verifying fluctuating code mid-sprint is a waste of engineering resources.",
+        "The POT avoids holding a veto tollbooth over deployments. Delivery is achieved through bi-directional demos: a technical walkthrough showing API contracts and database records to engineers, and an end-to-end journey walkthrough to business leaders. Clear risk profiles and system contradictions are presented so the business Product Owner and Tech Lead make an informed go/no-go decision collaboratively.",
     },
     {
-      question: "What is the 'Blind Pass' phenomenon?",
+      question:
+        "How does a POT recommend and balance automated checks across the pyramid?",
       answer:
-        "A system failure mode where a web form displays an optimistic green success alert, but the network request silently drops or the database transaction fails to commit. A POT validates all three layers before certifying an outcome.",
+        "Rather than scripting brittle, bloated UI checks for every line of code, the POT partners with engineering to recommend targeted unit and component checks for critical business logic and API contracts. Playwright is reserved strictly for high-value user journeys, keeping the regression harness lean, durable, and free of flaky maintenance debt.",
+    },
+    {
+      question:
+        "Why must test data be decoupled from Check Case steps into dedicated data wikis?",
+      answer:
+        "Hardcoding user IDs, emails, and environment URLs directly into test steps causes documentation to rot whenever environments refresh or credentials rotate. Check Cases document pure functional logic and state transitions, while reusable SQL seed queries and criteria-driven records reside in centralized data wikis for the whole team to use.",
     },
   ];
 
   return (
     <Layout
-      title="Frequently Addressed Inquiries | Product Owner in Test™"
-      description="Procurement guidelines, advisory prerequisites, and foundational engineering principles of the Product Owner in Test framework."
+      title="Frequently Addressed Questions"
+      description="Foundational principles, delivery mechanics, and AI practices of the Product Owner in Test framework."
       keywords={[
         "POT FAQ",
         "PrsnUttar",
-        "Quality Advisory",
         "Check Cases",
         "Software Integrity",
+        "Testing vs Checking",
       ]}
     >
       <div className="body__outline">
-        <main className="main-body" role="main" style={{ maxWidth: "1000px", margin: "2rem auto", padding: "0 1.5rem" }}>
-          
+        <main
+          className="main-body"
+          role="main"
+          style={{ maxWidth: "1000px", margin: "2rem auto", padding: "0 1.5rem" }}
+        >
           {/* HEADER */}
-          <section className="section-block" style={{ marginBottom: "2.5rem" }}>
-            <span className="badge-tag" style={{ textTransform: "uppercase", letterSpacing: "1px", fontWeight: "700", color: "#0a8bb7", fontSize: "0.85rem" }}>
-              Inquiry &amp; Verification
-            </span>
-            <Heading
-              id="faq-headline"
-              heading="Frequently Addressed Operational Inquiries"
-              headingLevel="h1"
-            />
-            <p className="lead-text" style={{ fontSize: "1.1rem", color: "#475569", lineHeight: "1.6" }}>
-              Pragmatic explanations addressing corporate procurement prerequisites, operational boundaries, and the foundational principles of Product Ownership in Testing.
-            </p>
-          </section>
+          <span
+            className="consulting-hero-tag"
+          >
+            Inquiry and Verification
+          </span>
+          <Heading
+            id="faq-headline"
+            heading="Frequently Addressed Questions"
+            headingLevel="h1"
+          />
 
-          {/* CATEGORY 1: CONSULTING & PROCUREMENT */}
+          {/* CATEGORY 1: SYSTEMS STEWARDSHIP & AI */}
           <section className="section-block" style={{ marginBottom: "3rem" }}>
             <PrsnUttar
-              id="consulting-procurement-faq"
-              heading="Corporate Advisory & Procurement Inquiries"
-              qaPairs={consultingFaq}
+              id="operational-ai-faq"
+              heading="Operational Principles, Autonomy & AI Utilization"
+              qaPairs={operationalFaq}
             />
           </section>
 
           {/* CALLOUT TRANSITION */}
           <div style={{ margin: "2.5rem 0" }}>
-            <Callout type="tip" title="Autonomous Systems Stewardship">
-              Engagements avoid sprint overhead and administrative ceremonies to focus directly on working binaries, database state, and production release readiness.
+            <Callout type="tip" title="Living Product Blueprints">
+              A Product Owner in Test replaces ephemeral bug hunting with permanent
+              functional truth. While algorithms and tools check known parameters,
+              the POT explores system reality across UI, API, and database boundaries.
             </Callout>
           </div>
 
-          {/* CATEGORY 2: THE ACADEMY & METHODOLOGY */}
+          {/* CATEGORY 2: DELIVERABLES & DEMOS */}
           <section className="section-block" style={{ marginBottom: "3rem" }}>
             <PrsnUttar
-              id="academy-principles-faq"
-              heading="Methodological & Framework Inquiries"
-              qaPairs={academyFaq}
+              id="delivery-artifacts-faq"
+              heading="Project Delivery, Demos & Artifacts"
+              qaPairs={deliveryFaq}
             />
           </section>
-
         </main>
       </div>
     </Layout>

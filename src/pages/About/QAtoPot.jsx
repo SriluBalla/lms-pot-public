@@ -8,7 +8,7 @@ import CourseContent from "@/components/Course/CourseContent";
 const QAtoPOT = () => {
   return (
     <Layout
-      title="QA vs POT | Product Owner in Test"
+      title="QA to POT"
       description="The practical shift from factory-style Quality Assurance to becoming a Product Owner in Test through Testing 360°."
       keywords={[
         "Quality Assurance",
@@ -21,7 +21,7 @@ const QAtoPOT = () => {
       <div className="body__outline">
         <div className="main-body">
           <Heading
-            heading="Quality Assurance vs. Product Owner in Test"
+            heading="⚖️ Quality Assurance to Product Owner in Test"
           />
           <CourseContent
             colorClass="lite-blue-r" >

@@ -15,7 +15,7 @@ const POTKB = () => {
 
   return (
     <Layout
-      title="Product Owner in Test: Roles & Responsibilities | Academy"
+      title="Certified Product Owner in Test (CPOT Capstone)"
       description="The operational blueprint for the Product Owner in Test (POT): organizational governance, full-stack exploration, living Check Cases, dual-track demos, and clear role boundaries."
       keywords={[
         "Product Owner in Test",
@@ -40,7 +40,7 @@ const POTKB = () => {
           aria-labelledby="knowledge-paths"
         >
           <HeroHeading
-            heading="Product Owner in Test: Roles & Responsibilities"
+            heading="🎓 Certified Product Owner in Test (CPOT Capstone)"
             id="product-owner-test-kb"
             dataTestId="heading-product-owner-test-kb"
           />

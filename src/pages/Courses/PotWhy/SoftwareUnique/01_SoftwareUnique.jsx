@@ -12,7 +12,7 @@ const SoftwareUnique = () => {
 
   return (
     <Layout
-      title="Software Is Unique Every Time | Product Owner in Test"
+      title="Software Is Unique Every Time"
       description="Why software can never be inspected like a manufactured widget, why reused components mutate across runtimes, and why empirical exploration is mandatory."
       keywords={[
         "Software Is Unique Every Time",

@@ -139,7 +139,7 @@ function ContactUs() {
 
     return (
         <Layout
-            title="Contact & Inquiries | Product Owner in Test™"
+            title="Contact & Inquiries"
             description="Connect with our advisory desk for consulting audits, team enablement, certifications, or feedback."
             keywords={[
                 "Contact POT",

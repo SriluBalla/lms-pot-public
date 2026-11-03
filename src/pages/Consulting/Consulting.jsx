@@ -129,7 +129,7 @@ function Consulting() {
 
     return (
         <Layout
-            title="Consulting Overview | Product Owner in Test™"
+            title="Consulting Overview"
             description="How and Why to hire a Product Owner in Test to improve your product."
             keywords={[
                 "Product Owner in Test",

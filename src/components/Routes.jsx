@@ -6,6 +6,7 @@ import NotFound from "@pages/Home/NotFound.jsx";
 import PotManifesto from "@pages/About/Pot-Manifesto.jsx";
 import QAtoPot from "@pages/About/QAtoPot.jsx";
 import Why from "@pages/About/Why.jsx";
+import OurStory from "@pages/About/OurStory.jsx";
 
 // Stories
 import KBStories from "@pages/Stories/KB-Stories.jsx";
@@ -111,8 +112,15 @@ const routes = [
   // 🌐 Public & Brand Pages
   { path: "/", element: <Home /> },
   { path: "/qa-to-pot", element: <QAtoPot /> },
-  { path: "/why/*", element: <Why /> },
+  { path: "/why-pot", element: <Why /> },
   { path: "/pot-manifesto", element: <PotManifesto /> },
+  { path: "/our-story", element: <OurStory /> },
+
+  // Footer & Legal
+  { path: "/contact-us", element: <ContactUs /> },
+  { path: "/privacy-policy", element: <PrivacyPolicy /> },
+  { path: "/terms-conditions", element: <TermsConditions /> },
+  { path: "/faq", element: <FAQ /> },
 
   // Stories Pages
   { path: "/kb-stories", element: <KBStories /> },
@@ -121,12 +129,10 @@ const routes = [
   { path: "/stories-architecture-integrations-deployments", element: <ArchIntDeplyStories /> },
   { path: "/stories-data-backend-logic", element: <DataBackendStories /> },
 
-  // Footer & Legal
-  { path: "/contact-us", element: <ContactUs /> },
-  { path: "/privacy-policy", element: <PrivacyPolicy /> },
-  { path: "/terms-conditions", element: <TermsConditions /> },
-  { path: "/faq", element: <FAQ /> },
-
+   // 💼  Consulting Pages
+  { path: "/consulting/overview", element: <Consulting /> },
+  { path: "/consulting/project-assessment", element: <ProjectAssessment /> },
+  
   // 🛠️ Helpers / Reference
   { path: "/kb-helpers", element: <HelperKB /> },
   { path: "/helper-sql-queries", element: <SqlQueries /> },
@@ -151,7 +157,6 @@ const routes = [
   { path: "/issue-files-data", element: <FilesData /> },
   { path: "/issue-files-design", element: <FileDesign /> },
   { path: "/issue-data-prereq", element: <DataPreReq /> },
-  
 
   // 🏫  Product Based Check Case Design
   { path: "/kb-check-case", element: <CheckCaseKB /> },
@@ -185,9 +190,7 @@ const routes = [
   { path: "/testing-database-reality", element: <DatabaseReality /> },
   { path: "/testing-identity-session", element: <IdentitySession /> },
 
-  // 💼  Consulting Pages
-  { path: "/consulting/overview", element: <Consulting /> },
-  { path: "/consulting/project-assessment", element: <ProjectAssessment /> },
+ 
 
   // ⛔  404 Catch-All (Always keep at bottom)
   { path: "/*", element: <NotFound /> },

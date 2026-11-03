@@ -15,7 +15,7 @@ const CheckCaseKB = () => {
 
   return (
     <Layout
-      title="Check Case Design and Documentation | POT™ Academy"
+      title="Check Case Design and Documentation"
       heading="Check Case Design and Documentation"
       description="Learn how to capture real, working software behavior through durable Check Cases, clean navigation breadcrumbs, decoupled test data, and undeniable visual proof."
       keywords={[
@@ -40,7 +40,7 @@ const CheckCaseKB = () => {
           aria-labelledby="knowledge-paths"
         >
           <HeroHeading
-            heading="📐 Check Case Design & Documentation"
+            heading="📐 Certified Check-Case Design Professional (CCDP)"
             id="check-case-kb"
             dataTestId="heading-check-case-kb"
           />

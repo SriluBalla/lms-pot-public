@@ -202,7 +202,7 @@ export default function PotManifesto() {
         {/* Top Summary & Bookmark Grid */}
         <section className="hero-container manifesto-header">
           <Heading
-            heading="The Product Owner in Test™ Manifesto"
+            heading="📜 Manifesto: The Product Owner in Test™"
             id="heading-pot-manifesto"
             dataTestId="heading-pot-manifesto"
           />

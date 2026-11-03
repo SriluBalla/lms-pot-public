@@ -12,7 +12,7 @@ const ProductResponsibilities = () => {
 
   return (
     <Layout
-      title="Product Responsibilities | Product Owner in Test"
+      title="Product Responsibilities"
       description="The product-level operational mandate of the Product Owner in Test: whole-product exploration, authoring living Check Cases, full-stack live demos, and strategic quality enablement."
       keywords={[
         "Product Responsibilities",

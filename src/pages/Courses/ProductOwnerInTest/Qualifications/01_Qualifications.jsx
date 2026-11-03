@@ -12,7 +12,7 @@ const Qualifications = () => {
 
   return (
     <Layout
-      title="Qualifications & Core Competencies | Product Owner in Test™"
+      title="Qualifications & Core Competencies"
       description="The professional standards, technical literacy, living check cases, and AI co-pilot guardrails required to lead product integrity."
       keywords={[
         "Product Owner in Test",

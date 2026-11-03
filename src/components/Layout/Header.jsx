@@ -95,17 +95,20 @@ const Header = () => {
               About <span className="dropdown-caret" aria-hidden="true">▾</span>
             </button>
             <div className="dropdown-menu">
-              <NavLink to="/qa-to-pot" className="dropdown-link" onClick={closeAllMenus}>
-                POT vs QA
+              <NavLink to="/our-story" className="dropdown-link" onClick={closeAllMenus}>
+                🌱 Our Story
               </NavLink>
               <NavLink to="/pot-manifesto" className="dropdown-link" onClick={closeAllMenus}>
-                Manifesto
+                📜 Manifesto
               </NavLink>
-              <NavLink to="/why" className="dropdown-link" onClick={closeAllMenus}>
-                Why?
+              <NavLink to="/why-pot" className="dropdown-link" onClick={closeAllMenus}>
+                💡 Why POT
+              </NavLink>
+              <NavLink to="/qa-to-pot" className="dropdown-link" onClick={closeAllMenus}>
+                ⚖️ QA to POT
               </NavLink>
               <NavLink to="/kb-stories" className="dropdown-link" onClick={closeAllMenus}>
-                Software Stories
+                📚 Software Stories
               </NavLink>
             </div>
           </div>
@@ -127,13 +130,13 @@ const Header = () => {
             </button>
             <div className="dropdown-menu">
               <NavLink to="/kb-check-case" className="dropdown-link" onClick={closeAllMenus}>
-                📜 Certified Check-Case Design Professional (CCDP)
+                📐 Certified Check-Case Design Professional (CCDP)
               </NavLink>
               <NavLink to="/kb-technical-issue-required" className="dropdown-link" onClick={closeAllMenus}>
-                🐞 Certified Issue Reporting Professional (Part 1)
+                🐞 Certified Issue Reporting Professional (CIRP)
               </NavLink>
               <NavLink to="/kb-technical-issue-attachments" className="dropdown-link" onClick={closeAllMenus}>
-                🐞 Certified Issue Reporting Professional (CIRP)
+                🐞 Certified Issue Reporting Professional Attachments (CIRP-A)
               </NavLink>
               <NavLink to="/kb-pot-why" className="dropdown-link" onClick={closeAllMenus}>
                 💻 Certified Product Owner in Test (Part 1)
@@ -165,21 +168,21 @@ const Header = () => {
                 className="dropdown-link"
                 onClick={closeAllMenus}
               >
-                Consulting
+                👩🏻‍💻 Consulting
               </NavLink>
               <NavLink
                 to="/consulting/project-assessment"
                 className="dropdown-link"
                 onClick={closeAllMenus}
               >
-                Project Assessment
+                ✅ Project Assessment
               </NavLink>
               <NavLink
                 to="/contact-us"
                 className="dropdown-link"
                 onClick={closeAllMenus}
               >
-                Contact Us
+                📩 Contact Us
               </NavLink>
 
             </div>

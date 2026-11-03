@@ -12,7 +12,7 @@ const QAvsSDETvsPOT = () => {
 
   return (
     <Layout
-      title="QA vs. SDET vs. POT | Product Owner in Test"
+      title="QA vs. SDET vs. POT"
       description="Deconstructing the Quality Triad: Quality Assistant, SDET, and Product Owner in Test. Breaking down why one role cannot do all three, why checking acceptance criteria is not testing, and why structural independence is non-negotiable."
       keywords={[
         "QA vs SDET vs POT",

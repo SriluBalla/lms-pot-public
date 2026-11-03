@@ -26,14 +26,14 @@ const Index = () => {
           </div>
         </section>
 
-        {/* 2. THE HOOK: QA IS BROKEN */}
+       {/* 2. THE HOOK: TESTING 360° VS. CHECKING */}
         <section className="home-hero-section" aria-labelledby="hero-headline">
           <h1 id="hero-headline" className="home-hero-title">
-            QA is confined to tickets and sprints. <br />
-            The Product Owner in Test restores ownership of the complete system through Testing.
+            Pass / fail is checking. <br />
+            Testing 360° is discovering how software works.
           </h1>
           <p className="home-hero-subtitle">
-            The Product Owner in Test maintains an independent, hands-off posture during design and development, allowing product and engineering teams the freedom to innovate and build without friction. Once software is deployed, the POT explores the running system across all architectural layers to uncover functional truth, empowering teams to make informed decisions on how to improve the product based on empirical reality before going to production.
+            Verifying isolated tickets confirms that a card was coded, but provides zero insight into system integrity. The Product Owner in Test steps beyond narrow acceptance criteria to explore the complete runtime architecture across UI, API, and database layers. Operating autonomously after code settles, the POT reveals empirical software truth—empowering engineering and product leaders to make informed decisions on how to improve the product before release.
           </p>
           <div className="home-hero-actions">
             <Link to="/qa-to-pot" className="button">
