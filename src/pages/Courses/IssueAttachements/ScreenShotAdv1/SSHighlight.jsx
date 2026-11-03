@@ -22,7 +22,7 @@ function SSHighlight() {
       ),
     },
     {
-      title: "Standardized Visual Grammar (The POT™ Standard)",
+      title: "Standardized Visual Grammar (The POT Standard)",
       colorClass: "teal",
       content: (
         <ul>
@@ -225,7 +225,7 @@ function SSHighlight() {
       {/* 4. Visual Grammar Specification Matrix */}
       <HeroTable
         id="table-visual-grammar"
-        heading="POT™ Visual Markup Specification Matrix"
+        heading="POT Visual Markup Specification Matrix"
         
         colorClass="lite-blue-r"
         headers={visualGrammarHeaders}

@@ -21,7 +21,7 @@ function SSBest() {
       ),
     },
     {
-      title: "Full-Stack Visual Forensics (The POT™ Standard)",
+      title: "Full-Stack Visual Forensics (The POT Standard)",
       colorClass: "teal",
       content: (
         <ul>

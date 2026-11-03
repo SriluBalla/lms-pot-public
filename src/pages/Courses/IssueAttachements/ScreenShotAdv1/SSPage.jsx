@@ -21,7 +21,7 @@ function SSPage() {
       ),
     },
     {
-      title: "Anchored Page Forensics (The POT™ Standard)",
+      title: "Anchored Page Forensics (The POT Standard)",
       colorClass: "teal",
       content: (
         <ul>

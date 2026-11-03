@@ -29,7 +29,7 @@ const OrgResponsibilities = () => {
         <div className="lesson-top-heading" style={{ width: "100%", margin: "1.5rem auto" }}>
           <Heading
             align="center"
-            heading="📘 Organizational Responsibilities of the POT™"
+            heading="📘 Organizational Responsibilities of the POT"
             headingLevel="h1"
           />
         </div>

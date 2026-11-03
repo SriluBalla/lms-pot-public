@@ -21,7 +21,7 @@ function UiUxDiscrepancies() {
       ),
     },
     {
-      title: "Token-Calibrated Visual Forensics (The POT™ Standard)",
+      title: "Token-Calibrated Visual Forensics (The POT Standard)",
       colorClass: "teal",
       content: (
         <ul>

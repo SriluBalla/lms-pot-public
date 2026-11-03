@@ -21,7 +21,7 @@ function ErrorMessages() {
       ),
     },
     {
-      title: "Contextual Error Forensics (The POT™ Standard)",
+      title: "Contextual Error Forensics (The POT Standard)",
       colorClass: "teal",
       content: (
         <ul>

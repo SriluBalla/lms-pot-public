@@ -29,7 +29,7 @@ const ProductResponsibilities = () => {
         <div className="lesson-top-heading" style={{ width: "100%", margin: "1.5rem auto" }}>
           <HeroHeading
             align="center"
-            heading="📘 Product Responsibilities of the POT™"
+            heading="📘 Product Responsibilities of the POT"
             headingLevel="h1"
           />
         </div>

@@ -21,7 +21,7 @@ function SSMultiApp() {
       ),
     },
     {
-      title: "Multi-Application Systems Telemetry (The POT™ Standard)",
+      title: "Multi-Application Systems Telemetry (The POT Standard)",
       colorClass: "teal",
       content: (
         <ul>

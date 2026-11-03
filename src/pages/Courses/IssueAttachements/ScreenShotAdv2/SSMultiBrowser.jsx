@@ -21,7 +21,7 @@ function SSMultiBrowser() {
       ),
     },
     {
-      title: "Multi-Browser Visual Matrices (The POT™ Standard)",
+      title: "Multi-Browser Visual Matrices (The POT Standard)",
       colorClass: "teal",
       content: (
         <ul>

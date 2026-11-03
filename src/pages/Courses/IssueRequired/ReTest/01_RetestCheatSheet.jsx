@@ -751,7 +751,7 @@ function RetestCheatSheet() {
           <strong>Practitioner Reference:</strong> Comprehensive operational
           field manual governing ticket re-execution, forensic telemetry
           standards, non-reporter signature liabilities, and deterministic
-          state transitions under the POT™ framework.
+          state transitions under the POT framework.
         </Callout>
 
         <Columns

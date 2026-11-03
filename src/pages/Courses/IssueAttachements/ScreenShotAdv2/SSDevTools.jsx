@@ -21,7 +21,7 @@ function SSDevTools() {
       ),
     },
     {
-      title: "Side-by-Side DevTools Forensics (The POT™ Standard)",
+      title: "Side-by-Side DevTools Forensics (The POT Standard)",
       colorClass: "teal",
       content: (
         <ul>

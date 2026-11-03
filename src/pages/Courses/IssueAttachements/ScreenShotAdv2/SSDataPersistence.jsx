@@ -21,7 +21,7 @@ function SSDataPersistence() {
       ),
     },
     {
-      title: "Full-Stack Persistence Forensics (The POT™ Standard)",
+      title: "Full-Stack Persistence Forensics (The POT Standard)",
       colorClass: "teal",
       content: (
         <ul>

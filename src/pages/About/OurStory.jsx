@@ -62,11 +62,11 @@ const OurStory = () => {
                         <p>
                             When that empirical operational truth is uncovered, software built by fragmented teams across isolated projects can finally be refactored, simplified, and elevated. Having repeatedly demonstrated that direct software manipulation, state crafting, and architectural understanding uncover systemic truth far faster than brittle automation scripts, Srilu established the Product Owner in Test™ to share this disciplined methodology with the broader engineering community.
                         </p>
-                        <Callout type="note">
+                        {/* <Callout type="note">
                             <p>
-                                Product Owner in Test™ and POT™ are registered trademarks of Sridevi Balla.
+                                Product Owner in Test™ and POT are registered trademarks of Sridevi Balla.
                             </p>
-                        </Callout>
+                        </Callout> */}
                         <Callout type="tip">
                             <p>
                                 I love testing software because it is the only discipline that allows me to directly manipulate and explore the product itself. I can see how the system behaves, how it is built, and how it can be improved. Testing is not about finding bugs; it is about understanding the product and ensuring its integrity.
