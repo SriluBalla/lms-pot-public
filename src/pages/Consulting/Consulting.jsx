@@ -285,7 +285,7 @@ function Consulting() {
                             <article className="consulting-card consulting-card--featured" id="tier-1-anveshana">
                                 <div className="tier-card-meta">
                                     <span className="tier-badge">Focused Evaluation</span>
-                                    <span className="tier-duration">4-Week Sprint</span>
+                                    <span className="tier-duration">4-Week Audit</span>
                                 </div>
                                 <h3 className="tier-heading">
                                     Product Foundational Audit &amp; Advice (Anveṣaṇa)
@@ -320,7 +320,7 @@ function Consulting() {
                                 <div className="consulting-spec-block">
                                     <strong>Unblocking Commitment:</strong>
                                     <p>
-                                        Because this is an intensive 4-week sprint, any access or environment blockage
+                                        Because this is an intensive 4-week audit, any access or environment blockage
                                         is escalated urgently so exploration keeps moving.
                                     </p>
                                 </div>
