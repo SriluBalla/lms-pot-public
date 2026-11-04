@@ -26,7 +26,7 @@ const Index = () => {
           </div>
         </section>
 
-       {/* 2. THE HOOK: TESTING 360° VS. CHECKING */}
+        {/* 2. THE HOOK: TESTING 360° VS. CHECKING */}
         <section className="home-hero-section" aria-labelledby="hero-headline">
           <h1 id="hero-headline" className="home-hero-title">
             Pass / fail is checking. <br />
@@ -227,7 +227,7 @@ const Index = () => {
                   Blind Pass
                 </Link>
                 <Link to="/testing-network-seam" className="home-pill-link">
-                  Network limits
+                  Network Seam
                 </Link>
                 <Link to="/testing-database-reality" className="home-pill-link">
                   Database Reality
@@ -240,7 +240,7 @@ const Index = () => {
 
             {/* Track 5: Standardized Technical Reporting */}
             <article className="home-pillar-card">
-              <Link to="/kb-technical-issue" className="home-pillar-title-link">
+              <Link to="/kb-technical-issue-required" className="home-pillar-title-link">
                 <h3>Technical Issue Reporting</h3>
               </Link>
               <p className="home-pillar-desc">
@@ -256,11 +256,11 @@ const Index = () => {
                 <Link to="/issue-test-search" className="home-pill-link">
                   Search Backlog
                 </Link>
-                <Link to="/issue-technical-report" className="home-pill-link">
-                  Issue Anatomy
+                <Link to="/issue-elements-name" className="home-pill-link">
+                  Issue Elements
                 </Link>
-                <Link to="/issue-logs-files" className="home-pill-link">
-                  Logs & Payloads
+                <Link to="/issue-files-data" className="home-pill-link">
+                  Files & Data
                 </Link>
                 <Link to="/issue-data-prereq" className="home-pill-link">
                   Data Prereqs
