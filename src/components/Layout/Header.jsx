@@ -175,14 +175,14 @@ const Header = () => {
                 className="dropdown-link"
                 onClick={closeAllMenus}
               >
-                🔦 Anveshana
+                🔦 4 Week Audit
               </NavLink>
               <NavLink
                 to="/consulting/anupalana"
                 className="dropdown-link"
                 onClick={closeAllMenus}
               >
-                🔂 Anupalana
+                🔂 Integrity Retainer
               </NavLink>
               <NavLink
                 to="/consulting/project-assessment"
