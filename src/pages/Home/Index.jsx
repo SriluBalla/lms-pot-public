@@ -1,27 +1,131 @@
-import React from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import Layout from "@components/Layout/Layout";
+import IsoIllustration from "@components/Iso/IsoIllustration";
 import "@styles/main.css";
 
+const CURRICULUM_TRACKS = [
+  {
+    step: "01 • Foundations",
+    variant: "track-foundations",
+    title: "Foundations: Why POT?",
+    hubPath: "/kb-pot-why",
+    desc: "Understand the historical mismatch of manufacturing quality models in software, and how the POT restores autonomous exploration.",
+    links: [
+      { label: "Manufacturing Origin", to: "/pot-manufacturing-history" },
+      { label: "Testing vs Checking", to: "/pot-testing-vs-checking" },
+      { label: "QA vs SDET vs POT", to: "/pot-qa-sdet" },
+    ],
+  },
+  {
+    step: "02 • Governance",
+    variant: "track-governance",
+    title: "Role, Boundaries & Governance",
+    hubPath: "/kb-product-owner-test",
+    desc: "Define the professional boundaries of the role: organizational standardization, data sanctity, and what a POT deliberately does not do.",
+    links: [
+      { label: "Role Intro", to: "/pot-intro" },
+      { label: "Org Standards", to: "/pot-org-responsibilities" },
+      { label: "What POT Is Not", to: "/pot-not-pot-responsibilities" },
+    ],
+  },
+  {
+    step: "03 • Architecture",
+    variant: "track-checkcase",
+    title: "Check Case Architecture",
+    hubPath: "/kb-check-case",
+    desc: "Engineered precision over prose. Author structured, atomic Check Cases that serve as indestructible functional documentation.",
+    links: [
+      { label: "Core Four", to: "/check-case-elements" },
+      { label: "Steps Design", to: "/check-case-steps" },
+      { label: "Decoupled Data", to: "/check-case-data" },
+    ],
+  },
+  {
+    step: "04 • Testing 360°",
+    variant: "track-360",
+    title: "Testing 360°",
+    hubPath: "/testing-zombie-pass",
+    desc: "Expose the illusion of green checks. Investigate network payload seams, database mutations, and unhandled state transitions.",
+    links: [
+      { label: "Blind Pass", to: "/testing-zombie-pass" },
+      { label: "Network Seam", to: "/testing-network-seam" },
+      { label: "Database Reality", to: "/testing-database-reality" },
+    ],
+  },
+  {
+    step: "05 • Reporting",
+    variant: "track-reporting",
+    title: "Technical Issue Reporting",
+    hubPath: "/kb-technical-issue-required",
+    desc: "Eliminate vague bug tickets. Produce reproducible, technical issue reports backed by DevTools logs, cURL traces, and state queries.",
+    links: [
+      { label: "Search Backlog", to: "/issue-test-search" },
+      { label: "Issue Elements", to: "/issue-elements-name" },
+      { label: "Triage Matrix", to: "/issue-prioritization-guide" },
+    ],
+  },
+  {
+    step: "06 • Toolkits",
+    variant: "track-toolkits",
+    title: "Practitioner Toolkits",
+    hubPath: "/kb-helpers",
+    desc: "Ready-to-use scripts, SQL inspection recipes, and browser console commands to interrogate running software independently.",
+    links: [
+      { label: "SQL Queries", to: "/helper-sql-queries" },
+      { label: "Browser JS", to: "/helper-browser-console" },
+      { label: "API cURL", to: "/helper-api-curl" },
+    ],
+  },
+];
+
 const Index = () => {
+  const [artifactMode, setArtifactMode] = useState("pot");
+  const containerRef = useRef(null);
+
+  useEffect(() => {
+    const root = containerRef.current;
+    if (!root) return;
+
+    const targets = root.querySelectorAll(".home-reveal");
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    targets.forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <Layout
       title="Product Owner in Test Academy"
       description="Stop just catching bugs. Learn living product truth, master Check Cases, and drive systemic quality."
       keywords={["Product Owner in Test", "POT", "Check Cases", "QA Architecture", "Software Integrity"]}
     >
-      <div className="homepage-container">
+      <div className="homepage-container" ref={containerRef}>
 
         {/* 1. TOP VISUAL HOOK */}
         <section className="home-top-visual-section" aria-label="Visual Paradigm Contrast">
           <span className="home-hero-tag">A Paradigm Shift in Software Quality</span>
-          <div className="home-visual-anchor">
+          <div className="home-visual-anchor home-visual-anchor--hero">
             <Link to="/why-pot" className="home-visual-link" title="Explore Why: Product Owner in Test">
               <img
                 src={`${import.meta.env.BASE_URL}images/hero/QAvsPOT.png`}
                 alt="Comparison showing Outdated QA Catching Bugs versus Product Owner in Test Driving Strategic Quality"
                 className="home-visual-img"
               />
+              <span className="home-hero-live-badge" aria-hidden="true">
+                <span className="home-hero-live-dot" />
+                Testing 360°: Code • API • Data
+              </span>
             </Link>
           </div>
         </section>
@@ -48,256 +152,213 @@ const Index = () => {
           </div>
         </section>
 
-        {/* 3. EXECUTIVE CONTRAST: WHY INVEST IN A POT? */}
-        <section className="home-contrast-section" aria-labelledby="contrast-heading">
-          <div className="home-section-header">
-            <h2 id="contrast-heading">Why Invest in a POT Instead of Traditional QA?</h2>
-            <p>Moving beyond the assembly-line inspection trap to proactive system custody.</p>
-          </div>
+        {/* 3. EXECUTIVE CONTRAST BAND: WHY INVEST IN A POT? */}
+        <section className="home-contrast-band home-reveal" aria-labelledby="contrast-heading">
+          <div className="home-band-inner">
+            <div className="home-section-header">
+              <h2 id="contrast-heading">Why Invest in a POT Instead of Traditional QA?</h2>
+              <p>Moving beyond the assembly-line inspection trap to proactive system custody.</p>
+            </div>
 
-          <div className="home-curriculum-grid">
-            <article className="home-pillar-card">
-              <h3>Whole Product vs. Isolated Cards</h3>
-              <p className="home-pillar-desc">
-                Traditional QA only checks the three bullets on a Jira card. A POT inspects
-                the entire running ecosystem to ensure new code doesn't quietly break adjacent systems.
-              </p>
-              <div className="home-pillar-links">
-                <Link to="/pot-software-unique" className="home-pill-link">
-                  Software vs Manufacturing
-                </Link>
-                <Link to="/pot-qa-sdet" className="home-pill-link">
-                  The QA & SDET Bubbles
-                </Link>
-              </div>
-            </article>
+            <div className="home-curriculum-grid">
+              <article className="home-pillar-card home-pillar-card--iso">
+                <div className="home-iso-stage">
+                  <IsoIllustration variant="whole-product" />
+                </div>
+                <h3>Whole Product vs. Isolated Cards</h3>
+                <p className="home-pillar-desc">
+                  Traditional QA only checks the three bullets on a Jira card. A POT inspects
+                  the entire running ecosystem to ensure new code doesn't quietly break adjacent systems.
+                </p>
+                <div className="home-pillar-links">
+                  <Link to="/pot-software-unique" className="home-pill-link">
+                    Software vs Manufacturing
+                  </Link>
+                  <Link to="/pot-qa-sdet" className="home-pill-link">
+                    The QA & SDET Bubbles
+                  </Link>
+                </div>
+              </article>
 
-            <article className="home-pillar-card">
-              <h3>Living Blueprints vs. Rotting Tests</h3>
-              <p className="home-pillar-desc">
-                Disposable test cases are abandoned once sprints close. A POT authors
-                living Check Cases—durable, type-first operating manuals that remain accurate for years.
-              </p>
-              <div className="home-pillar-links">
-                <Link to="/pot-testing-vs-checking" className="home-pill-link">
-                  Testing vs. Checking
-                </Link>
-                <Link to="/kb-check-case" className="home-pill-link">
-                  Check Case Blueprints
-                </Link>
-              </div>
-            </article>
+              <article className="home-pillar-card home-pillar-card--iso">
+                <div className="home-iso-stage">
+                  <IsoIllustration variant="living-blueprint" />
+                </div>
+                <h3>Living Blueprints vs. Rotting Tests</h3>
+                <p className="home-pillar-desc">
+                  Disposable test cases are abandoned once sprints close. A POT authors
+                  living Check Cases—durable, type-first operating manuals that remain accurate for years.
+                </p>
+                <div className="home-pillar-links">
+                  <Link to="/pot-testing-vs-checking" className="home-pill-link">
+                    Testing vs. Checking
+                  </Link>
+                  <Link to="/kb-check-case" className="home-pill-link">
+                    Check Case Blueprints
+                  </Link>
+                </div>
+              </article>
 
-            <article className="home-pillar-card">
-              <h3>Advisory Reality vs. Gatekeeping</h3>
-              <p className="home-pillar-desc">
-                A POT never acts as a bottleneck tollbooth or a scapegoat. They run full-stack
-                live demos so technical and business leaders make release decisions with eyes wide open.
-              </p>
-              <div className="home-pillar-links">
-                <Link to="/pot-not-pot-responsibilities" className="home-pill-link">
-                  What a POT Is Not
-                </Link>
-                <Link to="/pot-product-responsibilities" className="home-pill-link">
-                  Product Responsibilities
-                </Link>
-              </div>
-            </article>
+              <article className="home-pillar-card home-pillar-card--iso">
+                <div className="home-iso-stage">
+                  <IsoIllustration variant="advisory-bridge" />
+                </div>
+                <h3>Advisory Reality vs. Gatekeeping</h3>
+                <p className="home-pillar-desc">
+                  A POT never acts as a bottleneck tollbooth or a scapegoat. They run full-stack
+                  live demos so technical and business leaders make release decisions with eyes wide open.
+                </p>
+                <div className="home-pillar-links">
+                  <Link to="/pot-not-pot-responsibilities" className="home-pill-link">
+                    What a POT Is Not
+                  </Link>
+                  <Link to="/pot-product-responsibilities" className="home-pill-link">
+                    Product Responsibilities
+                  </Link>
+                </div>
+              </article>
+            </div>
           </div>
         </section>
 
-        {/* 4. THE ACADEMY CURRICULUM */}
-        <section id="curriculum-pillars" className="home-curriculum-section" aria-labelledby="curriculum-heading">
+        {/* 4. INTERACTIVE ARTIFACT SWITCHER */}
+        <section className="home-artifact-section home-reveal" aria-labelledby="artifact-heading">
+          <div className="home-section-header">
+            <h2 id="artifact-heading">See the Artifact Shift in 10 Seconds</h2>
+            <p>Compare a fragile sprint test case against an atomic, Type-First Check Case.</p>
+          </div>
+
+          <div className="home-switcher-card">
+            <div className="home-switcher-bar">
+              <div className="home-switcher-tabs" role="tablist" aria-label="Artifact Comparison">
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={artifactMode === "pot"}
+                  className={`home-switch-tab ${artifactMode === "pot" ? "is-active" : ""}`}
+                  onClick={() => setArtifactMode("pot")}
+                >
+                  Living POT™ Check Case
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={artifactMode === "legacy"}
+                  className={`home-switch-tab ${artifactMode === "legacy" ? "is-active" : ""}`}
+                  onClick={() => setArtifactMode("legacy")}
+                >
+                  Traditional Test Case
+                </button>
+              </div>
+              <Link to="/kb-check-case" className="home-switcher-cta">
+                Learn Check Case Syntax →
+              </Link>
+            </div>
+
+            {artifactMode === "pot" ? (
+              <div className="home-artifact-body home-artifact-body--pot">
+                <div className="home-artifact-meta">
+                  <span className="home-meta-badge home-meta-badge--teal">Summary</span>
+                  <code>Checkout: Promo Engine / Apply Code: Valid Tier: discounts order total</code>
+                </div>
+                <div className="home-artifact-nav">
+                  <span className="home-meta-badge home-meta-badge--navy">Navigation</span>
+                  <span>
+                    • Navigate to <code>/checkout/summary</code> with active cart seed (<code>DS-CART-04</code>) <strong>=&gt;</strong> Order summary renders subtotal <code>$120.00</code>
+                  </span>
+                </div>
+                <ol className="home-artifact-steps">
+                  <li>
+                    Type in field <strong>Promo Code</strong> = <code>SAVE20</code>
+                  </li>
+                  <li>
+                    Click button <strong>Apply</strong>{" "}
+                    <span className="home-assert-arrow">=&gt;</span>{" "}
+                    UI badge displays <code>- $24.00</code>; <code>POST /api/v1/cart/promo</code> returns <code>200 OK</code>; <code>cart_discounts.applied_code</code> persists <code>'SAVE20'</code>
+                  </li>
+                </ol>
+              </div>
+            ) : (
+              <div className="home-artifact-body home-artifact-body--legacy">
+                <div className="home-artifact-meta">
+                  <span className="home-meta-badge home-meta-badge--coral">Ticket Title</span>
+                  <code>TC-8841 - JIRA-402 Verify promo code works on Chrome</code>
+                </div>
+                <div className="home-artifact-nav">
+                  <span className="home-meta-badge home-meta-badge--slate">Precondition</span>
+                  <span>User must be logged in as testuser1@email.com and have items in cart.</span>
+                </div>
+                <ol className="home-artifact-steps">
+                  <li>Go to checkout page and enter a valid discount code in the box.</li>
+                  <li>Click Apply and verify the discount is calculated properly on screen. (No API or DB check)</li>
+                </ol>
+              </div>
+            )}
+          </div>
+        </section>
+
+        {/* 5. THE ACADEMY CURRICULUM (CLEANED — NO BULLET LISTS) */}
+        <section id="curriculum-pillars" className="home-curriculum-section home-reveal" aria-labelledby="curriculum-heading">
           <div className="home-section-header">
             <h2 id="curriculum-heading">The Core Curriculum Tracks</h2>
-            <p>Master the frameworks, operational boundaries, and technical forensic tools.</p>
+            <p>Master the frameworks, operational boundaries, and technical diagnostic tools.</p>
           </div>
 
           <div className="home-curriculum-grid">
+            {CURRICULUM_TRACKS.map((track) => (
+              <article key={track.title} className="home-pillar-card">
+                <div className="home-card-top-row">
+                  <div className="home-card-iso-badge">
+                    <IsoIllustration variant={track.variant} />
+                  </div>
+                  <span className="home-track-step">{track.step}</span>
+                </div>
 
-            {/* Track 1: Foundations & Why POT */}
-            <article className="home-pillar-card">
-              <Link to="/kb-pot-why" className="home-pillar-title-link">
-                <h3>Foundations: Why POT?</h3>
-              </Link>
-              <p className="home-pillar-desc">
-                Understand the historical mismatch of manufacturing quality models in software,
-                and how the POT restores autonomous exploration.
+                <Link to={track.hubPath} className="home-pillar-title-link">
+                  <h3>{track.title}</h3>
+                </Link>
+                <p className="home-pillar-desc">{track.desc}</p>
+
+                <div className="home-card-footer">
+                  <div className="home-pillar-links">
+                    {track.links.map((item) => (
+                      <Link key={item.to} to={item.to} className="home-pill-link">
+                        {item.label}
+                      </Link>
+                    ))}
+                  </div>
+                  <Link to={track.hubPath} className="home-track-explore-link">
+                    Explore Track →
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        {/* 6. QUICK DIAGNOSTICS & ENTERPRISE ADVISORY CALLOUT */}
+        <section className="home-advisory-band home-reveal" aria-label="Advisory and Diagnostics">
+          <div className="home-advisory-card">
+            <div className="home-advisory-copy">
+              <span className="home-advisory-eyebrow">Enterprise Advisory & Audits</span>
+              <h2>Ready to Replace Ticket Gatekeeping with Empirical Quality?</h2>
+              <p>
+                Engage an independent Product Owner in Test for a 30-Day Logic Audit, Check Case architecture rollout, or executive engineering mentorship.
               </p>
-              <ul className="card-points">
-                <li>Manufacturing History & The QC Hand-Me-Down</li>
-                <li>Why Software Is Not Mass Production</li>
-                <li>Human Testing vs. Algorithmic Checking</li>
-              </ul>
-              <div className="home-pillar-links">
-                <Link to="/pot-manufacturing-history" className="home-pill-link">
-                  Manufacturing Origin
-                </Link>
-                <Link to="/pot-software-unique" className="home-pill-link">
-                  Software Uniqueness
-                </Link>
-                <Link to="/pot-testing-vs-checking" className="home-pill-link">
-                  Testing vs Checking
-                </Link>
-                <Link to="/pot-qa-sdet" className="home-pill-link">
-                  QA vs SDET vs POT
-                </Link>
-              </div>
-            </article>
-
-            {/* Track 2: The POT Role & Responsibilities */}
-            <article className="home-pillar-card">
-              <Link to="/kb-product-owner-test" className="home-pillar-title-link">
-                <h3>Role, Boundaries & Governance</h3>
+            </div>
+            <div className="home-advisory-actions">
+              <Link to="/consulting/overview" className="button">
+                Explore Advisory & Audits
               </Link>
-              <p className="home-pillar-desc">
-                Define the professional boundaries of the role: organizational standardization,
-                data sanctity, and what a POT deliberately does not do.
-              </p>
-              <ul className="card-points">
-                <li>Production Data Sanctity & Zero PII</li>
-                <li>Live Full-Stack Release Demos</li>
-                <li>The 7 Operational Non-Responsibilities</li>
-              </ul>
-              <div className="home-pillar-links">
-                <Link to="/pot-intro" className="home-pill-link">
-                  Role Intro
-                </Link>
-                <Link to="/pot-org-responsibilities" className="home-pill-link">
-                  Org Standards
-                </Link>
-                <Link to="/pot-product-responsibilities" className="home-pill-link">
-                  Product Duties
-                </Link>
-                <Link to="/pot-not-pot-responsibilities" className="home-pill-link">
-                  What POT Is Not
-                </Link>
+              <div className="home-forensics-strip">
+                <span>Quick Toolkits:</span>
+                <Link to="/helper-sql-queries">SQL Queries</Link>
+                <span>•</span>
+                <Link to="/helper-browser-console">Browser JS</Link>
+                <span>•</span>
+                <Link to="/helper-api-curl">API cURL</Link>
               </div>
-            </article>
-
-            {/* Track 3: Check Case Architecture */}
-            <article className="home-pillar-card">
-              <Link to="/kb-check-case" className="home-pillar-title-link">
-                <h3>Check Case Architecture</h3>
-              </Link>
-              <p className="home-pillar-desc">
-                Engineered precision over prose. Author structured, atomic Check Cases
-                that serve as indestructible functional documentation.
-              </p>
-              <ul className="card-points">
-                <li>The Core Four Elements</li>
-                <li>Type-First Step Syntax</li>
-                <li>Decoupled Data Wiki Strategies</li>
-              </ul>
-              <div className="home-pillar-links">
-                <Link to="/check-case-intro" className="home-pill-link">
-                  Intro
-                </Link>
-                <Link to="/check-case-elements" className="home-pill-link">
-                  Core Four
-                </Link>
-                <Link to="/check-case-steps" className="home-pill-link">
-                  Steps Design
-                </Link>
-                <Link to="/check-case-data" className="home-pill-link">
-                  Decoupled Data
-                </Link>
-                <Link to="/check-case-visual-evidence" className="home-pill-link">
-                  Visual Evidence
-                </Link>
-              </div>
-            </article>
-
-            {/* Track 4: Testing 360° Forensics */}
-            <article className="home-pillar-card">
-              <Link to="/testing-zombie-pass" className="home-pillar-title-link">
-                <h3>Testing 360°</h3>
-              </Link>
-              <p className="home-pillar-desc">
-                Expose the illusion of green checks. Investigate network payload seams,
-                database mutations, and unhandled state transitions.
-              </p>
-              <ul className="card-points">
-                <li>The "Blind Pass" (Green UI, Dropped DB Writes)</li>
-                <li>Network Seams & Masked Payloads</li>
-                <li>Validating Relational Database Reality</li>
-              </ul>
-              <div className="home-pillar-links">
-                <Link to="/testing-zombie-pass" className="home-pill-link">
-                  Blind Pass
-                </Link>
-                <Link to="/testing-network-seam" className="home-pill-link">
-                  Network Seam
-                </Link>
-                <Link to="/testing-database-reality" className="home-pill-link">
-                  Database Reality
-                </Link>
-                <Link to="/testing-identity-session" className="home-pill-link">
-                  Identity & Session
-                </Link>
-              </div>
-            </article>
-
-            {/* Track 5: Standardized Technical Reporting */}
-            <article className="home-pillar-card">
-              <Link to="/kb-technical-issue-required" className="home-pillar-title-link">
-                <h3>Technical Issue Reporting</h3>
-              </Link>
-              <p className="home-pillar-desc">
-                Eliminate vague bug tickets. Produce reproducible, forensic
-                issue reports backed by DevTools logs, cURL traces, and state queries.
-              </p>
-              <ul className="card-points">
-                <li>Issues as Structural Opportunities</li>
-                <li>Network Logs & Console Diagnostics</li>
-                <li>Objective Triage & Prioritization</li>
-              </ul>
-              <div className="home-pillar-links">
-                <Link to="/issue-test-search" className="home-pill-link">
-                  Search Backlog
-                </Link>
-                <Link to="/issue-elements-name" className="home-pill-link">
-                  Issue Elements
-                </Link>
-                <Link to="/issue-files-data" className="home-pill-link">
-                  Files & Data
-                </Link>
-                <Link to="/issue-data-prereq" className="home-pill-link">
-                  Data Prereqs
-                </Link>
-                <Link to="/issue-prioritization-guide" className="home-pill-link">
-                  Triage Matrix
-                </Link>
-              </div>
-            </article>
-
-            {/* Track 6: Practitioner Helpers & Toolkits */}
-            <article className="home-pillar-card">
-              <Link to="/kb-helpers" className="home-pillar-title-link">
-                <h3>Practitioner Toolkits</h3>
-              </Link>
-              <p className="home-pillar-desc">
-                Ready-to-use scripts, SQL inspection recipes, and browser console commands
-                to interrogate running software independently.
-              </p>
-              <ul className="card-points">
-                <li>Reusable SQL Exploration Queries</li>
-                <li>Browser JS Console Diagnostic Snippets</li>
-                <li>cURL Terminal Command Templates</li>
-              </ul>
-              <div className="home-pillar-links">
-                <Link to="/helper-sql-queries" className="home-pill-link">
-                  SQL Queries
-                </Link>
-                <Link to="/helper-browser-console" className="home-pill-link">
-                  Browser JS
-                </Link>
-                <Link to="/helper-api-curl" className="home-pill-link">
-                  API cURL
-                </Link>
-              </div>
-            </article>
-
+            </div>
           </div>
         </section>
 

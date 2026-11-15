@@ -52,8 +52,6 @@ import FilesData from "@courses/IssueAttachements/FilesData/01_FilesData.jsx";
 import FileDesign from "@/pages/Courses/IssueAttachements/FileDesign/01_FileDesign";
 import DataPreReq from "@courses/IssueAttachements/DataPreReq/01_DataPreReq.jsx";
 
-
-
 // =========================================================================
 // 🏫 4. KNOWLEDGE BLOCKS: PRODUCT BASED CHECK CASES
 // =========================================================================
@@ -100,6 +98,8 @@ import IdentitySession from "@pages/Testing/IdentitySession/01_IdentitySession.j
 // 💼 8. CONSULTING & ADVISORY
 // =========================================================================
 import Consulting from "@pages/Consulting/Consulting.jsx";
+import Anveshana from "@pages/Consulting/Anveshana.jsx";
+import Anupalana from "@pages/Consulting/Anupalana.jsx";
 import ProjectAssessment from "@pages/Consulting/ProjectAssessment/01_ProjectAssessment.jsx";
 
 
@@ -131,6 +131,8 @@ const routes = [
 
    // 💼  Consulting Pages
   { path: "/consulting/overview", element: <Consulting /> },
+  { path: "/consulting/anveshana", element: <Anveshana /> },
+  { path: "/consulting/anupalana", element: <Anupalana /> },
   { path: "/consulting/project-assessment", element: <ProjectAssessment /> },
   
   // 🛠️ Helpers / Reference

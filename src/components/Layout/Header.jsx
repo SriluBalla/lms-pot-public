@@ -170,6 +170,20 @@ const Header = () => {
               >
                 👩🏻‍💻 Consulting
               </NavLink>
+               <NavLink
+                to="/consulting/anveshana"
+                className="dropdown-link"
+                onClick={closeAllMenus}
+              >
+                🔦 Anveshana
+              </NavLink>
+              <NavLink
+                to="/consulting/anupalana"
+                className="dropdown-link"
+                onClick={closeAllMenus}
+              >
+                🔂 Anupalana
+              </NavLink>
               <NavLink
                 to="/consulting/project-assessment"
                 className="dropdown-link"
