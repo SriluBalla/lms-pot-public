@@ -54,7 +54,7 @@ const Header = () => {
             <img src={logoImg} alt="Logo" />
           </Link>
           <Link to="/" className="logo-text" id="logoText" onClick={closeAllMenus}>
-            Product Owner in Test™ Academy
+            Product Owner in Test Academy
           </Link>
         </div>
 

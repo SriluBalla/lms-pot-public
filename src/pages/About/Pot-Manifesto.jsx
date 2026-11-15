@@ -194,7 +194,7 @@ export default function PotManifesto() {
 
   return (
     <Layout
-      title="The Product Owner in Test™ Manifesto"
+      title="The Product Owner in Test Manifesto"
       description="The foundational principles, values, and mindset of the Product Owner in Test (POT) framework."
       keywords={["manifesto", "pot", "check cases", "testing 360", "software integrity", "exploratory testing"]}
     >
@@ -202,7 +202,7 @@ export default function PotManifesto() {
         {/* Top Summary & Bookmark Grid */}
         <section className="hero-container manifesto-header">
           <Heading
-            heading="📜 Manifesto: The Product Owner in Test™"
+            heading="📜 Manifesto: The Product Owner in Test"
             id="heading-pot-manifesto"
             dataTestId="heading-pot-manifesto"
           />

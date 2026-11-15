@@ -3,6 +3,7 @@ import { useNavigate } from "react-router-dom";
 import Layout from "@components/Layout/Layout";
 import Heading from "@/components/Course/Heading";
 import HeroSimple from "@/components/Course/HeroSimple";
+import Callout from "@/components/Course/Callout";
 
 const KBStories = () => {
   const navigate = useNavigate();
@@ -18,7 +19,12 @@ const KBStories = () => {
       title="POT Stories & Case Studies | Knowledge Block"
       heading="Real-World Software Stories"
       description="Real-world case studies exploring where checkbox QA passed and how POT 360° Testing catches it ahead of time."
-      keywords={["case studies", "software disasters", "POT stories", "testing vs checking"]}
+      keywords={[
+        "case studies",
+        "software disasters",
+        "POT stories",
+        "testing vs checking",
+      ]}
       image={`${import.meta.env.BASE_URL}images/auth/register-banner.png`}
     >
       <div
@@ -38,6 +44,11 @@ const KBStories = () => {
             dataTestId="heading-stories-catalog"
           />
 
+          <Callout type="danger" id="why-pot-stories-callout">
+            <strong>Why These Failures Require a Product Owner in Test:</strong>{" "}
+            Every breakdown documented here passed isolated ticket checks—the Acceptance Criteria were met and the UI appeared functional, yet the live system failed at the seams. Traditional QA is structurally confined to verifying surface-level sprint cards and lacks the autonomy, architectural visibility, and lower-environment access required for <strong>Testing 360°</strong>. Operating independently across the UI, network payloads, database persistence, and physical runtime boundaries allows a POT to expose hidden contradictions before they reach production.
+          </Callout>
+
           {/* BUCKET 1 */}
           <HeroSimple
             heading="Devices, Hardware & Runtimes"
@@ -49,7 +60,7 @@ const KBStories = () => {
           >
             <p>
               From the 1947 Harvard moth to the Dhahran Patriot missile and mobile soft keyboards.
-              What happens when perfect code collides with real physics, internal timers, and human muscle memory.
+              While emulator-bound QA signs off on isolated tickets, a <strong>Product Owner in Test</strong> executes <strong>Testing 360°</strong> across real physical devices, internal timers, and runtime hardware boundaries.
             </p>
           </HeroSimple>
 
@@ -63,8 +74,8 @@ const KBStories = () => {
             dataTestId="bucket-identity-state"
           >
             <p>
-              Two-tab loan overwrites, zombie account logins, autofill field wipes, and browser back-button leaks.
-              Why single-ticket checks miss the messy reality of user sessions.
+              Two-tab loan overwrites, stale session logins, autofill field wipes, and browser back-button leaks.
+              Single-ticket checks ignore state drift; a <strong>Product Owner in Test</strong> applies <strong>Testing 360°</strong> to trace authentication tokens, browser storage, and cross-session integrity.
             </p>
           </HeroSimple>
 
@@ -79,7 +90,7 @@ const KBStories = () => {
           >
             <p>
               CrowdStrike's kernel crash, Mars Climate Orbiter, Ariane 5, and Knight Capital.
-              Both sides satisfied their paper requirements, but the seam between them took down the system.
+              Both sides satisfied paper requirements, yet the seam between them collapsed—demonstrating why an independent <strong>Product Owner in Test</strong> uses <strong>Testing 360°</strong> to inspect cross-service payloads and deployment configs end-to-end.
             </p>
           </HeroSimple>
 
@@ -93,12 +104,12 @@ const KBStories = () => {
             dataTestId="bucket-data-backend"
           >
             <p>
-              Unstable SQL pagination, 0-cent payment processor lockups, floating-point currency drift,
-              and out-of-memory CSV exports. How green UI forms hide backend data corruption.
+              Unstable SQL pagination, 0-cent payment processor lockups, floating-point currency drift, and out-of-memory CSV exports.
+              Green UI forms frequently mask backend corruption, requiring a <strong>Product Owner in Test</strong> practicing <strong>Testing 360°</strong> to query database persistence and API contracts directly.
             </p>
           </HeroSimple>
         </div>
-        </div>
+      </div>
     </Layout>
   );
 };

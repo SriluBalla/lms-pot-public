@@ -1,6 +1,6 @@
-# Product Owner in Test™ (POT) Academy & Advisory Platform
+# Product Owner in Test (POT) Academy & Advisory Platform
 
-An open-access curriculum hub, systems integrity knowledge base, and advisory diagnostic intake engine for the **Product Owner in Test™ (POT)** engineering framework.
+An open-access curriculum hub, systems integrity knowledge base, and advisory diagnostic intake engine for the **Product Owner in Test (POT)** engineering framework.
 
 Built with **React 18**, **Vite**, and **Supabase**, this repository powers the public educational platform and client assessment workflows for [productownerintest.com](https://productownerintest.com).
 
@@ -8,7 +8,7 @@ Built with **React 18**, **Vite**, and **Supabase**, this repository powers the 
 
 ## 🎯 Architecture & Strategic Role
 
-Traditional Quality Assurance is an outdated manufacturing "hand-me-down" based on inspecting finished widgets at the end of an assembly line. The **Product Owner in Test™** paradigm shifts testing from a reactive cost center ("bug hunters") to an autonomous product asset ("Guardians of Software Integrity").
+Traditional Quality Assurance is an outdated manufacturing "hand-me-down" based on inspecting finished widgets at the end of an assembly line. The **Product Owner in Test** paradigm shifts testing from a reactive cost center ("bug hunters") to an autonomous product asset ("Guardians of Software Integrity").
 
 ### The Two-Tier Domain Topology
 

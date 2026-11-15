@@ -46,7 +46,7 @@ const POT1KB = () => {
           />
 
           <Callout type="tip">
-            <strong>The Core Premise:</strong> You cannot fix software quality by repeating the same sixty-year-old assembly-line mistakes. Before exploring the operational blueprint of a Product Owner in Test, we must dismantle the industry dogma that turned testing into a reactive bottleneck.
+            <strong>The Core Premise:</strong> Software quality cannot be fixed by repeating the same sixty-year-old assembly-line mistakes. Before exploring the operational blueprint of a Product Owner in Test, this curriculum dismantles the industry dogma that turned testing into a reactive bottleneck.
           </Callout>
 
           {/* Module 1: The Manufacturing History */}
@@ -75,7 +75,7 @@ const POT1KB = () => {
             onClick={() => handleNavigate("/pot-software-unique")}
           >
             <p>
-              Software is never mass-produced; every build, configuration, and runtime environment represents continuous design and invention. We break down the economic divide between physical reproduction and software creation, expose the fallacy of interchangeable components, and establish why verification begins only after software settles.
+              Software is never mass-produced; every build, configuration, and runtime environment represents continuous design and invention. This chapter breaks down the economic divide between physical reproduction and software creation, exposes the fallacy of interchangeable components, and establishes why verification begins only after software settles.
             </p>
           </HeroSimple>
 
@@ -105,7 +105,7 @@ const POT1KB = () => {
             onClick={() => handleNavigate("/pot-qa-sdet")}
           >
             <p>
-              Examine why traditional QA and SDET staffing models struggle to protect modern software. We dismantle the arithmetic illusions of squad staffing ratios (the 1:8 lone failsafe and the 1:2 waiting room), the ticket conveyor trap that creates learned helplessness, and the misuse of SDET engineers as automated garbage collectors scripting fragile UI clickers.
+              Examine why traditional QA and SDET staffing models struggle to protect modern software. This chapter dismantles the arithmetic illusions of squad staffing ratios (the 1:8 lone failsafe and the 1:2 waiting room), the ticket conveyor trap that creates learned helplessness, and the misuse of SDET engineers as automated garbage collectors scripting fragile UI clickers.
             </p>
           </HeroSimple>
 
@@ -120,7 +120,7 @@ const POT1KB = () => {
             onClick={() => handleNavigate("/pot-testing-frameworks")}
           >
             <p>
-              Tools only check binary rules; only humans can test software. This module cuts through the industry hype around Shift-Left and TDD to expose the real maintenance bill behind automated suites. Learn why banking on rigid, early specifications punishes code refactoring, and how to build pragmatic Playwright and Vitest component harnesses that assert system truth without becoming technical overhead.
+              Tools only check binary rules; only humans can test software. This module cuts through the industry hype around Shift-Left and TDD to expose the real maintenance bill behind automated suites, demonstrating why banking on rigid, early specifications punishes code refactoring and how pragmatic Playwright and Vitest component harnesses assert system truth without becoming technical overhead.
             </p>
           </HeroSimple>
         </div>

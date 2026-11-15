@@ -11,7 +11,7 @@ const OurStory = () => {
         <Layout
             title="Our Story"
             heading="Our Story"
-            description="The genesis, philosophy, and mission of the Product Owner in Test™ framework—founded by Srilu Balla to elevate software testing from passive checking to whole-product custodianship."
+            description="The genesis, philosophy, and mission of the Product Owner in Test framework—founded by Srilu Balla to elevate software testing from passive checking to whole-product custodianship."
             keywords={[
                 "About POT",
                 "Srilu Balla",
@@ -34,7 +34,7 @@ const OurStory = () => {
                     aria-labelledby="about-pot-heading"
                 >
                     <Heading
-                        heading="🌱 Our Story: Product Owner in Test™"
+                        heading="🌱 Our Story: Product Owner in Test"
                         id="about-pot-heading"
                         dataTestId="heading-about-pot"
                     />
@@ -54,17 +54,17 @@ const OurStory = () => {
                             headingLevel="h3"
                         />
                         <p>
-                            Founded by <strong>Srilu Balla (Sridevi Balla)</strong>, the <strong>Product Owner in Test™</strong> framework and academy emerged from decades of hands-on technical architecture, systems coaching, and verification across mission-critical enterprise platforms.
+                            Founded by <strong>Srilu Balla (Sridevi Balla)</strong>, the <strong>Product Owner in Test</strong> framework and academy emerged from decades of hands-on technical architecture, systems coaching, and verification across mission-critical enterprise platforms.
                         </p>
                         <p>
                             Real testing is never about binary <b>PASS</b> or <b>FAIL</b> checkmarks. Testing is answering the foundational question: <i>&quot;How does the system actually work?&quot;</i>
                         </p>
                         <p>
-                            When that empirical operational truth is uncovered, software built by fragmented teams across isolated projects can finally be refactored, simplified, and elevated. Having repeatedly demonstrated that direct software manipulation, state crafting, and architectural understanding uncover systemic truth far faster than brittle automation scripts, Srilu established the Product Owner in Test™ to share this disciplined methodology with the broader engineering community.
+                            When that empirical operational truth is uncovered, software built by fragmented teams across isolated projects can finally be refactored, simplified, and elevated. Having repeatedly demonstrated that direct software manipulation, state crafting, and architectural understanding uncover systemic truth far faster than brittle automation scripts, Srilu established the Product Owner in Test to share this disciplined methodology with the broader engineering community.
                         </p>
                         {/* <Callout type="note">
                             <p>
-                                Product Owner in Test™ and POT are registered trademarks of Sridevi Balla.
+                                Product Owner in Test and POT are registered trademarks of Sridevi Balla.
                             </p>
                         </Callout> */}
                         <Callout type="tip">
@@ -72,13 +72,13 @@ const OurStory = () => {
                                 I love testing software because it is the only discipline that allows me to directly manipulate and explore the product itself. I can see how the system behaves, how it is built, and how it can be improved. Testing is not about finding bugs; it is about understanding the product and ensuring its integrity.
                                 <br />
                                 <br />
-                                — Srilu Balla, Founder of Product Owner in Test™
+                                — Srilu Balla, Founder of Product Owner in Test
                             </p>
                         </Callout>
                     </HeroSimple>
 
                     {/* SECTION 2: THE SHIFT FROM TICKET BLINDNESS TO CUSTODIANSHIP */}
-                    {/* SECTION: WHY PRODUCT OWNER IN TEST™? */}
+                    {/* SECTION: WHY Product Owner in Test? */}
                     <CourseContent
                         id="living-product-custodianship"
                         dataTestId="living-product-custodianship"
@@ -86,14 +86,14 @@ const OurStory = () => {
                         imagePosition="left"
                         colorClass="blue"
                         imageAlt="Whole-product custodianship versus ticket-bound isolation"
-                        heading="Why Product Owner in Test™?"
+                        heading="Why Product Owner in Test?"
                     >
                         <div>
                             <p>
                                 Conventional testing practices confine quality engineers to isolated sprint tickets. Verifying acceptance criteria through the narrow keyhole of a two-week sprint produces acute tunnel vision: buttons may render as requested while dropped database records, corrupted payloads, and broken upstream dependencies go unnoticed.
                             </p>
                             <p>
-                                The <b>Product Owner in Test™ (POT)</b> framework was built to dismantle this legacy constraint. Rather than acting as downstream bug hunters or release scapegoats, the POT operates with the sovereign product ownership of a business Product Owner—holding custody over runtime software integrity.
+                                The <b>Product Owner in Test (POT)</b> framework was built to dismantle this legacy constraint. Rather than acting as downstream bug hunters or release scapegoats, the POT operates with the sovereign product ownership of a business Product Owner—holding custody over runtime software integrity.
                             </p>
                             <p>
                                 Instead of producing disposable bug tallies that rot post-release, the POT delivers durable <Link to="/kb-check-case">Check Cases</Link>—living blueprints that serve as the definitive source of product truth for developers, architects, and organizational leaders alike.

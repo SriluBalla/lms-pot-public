@@ -69,7 +69,7 @@ function PrintProject() {
       >
         <div>
           <p style={{ margin: 0, fontSize: "1.5rem", color: "#0f172a", fontWeight: 700 }}>
-            Product Owner in Test™
+            Product Owner in Test
           </p>
           <p style={{ margin: "0.25rem 0 0 0", color: "#64748b", fontSize: "0.9rem" }}>
             Systems Integrity & Architectural Intake Assessment
@@ -130,7 +130,7 @@ function PrintProject() {
               <strong>Context: Statutory Compliance Sign-Offs, Black-Box Testing, or Mid-Sprint Code Churn</strong>
             </p>
             <p>
-              The Product Owner in Test™ framework operates on autonomous system exploration, continuous whole-product
+              The Product Owner in Test framework operates on autonomous system exploration, continuous whole-product
               custody, and direct access across UI, API, and database layers. Environments requiring formal compliance
               sign-off liability or UI-only testing create friction with an autonomous advisory model.
             </p>
