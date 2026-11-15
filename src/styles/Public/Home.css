@@ -691,6 +691,177 @@
 }
 
 /* =========================================================
+   9. PUBLIC LEGAL, INQUIRY & FORM PRIMITIVES
+   ========================================================= */
+.home-compare-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.75rem;
+}
+
+.home-compare-card--avoid {
+  background-color: #fffafa;
+  border-left: 4px solid #df7c64;
+}
+
+.home-compare-card--standard {
+  border-left: 4px solid #0a8bb7;
+}
+
+.home-compare-card h3 {
+  color: #0f172a;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0 0 1rem 0;
+}
+
+.home-compare-list {
+  color: #334155;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  line-height: 1.55;
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.home-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-bottom: 1.25rem;
+}
+
+.home-form-hint {
+  color: #64748b;
+  font-size: 0.825rem;
+}
+
+.home-form-label {
+  color: #0f172a;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.home-form-notice {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 3px solid #0a8bb7;
+  border-radius: 6px;
+  color: #475569;
+  font-size: 0.825rem;
+  line-height: 1.5;
+  margin: 1.25rem 0;
+  padding: 0.85rem 1rem;
+}
+
+.home-grid-2 {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.home-honeypot {
+  display: none;
+}
+
+.home-info-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.home-input,
+.home-select,
+.home-textarea {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: #0f172a;
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 0.75rem 0.9rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+}
+
+.home-input:focus,
+.home-select:focus,
+.home-textarea:focus {
+  border-color: #0a8bb7;
+  box-shadow: 0 0 0 3px rgba(10, 139, 183, 0.14);
+  outline: none;
+}
+
+.home-matrix-table {
+  border-collapse: collapse;
+  font-size: 0.925rem;
+  width: 100%;
+}
+
+.home-matrix-table td,
+.home-matrix-table th {
+  border-bottom: 1px solid #e2e8f0;
+  color: #1e293b;
+  padding: 1rem 1.25rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.home-matrix-table th {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-size: 0.825rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.home-matrix-table tr:last-child td {
+  border-bottom: none;
+}
+
+.home-submit-btn {
+  background-color: #0a8bb7;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.975rem;
+  font-weight: 700;
+  padding: 0.85rem 1.5rem;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+  width: 100%;
+}
+
+.home-submit-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.home-submit-btn:hover:not(:disabled) {
+  background-color: #075b77;
+  transform: translateY(-1px);
+}
+
+.home-textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+@media (max-width: 900px) {
+  .home-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================================
    8. RESPONSIVE & ACCESSIBILITY MEDIA QUERIES
    ========================================================= */
 @media (max-width: 960px) {

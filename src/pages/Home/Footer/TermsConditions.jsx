@@ -1,78 +1,34 @@
 import React, { memo } from "react";
 import Layout from "@components/Layout/Layout";
-import Heading from "@components/Course/Heading";
-import CourseContent from "@components/Course/CourseContent";
-import Callout from "@components/Course/Callout";
-import Columns from "@components/Course/Columns";
-import Table from "@components/Course/Table";
 import PrsnUttar from "@components/Course/PrsnUttar";
 import "@styles/main.css";
+import "@styles/Public/Home.css";
 
 function TermsConditions() {
-  const boundaryColumns = [
-    {
-      title: "Advisory & Empirical Review",
-      colorClass: "teal-c",
-      content: (
-        <ul>
-          <li><strong>Empirical Interpreters:</strong> The Product Owner in Test (POT) functions as an objective explorer and documenter of working software reality across UI, API, and database tiers.</li>
-          <li><strong>Dual-Track Demonstrations:</strong> Findings are presented live across technical data flows and commercial user journeys to ensure total visibility.</li>
-          <li><strong>Deterministic Evidence:</strong> Discrepancies and defect clusters are verified with full-stack telemetry (network cURL, SQL state, and exact reproduction steps).</li>
-        </ul>
-      ),
-    },
-    {
-      title: "Commercial Operational Boundaries",
-      colorClass: "rose-c",
-      content: (
-        <ul>
-          <li><strong>No Release Gatekeeping:</strong> A POT is not an administrative tollbooth, gatekeeper, or release blocker. Final deployment authority rests exclusively with the client.</li>
-          <li><strong>Zero Zero-Defect Guarantees:</strong> Guaranteeing zero post-release defects in distributed systems is mathematically impossible; our scope guarantees rigorous empirical visibility.</li>
-          <li><strong>The Settled Threshold:</strong> Work begins strictly when working, integrated code is deployed to lower environments. Mid-sprint code churn is excluded.</li>
-        </ul>
-      ),
-    },
-  ];
-
-  const ipTableHeaders = ["Asset Category", "Ownership Entity", "License & Transfer Terms"];
-  const ipTableAccessors = ["asset", "owner", "terms"];
-  const ipTableRows = [
-    {
-      asset: "Client Deliverables (Custom Check Cases, Data Wikis, System Maps)",
-      owner: "The Client",
-      terms: "Full proprietary ownership transfers completely to the client upon receipt of full payment under the relevant SOW.",
-    },
-    {
-      asset: "Methodology & Frameworks (Type-First Syntax, Core Four, POT Curriculum)",
-      owner: "Product Owner in Test Society, LLC",
-      terms: "Remains the exclusive property of Product Owner in Test Society, LLC. Client receives a perpetual, non-exclusive internal operating license.",
-    },
-    {
-      asset: "Pre-existing Tooling, Reusable SQL Recipes & Inspection Scripts",
-      owner: "Product Owner in Test Society, LLC",
-      terms: "Licensed perpetually to the client for internal maintenance and system interrogation.",
-    },
-  ];
-
   const commercialInquiries = [
     {
-      question: "Why is release veto power or gatekeeping explicitly excluded from the terms of service?",
-      answer: "Gatekeeping establishes an adversarial relationship and converts the testing desk into a scapegoat for business release pressures. The POT provides clear, unvarnished empirical visibility via live demos and Check Cases; go/no-go deployment decisions remain the sole operational prerogative of client leadership.",
+      question:
+        "Why is release veto power or gatekeeping explicitly excluded from the terms of service?",
+      answer:
+        "Gatekeeping establishes an adversarial relationship and converts the testing desk into a scapegoat for business release pressures. The POT provides clear, unvarnished empirical visibility via live demos and Check Cases; go/no-go deployment decisions remain the sole operational prerogative of client leadership.",
     },
     {
-      question: "Who retains ownership of the custom Check Cases and test data wikis authored during an engagement?",
-      answer: "Under our Dual-IP framework, zero knowledge hoarding is permitted. All bespoke Check Cases, test seed queries, system maps, and video walkthroughs authored for the client codebase transfer completely to client ownership upon payment completion.",
+      question:
+        "Who retains ownership of the custom Check Cases and test data wikis authored during an engagement?",
+      answer:
+        "Under our Dual-IP framework, zero knowledge hoarding is permitted. All bespoke Check Cases, test seed queries, system maps, and video walkthroughs authored for the client codebase transfer completely to client ownership upon payment completion.",
     },
     {
-      question: "How are project timeline pauses handled if staging environment access is disrupted?",
-      answer: "Autonomous exploration requires accessible lower environments. If access tokens expire, sandbox environments fail, or infrastructure lockouts persist beyond five consecutive business days, delivery milestones pause automatically without contractual penalty to the advisory desk.",
+      question:
+        "How are project timeline pauses handled if staging environment access is disrupted?",
+      answer:
+        "Autonomous exploration requires accessible lower environments. If access tokens expire, sandbox environments fail, or infrastructure lockouts persist beyond five consecutive business days, delivery milestones pause automatically without contractual penalty to the advisory desk.",
     },
   ];
 
   return (
     <Layout
       title="Terms of Service"
-      heading="Terms of Service"
       description="Operating conditions, Master Services Agreement standards, and intellectual property boundaries governing Product Owner in Test Society, LLC."
       keywords={[
         "Terms and Conditions",
@@ -82,120 +38,228 @@ function TermsConditions() {
         "Product Owner in Test",
       ]}
     >
-      <div className="body__outline" id="terms-conditions-page">
-        <main className="main-body" role="main" aria-labelledby="terms-headline">
-          
-          <Heading
-            id="terms-headline"
-            heading="Terms of Service"
-            headingLevel="h1"
-          />
-
-          {/* SECTION 1: NATURE OF ADVISORY */}
-          <CourseContent
-            id="nature-of-service"
-            heading="Nature of Advisory: The Non-Gatekeeper Rule"
-            headingLevel="h2"
-            colorClass="lite-blue-r"
-          >
-            <p>
-              Engagements conducted by Product Owner in Test Society, LLC operate in an independent advisory and diagnostic capacity. The Product Owner in Test acts as an objective interpreter of working software reality rather than a release bottleneck.
+      <div className="homepage-container" id="terms-conditions-page">
+        <main role="main" aria-labelledby="terms-headline">
+          {/* HERO SECTION */}
+          <header className="home-hero-section">
+            <span className="home-hero-tag">Commercial &amp; Legal Framework</span>
+            <h1 className="home-hero-title" id="terms-headline">
+              Terms of Service &amp; Advisory Boundaries
+            </h1>
+            <p className="home-hero-subtitle">
+              Engagements conducted by Product Owner in Test Society, LLC operate in an independent
+              advisory and diagnostic capacity. The Product Owner in Test acts as an objective
+              interpreter of working software reality rather than a release bottleneck.
             </p>
-            <p>
-              Software systems evolve continuously across distributed network seams and database schemas. While the advisory desk delivers comprehensive functional truth, deployment authorization and product risk acceptance remain the sole responsibility of the client's internal leadership.
-            </p>
-          </CourseContent>
+          </header>
 
-          <Columns
-            id="advisory-boundaries-columns"
-            heading="Operational Demarcation: Advisory Authority"
-            headingLevel="h3"
-            colorClass="lite-blue"
-            columns={boundaryColumns}
-          />
+          {/* OPERATIONAL DEMARCATION BAND */}
+          <section className="home-contrast-band">
+            <div className="home-band-inner">
+              <div className="home-section-header">
+                <h2>Nature of Advisory: The Non-Gatekeeper Rule</h2>
+                <p>
+                  While the advisory desk delivers comprehensive functional truth, deployment
+                  authorization and product risk acceptance remain the sole responsibility of client
+                  leadership.
+                </p>
+              </div>
 
-          <Callout type="tip">
-            <strong>The Settled Threshold Standard:</strong> Advisory evaluation begins strictly after working, integrated software is deployed to accessible lower environments. Mid-sprint code churn and speculative ticket drafting prior to deployment are excluded from scope.
-          </Callout>
+              <div className="home-grid-2">
+                <article className="home-compare-card home-compare-card--standard">
+                  <span className="home-meta-badge home-meta-badge--teal">
+                    Advisory &amp; Empirical Review
+                  </span>
+                  <h3>Included in Engagement Scope</h3>
+                  <ul className="home-compare-list">
+                    <li>
+                      <strong>Empirical Interpreters:</strong> Objective exploration and
+                      documentation of working software across UI, API, and database tiers.
+                    </li>
+                    <li>
+                      <strong>Dual-Track Demonstrations:</strong> Findings presented live across
+                      technical data flows and commercial user journeys.
+                    </li>
+                    <li>
+                      <strong>Deterministic Evidence:</strong> Discrepancies verified with
+                      full-stack telemetry (network cURL, SQL state, and exact reproduction steps).
+                    </li>
+                  </ul>
+                </article>
 
-          {/* SECTION 2: INTELLECTUAL PROPERTY */}
-          <CourseContent
-            id="ip-boundaries"
-            heading="Intellectual Property Demarcation (Dual-IP Framework)"
-            headingLevel="h2"
-            colorClass="blue"
-          >
-            <p>
-              All Master Services Agreements (MSAs) and Statements of Work (SOWs) enforce clear intellectual property boundaries separating bespoke client deliverables from proprietary methodology assets.
-            </p>
-          </CourseContent>
+                <article className="home-compare-card home-compare-card--avoid">
+                  <span className="home-meta-badge home-meta-badge--coral">
+                    Commercial Boundaries
+                  </span>
+                  <h3>Explicitly Excluded from Scope</h3>
+                  <ul className="home-compare-list">
+                    <li>
+                      <strong>No Release Gatekeeping:</strong> Never acts as an administrative
+                      tollbooth or release blocker. Final deployment authority rests with the
+                      client.
+                    </li>
+                    <li>
+                      <strong>No Zero-Defect Guarantees:</strong> Scope guarantees rigorous
+                      empirical visibility, not mathematically impossible zero-defect promises.
+                    </li>
+                    <li>
+                      <strong>The Settled Threshold:</strong> Evaluation begins strictly after
+                      working, integrated code lands in lower environments. Mid-sprint churn is
+                      excluded.
+                    </li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+          </section>
 
-          <Table
-            id="ip-matrix-table"
-            heading="Dual-IP Demarcation Matrix"
-            headingLevel="h3"
-            colorClass="lite-blue-r"
-            headers={ipTableHeaders}
-            accessors={ipTableAccessors}
-            rows={ipTableRows}
-          />
+          {/* DUAL-IP MATRIX */}
+          <section className="home-curriculum-section">
+            <div className="home-section-header">
+              <h2>Intellectual Property Demarcation (Dual-IP Framework)</h2>
+              <p>
+                All Master Services Agreements and Statements of Work separate bespoke client
+                deliverables from proprietary methodology assets.
+              </p>
+            </div>
 
-          {/* SECTION 3: COMMERCIAL TERMS */}
-          <CourseContent
-            id="commercial-terms"
-            heading="Commercial Invoicing & Payment Terms"
-            headingLevel="h2"
-            colorClass="lite-blue-r"
-          >
-            <p>
-              Client engagements execute through formal Statements of Work under corporate B2B terms:
-            </p>
-            <ul>
-              <li><strong>Fixed-Scope Audits (Tier 1 Anveṣaṇa):</strong> Diagnostic sprints require a 50% mobilization deposit upon execution prior to scheduling environment ingestion. The remaining 50% is due upon presentation of the Day-28 live executive walkthrough.</li>
-              <li><strong>Ongoing Retainers (Tier 2 Anupālana):</strong> Systems stewardship retainers operate on monthly billing cycles payable in advance, structured under Net-15 or Net-30 payment terms depending on credit clearance.</li>
-              <li><strong>Environment Disruption &amp; Pauses:</strong> Product exploration requires unobstructed staging access. Unresolved infrastructure lockouts lasting greater than 5 business days pause delivery timelines without penalty to the advisory desk.</li>
-            </ul>
-          </CourseContent>
+            <div className="home-switcher-card">
+              <div className="home-switcher-bar">
+                <span className="home-meta-badge home-meta-badge--navy">
+                  Dual-IP Demarcation Matrix
+                </span>
+              </div>
+              <table className="home-matrix-table">
+                <thead>
+                  <tr>
+                    <th>Asset Category</th>
+                    <th>Ownership Entity</th>
+                    <th>License &amp; Transfer Terms</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <strong>
+                        Client Deliverables (Custom Check Cases, Data Wikis, System Maps)
+                      </strong>
+                    </td>
+                    <td>
+                      <span className="home-meta-badge home-meta-badge--teal">The Client</span>
+                    </td>
+                    <td>
+                      Full proprietary ownership transfers completely to the client upon receipt of
+                      full payment under the relevant SOW.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>
+                        Methodology &amp; Frameworks (Type-First Syntax, Core Four, POT Curriculum)
+                      </strong>
+                    </td>
+                    <td>
+                      <span className="home-meta-badge home-meta-badge--slate">
+                        POT Society, LLC
+                      </span>
+                    </td>
+                    <td>
+                      Remains the exclusive property of Product Owner in Test Society, LLC. Client
+                      receives a perpetual, non-exclusive internal operating license.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>
+                        Pre-existing Tooling, Reusable SQL Recipes &amp; Inspection Scripts
+                      </strong>
+                    </td>
+                    <td>
+                      <span className="home-meta-badge home-meta-badge--slate">
+                        POT Society, LLC
+                      </span>
+                    </td>
+                    <td>
+                      Licensed perpetually to the client for internal maintenance and system
+                      interrogation.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
 
-          {/* SECTION 4: LIMITATION OF LIABILITY */}
-          <CourseContent
-            id="liability-limitation"
-            heading="Limitation of Liability & Professional Indemnity"
-            headingLevel="h2"
-            colorClass="blue"
-          >
-            <p>
-              To the maximum extent permitted by applicable law, the cumulative financial liability of Product Owner in Test Society, LLC for any claims arising out of an advisory engagement is limited exclusively to the total fees received under the applicable Statement of Work.
-            </p>
-            <p>
-              Product Owner in Test Society, LLC maintains comprehensive Professional Technology Errors &amp; Omissions (E&amp;O), Commercial General Liability, and Cyber Liability insurance coverage throughout all active client contracts.
-            </p>
-          </CourseContent>
+          {/* COMMERCIAL TERMS & LIABILITY CARDS */}
+          <section className="home-curriculum-section">
+            <div className="home-section-header">
+              <h2>Commercial Terms &amp; Professional Indemnity</h2>
+              <p>
+                Standard B2B billing milestones, environment continuity clauses, and liability
+                coverage.
+              </p>
+            </div>
 
-          {/* SECTION 5: INQUIRIES */}
-          <PrsnUttar
-            id="terms-inquiry"
-            heading="Commercial & Governance Inquiries"
-            qaPairs={commercialInquiries}
-          />
+            <div className="home-curriculum-grid">
+              <article className="home-pillar-card">
+                <div className="home-card-top-row">
+                  <span className="home-track-step">Tier 1 &amp; Tier 2</span>
+                </div>
+                <h3>Invoicing &amp; Payment Cycles</h3>
+                <p className="home-pillar-desc">
+                  Fixed-scope <strong>Anveṣaṇa</strong> audits require a 50% mobilization deposit
+                  upon execution and 50% upon the Day-28 walkthrough. Ongoing{" "}
+                  <strong>Anupālana</strong> retainers bill monthly in advance under Net-15 or
+                  Net-30 terms.
+                </p>
+              </article>
 
-          {/* SECTION 6: CORPORATE ENTITY COORDINATES */}
-          <CourseContent
-            id="terms-entity-content"
-            heading="Corporate Entity Coordinates"
-            headingLevel="h2"
-            colorClass="lite-blue-r"
-          >
-            <p>
-              Official notices, statements of work, and contract compliance documents are governed under the laws of the State of North Carolina:
-            </p>
-            <p>
-              <strong>Product Owner in Test Society, LLC</strong><br />
-              Attn: Legal &amp; Commercial Contracts Desk<br />
-              Charlotte, North Carolina, United States
-            </p>
-          </CourseContent>
+              <article className="home-pillar-card">
+                <div className="home-card-top-row">
+                  <span className="home-track-step">Continuity</span>
+                </div>
+                <h3>Environment Disruption Pauses</h3>
+                <p className="home-pillar-desc">
+                  Product exploration requires unobstructed staging access. Unresolved
+                  infrastructure lockouts or expired credentials lasting greater than 5 consecutive
+                  business days pause delivery milestones automatically without penalty.
+                </p>
+              </article>
 
+              <article className="home-pillar-card">
+                <div className="home-card-top-row">
+                  <span className="home-track-step">Indemnity</span>
+                </div>
+                <h3>Limitation of Liability &amp; Coverage</h3>
+                <p className="home-pillar-desc">
+                  Cumulative financial liability is limited to total fees received under the
+                  applicable SOW. Product Owner in Test Society, LLC maintains Technology E&amp;O,
+                  General Liability, and Cyber Liability coverage throughout active contracts.
+                </p>
+              </article>
+            </div>
+          </section>
+
+          {/* PRSN UTTAR */}
+          <section className="home-curriculum-section">
+            <PrsnUttar
+              id="terms-inquiry"
+              heading="Commercial & Governance Inquiries"
+              qaPairs={commercialInquiries}
+            />
+          </section>
+
+          {/* CORPORATE ENTITY COORDINATES */}
+          <section className="home-advisory-card">
+            <div className="home-advisory-copy">
+              <span className="home-advisory-eyebrow">Corporate Entity Coordinates</span>
+              <h2>Product Owner in Test Society, LLC</h2>
+              <p>
+                Official notices, statements of work, and contract compliance documents are governed
+                under the laws of the State of North Carolina and directed to the Legal &amp;
+                Commercial Contracts Desk in Charlotte, North Carolina, United States.
+              </p>
+            </div>
+          </section>
         </main>
       </div>
     </Layout>

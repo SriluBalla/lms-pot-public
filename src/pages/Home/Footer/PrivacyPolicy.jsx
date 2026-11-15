@@ -1,41 +1,10 @@
 import React, { memo } from "react";
 import Layout from "@components/Layout/Layout";
-import Heading from "@components/Course/Heading";
-import CourseContent from "@components/Course/CourseContent";
-import Callout from "@components/Course/Callout";
-import Columns from "@components/Course/Columns";
-import Table from "@components/Course/Table";
 import PrsnUttar from "@components/Course/PrsnUttar";
 import "@styles/main.css";
+import "@styles/Public/Home.css";
 
 function PrivacyPolicy() {
-  const contrastPanels = [
-    {
-      title: "Industry Vulnerability: Production Dumps",
-      colorClass: "rose",
-      content: (
-        <ul>
-          <li>Cloning raw production SQL databases into staging tiers for testing.</li>
-          <li>Exposing plain-text credentials, user emails, and financial tokens.</li>
-          <li>Treating internal employee databases as disposable company property.</li>
-          <li>Relying on informal promises to avoid triggering live customer webhooks.</li>
-        </ul>
-      ),
-    },
-    {
-      title: "POT Standard: Production Data Sanctity",
-      colorClass: "teal",
-      content: (
-        <ul>
-          <li>Customer production data is forbidden in lower environments without explicit client request.</li>
-          <li>Automated, irreversible data scrubbers execute before data crosses network boundaries.</li>
-          <li>Employee records receive identical legal privacy protection to external clients.</li>
-          <li>Repeatable states are constructed using synthetic seed fixtures and SQL factories.</li>
-        </ul>
-      ),
-    },
-  ];
-
   const privacyInquiries = [
     {
       question: "Why does the advisory desk refuse access to live production databases during audits?",
@@ -57,7 +26,6 @@ function PrivacyPolicy() {
   return (
     <Layout
       title="Privacy Policy"
-      heading="Privacy Policy"
       description="Operational privacy standards, zero-retention architecture, and sandbox data hygiene protocols governing Product Owner in Test Society, LLC advisory engagements."
       keywords={[
         "Privacy Policy",
@@ -67,127 +35,247 @@ function PrivacyPolicy() {
         "Product Owner in Test",
       ]}
     >
-      <div className="body__outline" id="privacy-policy-page">
-        <main className="main-body" role="main" aria-labelledby="privacy-headline">
-          
-          <Heading
-            id="privacy-headline"
-            heading="Privacy Policy"
-            headingLevel="h1"
-          />
-
-          {/* SECTION 1: CORE OPERATING PREMISE */}
-          <CourseContent
-            id="zero-retention-content"
-            heading="The Zero-Retention Architecture"
-            headingLevel="h2"
-            colorClass="lite-blue-r"
-          >
-            <p>
-              Product integrity exploration requires direct observation of runtime binaries, lower-environment staging databases, and API network payloads. Product Owner in Test Society, LLC enforces an uncompromising zero-retention posture across all diagnostic audits and advisory retainers:
+      <div className="homepage-container" id="privacy-policy-page">
+        <main role="main" aria-labelledby="privacy-headline">
+          {/* HERO SECTION */}
+          <header className="home-hero-section">
+            <span className="home-hero-tag">Data Sanctity &amp; Governance</span>
+            <h1 className="home-hero-title" id="privacy-headline">
+              Privacy Policy &amp; Zero-Retention Architecture
+            </h1>
+            <p className="home-hero-subtitle">
+              Product integrity exploration requires direct observation of runtime binaries,
+              lower-environment databases, and API payloads. Product Owner in Test Society, LLC
+              enforces an uncompromising zero-retention posture across every diagnostic audit and
+              advisory retainer.
             </p>
-            <ul>
-              <li><strong>Volatile In-Memory Auditing:</strong> System analysis, log examination, and state evaluation occur strictly inside volatile memory within client-authorized lower environments (staging, sandbox, or development).</li>
-              <li><strong>No External Data Export:</strong> Client records, database dumps, schemas, and payload bodies are never extracted, duplicated, or persisted onto physical external media or non-client cloud storage.</li>
-              <li><strong>Immediate Credential Revocation:</strong> Upon the conclusion of an audit sprint or advisory retainer, all access tokens, SSH credentials, and sandbox database logins are immediately destroyed.</li>
-            </ul>
-          </CourseContent>
+          </header>
 
-          <Callout type="tip">
-            <strong>Ephemeral State Exploration:</strong> All diagnostic exploration is designed to execute against synthetic fixtures and scrubbed environments. Raw production data is neither required nor accepted.
-          </Callout>
+          {/* 3-PILLAR OPERATING PREMISE */}
+          <section className="home-curriculum-section">
+            <div className="home-section-header">
+              <h2>Core Zero-Retention Safeguards</h2>
+              <p>
+                All diagnostic exploration executes against synthetic fixtures and scrubbed
+                environments. Raw production data is neither required nor accepted.
+              </p>
+            </div>
 
-          {/* SECTION 2: COMPARATIVE BREAKDOWN */}
-          <Columns
-            id="data-sanctity-comparison"
-            heading="Operational Boundaries: Production Data Sanctity"
-            headingLevel="h2"
-            colorClass="lite-blue"
-            columns={contrastPanels}
-          />
+            <div className="home-curriculum-grid">
+              <article className="home-pillar-card">
+                <div className="home-card-top-row">
+                  <span className="home-track-step">Safeguard 01</span>
+                </div>
+                <h3>Volatile In-Memory Auditing</h3>
+                <p className="home-pillar-desc">
+                  System analysis, log examination, and state evaluation occur strictly inside
+                  volatile memory within client-authorized lower environments (staging, sandbox, or
+                  development).
+                </p>
+              </article>
 
-          {/* SECTION 3: PII INGESTION BOUNDARIES */}
-          <CourseContent
-            id="pii-content"
-            heading="Production PII Ingestion Boundaries"
-            headingLevel="h2"
-            colorClass="blue"
-          >
-            <p>
-              Advisory engagements maintain strict adherence to enterprise security and regulatory statutes (including SOC 2, HIPAA, and GDPR). Under no circumstance does the advisory desk accept access to unmasked, plain-text production Personally Identifiable Information:
-            </p>
-          </CourseContent>
+              <article className="home-pillar-card">
+                <div className="home-card-top-row">
+                  <span className="home-track-step">Safeguard 02</span>
+                </div>
+                <h3>Zero External Data Export</h3>
+                <p className="home-pillar-desc">
+                  Client records, database dumps, schemas, and payload bodies are never extracted,
+                  duplicated, or persisted onto external media or non-client cloud storage.
+                </p>
+              </article>
 
-          <Table
-            id="data-handling-matrix"
-            heading="Data Classification & Ingestion Matrix"
-            headingLevel="h3"
-            colorClass="lite-blue-r"
-            headers={["Data Classification", "Environment Tier", "Access Status", "Mandatory Operating Procedure"]}
-            accessors={["classification", "tier", "status", "procedure"]}
-            rows={[
-              {
-                classification: "Synthetic / Seed Data",
-                tier: "Staging / Sandbox",
-                status: "Permitted",
-                procedure: "Direct query and state mutation via pre-vetted SQL scripts and UI flows.",
-              },
-              {
-                classification: "Masked / Pseudonymized Records",
-                tier: "UAT / Pre-Prod",
-                status: "Permitted",
-                procedure: "Relational foreign-key and transaction verification under salt hashes.",
-              },
-              {
-                classification: "Live Customer PII / Financial Data",
-                tier: "Production",
-                status: "Strictly Prohibited",
-                procedure: "Access denied. Client must scrub or sanitize prior to granting lower-tier credentials.",
-              },
-            ]}
-          />
+              <article className="home-pillar-card">
+                <div className="home-card-top-row">
+                  <span className="home-track-step">Safeguard 03</span>
+                </div>
+                <h3>Immediate Credential Revocation</h3>
+                <p className="home-pillar-desc">
+                  Upon the conclusion of an audit sprint or advisory retainer, all access tokens,
+                  SSH credentials, and sandbox database logins are immediately destroyed.
+                </p>
+              </article>
+            </div>
+          </section>
 
-          {/* SECTION 4: PORTAL TELEMETRY */}
-          <CourseContent
-            id="portal-privacy-content"
-            heading="Portal Visitor & Learner Telemetry"
-            headingLevel="h2"
-            colorClass="lite-blue-r"
-          >
-            <p>
-              The public academy portal operates as an open-access engineering resource:
-            </p>
-            <ul>
-              <li><strong>Zero Behavioral Tracking:</strong> The portal does not deploy invasive cross-site marketing trackers, behavioral pixels, or third-party advertising beacons.</li>
-              <li><strong>Local Browser State:</strong> Practice quizzes, assessment answers, and interactive diagnostic checks execute and persist exclusively inside browser LocalStorage and SessionStorage. Telemetry is not sent to remote servers.</li>
-              <li><strong>Dedicated Intake Communication:</strong> Direct intake inquiries are utilized solely to coordinate engagement discovery and execute contractual statements of work. Contact data is never brokered or sold.</li>
-            </ul>
-          </CourseContent>
+          {/* CONTRAST BAND: INDUSTRY VULNERABILITY VS POT STANDARD */}
+          <section className="home-contrast-band">
+            <div className="home-band-inner">
+              <div className="home-section-header">
+                <h2>Operational Boundaries: Production Data Sanctity</h2>
+                <p>
+                  Comparing common staging shortcuts against strict lower-environment hygiene.
+                </p>
+              </div>
 
-          {/* SECTION 5: INQUIRIES & PRINCIPLES */}
-          <PrsnUttar
-            id="privacy-prsn-uttar"
-            heading="Data Sanctity Inquiries"
-            qaPairs={privacyInquiries}
-          />
+              <div className="home-grid-2">
+                <article className="home-compare-card home-compare-card--avoid">
+                  <span className="home-meta-badge home-meta-badge--coral">
+                    Industry Vulnerability
+                  </span>
+                  <h3>Raw Production Dumps</h3>
+                  <ul className="home-compare-list">
+                    <li>Cloning raw production SQL databases into staging tiers for testing.</li>
+                    <li>Exposing plain-text credentials, user emails, and financial tokens.</li>
+                    <li>Treating internal employee databases as disposable company property.</li>
+                    <li>Relying on informal promises to avoid triggering live customer webhooks.</li>
+                  </ul>
+                </article>
 
-          {/* SECTION 6: GOVERNANCE COORDINATES */}
-          <CourseContent
-            id="privacy-officer-content"
-            heading="Governance Officer Coordinates"
-            headingLevel="h2"
-            colorClass="blue"
-          >
-            <p>
-              Formal inquiries regarding data sanctity, enterprise security documentation, or nondisclosure agreements are directed to the advisory desk:
-            </p>
-            <p>
-              <strong>Product Owner in Test Society, LLC</strong><br />
-              Attn: Security &amp; Data Governance Desk<br />
-              Charlotte, North Carolina, United States
-            </p>
-          </CourseContent>
+                <article className="home-compare-card home-compare-card--standard">
+                  <span className="home-meta-badge home-meta-badge--teal">POT Standard</span>
+                  <h3>Production Data Sanctity</h3>
+                  <ul className="home-compare-list">
+                    <li>
+                      Customer production data is forbidden in lower environments without explicit
+                      client request.
+                    </li>
+                    <li>
+                      Automated, irreversible data scrubbers execute before data crosses network
+                      boundaries.
+                    </li>
+                    <li>
+                      Employee records receive identical legal privacy protection to external
+                      clients.
+                    </li>
+                    <li>
+                      Repeatable states are constructed using synthetic seed fixtures and SQL
+                      factories.
+                    </li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+          </section>
 
+          {/* PII INGESTION MATRIX */}
+          <section className="home-curriculum-section">
+            <div className="home-section-header">
+              <h2>Production PII Ingestion Boundaries</h2>
+              <p>
+                Advisory engagements adhere to SOC 2, HIPAA, and GDPR data boundaries. Unmasked
+                production PII is strictly prohibited.
+              </p>
+            </div>
+
+            <div className="home-switcher-card">
+              <div className="home-switcher-bar">
+                <span className="home-meta-badge home-meta-badge--navy">
+                  Data Classification &amp; Ingestion Matrix
+                </span>
+              </div>
+              <table className="home-matrix-table">
+                <thead>
+                  <tr>
+                    <th>Data Classification</th>
+                    <th>Environment Tier</th>
+                    <th>Access Status</th>
+                    <th>Mandatory Operating Procedure</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <strong>Synthetic / Seed Data</strong>
+                    </td>
+                    <td>Staging / Sandbox</td>
+                    <td>
+                      <span className="home-meta-badge home-meta-badge--teal">Permitted</span>
+                    </td>
+                    <td>
+                      Direct query and state mutation via pre-vetted SQL scripts and UI flows.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Masked / Pseudonymized Records</strong>
+                    </td>
+                    <td>UAT / Pre-Prod</td>
+                    <td>
+                      <span className="home-meta-badge home-meta-badge--teal">Permitted</span>
+                    </td>
+                    <td>
+                      Relational foreign-key and transaction verification under salt hashes.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Live Customer PII / Financial Data</strong>
+                    </td>
+                    <td>Production</td>
+                    <td>
+                      <span className="home-meta-badge home-meta-badge--coral">
+                        Strictly Prohibited
+                      </span>
+                    </td>
+                    <td>
+                      Access denied. Client must scrub or sanitize prior to granting lower-tier
+                      credentials.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          {/* PORTAL TELEMETRY */}
+          <section className="home-curriculum-section">
+            <div className="home-section-header">
+              <h2>Portal Visitor &amp; Learner Telemetry</h2>
+              <p>
+                The public academy portal operates as an open-access engineering resource without
+                surveillance infrastructure.
+              </p>
+            </div>
+
+            <div className="home-curriculum-grid">
+              <article className="home-pillar-card">
+                <h3>Zero Behavioral Tracking</h3>
+                <p className="home-pillar-desc">
+                  The portal does not deploy cross-site marketing trackers, behavioral pixels, or
+                  third-party advertising beacons.
+                </p>
+              </article>
+
+              <article className="home-pillar-card">
+                <h3>Local Browser State</h3>
+                <p className="home-pillar-desc">
+                  Practice quizzes, assessment answers, and interactive diagnostic checks execute
+                  and persist exclusively inside browser LocalStorage and SessionStorage.
+                </p>
+              </article>
+
+              <article className="home-pillar-card">
+                <h3>Dedicated Intake Communication</h3>
+                <p className="home-pillar-desc">
+                  Direct intake inquiries are utilized solely to coordinate engagement discovery and
+                  execute statements of work. Contact data is never brokered or sold.
+                </p>
+              </article>
+            </div>
+          </section>
+
+          {/* PRSN UTTAR */}
+          <section className="home-curriculum-section">
+            <PrsnUttar
+              id="privacy-prsn-uttar"
+              heading="Data Sanctity Inquiries"
+              qaPairs={privacyInquiries}
+            />
+          </section>
+
+          {/* GOVERNANCE OFFICER COORDINATES */}
+          <section className="home-advisory-card">
+            <div className="home-advisory-copy">
+              <span className="home-advisory-eyebrow">Governance Officer Coordinates</span>
+              <h2>Product Owner in Test Society, LLC</h2>
+              <p>
+                Formal inquiries regarding data sanctity, enterprise security documentation, or
+                nondisclosure agreements are directed to the Security &amp; Data Governance Desk in
+                Charlotte, North Carolina, United States.
+              </p>
+            </div>
+          </section>
         </main>
       </div>
     </Layout>

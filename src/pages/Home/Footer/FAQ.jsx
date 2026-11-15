@@ -1,9 +1,9 @@
 import React, { memo } from "react";
+import { Link } from "react-router-dom";
 import Layout from "@components/Layout/Layout";
-import Heading from "@components/Course/Heading";
 import PrsnUttar from "@components/Course/PrsnUttar";
-import Callout from "@components/Course/Callout";
 import "@styles/main.css";
+import "@styles/Public/Home.css";
 
 function FAQ() {
   // Category 1: Systems Stewardship, Autonomy & AI Utilization
@@ -30,13 +30,13 @@ function FAQ() {
       question:
         "Can a POT use AI to generate Check Cases, and why is direct authoring preferred?",
       answer:
-        "A POT is permitted to prompt AI for initial Check Case drafts, but doing so often proves slower and more tedious than direct authoring. AI models hallucinate non-existent UI locators and cannot observe runtime network seams or database commits. Documenting Check Cases directly while interacting with running software produces far faster, 100% accurate Type-First functional contracts.",
+        "A POT is permitted to prompt AI for initial Check Case drafts, but doing so often proves slower and more tedious than direct authoring. AI models hallucinate non-existent UI locators and cannot observe runtime network boundaries or database commits. Documenting Check Cases directly while interacting with running software produces far faster, 100% accurate Type-First functional contracts.",
     },
     {
       question:
-        "How does a POT uncover a 'Zombie Pass' that automated tests miss?",
+        "How does a POT uncover a 'Silent False Pass' that automated checks miss?",
       answer:
-        "A Zombie Pass occurs when an interface shows a green success toast while the backend API returns a masked error or the database quietly drops the record. A POT conducts 360° inspection: validating the UI presentation, inspecting HTTP status codes and payloads in DevTools, and running direct SQL queries to confirm data landed cleanly on disk.",
+        "A Silent False Pass occurs when an interface shows a green success toast while the backend API returns a masked error or the database quietly drops the record. A POT conducts 360° inspection: validating the UI presentation, inspecting HTTP status codes and payloads in DevTools, and running direct SQL queries to confirm data landed cleanly on disk.",
     },
   ];
 
@@ -86,26 +86,60 @@ function FAQ() {
         "Testing vs Checking",
       ]}
     >
-      <div className="body__outline">
-        <main
-          className="main-body"
-          role="main"
-          style={{ maxWidth: "1000px", margin: "2rem auto", padding: "0 1.5rem" }}
-        >
-          {/* HEADER */}
-          <span
-            className="consulting-hero-tag"
-          >
-            Inquiry and Verification
-          </span>
-          <Heading
-            id="faq-headline"
-            heading="Frequently Addressed Questions"
-            headingLevel="h1"
-          />
+      <div className="homepage-container">
+        <main role="main" aria-labelledby="faq-headline">
+          {/* HERO HEADER */}
+          <header className="home-hero-section">
+            <span className="home-hero-tag">Inquiry and Verification</span>
+            <h1 className="home-hero-title" id="faq-headline">
+              Frequently Addressed Questions
+            </h1>
+            <p className="home-hero-subtitle">
+              Foundational principles, delivery mechanics, and AI practices governing the Product
+              Owner in Test™ framework.
+            </p>
+          </header>
+
+          {/* 3-PILLAR QUICK ORIENTATION */}
+          <section className="home-curriculum-section">
+            <div className="home-curriculum-grid">
+              <article className="home-pillar-card">
+                <div className="home-card-top-row">
+                  <span className="home-track-step">Principle 01</span>
+                </div>
+                <h3>Living Product Blueprints</h3>
+                <p className="home-pillar-desc">
+                  Ephemeral bug hunting is replaced with permanent functional truth written in
+                  Type-First Check Cases and decoupled SQL seed wikis.
+                </p>
+              </article>
+
+              <article className="home-pillar-card">
+                <div className="home-card-top-row">
+                  <span className="home-track-step">Principle 02</span>
+                </div>
+                <h3>360° Stack Verification</h3>
+                <p className="home-pillar-desc">
+                  While algorithms check known parameters, the POT explores system reality across
+                  UI presentation, network payloads, and database commits.
+                </p>
+              </article>
+
+              <article className="home-pillar-card">
+                <div className="home-card-top-row">
+                  <span className="home-track-step">Principle 03</span>
+                </div>
+                <h3>Settled Threshold Autonomy</h3>
+                <p className="home-pillar-desc">
+                  Engineers iterate freely during mid-sprint churn; deep empirical exploration
+                  begins once integrated software lands cleanly in lower tiers.
+                </p>
+              </article>
+            </div>
+          </section>
 
           {/* CATEGORY 1: SYSTEMS STEWARDSHIP & AI */}
-          <section className="section-block" style={{ marginBottom: "3rem" }}>
+          <section className="home-curriculum-section">
             <PrsnUttar
               id="operational-ai-faq"
               heading="Operational Principles, Autonomy & AI Utilization"
@@ -113,22 +147,34 @@ function FAQ() {
             />
           </section>
 
-          {/* CALLOUT TRANSITION */}
-          <div style={{ margin: "2.5rem 0" }}>
-            <Callout type="tip" title="Living Product Blueprints">
-              A Product Owner in Test replaces ephemeral bug hunting with permanent
-              functional truth. While algorithms and tools check known parameters,
-              the POT explores system reality across UI, API, and database boundaries.
-            </Callout>
-          </div>
-
           {/* CATEGORY 2: DELIVERABLES & DEMOS */}
-          <section className="section-block" style={{ marginBottom: "3rem" }}>
+          <section className="home-curriculum-section">
             <PrsnUttar
               id="delivery-artifacts-faq"
               heading="Project Delivery, Demos & Artifacts"
               qaPairs={deliveryFaq}
             />
+          </section>
+
+          {/* BOTTOM ADVISORY & CONTACT BANNER */}
+          <section className="home-advisory-card">
+            <div className="home-advisory-copy">
+              <span className="home-advisory-eyebrow">Direct Inquiry</span>
+              <h2>Have a Specific Architectural or Curriculum Question?</h2>
+              <p>
+                Explore our advisory engagement tiers or send a direct question to our desk to
+                discuss rolling out POT practices across your product team.
+              </p>
+            </div>
+            <div className="home-advisory-actions">
+              <Link to="/consulting" className="home-btn home-btn--secondary">
+                Explore Consulting
+              </Link>
+              <div className="home-forensics-strip">
+                <span>Need direct support?</span>
+                <Link to="/contact-us">Contact the Advisory Desk →</Link>
+              </div>
+            </div>
           </section>
         </main>
       </div>
