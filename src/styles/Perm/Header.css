@@ -131,13 +131,13 @@ header.header {
 
 .logo img {
   display: block;
-  height: 60px;
+  height: 70px;
   transition: transform 0.2s ease;
   width: auto;
 }
 
 .logo:hover img {
-  transform: scale(1.10);
+  transform: scale(1.4);
 }
 
 .logo:active img {
