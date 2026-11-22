@@ -11,7 +11,7 @@ const Footer = () => {
       <div className="footer-menu">
         <div className="footer-copyright">
           <span>
-            &copy; {new Date().getFullYear()} Product Owner in Test Academy. All rights reserved.
+            &copy; 2017&ndash;{new Date().getFullYear()} Product Owner in Test Society, LLC. All rights reserved.
           </span>
         </div>
         <div className="footer-links">
