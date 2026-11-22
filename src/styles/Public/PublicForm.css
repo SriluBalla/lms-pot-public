@@ -1,0 +1,147 @@
+/* =========================================================
+   src/styles/Public/PublicForm.css
+   Shared Public Forms, Notices, Badges & Matrix Tables
+   ========================================================= */
+
+.home-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-bottom: 1.25rem;
+}
+
+.home-form-hint {
+  color: #64748b;
+  font-size: 0.825rem;
+}
+
+.home-form-label {
+  color: #0f172a;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.home-form-notice {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 3px solid #0a8bb7;
+  border-radius: 6px;
+  color: #475569;
+  font-size: 0.825rem;
+  line-height: 1.5;
+  margin: 1.25rem 0;
+  padding: 0.85rem 1rem;
+}
+
+.home-honeypot {
+  display: none;
+}
+
+.home-input,
+.home-select,
+.home-textarea {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: #0f172a;
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 0.75rem 0.9rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+}
+
+.home-input:focus,
+.home-select:focus,
+.home-textarea:focus {
+  border-color: #0a8bb7;
+  box-shadow: 0 0 0 3px rgba(10, 139, 183, 0.14);
+  outline: none;
+}
+
+.home-matrix-table {
+  border-collapse: collapse;
+  font-size: 0.925rem;
+  width: 100%;
+}
+
+.home-matrix-table td,
+.home-matrix-table th {
+  border-bottom: 1px solid #e2e8f0;
+  color: #1e293b;
+  padding: 1rem 1.25rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.home-matrix-table th {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-size: 0.825rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.home-matrix-table tr:last-child td {
+  border-bottom: none;
+}
+
+.home-meta-badge {
+  border-radius: 4px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  padding: 0.2rem 0.5rem;
+  text-transform: uppercase;
+}
+
+.home-meta-badge--coral {
+  background: #ffe4e6;
+  color: #be123c;
+}
+
+.home-meta-badge--navy {
+  background: #040327;
+  color: #5fdcef;
+}
+
+.home-meta-badge--slate {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.home-meta-badge--teal {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.home-submit-btn {
+  background-color: #0a8bb7;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.975rem;
+  font-weight: 700;
+  padding: 0.85rem 1.5rem;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+  width: 100%;
+}
+
+.home-submit-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.home-submit-btn:hover:not(:disabled) {
+  background-color: #075b77;
+  transform: translateY(-1px);
+}
+
+.home-textarea {
+  min-height: 130px;
+  resize: vertical;
+}

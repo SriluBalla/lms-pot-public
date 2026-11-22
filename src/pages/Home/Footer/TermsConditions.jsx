@@ -1,8 +1,7 @@
 import React, { memo } from "react";
 import Layout from "@components/Layout/Layout";
-import PrsnUttar from "@components/Course/PrsnUttar";
+import PrsnUttar from "@components/Public/PublicPrsnUttar";
 import "@styles/main.css";
-import "@styles/Public/Home.css";
 
 function TermsConditions() {
   const commercialInquiries = [

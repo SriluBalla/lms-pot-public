@@ -7,6 +7,8 @@ import PotManifesto from "@pages/About/Pot-Manifesto.jsx";
 import QAtoPot from "@pages/About/QAtoPot.jsx";
 import Why from "@pages/About/Why.jsx";
 import OurStory from "@pages/About/OurStory.jsx";
+import AdvisoryCouncil from "@pages/About/AdvisoryCouncil.jsx";
+import BoardOfTrustees from "@pages/About/BoardOfTrustees.jsx";
 
 // Stories
 import KBStories from "@pages/Stories/KB-Stories.jsx";
@@ -109,12 +111,14 @@ import ProjectAssessment from "@pages/Consulting/ProjectAssessment/01_ProjectAss
 // 🗺️ ROUTE DEFINITIONS
 // =========================================================================
 const routes = [
-  // 🌐 Public & Brand Pages
+  // 🌐 Public & Brand Pages and About pages
   { path: "/", element: <Home /> },
   { path: "/qa-to-pot", element: <QAtoPot /> },
   { path: "/why-pot", element: <Why /> },
   { path: "/pot-manifesto", element: <PotManifesto /> },
-  { path: "/our-story", element: <OurStory /> },
+  { path: "/about/our-story", element: <OurStory /> },
+  { path: "/about/advisory-council", element: <AdvisoryCouncil /> },
+  { path: "/about/board-of-trustees", element: <BoardOfTrustees /> },
 
   // Footer & Legal
   { path: "/contact-us", element: <ContactUs /> },

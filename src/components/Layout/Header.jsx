@@ -95,8 +95,14 @@ const Header = () => {
               About <span className="dropdown-caret" aria-hidden="true">▾</span>
             </button>
             <div className="dropdown-menu">
-              <NavLink to="/our-story" className="dropdown-link" onClick={closeAllMenus}>
+              <NavLink to="/about/our-story" className="dropdown-link" onClick={closeAllMenus}>
                 🌱 Our Story
+              </NavLink>
+              {/* <NavLink to="/about/advisory-council" className="dropdown-link" onClick={closeAllMenus}>
+                🏛️ Advisory Council
+              </NavLink> */}
+              <NavLink to="/about/board-of-trustees" className="dropdown-link" onClick={closeAllMenus}>
+                🕊️ Board of Trustees
               </NavLink>
               <NavLink to="/pot-manifesto" className="dropdown-link" onClick={closeAllMenus}>
                 📜 Manifesto

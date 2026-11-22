@@ -2,7 +2,7 @@ import React, { memo } from "react";
 import { Link } from "react-router-dom";
 import Layout from "@components/Layout/Layout";
 import Callout from "@components/Course/Callout";
-import PrsnUttar from "@components/Course/PrsnUttar";
+import PrsnUttar from "@components/Public/PublicPrsnUttar";
 import IsoIllustration from "@components/Iso/IsoIllustration";
 import "@styles/main.css";
 

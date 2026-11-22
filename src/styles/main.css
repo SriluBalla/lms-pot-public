@@ -21,6 +21,11 @@
 
 /* 3. Public Pages */
 @import "./Public/Home.css";
+/* 3. Public Pages */
+@import "./Public/PublicLayout.css";
+@import "./Public/PublicCard.css";
+@import "./Public/PublicForm.css";
+@import "./Public/PublicPrsnUttar.css";
 @import "./Public/Manifesto.css";
 
 /* 4. Course Modules */

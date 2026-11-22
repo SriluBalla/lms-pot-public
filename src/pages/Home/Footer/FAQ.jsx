@@ -1,9 +1,8 @@
 import React, { memo } from "react";
 import { Link } from "react-router-dom";
 import Layout from "@components/Layout/Layout";
-import PrsnUttar from "@components/Course/PrsnUttar";
+import PrsnUttar from "@components/Public/PublicPrsnUttar";
 import "@styles/main.css";
-import "@styles/Public/Home.css";
 
 function FAQ() {
   // Category 1: Systems Stewardship, Autonomy & AI Utilization
