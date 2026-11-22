@@ -284,11 +284,7 @@ function OurStory() {
                   leaders alike.
                 </p>
                 <div className="home-card-footer">
-                  <img
-                    src={`${BASE}images/why/HappyPots_Blue.png`}
-                    alt="Whole-product custodianship versus ticket-bound isolation"
-                    className="home-visual-img"
-                  />
+                 
                 </div>
               </article>
             </div>
