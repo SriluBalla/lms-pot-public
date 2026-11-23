@@ -1,34 +1,41 @@
-// components/lms/CheckCaseTemplate.jsx
-import "@styles/Course/Tables.css";
-import React, { useId } from "react";
+// src/components/LMS/CheckCaseTemplate.jsx
+import "@styles/Course/CheckCase.css";
+import React, { memo, useId } from "react";
 
 const CHECK_CASE_HEADERS = [
-  { label: "Action Step", accessor: "action" },
-  { label: "Expected Result", accessor: "expected" },
-  { label: "Data / Image", accessor: "data" },
+  { label: "Action Step", accessor: "action", colClass: "cc-grid__col-action", cellClass: "cc-cell--action" },
+  { label: "Expected Result", accessor: "expected", colClass: "cc-grid__col-expected", cellClass: "cc-cell--expected" },
+  { label: "Data / Image", accessor: "data", colClass: "cc-grid__col-data", cellClass: "cc-cell--data" },
 ];
 
 function removeStrongTags(node) {
   if (node == null) return null;
 
-  if (typeof node === "string" || typeof node === "number" || typeof node === "boolean") {
+  if (
+    typeof node === "string" ||
+    typeof node === "number" ||
+    typeof node === "boolean"
+  ) {
     return node;
   }
 
   if (Array.isArray(node)) {
     return node.map((child, index) => {
-      const unnested = removeStrongTags(child);
-      if (React.isValidElement(unnested) && unnested.key == null) {
-        return React.cloneElement(unnested, { key: index });
+      const cleaned = removeStrongTags(child);
+      if (React.isValidElement(cleaned) && cleaned.key == null) {
+        return React.cloneElement(cleaned, { key: index });
       }
-      return unnested;
+      return cleaned;
     });
   }
 
   if (React.isValidElement(node)) {
     if (node.type === "strong" || node.type === "b") {
-      const inner = removeStrongTags(node.props?.children);
-      return <React.Fragment>{inner}</React.Fragment>;
+      return (
+        <React.Fragment>
+          {removeStrongTags(node.props?.children)}
+        </React.Fragment>
+      );
     }
 
     if (node.props?.children) {
@@ -44,56 +51,72 @@ function removeStrongTags(node) {
   return node;
 }
 
-export default function CheckCaseTemplate({
+function renderCellContent(content) {
+  if (!content) return null;
+
+  if (Array.isArray(content)) {
+    return (
+      <ul className="cc-cell-list">
+        {content.map((item, idx) => (
+          <li key={idx}>{renderCellContent(item)}</li>
+        ))}
+      </ul>
+    );
+  }
+
+  if (typeof content === "object" && content.src) {
+    return (
+      <figure className="cc-figure">
+        <img
+          src={content.src}
+          alt={content.alt || "Check Case Visual Reference"}
+          className="cc-figure__img"
+        />
+        {content.caption && (
+          <figcaption className="cc-figure__caption">
+            {content.caption}
+          </figcaption>
+        )}
+      </figure>
+    );
+  }
+
+  return content;
+}
+
+function slugify(text = "") {
+  return String(text)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)+/g, "");
+}
+
+function CheckCaseTemplate({
   id = "",
   heading = "",
   headingLevel = "h3",
   rows = [],
-  colorClass = "check-case",
-  caption,
-  captionHidden = false,
-  ariaLabel,
   className = "",
-  rowHeaderIndex = null,
-  getRowKey,
-  getRowClass,
+  ariaLabel,
   dataTestId,
   children,
   ...rest
 }) {
   const generatedId = useId();
 
-  const formattedHeading = heading
-    ? heading.startsWith("Check Case: ")
-      ? heading
-      : `Check Case: ${heading}`
-    : "Check Case: ";
+  // Strip redundant "Check Case: " prefix if passed since the badge renders it
+  const cleanTitle = heading.replace(/^Check Case:\s*/i, "");
 
-  const keys = CHECK_CASE_HEADERS.map((h) => h.accessor);
-
-  const normalizedRows = rows.map((row) => {
-    if (Array.isArray(row)) return row;
-    return keys.map((k) => row?.[k]);
-  });
-
-  const headingLevelNum = String(headingLevel).replace(/[^1-6]/g, "") || "2";
+  const headingLevelNum = String(headingLevel).replace(/[^1-6]/g, "") || "3";
   const HeadingTag = `h${headingLevelNum}`;
 
-  const baseId = id || (formattedHeading ? `${slugify(formattedHeading)}-table` : `table-${generatedId}`);
-  const headingId = formattedHeading ? `${baseId}-heading` : undefined;
-  const captionId = caption ? `${baseId}-caption` : undefined;
+  const baseId =
+    id || (cleanTitle ? `cc-${slugify(cleanTitle)}` : `cc-${generatedId}`);
+  const headingId = cleanTitle ? `${baseId}-heading` : undefined;
 
-  const containerClasses = [
-    "course-container",
-    "course-table-section",
-    colorClass,
-    className,
-  ].filter(Boolean).join(" ");
-
-  const titleClasses = [
-    "hero-heading-title",
-    `hero-heading-title--${HeadingTag}`,
-  ].join(" ");
+  const containerClasses = ["course-container", "cc-card", className]
+    .filter(Boolean)
+    .join(" ");
 
   return (
     <section
@@ -104,78 +127,67 @@ export default function CheckCaseTemplate({
       data-testid={dataTestId}
       {...rest}
     >
-      <div className="hero-table-inner">
-        {formattedHeading && (
-          <HeadingTag id={headingId} className={titleClasses}>
-            {formattedHeading}
-          </HeadingTag>
-        )}
+      {/* Header Bar with Blueprint Badge + Monospace Check Case Name */}
+      <header className="cc-card__header">
+        <span className="cc-card__badge" aria-hidden="true">
+          📐 Check Case
+        </span>
+        <HeadingTag id={headingId} className="cc-card__title">
+          {cleanTitle}
+        </HeadingTag>
+      </header>
 
-        <div className="table-responsive">
-          <table
-            className="table__el"
-            aria-describedby={captionId}
-            aria-colcount={CHECK_CASE_HEADERS.length}
-            aria-rowcount={normalizedRows.length}
-          >
-            {caption && (
-              <caption id={captionId} className={captionHidden ? "sr-only" : undefined}>
-                {caption}
-              </caption>
-            )}
+      {/* Dedicated White 3-Column Grid */}
+      <div className="cc-card__table-wrap">
+        <table
+          className="cc-grid"
+          aria-colcount={CHECK_CASE_HEADERS.length}
+          aria-rowcount={rows.length}
+        >
+          <thead>
+            <tr>
+              {CHECK_CASE_HEADERS.map((h) => (
+                <th key={h.accessor} scope="col" className={h.colClass}>
+                  {h.label}
+                </th>
+              ))}
+            </tr>
+          </thead>
 
-            <thead>
-              <tr>
-                {CHECK_CASE_HEADERS.map((h) => (
-                  <th key={h.accessor} scope="col">
-                    {h.label}
-                  </th>
-                ))}
-              </tr>
-            </thead>
+          <tbody>
+            {rows.map((row, rIdx) => {
+              const cells = Array.isArray(row)
+                ? row
+                : CHECK_CASE_HEADERS.map((h) => row?.[h.accessor]);
 
-            <tbody>
-              {normalizedRows.map((cells, rIdx) => {
-                const rowKey = getRowKey ? getRowKey(rows[rIdx], rIdx) : `r-${rIdx}`;
-                const trClasses = getRowClass ? getRowClass(rows[rIdx], rIdx) : undefined;
+              return (
+                <tr key={`r-${rIdx}`}>
+                  {cells.map((rawCell, cIdx) => {
+                    const header = CHECK_CASE_HEADERS[cIdx];
+                    const normalized = renderCellContent(rawCell ?? null);
+                    const finalContent =
+                      cIdx === 0 ? removeStrongTags(normalized) : normalized;
 
-                return (
-                  <tr key={rowKey} className={trClasses}>
-                    {cells.map((cell, cIdx) => {
-                      const header = CHECK_CASE_HEADERS[cIdx];
-                      const rawContent = cell ?? null;
-                      const content = cIdx === 0 ? removeStrongTags(rawContent) : rawContent;
-
-                      const cellProps = {
-                        key: `c-${rowKey}-${cIdx}`,
-                        "data-label": header.label,
-                      };
-
-                      if (rowHeaderIndex === cIdx) {
-                        return (
-                          <th scope="row" {...cellProps}>
-                            {content}
-                          </th>
-                        );
-                      }
-                      return <td {...cellProps}>{content}</td>;
-                    })}
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
-        </div>
-
-        {children && <div className="hero-table-footer">{children}</div>}
+                    return (
+                      <td
+                        key={`c-${rIdx}-${cIdx}`}
+                        data-label={header.label}
+                        className={header.cellClass}
+                      >
+                        {finalContent}
+                      </td>
+                    );
+                  })}
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
       </div>
+
+      {children && <footer className="cc-card__footer">{children}</footer>}
     </section>
   );
 }
 
-function slugify(text = "") {
-  return String(text)
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/(^-|-$)+/g, "");
-}
+export default memo(CheckCaseTemplate);

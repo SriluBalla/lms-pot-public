@@ -1,13 +1,13 @@
-// src/data/boardOfTrusteesData.js
+// src/data/boardOfMembersData.js
 
-export const boardOfTrustees = [
+export const boardOfMembers = [
   {
     id: "srilu-balla",
     name: "Sridevi (Srilu) Balla",
     initials: "SB",
-    imageUrl: "images/memberPhotos/trustees/Srilu.png", // e.g. "images/trustees/srilu.jpg" (falls back to initials badge if empty)
+    imageUrl: "images/memberPhotos/members/Srilu.png", // e.g. "images/members/srilu.jpg" (falls back to initials badge if empty)
     status: "current", // "current" | "past"
-    roleTitle: "Founder & Managing Trustee",
+    roleTitle: "Founder & Managing Member",
     governanceFocus: "Framework Vision, IP Stewardship & Entity Governance",
     tenure: "2025 – Present",
     linkedInUrl: "https://www.linkedin.com/in/sriluballa/", // Replace with Srilu's LinkedIn URL
@@ -17,9 +17,9 @@ export const boardOfTrustees = [
     id: "shabarinath",
     name: "Dr. Sabarinath Subramaniam",
     initials: "SS",
-    imageUrl: "images/memberPhotos/trustees/Sabarinath.png", // e.g. "images/trustees/sabarinath.jpg" (falls back to initials badge if empty)
+    imageUrl: "images/memberPhotos/members/Sabarinath.png", // e.g. "images/members/sabarinath.jpg" (falls back to initials badge if empty)
     status: "current", // "current" | "past"
-    roleTitle: "Trustee",
+    roleTitle: "Managing Advisor",
     governanceFocus: "Institutional Governance & Strategic Oversight",
     tenure: "2025 – Present",
     linkedInUrl: "https://www.linkedin.com/in/sshabari/", // Optional LinkedIn URL
@@ -27,7 +27,7 @@ export const boardOfTrustees = [
   },
 ];
 
-export const trusteeMandates = [
+export const memberMandates = [
   {
     badge: "01 • Entity & Fiduciary Stewardship",
     title: "Corporate & Financial Governance",

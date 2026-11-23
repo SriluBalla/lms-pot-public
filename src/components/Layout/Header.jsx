@@ -101,8 +101,8 @@ const Header = () => {
               {/* <NavLink to="/about/advisory-council" className="dropdown-link" onClick={closeAllMenus}>
                 🏛️ Advisory Council
               </NavLink> */}
-              <NavLink to="/about/board-of-trustees" className="dropdown-link" onClick={closeAllMenus}>
-                🕊️ Board of Trustees
+              <NavLink to="/about/board-of-members" className="dropdown-link" onClick={closeAllMenus}>
+                🕊️ Board of Members
               </NavLink>
               <NavLink to="/pot-manifesto" className="dropdown-link" onClick={closeAllMenus}>
                 📜 Manifesto
@@ -138,6 +138,9 @@ const Header = () => {
               <NavLink to="/kb-check-case" className="dropdown-link" onClick={closeAllMenus}>
                 📐 Certified Check-Case Design Professional (CCDP)
               </NavLink>
+              {/* <NavLink to="/kb-action-steps" className="dropdown-link" onClick={closeAllMenus}>
+                🛠️ Certified Action Steps Professional (CASP)
+              </NavLink> */}
               <NavLink to="/kb-technical-issue-required" className="dropdown-link" onClick={closeAllMenus}>
                 🐞 Certified Issue Reporting Professional (CIRP)
               </NavLink>

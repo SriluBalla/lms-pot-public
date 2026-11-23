@@ -347,7 +347,7 @@ function OurStory() {
               <div className="home-forensics-strip">
                 <Link to="/advisory-council">Advisory Council</Link>
                 <span>&bull;</span>
-                <Link to="/board-of-trustees">Board of Trustees</Link>
+                <Link to="/board-of-members">Board of Members</Link>
                 <span>&bull;</span>
                 <Link to="/kb-check-case">Check Case Standard &rarr;</Link>
               </div>

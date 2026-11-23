@@ -152,7 +152,7 @@ function AttachFiles() {
     },
     {
       question: "How does attaching database snapshots expose a Blind Pass defect?",
-      answer: "A Blind Pass occurs when front-end logic optimistically displays a success toast despite backend failure[cite: 50]. Attaching a read-only database query result before and after the action verifies whether the transaction actually mutated persistent state, preventing false assumptions of stability based purely on UI feedback.",
+      answer: "A Blind Pass occurs when front-end logic optimistically displays a success toast despite backend failure. Attaching a read-only database query result before and after the action verifies whether the transaction actually mutated persistent state, preventing false assumptions of stability based purely on UI feedback.",
     },
     {
       question: "What protocols ensure sensitive security and customer data are protected in log attachments?",
@@ -164,7 +164,7 @@ function AttachFiles() {
     },
     {
       question: "How does canonical file naming connect issue attachments back to product Check Cases?",
-      answer: "Attaching artifacts using structured syntax that incorporates the application, module, and Check Case step number establishes a direct audit trail[cite: 5, 8]. This enables automation engineers to quickly access the exact payloads and logs needed to build defensive regression checks.",
+      answer: "Attaching artifacts using structured syntax that incorporates the application, module, and Check Case step number establishes a direct audit trail. This enables automation engineers to quickly access the exact payloads and logs needed to build defensive regression checks.",
     },
   ];
 

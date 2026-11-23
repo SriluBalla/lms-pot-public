@@ -25,21 +25,21 @@ function EphemeralMessages() {
         <section aria-labelledby="ephemeral-messages-overview">
           <p>
             Ephemeral messages—toasts, transient banners, floating status pills, and snackbars—auto-dismiss
-            within 2 to 5 seconds of an interaction[cite: 2]. Because these alerts vanish automatically, static
-            screenshots frequently miss the exact frame of rendering or crop away the triggering user event[cite: 2].
+            within 2 to 5 seconds of an interaction. Because these alerts vanish automatically, static
+            screenshots frequently miss the exact frame of rendering or crop away the triggering user event.
           </p>
 
           <p>
-            A high-fidelity report cannot rely on memory or paraphrased text[cite: 2]. It requires capturing the complete
-            deterministic causality: <em>user action &rarr; notification paint &rarr; dismiss transition</em>[cite: 2].
+            A high-fidelity report cannot rely on memory or paraphrased text. It requires capturing the complete
+            deterministic causality: <em>user action &rarr; notification paint &rarr; dismiss transition</em>.
             Captures must keep ambient environmental anchors (URL bar, browser tab title, viewport dimensions,
-            and system clock) visible throughout the entire sequence[cite: 2].
+            and system clock) visible throughout the entire sequence.
           </p>
 
           <Callout type="tip">
             <strong>The Video-First Rule:</strong> When documenting short-lived alerts, record a 3–5 second
-            screen clip covering the trigger, rendering, and fade-out[cite: 2]. Extract a single uncropped still frame
-            for ticket thumbnails while attaching the original video to guarantee playback review[cite: 2].
+            screen clip covering the trigger, rendering, and fade-out. Extract a single uncropped still frame
+            for ticket thumbnails while attaching the original video to guarantee playback review.
           </Callout>
         </section>
       </CourseContent>
@@ -54,22 +54,22 @@ function EphemeralMessages() {
           <ul>
             <li>
               <strong>Pre-Armed Capture:</strong> Arm the screen recording buffer or hotkey prior to clicking
-              the trigger element to avoid missing the initial paint or entry animation[cite: 2].
+              the trigger element to avoid missing the initial paint or entry animation.
             </li>
             <li>
-              <strong>Preserve Full Viewport Geometry:</strong> Never crop to the alert box alone[cite: 2]. Maintain the
+              <strong>Preserve Full Viewport Geometry:</strong> Never crop to the alert box alone. Maintain the
               full page viewport to document notification positioning (e.g., top-right floating vs. bottom-center
-              fixed) and uncover collision bugs with headers, floating action buttons, or cookie banners[cite: 2].
+              fixed) and uncover collision bugs with headers, floating action buttons, or cookie banners.
             </li>
             <li>
               <strong>Verbatim Text &amp; Correlation Tokens:</strong> Transcribe the exact toast copy verbatim in the
-              ticket body[cite: 2]. Include server-side transaction IDs, request tokens, or error codes displayed within
-              the alert or its console counterpart[cite: 2].
+              ticket body. Include server-side transaction IDs, request tokens, or error codes displayed within
+              the alert or its console counterpart.
             </li>
             <li>
               <strong>Synchronous Clock Alignment:</strong> Retain the OS system clock and browser timestamp in the
-              recording frame[cite: 2]. Timestamp alignment enables backend engineers to match transient alerts directly
-              with microservice trace logs[cite: 2].
+              recording frame. Timestamp alignment enables backend engineers to match transient alerts directly
+              with microservice trace logs.
             </li>
             <li>
               <strong>Pair with DevTools Network State:</strong> Dock DevTools to verify backend causality. An
@@ -81,7 +81,7 @@ function EphemeralMessages() {
           <Callout type="warning">
             Paraphrased error messages waste engineering hours. Logging &quot;an error popped up saying it failed&quot;
             forces developers to guess between dozens of possible exception handlers. Copy must be captured
-            verbatim, character-for-character[cite: 2].
+            verbatim, character-for-character.
           </Callout>
         </section>
       </CourseContent>
@@ -97,7 +97,7 @@ function EphemeralMessages() {
             <h4>1. Asynchronous Profile Mutation (The Masked Failure)</h4>
             <p>
               <strong>Observable Symptom:</strong> Clicking <strong>Save</strong> yields an immediate green toast:
-              <code>Profile updated successfully</code>, but reloading the page restores outdated data[cite: 2].
+              <code>Profile updated successfully</code>, but reloading the page restores outdated data.
               <br />
               <strong>Diagnostic Walkthrough:</strong> A 4-second video clip pairing the UI with the DevTools Network tab.
               At 00:02, <code>PUT /api/v1/user</code> returns <code>HTTP 500 Internal Server Error</code>, exposing
@@ -112,10 +112,10 @@ function EphemeralMessages() {
             <h4>2. Sticky Navigation Bar &amp; Toast Collision (Z-Index Fault)</h4>
             <p>
               <strong>Observable Symptom:</strong> Adding an item to the cart triggers a notification banner that
-              renders completely hidden behind the sticky site header[cite: 2].
+              renders completely hidden behind the sticky site header.
               <br />
               <strong>Diagnostic Walkthrough:</strong> Full-viewport recording demonstrating the <strong>Add to Cart</strong>
-              click at 00:01, followed by a slight gray shadow peeking out from beneath the header bar[cite: 2]. Frame
+              click at 00:01, followed by a slight gray shadow peeking out from beneath the header bar. Frame
               inspection in the Elements panel confirmed <code>z-index: 10</code> on the header versus
               <code>z-index: 5</code> on the notification container.
               <br />
@@ -143,14 +143,14 @@ function EphemeralMessages() {
             <h4>4. Network Disconnection Banner Loop</h4>
             <p>
               <strong>Observable Symptom:</strong> Toggling network connectivity causes the offline banner to flash
-              and loop continuously across the screen[cite: 2].
+              and loop continuously across the screen.
               <br />
               <strong>Diagnostic Walkthrough:</strong> A 6-second recording showing the network connection toggle alongside
               the UI. The offline notice repeatedly mounts and unmounts every 200ms due to an uncached event listener
               triggering re-renders on the window object.
               <br />
               <strong>Remediation:</strong> Debounced the window online/offline event handlers and added state locking
-              to prevent rapid banner oscillation[cite: 2].
+              to prevent rapid banner oscillation.
             </p>
           </article>
         </section>
@@ -167,7 +167,7 @@ function EphemeralMessages() {
           <ul>
             <li>
               <strong>Cropping to the Floating Box:</strong> Stripping the surrounding UI prevents reviewers from
-              determining notification layout anchoring, responsive breakpoint positioning, or colliding components[cite: 2].
+              determining notification layout anchoring, responsive breakpoint positioning, or colliding components.
             </li>
             <li>
               <strong>Missing the Trigger Action:</strong> Capturing only the visible message without the initiating
@@ -179,7 +179,7 @@ function EphemeralMessages() {
             </li>
             <li>
               <strong>Ignoring Timing Telemetry:</strong> Omitting system clock or millisecond indicators when reporting
-              premature dismissals, delayed paints, or alert stacking loops[cite: 2].
+              premature dismissals, delayed paints, or alert stacking loops.
             </li>
             <li>
               <strong>Unredacted Sensitive Data:</strong> Capturing live authorization bearer tokens, personal email
@@ -199,10 +199,10 @@ function EphemeralMessages() {
         <section aria-labelledby="ephemeral-checklist">
           <ul>
             <li>Recording initiated 2 seconds prior to executing the triggering interaction.</li>
-            <li>Full browser chrome and surrounding viewport preserved without localized cropping[cite: 2].</li>
-            <li>Exact toast or banner message transcribed verbatim into ticket description[cite: 2].</li>
+            <li>Full browser chrome and surrounding viewport preserved without localized cropping.</li>
+            <li>Exact toast or banner message transcribed verbatim into ticket description.</li>
             <li>DevTools Network or Console panel opened if notification reflects state mutations.</li>
-            <li>System clock and environment badges visible to align with backend trace logs[cite: 2].</li>
+            <li>System clock and environment badges visible to align with backend trace logs.</li>
             <li>Dismissal behavior recorded (auto-timeout versus explicit close button interaction).</li>
             <li>File named according to standard convention: <code>App_Area_Object_Symptom_StepN.mp4</code>.</li>
           </ul>

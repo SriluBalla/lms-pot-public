@@ -1,17 +1,17 @@
-// src/pages/Public/About/BoardOfTrustees.jsx
+// src/pages/Public/About/BoardOfMembers.jsx
 import React, { memo } from "react";
 import { Link } from "react-router-dom";
 import Layout from "@components/Layout/Layout";
 import {
-  boardOfTrustees,
-  trusteeMandates,
-} from "./boardOfTrusteesData";
+  boardOfMembers,
+  memberMandates,
+} from "./boardOfMembersData";
 import "@styles/main.css";
-import "@styles/Public/Home.css";
+
 
 const BASE = import.meta.env.BASE_URL;
 
-function TrusteeRow({ member }) {
+function MemberRow({ member }) {
   const resolvedImg = member.imageUrl
     ? member.imageUrl.startsWith("http")
       ? member.imageUrl
@@ -60,58 +60,58 @@ function TrusteeRow({ member }) {
   );
 }
 
-function BoardOfTrustees() {
-  const currentTrustees = boardOfTrustees.filter(
+function BoardOfMembers() {
+  const currentMembers = boardOfMembers.filter(
     (member) => member.status === "current"
   );
-  const pastTrustees = boardOfTrustees.filter(
+  const pastMembers = boardOfMembers.filter(
     (member) => member.status === "past"
   );
 
   return (
     <Layout
-      title="Board of Trustees | Product Owner in Test™"
-      description="Meet the Board of Trustees guiding the corporate governance, intellectual property, and long-term mission of Product Owner in Test Society, LLC."
+      title="Managing Members | Product Owner in Test™"
+      description="Meet the Managing Members guiding the corporate governance, intellectual property, and long-term mission of Product Owner in Test Society, LLC."
       keywords={[
-        "Board of Trustees",
+        "Managing Members",
         "Product Owner in Test Society",
         "Sridevi Balla",
         "Srilu Balla",
         "Governance",
       ]}
     >
-      <div className="homepage-container" id="board-of-trustees-page">
+      <div className="homepage-container" id="managing-members-page">
         <main>
           {/* 1. HERO SECTION */}
           <section
             className="home-hero-section"
-            aria-labelledby="trustees-hero-title"
+            aria-labelledby="members-hero-title"
           >
             <span className="home-hero-tag">
-              About &bull; Corporate Governance &bull; Stewardship
+              About &bull; LLC Governance &bull; Stewardship
             </span>
 
-            <h1 id="trustees-hero-title" className="home-hero-title">
-              Board of Trustees
+            <h1 id="members-hero-title" className="home-hero-title">
+              Managing Members
             </h1>
 
             <p className="home-hero-subtitle">
-              The founding trustees guiding the institutional direction,
+              The founding managing members guiding the institutional direction,
               intellectual property stewardship, and long-term mission of{" "}
               <strong>Product Owner in Test Society, LLC</strong>.
             </p>
           </section>
 
-          {/* 2. CURRENT TRUSTEES (Full-Width Stacked Rows) */}
+          {/* 2. CURRENT MANAGING MEMBERS (Full-Width Stacked Rows) */}
           <section
             className="home-contrast-band"
-            id="current-trustees"
-            aria-labelledby="current-trustees-title"
+            id="current-members"
+            aria-labelledby="current-members-title"
           >
             <div className="home-band-inner">
               <header className="home-section-header">
                 <span className="home-hero-tag">Entity Leadership</span>
-                <h2 id="current-trustees-title">Current Trustees</h2>
+                <h2 id="current-members-title">Current Managing Members</h2>
                 <p>
                   Founding stewards safeguarding organizational stability and
                   educational integrity.
@@ -119,8 +119,8 @@ function BoardOfTrustees() {
               </header>
 
               <div className="home-member-stack">
-                {currentTrustees.map((member) => (
-                  <TrusteeRow key={member.id} member={member} />
+                {currentMembers.map((member) => (
+                  <MemberRow key={member.id} member={member} />
                 ))}
               </div>
             </div>
@@ -129,12 +129,12 @@ function BoardOfTrustees() {
           {/* 3. GOVERNANCE MANDATE */}
           <section
             className="home-curriculum-section"
-            id="trustee-mandate"
-            aria-labelledby="trustee-mandate-title"
+            id="member-mandate"
+            aria-labelledby="member-mandate-title"
           >
             <header className="home-section-header">
               <span className="home-hero-tag">Fiduciary &amp; IP Scope</span>
-              <h2 id="trustee-mandate-title">Governance Mandate</h2>
+              <h2 id="member-mandate-title">Governance Mandate</h2>
               <p>
                 Clear structural boundaries protect both the organization and
                 its independent technical advisors.
@@ -142,7 +142,7 @@ function BoardOfTrustees() {
             </header>
 
             <div className="home-curriculum-grid">
-              {trusteeMandates.map((item) => (
+              {memberMandates.map((item) => (
                 <article key={item.title} className="home-pillar-card">
                   <div className="home-card-top-row">
                     <span className="home-track-step">{item.badge}</span>
@@ -155,8 +155,8 @@ function BoardOfTrustees() {
 
             <div className="home-form-notice">
               <strong>Structural Separation:</strong> Corporate, legal, and
-              fiduciary responsibilities rest exclusively with the Board of
-              Trustees of <strong>Product Owner in Test Society, LLC</strong>.
+              fiduciary responsibilities rest exclusively with the Managing
+              Members of <strong>Product Owner in Test Society, LLC</strong>.
               Technical certification rubrics and practitioner benchmarks are
               governed independently by the{" "}
               <Link to="/advisory-council" className="home-track-explore-link">
@@ -166,26 +166,26 @@ function BoardOfTrustees() {
             </div>
           </section>
 
-          {/* 4. PAST TRUSTEES (Renders automatically if pastTrustees has entries) */}
-          {pastTrustees.length > 0 && (
+          {/* 4. PAST MANAGING MEMBERS (Renders automatically if pastMembers has entries) */}
+          {pastMembers.length > 0 && (
             <section
               className="home-contrast-band"
-              id="past-trustees"
-              aria-labelledby="past-trustees-title"
+              id="past-members"
+              aria-labelledby="past-members-title"
             >
               <div className="home-band-inner">
                 <header className="home-section-header">
                   <span className="home-hero-tag">Alumni</span>
-                  <h2 id="past-trustees-title">Past Trustees</h2>
+                  <h2 id="past-members-title">Past Managing Members</h2>
                   <p>
-                    Former trustees who contributed to the stewardship of
-                    Product Owner in Test Society, LLC.
+                    Former managing members who contributed to the stewardship
+                    of Product Owner in Test Society, LLC.
                   </p>
                 </header>
 
                 <div className="home-member-stack">
-                  {pastTrustees.map((member) => (
-                    <TrusteeRow key={member.id} member={member} />
+                  {pastMembers.map((member) => (
+                    <MemberRow key={member.id} member={member} />
                   ))}
                 </div>
               </div>
@@ -197,4 +197,4 @@ function BoardOfTrustees() {
   );
 }
 
-export default memo(BoardOfTrustees);
+export default memo(BoardOfMembers);

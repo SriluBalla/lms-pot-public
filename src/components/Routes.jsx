@@ -8,7 +8,7 @@ import QAtoPot from "@pages/About/QAtoPot.jsx";
 import Why from "@pages/About/Why.jsx";
 import OurStory from "@pages/About/OurStory.jsx";
 import AdvisoryCouncil from "@pages/About/AdvisoryCouncil.jsx";
-import BoardOfTrustees from "@pages/About/BoardOfTrustees.jsx";
+import BoardOfMembers from "@pages/About/BoardOfMembers.jsx";
 
 // Stories
 import KBStories from "@pages/Stories/KB-Stories.jsx";
@@ -65,6 +65,14 @@ import CCData from "@courses/CheckCase/CCData/01_CCData.jsx";
 import CCVisualEvidence from "@courses/CheckCase/CCVisualEvidence/01_CCVisualEvidence.jsx";
 
 // =========================================================================
+// 🏫 4. KNOWLEDGE BLOCKS: ACTION STEPS
+// =========================================================================
+import KBActionSteps from "@courses/ActionSteps/KB-ActionSteps.jsx";
+import AuthSession from "@courses/ActionSteps/AuthSession/01_AuthSession.jsx";
+import SearchFilter from "@courses/ActionSteps/SearchFilter/01_SearchFilter.jsx";
+
+
+// =========================================================================
 // 🏫 5. KNOWLEDGE BLOCKS: POT PART 1 — THE BREAKDOWN (WHY)
 // =========================================================================
 import POT1KB from "@courses/PotWhy/POT1_KB.jsx";
@@ -118,7 +126,7 @@ const routes = [
   { path: "/pot-manifesto", element: <PotManifesto /> },
   { path: "/about/our-story", element: <OurStory /> },
   { path: "/about/advisory-council", element: <AdvisoryCouncil /> },
-  { path: "/about/board-of-trustees", element: <BoardOfTrustees /> },
+  { path: "/about/board-of-members", element: <BoardOfMembers /> },
 
   // Footer & Legal
   { path: "/contact-us", element: <ContactUs /> },
@@ -171,6 +179,11 @@ const routes = [
   { path: "/check-case-steps", element: <CCSteps /> },
   { path: "/check-case-data", element: <CCData /> },
   { path: "/check-case-visual-evidence", element: <CCVisualEvidence /> },
+
+  // 🏫  Action Steps (Authentication Check Cases)
+  { path: "/kb-action-steps", element: <KBActionSteps /> },
+  { path: "/action-steps/auth-session", element: <AuthSession /> },
+  { path: "/action-steps/search-filter", element: <SearchFilter /> },
 
   // 🏫  Product Owner in Test Part 1: Why
   { path: "/kb-pot-why", element: <POT1KB /> },
