@@ -145,7 +145,6 @@ function DBSnapshots() {
       <Callout
         type="tip"
         title="Standards for Database Evidence"
-        colorClass="green"
         listItems={[
           "Ensure read-only execution: Execute queries strictly with read-only permissions on lower-environment replicas.",
           "Preserve audit timestamps: Include server-derived timestamps (now()) to align database records with client actions and server logs.",

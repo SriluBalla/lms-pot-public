@@ -1,7 +1,7 @@
 import { memo } from "react";
 import Heading from "@components/Course/Heading";
 import CourseContent from "@components/Course/CourseContent";
-import CheckCaseTemplate from "@components/LMS/CheckCaseTemplate";
+import CheckCaseTemplate from "@components/Course/CheckCaseTemplate";
 import PrsnUttar from "@components/Course/PrsnUttar";
 
 function AuthBlankFields() {

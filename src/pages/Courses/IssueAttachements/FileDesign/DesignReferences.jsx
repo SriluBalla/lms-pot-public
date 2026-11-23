@@ -220,7 +220,6 @@ function DesignReferences() {
       <Callout
         type="tip"
         title="Standards for Design Reference Attachments"
-        colorClass="green"
         listItems={[
           "Pin exact specification versions: Cite specific design file node URLs or dated export revisions rather than unversioned project links.",
           "Annotate exact mismatch areas: Use clean bounding boxes to isolate the specific component, spacing gap, or token inconsistency.",

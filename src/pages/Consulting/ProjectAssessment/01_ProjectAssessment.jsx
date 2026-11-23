@@ -1,6 +1,6 @@
 // src/pages/Consulting/ProjectDetails/01_ProjectDetails.jsx
 import Heading from "@components/Course/Heading";
-import TableOfContents from "@components/LMS/TableOfContents";
+import TableOfContents from "@components/Course/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
 import "@styles/main.css";

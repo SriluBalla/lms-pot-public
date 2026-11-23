@@ -176,7 +176,6 @@ function CrashDumps() {
       <Callout
         type="tip"
         title="Standards for Managing Crash Evidence"
-        colorClass="green"
         listItems={[
           "Preserve build and symbol alignment: Record the exact application version and build number to enable debug symbol lookup.",
           "Document execution sequence: Pair the dump file with the preceding sequence of actions to isolate the triggering state.",

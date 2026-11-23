@@ -192,7 +192,6 @@ function ConfigEnvFiles() {
       <Callout
         type="tip"
         title="Standards for Configuration Attachments"
-        colorClass="green"
         listItems={[
           "Surgically extract key diffs: Isolate only the divergent configuration keys between working and failing tiers.",
           "Mask authentication secrets: Replace API keys, bearer tokens, and private connection passwords with [REDACTED] tokens.",
@@ -205,7 +204,6 @@ function ConfigEnvFiles() {
       <Callout
         type="warning"
         title="Common Pitfalls in Environment Evidence"
-        colorClass="red"
         listItems={[
           "Never upload unredacted configuration files containing production credentials or customer database connection strings.",
           "Avoid verbal assertions like 'it worked yesterday' without attaching the deployment revision history or config diff.",

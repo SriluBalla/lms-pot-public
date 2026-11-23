@@ -224,7 +224,6 @@ function APIReqResp() {
       <Callout
         type="tip"
         title="Standards for API Evidence"
-        colorClass="green"
         listItems={[
           "Export reproducible artifacts: Supply raw HAR files or sanitized cURL commands to allow engineers to replay the failed transaction immediately.",
           "Capture server correlation tokens: Include x-request-id or x-correlation-id headers to link front-end failures directly to backend microservice logs.",

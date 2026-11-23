@@ -215,7 +215,6 @@ function OtherArtifacts() {
       <Callout
         type="tip"
         title="Standards for Supporting Evidence"
-        colorClass="green"
         listItems={[
           "Surgically redact sensitive data: Mask customer records, telephone numbers, and auth tokens while leaving status codes and transaction IDs intact.",
           "Synchronize temporal markers: Align the timestamp of external emails or monitoring graphs with internal server log windows.",

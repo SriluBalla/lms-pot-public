@@ -171,7 +171,6 @@ function ExportedData() {
       <Callout
         type="tip"
         title="Operational Standards for Exported Evidence"
-        colorClass="green"
         listItems={[
           "Preserve audit formulas: Retain functional formulas (=SUM, =COUNT) inside attached spreadsheets to highlight mathematical discrepancies.",
           "Synchronize timestamps: Record the export execution time down to the second with UTC offset to align with background batch job runs.",
@@ -233,7 +232,6 @@ function ExportedData() {
       <Callout
         type="tip"
         title="Rules for Communication Attachments"
-        colorClass="green"
         listItems={[
           "Synthesize key decisions: Transcribe the core architectural statement or decision directly into the issue description.",
           "Attribute technical insights: Note the contributor and domain authority (e.g., 'Pricing Service Lead confirmed...').",

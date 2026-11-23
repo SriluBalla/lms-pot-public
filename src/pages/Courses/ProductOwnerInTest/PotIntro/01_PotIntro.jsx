@@ -1,7 +1,7 @@
 import { memo } from "react";
 import Layout from "@components/Layout/Layout";
 import Heading from "@components/Course/Heading";
-import TableOfContents from "@components/LMS/TableOfContents";
+import TableOfContents from "@components/Course/TableOfContents";
 import { useScrollRestore } from "@hook/useScrollRestore";
 import "@styles/main.css";
 import { PotIntroAllFiles } from "./01_PotIntroAllFiles";
