@@ -38,7 +38,7 @@ export const memberMandates = [
     badge: "02 • Intellectual Property",
     title: "Trademark & Curriculum Protection",
     description:
-      "Safeguards the Product Owner in Test™ (POT™), Check Cases™, and certification trademarks, ensuring methodology integrity across public and enterprise channels.",
+      "Safeguards the Product Owner in Test (POT), Check Cases™, and certification trademarks, ensuring methodology integrity across public and enterprise channels.",
   },
   {
     badge: "03 • Mission Continuity",

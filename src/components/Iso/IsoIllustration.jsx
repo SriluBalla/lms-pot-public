@@ -1,7 +1,7 @@
 import React from "react";
 
 /**
- * Reusable animated isometric technical schematics for the POT™ Academy.
+ * Reusable animated isometric technical schematics for the POT Academy.
  * Palette: Deep Navy (#040327), Brand Teal (#0a8bb7), Cyan (#5fdcef),
  * Mint (#7CB59A), Terracotta (#DF7C64).
  */
@@ -76,13 +76,13 @@ export default function IsoIllustration({ variant }) {
           <circle cx="368" cy="160" r="16" fill="#040327" />
           <polyline points="364,154 372,160 364,166" fill="none" stroke="#5fdcef" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
 
-          {/* ================= RIGHT ZONE: POT™ TESTING 360° ================= */}
+          {/* ================= RIGHT ZONE: POT TESTING 360° ================= */}
           <g>
             {/* Zone Pill */}
             <rect x="404" y="26" width="265" height="26" rx="13" fill="#040327" />
             <circle cx="420" cy="39" r="4" fill="#5fdcef" className="iso-pulse-1" />
             <text x="432" y="43" fill="#ffffff" fontSize="11" fontWeight="700" letterSpacing="0.06em">
-              POT™ TESTING 360° RUNTIME TRUTH
+              POT TESTING 360° RUNTIME TRUTH
             </text>
 
             {/* 3-Tier Live Stack: Database (Bottom) */}

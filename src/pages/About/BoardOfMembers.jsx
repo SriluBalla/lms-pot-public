@@ -160,7 +160,7 @@ function BoardOfMembers() {
               Technical certification rubrics and practitioner benchmarks are
               governed independently by the{" "}
               <Link to="/advisory-council" className="home-track-explore-link">
-                POT™ Standards Advisory Council
+                POT Standards Advisory Council
               </Link>
               .
             </div>

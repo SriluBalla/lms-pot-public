@@ -111,7 +111,7 @@ function OurStory() {
   return (
     <Layout
       title="Our Story"
-      description="The genesis, philosophy, and mission of the Product Owner in Test™ framework—founded by Srilu Balla to elevate software testing from passive checking to whole-product custodianship."
+      description="The genesis, philosophy, and mission of the Product Owner in Test framework—founded by Srilu Balla to elevate software testing from passive checking to whole-product custodianship."
       keywords={[
         "About POT",
         "Srilu Balla",
@@ -180,7 +180,7 @@ function OurStory() {
                     manipulation, state crafting, and architectural
                     understanding uncover systemic truth far faster than brittle
                     automation scripts, Srilu established the Product Owner in
-                    Test™ framework to share this disciplined methodology with
+                    Test framework to share this disciplined methodology with
                     the broader engineering community.
                   </p>
 
@@ -207,7 +207,7 @@ function OurStory() {
                   <div className="home-card-footer">
                     <span className="home-form-hint">
                       Sridevi &ldquo;Srilu&rdquo; Balla &bull; Creator of the
-                      Product Owner in Test™ Framework &amp; Living Check Cases™
+                      Product Owner in Test Framework &amp; Living Check Cases™
                     </span>
                     <a
                       href="https://www.linkedin.com/in/SriluBalla"
@@ -232,7 +232,7 @@ function OurStory() {
           >
             <header className="home-section-header">
               <span className="home-hero-tag">The Paradigm Shift</span>
-              <h2 id="why-pot-heading">Why Product Owner in Test™?</h2>
+              <h2 id="why-pot-heading">Why Product Owner in Test?</h2>
               <p>
                 Dismantling ticket-bound tunnel vision in favor of sovereign
                 runtime truth.
@@ -264,7 +264,7 @@ function OurStory() {
               <article className="home-compare-card home-compare-card--standard">
                 <div className="home-card-top-row">
                   <span className="home-meta-badge home-meta-badge--teal">
-                    The POT™ Standard
+                    The POT Standard
                   </span>
                 </div>
                 <h3>Whole-Product Custodianship</h3>
@@ -298,7 +298,7 @@ function OurStory() {
           >
             <header className="home-section-header">
               <span className="home-hero-tag">Core Framework Axioms</span>
-              <h2 id="pillars-heading">Three Pillars of the POT™ Model</h2>
+              <h2 id="pillars-heading">Three Pillars of the POT Model</h2>
               <p>
                 How autonomous ownership, full-stack access, and the settled
                 threshold eliminate release guesswork.
@@ -336,13 +336,13 @@ function OurStory() {
               </h2>
               <p>
                 Dive deeper into the 12 core axioms of the Product Owner in
-                Test™ manifesto or start with the open-access foundations track.
+                Test manifesto or start with the open-access foundations track.
               </p>
             </div>
 
             <div className="home-advisory-actions">
               <Link to="/pot-manifesto" className="home-submit-btn">
-                Read the POT™ Manifesto &rarr;
+                Read the POT Manifesto &rarr;
               </Link>
               <div className="home-forensics-strip">
                 <Link to="/advisory-council">Advisory Council</Link>

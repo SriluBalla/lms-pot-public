@@ -15,7 +15,7 @@ const POTKB = () => {
 
   return (
     <Layout
-      title="Certified Product Owner in Test (CPOT™)"
+      title="Certified Product Owner in Test (CPOT)"
       description="Operational curriculum for seasoned SDETs and Software Developers (5+ years) transitioning into autonomous whole-product stewardship."
       keywords={[
         "Product Owner in Test",
@@ -40,7 +40,7 @@ const POTKB = () => {
           aria-labelledby="knowledge-paths"
         >
           <HeroHeading
-            heading="🎓 Certified Product Owner in Test (CPOT™)"
+            heading="🎓 Certified Product Owner in Test (CPOT)"
             id="product-owner-test-kb"
             dataTestId="heading-product-owner-test-kb"
           />

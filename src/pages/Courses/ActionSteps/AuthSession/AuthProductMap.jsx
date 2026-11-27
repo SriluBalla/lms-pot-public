@@ -40,7 +40,7 @@ function AuthProductMap() {
         <p>
           Authentication serves as the primary security perimeter of an
           application. Rather than authoring isolated, ticket-bound scripts, the{" "}
-          <strong>Product Owner in Test™</strong> maps the entire identity
+          <strong>Product Owner in Test</strong> maps the entire identity
           surface area as a chronological sequence of{" "}
           <strong>Check Cases</strong>.
         </p>

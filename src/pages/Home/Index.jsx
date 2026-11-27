@@ -238,7 +238,7 @@ const Index = () => {
                   className={`home-switch-tab ${artifactMode === "pot" ? "is-active" : ""}`}
                   onClick={() => setArtifactMode("pot")}
                 >
-                  Living POT™ Check Case
+                  Living POT Check Case
                 </button>
                 <button
                   type="button"

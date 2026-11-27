@@ -93,7 +93,7 @@ function AdvisoryCouncil() {
   return (
     <Layout
       title="Advisory Council"
-      description="Meet the practitioners governing the Product Owner in Test™ certification standards, responsibilities, and council charter."
+      description="Meet the practitioners governing the Product Owner in Test certification standards, responsibilities, and council charter."
       keywords={[
         "Product Owner in Test",
         "Advisory Council",
@@ -119,7 +119,7 @@ function AdvisoryCouncil() {
 
             <p className="home-hero-subtitle">
               Experienced builders, architects, and testing practitioners keeping
-              the Product Owner in Test™ bar grounded in working software—not
+              the Product Owner in Test bar grounded in working software—not
               memorized trivia or ticket checklists.
             </p>
 
@@ -257,7 +257,7 @@ function AdvisoryCouncil() {
                   <h2 id="past-members-title">Past Council Members</h2>
                   <p>
                     Practitioners who previously contributed their time and
-                    expertise to shape the POT™ standards.
+                    expertise to shape the POT standards.
                   </p>
                 </header>
 

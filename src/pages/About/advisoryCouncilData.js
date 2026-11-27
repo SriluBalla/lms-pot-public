@@ -32,7 +32,7 @@ export const councilResponsibilities = [
     badge: "01 • Standards Governance",
     title: "Certification Rubric Oversight",
     description:
-      "Review, stress-test, and maintain practical evaluation standards across the Product Owner in Test™ certification track—rejecting multiple-choice trivia in favor of working artifacts.",
+      "Review, stress-test, and maintain practical evaluation standards across the Product Owner in Test certification track—rejecting multiple-choice trivia in favor of working artifacts.",
   },
   {
     badge: "02 • Cohort Vetting",
