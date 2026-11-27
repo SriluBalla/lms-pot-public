@@ -12,7 +12,7 @@ const CCSteps = () => {
 
   return (
     <Layout
-      title="Check Case | Steps & Expected Results"
+      title="Check Case Steps & Expected Results"
       description="Learn how to create detailed, high-quality check cases that clearly communicate test scenarios, help teams reproduce them, and support faster resolutions."
       keywords={[
         "Quality Assurance",

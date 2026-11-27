@@ -47,7 +47,7 @@ const DELIVERY_STEPS = [
 function ConsultingOverview() {
   return (
     <Layout
-      title="Consulting Overview | Product Owner in Test"
+      title="Consulting Overview"
       description="How and Why to engage an independent Product Owner in Test to establish empirical software integrity."
       keywords={[
         "Product Owner in Test",

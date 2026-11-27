@@ -12,7 +12,7 @@ const StepsResults = () => {
 
   return (
     <Layout
-      title="Bug - Issue | Expected, Actual & Suggested Results"
+      title="Issue Report | Expected, Actual & Suggested Results"
       description="Master the contract of truth in defect reporting: recording actual results verbatim, establishing testable expected criteria, and handling requirements ambiguity with suggested outcomes."
       keywords={[
         "Quality Assurance",

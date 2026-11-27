@@ -194,7 +194,7 @@ export default function PotManifesto() {
 
   return (
     <Layout
-      title="The Product Owner in Test Manifesto"
+      title="The Manifesto"
       description="The foundational principles, values, and mindset of the Product Owner in Test (POT) framework."
       keywords={["manifesto", "pot", "check cases", "testing 360", "software integrity", "exploratory testing"]}
     >

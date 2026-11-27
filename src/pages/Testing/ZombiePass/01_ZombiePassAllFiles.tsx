@@ -12,11 +12,11 @@ const wrap = (C: LazyExoticComponent<ComponentType>) =>
 const BrowserFrontDoor = lazy(() => import("./BrowserFrontDoor"));
 const AnatomyZombiePass = lazy(() => import("./AnatomyZombiePass"));
 const FourAuditLayers = lazy(() => import("./FourAuditLayers"));
-const ZombiePassCheatSheet = lazy(() => import("./ZombiePassCheatSheet"));
+const BlindPassCheatSheet = lazy(() => import("./BlindPassCheatSheet"));
 
 export const ZombiePassAllFiles = [
   wrap(BrowserFrontDoor),
   wrap(AnatomyZombiePass),
   wrap(FourAuditLayers),
-  wrap(ZombiePassCheatSheet),
+  wrap(BlindPassCheatSheet),
 ];

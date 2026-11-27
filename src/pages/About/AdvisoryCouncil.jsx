@@ -92,7 +92,7 @@ function AdvisoryCouncil() {
 
   return (
     <Layout
-      title="Advisory Council | Product Owner in Test™"
+      title="Advisory Council"
       description="Meet the practitioners governing the Product Owner in Test™ certification standards, responsibilities, and council charter."
       keywords={[
         "Product Owner in Test",

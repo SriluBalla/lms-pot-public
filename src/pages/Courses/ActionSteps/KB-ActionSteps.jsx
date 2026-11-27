@@ -15,7 +15,7 @@ const KBActionSteps = () => {
 
   return (
     <Layout
-      title="Check Case Action Steps by Feature | POT™ Academy"
+      title="Check Case Action Steps by Feature"
       heading="Check Case Action Steps by Feature"
       description="Feature-by-feature blueprints for writing atomic Check Case Action Steps, Expected Results, SQL data queries, and Golden State visual anchors."
       keywords={[

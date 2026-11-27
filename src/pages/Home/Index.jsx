@@ -106,7 +106,7 @@ const Index = () => {
 
   return (
     <Layout
-      title="Product Owner in Test Academy"
+      title=""
       description="Stop just catching bugs. Learn living product truth, master Check Cases, and drive systemic quality."
       keywords={["Product Owner in Test", "POT", "Check Cases", "QA Architecture", "Software Integrity"]}
     >

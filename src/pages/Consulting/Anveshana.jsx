@@ -32,7 +32,7 @@ const ANVESHANA_QA = [
 function Anveshana() {
   return (
     <Layout
-      title="Anveṣaṇa: 4-Week Product Foundational Audit | POT™ Consulting"
+      title="Anveṣaṇa: 4-Week Product Foundational Audit"
       description="A focused 4-week diagnostic audit and empirical architecture review for a single core product."
       keywords={[
         "Anveshana",

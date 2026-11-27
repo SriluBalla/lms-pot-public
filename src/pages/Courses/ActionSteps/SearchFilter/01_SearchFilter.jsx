@@ -13,7 +13,7 @@ function SearchFilter() {
 
   return (
     <Layout
-      title="Search, Filtering & Auto-Suggest | Product Owner in Test"
+      title="Search, Filtering & Auto-Suggest"
       description="360-degree Check Cases verifying typeahead debounce thresholds, exact keyword SQL parity, multi-facet URL state, and sanitized zero-result boundaries."
       keywords={[
         "Search Check Cases",

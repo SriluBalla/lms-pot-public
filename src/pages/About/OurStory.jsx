@@ -110,7 +110,7 @@ const STORY_PILLARS = [
 function OurStory() {
   return (
     <Layout
-      title="Our Story | Product Owner in Test™"
+      title="Our Story"
       description="The genesis, philosophy, and mission of the Product Owner in Test™ framework—founded by Srilu Balla to elevate software testing from passive checking to whole-product custodianship."
       keywords={[
         "About POT",

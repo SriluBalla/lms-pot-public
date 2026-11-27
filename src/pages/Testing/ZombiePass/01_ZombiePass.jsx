@@ -12,7 +12,7 @@ const ZombiePass = () => {
 
   return (
     <Layout
-      title="The 360° Philosophy & The Zombie Pass"
+      title="The 360° Philosophy & The Blind Pass"
       description="Learn why verifying the browser window alone creates the Zombie Pass illusion, and how to audit systems across the UI, Network, Persistence, and Code layers."
       keywords={[
         "Testing 360",

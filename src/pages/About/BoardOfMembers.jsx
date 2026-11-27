@@ -70,7 +70,7 @@ function BoardOfMembers() {
 
   return (
     <Layout
-      title="Managing Members | Product Owner in Test™"
+      title="Managing Members"
       description="Meet the Managing Members guiding the corporate governance, intellectual property, and long-term mission of Product Owner in Test Society, LLC."
       keywords={[
         "Managing Members",

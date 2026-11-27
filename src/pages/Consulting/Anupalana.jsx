@@ -37,7 +37,7 @@ const ANUPALANA_QA = [
 function Anupalana() {
   return (
     <Layout
-      title="Anupālana: The Product Integrity Retainer | POT™ Consulting"
+      title="Anupālana: The Product Integrity Retainer"
       description="Ongoing whole-product stewardship, living Check Case evolution, and regression custody for active engineering teams."
       keywords={[
         "Anupalana",

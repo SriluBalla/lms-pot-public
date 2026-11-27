@@ -12,7 +12,7 @@ const APIcurl = () => {
 
   return (
     <Layout
-      title="Browser Console & Javascript"
+      title="API cURL Snippets & Log Analysis & Debugging"
       description="Learn how to create detailed, high-quality issue reports (also called bug reports or defect reports) that clearly communicate problems, help teams reproduce them, and support faster resolutions."
       keywords={[
         "Quality Assurance",
