@@ -1,5 +1,5 @@
 import Callout from "@/components/Course/Callout";
-import HeroHeading from "@/components/Course/Heading";
+import Heading from "@/components/Course/Heading";
 import CourseContent from "@/components/Course/CourseContent";
 import PrsnUttar from "@/components/Course/PrsnUttar";
 import { memo } from "react";

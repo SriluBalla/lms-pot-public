@@ -39,7 +39,7 @@ function DatabaseNeverLies() {
         headingLevel="h2"
         colorClass="lite-blue-r"
         id="database-never-lies"
-        imageSrc="images/why/redGreen.png"
+        imageSrc="images/helpers/KB-BoundaryPayload.png"
         
         imageAlt="Direct SQL inspection vs superficial UI checks"
       >
