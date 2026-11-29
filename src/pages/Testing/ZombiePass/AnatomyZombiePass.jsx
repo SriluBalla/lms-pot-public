@@ -40,7 +40,7 @@ function AnatomyZombiePass() {
         headingLevel="h2"
         colorClass="blue"
         id="anatomy-zombie-pass"
-        imageSrc="images/why/bomb.png"
+        imageSrc="images/why/.png"
         imagePosition="left"
         imageAlt="The Zombie Pass: Green UI hiding server failure"
       >

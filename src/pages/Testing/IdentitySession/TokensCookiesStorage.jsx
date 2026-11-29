@@ -39,7 +39,7 @@ function TokensCookiesStorage() {
         headingLevel="h2"
         colorClass="lite-blue-r"
         id="tokens-cookies-storage"
-        imageSrc="images/why/redGreen.png"
+        imageSrc="images/why/.png"
         
         imageAlt="Inspecting session cookies, local storage, and auth token headers"
       >

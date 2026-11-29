@@ -40,7 +40,7 @@ function ContractDriftMaskedErrors() {
         headingLevel="h2"
         colorClass="blue"
         id="contract-drift-masked-errors"
-        imageSrc="images/why/bomb.png"
+        imageSrc="images/why/.png"
         imagePosition="left"
         imageAlt="API contract drift and masked server errors behind UI alerts"
       >

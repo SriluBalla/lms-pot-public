@@ -39,7 +39,7 @@ function InspectingRealPayloads() {
         headingLevel="h2"
         colorClass="lite-blue-r"
         id="inspecting-real-payloads"
-        imageSrc="images/why/automation.png"
+        imageSrc="images/why/.png"
         
         imageAlt="Inspecting raw API network requests and bypassing UI validation"
       >

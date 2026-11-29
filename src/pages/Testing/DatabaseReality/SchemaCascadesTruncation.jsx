@@ -40,8 +40,7 @@ function SchemaCascadesTruncation() {
         headingLevel="h2"
         colorClass="blue"
         id="schema-cascades-truncation"
-        imageSrc="images/why/bomb.png"
-        imagePosition="left"
+        imageSrc="images/why/.png"
         imageAlt="Database schema truncation and cascading foreign key failures"
       >
         <p>

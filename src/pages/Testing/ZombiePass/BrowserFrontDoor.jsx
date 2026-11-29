@@ -39,7 +39,7 @@ function BrowserFrontDoor() {
         headingLevel="h2"
         colorClass="lite-blue-r"
         id="browser-front-door"
-        imageSrc="images/why/redGreen.png"
+        imageSrc="images/why/.png"
         
         imageAlt="Looking past the browser window into backend system reality"
       >

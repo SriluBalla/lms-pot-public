@@ -40,7 +40,7 @@ function RbacEndpointGating() {
                 headingLevel="h2"
                 colorClass="lite-blue-r"
                 id="rbac-endpoint-gating"
-                imageSrc="images/why/chimera.png"
+                imageSrc="images/why/.png"
                 
                 imageAlt="Role-Based Access Control verified at the backend API endpoint level"
             >

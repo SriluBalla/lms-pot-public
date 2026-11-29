@@ -40,7 +40,7 @@ function MultiTabBackButton() {
         headingLevel="h2"
         colorClass="blue"
         id="multitab-back-button"
-        imageSrc="images/why/bomb.png"
+        imageSrc="images/why/.png"
         imagePosition="left"
         imageAlt="Multi-tab concurrency and back-button session caching issues"
       >
