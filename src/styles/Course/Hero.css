@@ -234,20 +234,6 @@
   margin: 0 0 1rem 0;
 }
 
-.hero-text .manifesto-points {
-  list-style: none;
-  margin: 1rem 0;
-  padding: 0;
-}
-
-.hero-text .manifesto-points li,
-.hero-text .manifesto-points p {
-  color: var(--slate-700);
-  font-size: 1rem;
-  line-height: 1.6;
-  margin: 0.5rem 0;
-}
-
 .hero-text p {
   color: var(--slate-600);
   font-size: 1.125rem;

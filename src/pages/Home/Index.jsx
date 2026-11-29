@@ -107,12 +107,19 @@ const Index = () => {
   return (
     <Layout
       title=""
-      description="Stop just catching bugs. Learn living product truth, master Check Cases, and drive systemic quality."
-      keywords={["Product Owner in Test", "POT", "Check Cases", "QA Architecture", "Software Integrity"]}
+      description="Independent software product audits, Check Case architecture, and full-stack 360° testing advisory for engineering organizations."
+      keywords={[
+        "Product Owner in Test",
+        "POT Consulting",
+        "Software Quality Audit",
+        "Check Cases",
+        "Testing 360",
+        "Software Integrity",
+      ]}
     >
       <div className="homepage-container" ref={containerRef}>
 
-        {/* 1. TOP VISUAL HOOK */}
+        {/* 1. TOP VISUAL HOOK (HERO IMAGE PRESERVED) */}
         <section className="home-top-visual-section" aria-label="Visual Paradigm Contrast">
           <span className="home-hero-tag">A Paradigm Shift in Software Quality</span>
           <div className="home-visual-anchor home-visual-anchor--hero">
@@ -124,40 +131,69 @@ const Index = () => {
               />
               <span className="home-hero-live-badge" aria-hidden="true">
                 <span className="home-hero-live-dot" />
-                Testing 360°: Code • API • Data
+                Testing 360°: Code • API • Data • UI
               </span>
             </Link>
           </div>
         </section>
 
-        {/* 2. THE HOOK: TESTING 360° VS. CHECKING */}
+        {/* 2. EXECUTIVE & RECRUITER HERO HOOK */}
         <section className="home-hero-section" aria-labelledby="hero-headline">
           <h1 id="hero-headline" className="home-hero-title">
-            Pass / fail is checking. <br />
-            Testing 360° is discovering how software works.
+            Know what was actually built. <br />
+            Uncover whole-product truth at any stage of product development.
           </h1>
           <p className="home-hero-subtitle">
-            Verifying isolated tickets confirms that a card was coded, but provides zero insight into system integrity. The Product Owner in Test steps beyond narrow acceptance criteria to explore the complete runtime architecture across UI, API, and database layers. Operating autonomously after code settles, the POT reveals empirical software truth—empowering engineering and product leaders to make informed decisions on how to improve the product before release.
+            Whether software is built in-house, delivered by a third-party vendor, accelerated by AI vibe coding, or running in legacy production, a Product Owner in Test inspects the architecture across UI, API, and database layers to expose requirement gaps, map feature flows, and deliver living Check Cases that help improve the product.
+            <br />
+            <strong>Finding faults is not the goal. Finding opportunities for improvement is.</strong>
           </p>
           <div className="home-hero-actions">
-            <Link to="/qa-to-pot" className="button">
-              Compare QA vs. POT
-            </Link>
-            <Link to="/pot-manifesto" className="home-btn home-btn--secondary">
-              Read the Manifesto
-            </Link>
             <Link to="/consulting/overview" className="button">
-              Advisory & Audits
+              Explore Advisory & Audits
+            </Link>
+            <Link to="/consulting/project-assessment" className="button">
+              Assess Your Product
+            </Link>
+            <Link to="/pot-manifesto" className="button">
+              Read the Manifesto
             </Link>
           </div>
         </section>
 
-        {/* 3. EXECUTIVE CONTRAST BAND: WHY INVEST IN A POT? */}
+        {/* 3. PROMOTED ABOVE THE FOLD: ENTERPRISE ADVISORY & ENGAGEMENT MODELS */}
+        <section className="home-advisory-band home-reveal" aria-label="Enterprise Advisory and Audits">
+          <div className="home-advisory-card">
+            <div className="home-advisory-copy">
+              <span className="home-advisory-eyebrow">Enterprise Advisory • Fractional Leadership • Audits</span>
+              <h2>Engage a Product Owner in Test Without Adding Sprint Overhead</h2>
+              <p>
+                Available for fixed-scope 30-Day Logic Audits (Anveṣaṇa), Check Case architecture rollouts, and fractional product quality retainers (Anupālana) for startups and scaling engineering teams.
+              </p>
+            </div>
+            <div className="home-advisory-actions">
+              <Link to="/consulting/overview" className="button">
+                View Engagement Models
+              </Link>
+              <div className="home-forensics-strip">
+                <Link to="/consulting/project-assessment">Project Intake</Link>
+                <span>•</span>
+                <Link to="/contact-us">Direct Inquiry</Link>
+                <span>•</span>
+                <Link to="/kb-product-owner-test">Role Charter</Link>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* 4. EXECUTIVE CONTRAST BAND: WHY INVEST IN A POT? */}
         <section className="home-contrast-band home-reveal" aria-labelledby="contrast-heading">
           <div className="home-band-inner">
             <div className="home-section-header">
-              <h2 id="contrast-heading">Why Invest in a POT Instead of Traditional QA?</h2>
-              <p>Moving beyond the assembly-line inspection trap to proactive system custody.</p>
+              <h2 id="contrast-heading">Why Organizations Replace Traditional QA with a POT</h2>
+              <p>
+                Uncover whole-product truth • Map living Check Case blueprints • Expose cross-stack risks • Find opportunities for improvement not faults
+              </p>
             </div>
 
             <div className="home-curriculum-grid">
@@ -168,7 +204,7 @@ const Index = () => {
                 <h3>Whole Product vs. Isolated Cards</h3>
                 <p className="home-pillar-desc">
                   Traditional QA only checks the three bullets on a Jira card. A POT inspects
-                  the entire running ecosystem to ensure new code doesn't quietly break adjacent systems.
+                  the entire running ecosystem to ensure new code does not quietly break adjacent systems.
                 </p>
                 <div className="home-pillar-links">
                   <Link to="/pot-software-unique" className="home-pill-link">
@@ -205,8 +241,8 @@ const Index = () => {
                 </div>
                 <h3>Advisory Reality vs. Gatekeeping</h3>
                 <p className="home-pillar-desc">
-                  A POT never acts as a bottleneck tollbooth or a scapegoat. They run full-stack
-                  live demos so technical and business leaders make release decisions with eyes wide open.
+                  A POT never acts as a bottleneck tollbooth or a scapegoat. Full-stack
+                  live demos give technical and business leaders clear release visibility with eyes wide open.
                 </p>
                 <div className="home-pillar-links">
                   <Link to="/pot-not-pot-responsibilities" className="home-pill-link">
@@ -221,10 +257,10 @@ const Index = () => {
           </div>
         </section>
 
-        {/* 4. INTERACTIVE ARTIFACT SWITCHER */}
+        {/* 5. INTERACTIVE ARTIFACT SWITCHER (PROOF OF ENGINEERING RIGOR) */}
         <section className="home-artifact-section home-reveal" aria-labelledby="artifact-heading">
           <div className="home-section-header">
-            <h2 id="artifact-heading">See the Artifact Shift in 10 Seconds</h2>
+            <h2 id="artifact-heading">See the Deliverable Shift in 10 Seconds</h2>
             <p>Compare a fragile sprint test case against an atomic, Type-First Check Case.</p>
           </div>
 
@@ -251,7 +287,7 @@ const Index = () => {
                 </button>
               </div>
               <Link to="/kb-check-case" className="home-switcher-cta">
-                Learn Check Case Syntax →
+                Inspect Check Case Standard →
               </Link>
             </div>
 
@@ -297,11 +333,11 @@ const Index = () => {
           </div>
         </section>
 
-        {/* 5. THE ACADEMY CURRICULUM (CLEANED — NO BULLET LISTS) */}
+        {/* 6. THE OPEN-SOURCE METHODOLOGY & CURRICULUM TRACKS */}
         <section id="curriculum-pillars" className="home-curriculum-section home-reveal" aria-labelledby="curriculum-heading">
           <div className="home-section-header">
-            <h2 id="curriculum-heading">The Core Curriculum Tracks</h2>
-            <p>Master the frameworks, operational boundaries, and technical diagnostic tools.</p>
+            <h2 id="curriculum-heading">The Open-Source POT Standard & Curriculum</h2>
+            <p>The complete operational architecture, governance boundaries, and technical diagnostic toolkits.</p>
           </div>
 
           <div className="home-curriculum-grid">
@@ -333,32 +369,6 @@ const Index = () => {
                 </div>
               </article>
             ))}
-          </div>
-        </section>
-
-        {/* 6. QUICK DIAGNOSTICS & ENTERPRISE ADVISORY CALLOUT */}
-        <section className="home-advisory-band home-reveal" aria-label="Advisory and Diagnostics">
-          <div className="home-advisory-card">
-            <div className="home-advisory-copy">
-              <span className="home-advisory-eyebrow">Enterprise Advisory & Audits</span>
-              <h2>Ready to Replace Ticket Gatekeeping with Empirical Quality?</h2>
-              <p>
-                Engage an independent Product Owner in Test for a 30-Day Logic Audit, Check Case architecture rollout, or executive engineering mentorship.
-              </p>
-            </div>
-            <div className="home-advisory-actions">
-              <Link to="/consulting/overview" className="button">
-                Explore Advisory & Audits
-              </Link>
-              <div className="home-forensics-strip">
-                <span>Quick Toolkits:</span>
-                <Link to="/helper-sql-queries">SQL Queries</Link>
-                <span>•</span>
-                <Link to="/helper-browser-console">Browser JS</Link>
-                <span>•</span>
-                <Link to="/helper-api-curl">API cURL</Link>
-              </div>
-            </div>
           </div>
         </section>
 
