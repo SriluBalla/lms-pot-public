@@ -1,12 +1,13 @@
 import CourseSnippet from "@components/Course/CourseSnippet";
-import HeroHeading from "@components/Course/Heading";
+import Heading from "@components/Course/Heading";
 import { memo } from "react";
 const BASE = import.meta.env.BASE_URL;
 
 function BrowserJS() {
   return (
     <>
-      <HeroHeading
+      <Heading
+      headingLevel="h3"
         heading="Local Storage Management"
       />
       <CourseSnippet
@@ -23,7 +24,8 @@ function BrowserJS() {
         id="snippet-set-local-flag"
       />
 
-      <HeroHeading
+      <Heading
+      headingLevel="h3"
         heading="DOM Manipulation for Debugging"
       />
       <CourseSnippet
@@ -53,7 +55,8 @@ function BrowserJS() {
         commentExplanation="Triggers a click event on an element that might be hard to interact with manually (e.g., hidden behind a modal or obscured)."
         id="snippet-dom-click"
       />
-      <HeroHeading
+      <Heading
+      headingLevel="h3"
         heading="Data Collection (Quick Scraping)"
       />
       <CourseSnippet

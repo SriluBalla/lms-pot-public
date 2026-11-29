@@ -31,7 +31,7 @@ const HelperKB = () => {
           role="main"
           aria-labelledby="knowledge-paths"
         >
-          <HeroHeading
+          <Heading
             heading="Copy Paste Helpers"
             id="copy-paste-helpers"
             dataTestId="heading-copy-paste-helpers"

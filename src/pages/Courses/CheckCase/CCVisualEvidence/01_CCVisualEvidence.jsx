@@ -1,4 +1,4 @@
-import HeroHeading from "@components/Course/Heading";
+import Heading from "@components/Course/Heading";
 import TableOfContents from "@components/Course/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
@@ -26,7 +26,7 @@ const CCVisualEvidence = () => {
   
         <div className="body__outline">
           <div className="main-body">
-            <HeroHeading
+            <Heading
               heading="📘 Check Case Visual Evidences"
             />
 

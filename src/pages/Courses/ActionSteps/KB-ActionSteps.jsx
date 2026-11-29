@@ -39,7 +39,7 @@ const KBActionSteps = () => {
           role="main"
           aria-labelledby="knowledge-paths"
         >
-          <HeroHeading
+          <Heading
             heading="Check Case Action Steps: Feature Blueprints"
             id="cc-action-steps-kb"
             dataTestId="heading-cc-action-steps-kb"

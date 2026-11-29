@@ -27,7 +27,7 @@ const RetestReport = () => {
       <div style={{ display: "flex", alignItems: "flex-start" }}>
         <div className="body__outline">
           <div className="main-body">
-            <HeroHeading colorClass="" heading="📘 Retest and Report: Outcomes, Evidence, and Ownership" />
+            <Heading colorClass="" heading="📘 Retest and Report: Outcomes, Evidence, and Ownership" />
 
             <div className="course-content-toc">
               <aside className="toc-sidebar" style={{ flex: "0 0 260px" }}>

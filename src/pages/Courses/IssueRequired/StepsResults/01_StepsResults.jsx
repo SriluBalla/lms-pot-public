@@ -1,4 +1,4 @@
-import HeroHeading from "@components/Course/Heading";
+import Heading from "@components/Course/Heading";
 import TableOfContents from "@components/Course/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
@@ -27,7 +27,7 @@ const StepsResults = () => {
       <div style={{ display: "flex", alignItems: "flex-start" }}>
         <div className="body__outline">
           <div className="main-body">
-            <HeroHeading colorClass="" heading="📘  Expected, Actual & Suggested Results" />
+            <Heading colorClass="" heading="📘  Expected, Actual & Suggested Results" />
 
             <div className="course-content-toc">
               <aside className="toc-sidebar" style={{ flex: "0 0 260px" }}>

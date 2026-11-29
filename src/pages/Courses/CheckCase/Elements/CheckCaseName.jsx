@@ -36,7 +36,7 @@ function CheckCaseName() {
   return (
     <>
 
-      <HeroHeading
+      <Heading
         heading="Name, Title, Summary"
         headingLevel="h2"
         id="name-title-head"

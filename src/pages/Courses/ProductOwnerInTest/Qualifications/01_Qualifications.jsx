@@ -1,4 +1,4 @@
-import HeroHeading from "@components/Course/Heading";
+import Heading from "@components/Course/Heading";
 import TableOfContents from "@components/Course/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
@@ -25,7 +25,7 @@ const Qualifications = () => {
     >
       <div className="body__outline">
         <div className="lesson-top-heading" style={{ width: "100%", margin: "1.5rem auto" }}>
-          <HeroHeading
+          <Heading
             align="center"
             heading="📘 Qualifications & Required Competencies"
             headingLevel="h1"

@@ -1,4 +1,4 @@
-import HeroHeading from "@components/Course/Heading";
+import Heading from "@components/Course/Heading";
 import CourseSnippet from "@/components/Course/CourseSnippet";
 import { memo } from "react";
 const BASE = import.meta.env.BASE_URL;
@@ -6,7 +6,8 @@ const BASE = import.meta.env.BASE_URL;
 function SqlQueries() {
   return (
     <>
-      <HeroHeading
+      <Heading
+      headingLevel="h3"
         heading="SELECT"
       />
       <CourseSnippet
@@ -93,7 +94,8 @@ function SqlQueries() {
         commentExplanation="Retrieve all records from the LEFT table (C), and matched records from the right table (O). Right-side columns are NULL if no match is found."
         id="sql-select-left-join"
       />
-      <HeroHeading
+      <Heading
+      headingLevel="h3"
         heading="SELECT ADVANCED"
       />
       <CourseSnippet
@@ -173,7 +175,8 @@ ON P.[id] = L.[product_id];`}
         commentExplanation="Assign a rank to each row within the result set. If rows have the same value, they receive the same rank, and the next rank skips a number (e.g., 1, 2, 2, 4)."
         id="sql-select-window-rank"
       />
-      <HeroHeading
+      <Heading
+      headingLevel="h3"
         heading="INSERT"
       />
       <CourseSnippet
@@ -192,7 +195,8 @@ ON P.[id] = L.[product_id];`}
         commentExplanation="Insert a new row, relying on the database to use default values for any columns not explicitly listed."
         id="sql-insert-partial"
       />
-      <HeroHeading
+      <Heading
+      headingLevel="h3"
         heading="UPDATE"
       />
       <CourseSnippet
@@ -212,7 +216,8 @@ ON P.[id] = L.[product_id];`}
         commentExplanation="Update multiple fields simultaneously. The update expression can be based on the column's current value (e.g., salary increase)."
         id="sql-update-multiple"
       />
-      <HeroHeading
+      <Heading
+      headingLevel="h3"
         heading="DELETE"
       />
       <CourseSnippet

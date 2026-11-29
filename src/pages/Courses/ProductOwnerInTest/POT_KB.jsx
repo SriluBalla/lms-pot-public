@@ -39,7 +39,7 @@ const POTKB = () => {
           role="main"
           aria-labelledby="knowledge-paths"
         >
-          <HeroHeading
+          <Heading
             heading="🎓 Certified Product Owner in Test (CPOT)"
             id="product-owner-test-kb"
             dataTestId="heading-product-owner-test-kb"

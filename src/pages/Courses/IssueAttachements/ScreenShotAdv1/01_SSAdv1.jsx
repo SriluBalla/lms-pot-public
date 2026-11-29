@@ -26,7 +26,7 @@ const SSAdv1 = () => {
       <div style={{ display: "flex", alignItems: "flex-start" }}>
         <div className="body__outline">
           <div className="main-body">
-            <HeroHeading
+            <Heading
               colorClass=""
               heading="📸 ScreenShot for Issues - Visual Reference"
             />

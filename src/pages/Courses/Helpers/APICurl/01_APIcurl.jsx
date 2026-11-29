@@ -1,4 +1,4 @@
-import HeroHeading from "@components/Course/Heading";
+import Heading from "@components/Course/Heading";
 import TableOfContents from "@components/Course/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
@@ -26,7 +26,7 @@ const APIcurl = () => {
       <div style={{ display: "flex", alignItems: "flex-start" }}>
         <div className="body__outline">
           <div className="main-body">
-            <HeroHeading colorClass="" heading="🚀 cURL & API Snippets & 🗄️ Log Analysis & Debugging" />
+            <Heading colorClass="" heading="🚀 cURL & API Snippets & 🗄️ Log Analysis & Debugging" />
 
             <div className="course-content-toc">
               <div style={{ width: "250px", marginLeft: "1rem" }}>

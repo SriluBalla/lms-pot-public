@@ -27,7 +27,7 @@ const IssueLifeCycle = () => {
       <div style={{ display: "flex", alignItems: "flex-start" }}>
         <div className="body__outline">
           <div className="main-body">
-            <HeroHeading colorClass="" heading="📘 Issue Life Cycle (Defect Life Cycle)" />
+            <Heading colorClass="" heading="📘 Issue Life Cycle (Defect Life Cycle)" />
 
             <div className="course-content-toc">
               <aside className="toc-sidebar" style={{ flex: "0 0 260px" }}>

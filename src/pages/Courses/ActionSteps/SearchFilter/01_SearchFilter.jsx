@@ -1,5 +1,5 @@
 import { memo } from "react";
-import HeroHeading from "@components/Course/Heading";
+import Heading from "@components/Course/Heading";
 import TableOfContents from "@components/Course/TableOfContents";
 import Layout from "@components/Layout/Layout";
 import { useScrollRestore } from "@hook/useScrollRestore";
@@ -29,7 +29,7 @@ function SearchFilter() {
           className="lesson-top-heading"
           style={{ width: "100%", margin: "1.5rem auto" }}
         >
-          <HeroHeading
+          <Heading
             align="center"
             heading="📘 Chapter 2: Search, Filtering & Auto-Suggest"
             headingLevel="h1"

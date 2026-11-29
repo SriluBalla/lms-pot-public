@@ -39,7 +39,7 @@ const CheckCaseKB = () => {
           role="main"
           aria-labelledby="knowledge-paths"
         >
-          <HeroHeading
+          <Heading
             heading="📐 Certified Check-Case Design Professional (CCDP)"
             id="check-case-kb"
             dataTestId="heading-check-case-kb"

@@ -1,12 +1,13 @@
 import CourseSnippet from "@components/Course/CourseSnippet";
-import HeroHeading from "@components/Course/Heading";
+import Heading from "@components/Course/Heading";
 import { memo } from "react";
 const BASE = import.meta.env.BASE_URL;
 
 function APIcurlIntro() {
   return (
     <>
-      <HeroHeading
+      <Heading
+      headingLevel="h3"
         heading="Basic GET Request"
       />
       <CourseSnippet
@@ -16,7 +17,8 @@ function APIcurlIntro() {
         id="snippet-curl-get"
       />
 
-      <HeroHeading
+      <Heading
+        headingLevel="h3"
         heading="POST Request"
       />
       <CourseSnippet
@@ -28,7 +30,8 @@ function APIcurlIntro() {
         id="snippet-curl-post"
       />
 
-      <HeroHeading
+      <Heading
+      headingLevel="h3"
         heading="PUT Request (Update Resource)"
       />
       <CourseSnippet
@@ -41,7 +44,8 @@ function APIcurlIntro() {
       />
 
 
-      <HeroHeading
+      <Heading
+      headingLevel="h3"
         heading="DELETE Request (Remove Resource)"
       />
       <CourseSnippet
@@ -50,7 +54,8 @@ function APIcurlIntro() {
         commentExplanation="Deletes the resource. Verify the response code (usually 200 or 204) to confirm success."
         id="snippet-curl-delete"
       />
-      <HeroHeading
+      <Heading
+        headingLevel="h3"
         heading="Authorized GET Request"
       />
       <CourseSnippet
@@ -61,7 +66,8 @@ function APIcurlIntro() {
         commentExplanation="Passes an authentication token in the HTTP Authorization header. Replace the placeholder with a valid token."
         id="snippet-curl-auth-get"
       />
-      <HeroHeading
+      <Heading
+      headingLevel="h3"
         heading="Response Filtering (jq Utility)"
       />
       <CourseSnippet
@@ -71,7 +77,8 @@ jq '.items[] | select(.status=="active") | .id'`}
         commentExplanation="Pipes the JSON output (-s silences cURL progress) into jq to extract IDs of only 'active' items."
         id="snippet-curl-jq-filter"
       />
-      <HeroHeading
+      <Heading
+      headingLevel="h3"
         heading="🗄️ Log Analysis & Debugging Snippets"
       />
 
@@ -116,7 +123,7 @@ jq '.items[] | select(.status=="active") | .id'`}
         commentExplanation="Searches for logs that occurred at a specific date and time. Use a unique part of your log's timestamp format."
         id="snippet-grep-timestamp"
       />
-      <HeroHeading
+      <Heading
         heading=""
       />
     </>
