@@ -1,270 +1,269 @@
 /* =========================================================
    POT MANIFESTO STYLESHEET
-   Single-column sequential list style for top bookmarks.
+   Tight, charter-style hierarchy with zero wasted space.
    ========================================================= */
 
-/* --- Top Header & Bookmark Index --- */
-.manifesto-header {
+.manifesto-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3.5rem;
+}
+
+/* --- 1. Top Charter Box --- */
+.manifesto-charter {
   text-align: center;
-  margin: 2rem auto 2.5rem;
-  padding: 1.5rem 1rem;
+  margin-bottom: 2.5rem;
 }
 
-.manifesto-title {
-  font-size: clamp(2.2rem, 4vw, 3rem);
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  margin-bottom: 0.5rem;
-  color: var(--slate-900, #0f172a);
-}
-
-.manifesto-subtitle {
+.manifesto-lead {
   max-width: 680px;
-  margin: 0.5rem auto 2rem;
-  line-height: 1.6;
+  margin: 0.5rem auto 1.5rem;
   font-size: 1.05rem;
-  color: var(--text-muted, var(--slate-600, #475569));
+  line-height: 1.6;
+  color: var(--slate-600, #475569);
 }
 
-/* Sequential Stack (One after the other in a list) */
-.manifesto-bookmark-list {
+.manifesto-values-box {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
-  max-width: 760px;
+  gap: 0.6rem;
+  max-width: 780px;
   margin: 0 auto;
 }
 
-.hero-text .manifesto-points {
-  list-style: none;
-  margin: 1rem 0;
-  padding: 0;
-}
-
-.hero-text .manifesto-points li,
-.hero-text .manifesto-points p {
-  color: var(--slate-700);
-  font-size: 1rem;
-  line-height: 1.6;
-  margin: 0.5rem 0;
-}
-
-.manifesto-bookmark-btn {
-  text-align: left;
-  cursor: pointer;
-  border-radius: var(--radius-sm, 10px);
-  border: 1px solid rgba(0, 0, 0, 0.06);
+.manifesto-value-row {
   display: flex;
   align-items: center;
-  gap: 1rem;
-  font-family: inherit;
-  font-size: 1rem;
-  font-weight: 600;
-  padding: 0.9rem 1.25rem;
+  gap: 0.9rem;
   width: 100%;
-  box-sizing: border-box;
-  transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
-  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+  padding: 0.85rem 1.15rem;
+  border-radius: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  background: #ffffff;
+  font-family: inherit;
+  font-size: 1.02rem;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
 }
 
-.manifesto-bookmark-btn:hover {
+.manifesto-value-row:hover {
   transform: translateX(4px);
-  filter: brightness(0.98);
-  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.07);
 }
 
-.manifesto-bookmark-idx {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+.manifesto-value-row--purple { border-left: 4px solid #8b5cf6; }
+.manifesto-value-row--red    { border-left: 4px solid #ef4444; }
+.manifesto-value-row--green  { border-left: 4px solid #10b981; }
+.manifesto-value-row--violet { border-left: 4px solid #6366f1; }
+.manifesto-value-row--orange { border-left: 4px solid #f59e0b; }
+.manifesto-value-row--principles {
+  margin-top: 0.35rem;
+  border-left: 4px solid #0284c7;
+  background: #f8fafc;
+}
+
+.manifesto-value-num {
+  font-size: 0.8rem;
   font-weight: 800;
-  font-size: 0.85rem;
-  background: rgba(255, 255, 255, 0.8);
-  padding: 0.3rem 0.6rem;
+  color: var(--slate-500, #64748b);
+  background: #f1f5f9;
+  padding: 0.25rem 0.55rem;
   border-radius: 6px;
-  opacity: 0.85;
   flex-shrink: 0;
 }
 
-.manifesto-bookmark-text {
-  flex-grow: 1;
+.manifesto-value-statement {
+  flex: 1;
+  color: var(--slate-900, #0f172a);
+  line-height: 1.4;
 }
 
-.manifesto-bookmark-arrow {
-  opacity: 0.4;
-  font-size: 1rem;
-  transition: opacity 0.18s ease, transform 0.18s ease;
+.manifesto-value-statement em {
+  color: var(--slate-500, #64748b);
+  font-style: italic;
+  margin: 0 0.2rem;
 }
 
-.manifesto-bookmark-btn:hover .manifesto-bookmark-arrow {
-  opacity: 1;
-  transform: translateX(3px);
+.manifesto-value-right {
+  color: var(--slate-600, #475569);
 }
 
-/* Principles Anchor (Full-width distinct list item at the bottom) */
-.manifesto-bookmark-principles {
-  justify-content: center;
-  font-weight: 700;
-  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
-  border: 1px solid #fde68a;
-  color: #92400e;
-  margin-top: 0.5rem;
+.manifesto-value-jump {
+  font-size: 0.95rem;
+  color: var(--slate-400, #94a3b8);
+  transition: transform 0.16s ease, color 0.16s ease;
 }
 
-.manifesto-bookmark-principles:hover {
-  background: #fde68a;
-  transform: translateY(-2px);
+.manifesto-value-row:hover .manifesto-value-jump {
+  color: var(--slate-900, #0f172a);
+  transform: translateY(2px);
 }
 
-/* --- Section Pillar Cards --- */
+.manifesto-charter-footnote {
+  margin-top: 1rem;
+  font-size: 0.92rem;
+  font-style: italic;
+  color: var(--slate-500, #64748b);
+}
+
+/* --- 2. Expanded Value Cards --- */
+.manifesto-pillars-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
 .manifesto-card {
-  margin: 2.5rem 0;
-  border-radius: var(--radius-lg, 12px);
-  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.03);
+  margin: 0;
+  padding: 1.5rem 1.75rem;
+  border-radius: 12px;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  scroll-margin-top: 5.5rem;
 }
 
 .manifesto-card-header {
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  margin-bottom: 1.25rem;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
-  padding: 1rem;
+  align-items: flex-start;
+  gap: 1rem;
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.manifesto-card-kicker {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--slate-500, #64748b);
+  margin-bottom: 0.2rem;
+}
+
+.manifesto-card-title {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--slate-900, #0f172a);
+  line-height: 1.3;
+}
+
+.manifesto-card-title em {
+  font-weight: 500;
+  color: var(--slate-600, #475569);
 }
 
 .manifesto-back-top {
-  background: rgba(255, 255, 255, 0.6);
-  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(15, 23, 42, 0.1);
   border-radius: 6px;
   cursor: pointer;
-  padding: 0.35rem 0.75rem;
-  font-size: 0.8rem;
+  padding: 0.3rem 0.65rem;
+  font-size: 0.78rem;
   font-weight: 600;
-  color: inherit;
-  transition: all 0.15s ease;
+  color: var(--slate-700, #334155);
+  flex-shrink: 0;
+  transition: background 0.15s ease;
 }
 
 .manifesto-back-top:hover {
-  background: rgba(255, 255, 255, 0.95);
-  transform: translateY(-1px);
+  background: #ffffff;
+}
+
+.manifesto-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
 }
 
 .manifesto-point {
-  margin-bottom: 0.85rem;
-  line-height: 1.65;
-  font-size: 1rem;
-}
-
-.manifesto-poem {
-  margin-top: 1.5rem;
-  padding: 1.25rem 1.5rem;
-  border-radius: var(--radius-sm, 8px);
-  background: rgba(255, 255, 255, 0.55);
-  border-left: 3px solid rgba(0, 0, 0, 0.15);
-}
-
-.manifesto-poem-line {
-  font-style: italic;
-  margin-bottom: 0.35rem;
+  margin: 0;
+  font-size: 0.98rem;
   line-height: 1.6;
+  color: var(--slate-700, #334155);
 }
 
-.manifesto-poem-line:last-child {
-  margin-bottom: 0;
+.manifesto-axiom {
+  margin: 1rem 0 0;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.65);
+  border-left: 3px solid rgba(15, 23, 42, 0.25);
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-style: italic;
+  color: var(--slate-800, #1e293b);
 }
 
-/* --- Guiding Principles List (Color Infused) --- */
-.principles-container {
-  margin: 3.5rem 0 2rem;
-  border-radius: var(--radius-lg, 14px);
-  padding: 2rem 2.25rem;
+/* --- 3. Guiding Principles Grid --- */
+.manifesto-principles-section {
+  margin-top: 2.5rem;
+  padding: 1.75rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  scroll-margin-top: 5.5rem;
 }
 
-.principles-list {
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-  margin-top: 1.75rem;
+.principles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
 }
 
 .principle-item {
   background: #ffffff;
-  padding: 1.35rem 1.6rem;
+  padding: 1.15rem 1.3rem;
   border-radius: 10px;
-  border: 1px solid rgba(0, 0, 0, 0.06);
-  border-left: 5px solid transparent;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid transparent;
 }
 
-.principle-item:hover {
-  transform: translateX(4px);
-  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+.principle-item--blue    { border-left-color: #3b82f6; }
+.principle-item--amber   { border-left-color: #f59e0b; }
+.principle-item--cyan    { border-left-color: #06b6d4; }
+.principle-item--rose    { border-left-color: #f43f5e; }
+.principle-item--emerald { border-left-color: #10b981; }
+.principle-item--purple  { border-left-color: #8b5cf6; }
+.principle-item--indigo  { border-left-color: #6366f1; }
+
+.principle-header {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin-bottom: 0.45rem;
 }
 
-/* Color Accents */
-.principle-item--blue {
-  border-left-color: #3b82f6;
-  background: linear-gradient(90deg, #f0f7ff 0%, #ffffff 65%);
-}
-
-.principle-item--amber {
-  border-left-color: #f59e0b;
-  background: linear-gradient(90deg, #fffbeb 0%, #ffffff 65%);
-}
-
-.principle-item--emerald {
-  border-left-color: #10b981;
-  background: linear-gradient(90deg, #ecfdf5 0%, #ffffff 65%);
-}
-
-.principle-item--purple {
-  border-left-color: #8b5cf6;
-  background: linear-gradient(90deg, #f5f3ff 0%, #ffffff 65%);
-}
-
-.principle-item--rose {
-  border-left-color: #f43f5e;
-  background: linear-gradient(90deg, #fff1f2 0%, #ffffff 65%);
-}
-
-.principle-item--cyan {
-  border-left-color: #06b6d4;
-  background: linear-gradient(90deg, #ecfeff 0%, #ffffff 65%);
-}
-
-.principle-item--indigo {
-  border-left-color: #6366f1;
-  background: linear-gradient(90deg, #eef2ff 0%, #ffffff 65%);
+.principle-num {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--slate-400, #94a3b8);
 }
 
 .principle-title {
-  margin: 0 0 0.25rem;
-  font-size: 1.15rem;
+  margin: 0;
+  font-size: 1.02rem;
   font-weight: 700;
   color: var(--slate-900, #0f172a);
-}
-
-.principle-subtitle {
-  margin: 0 0 0.75rem;
-  font-size: 0.92rem;
-  font-weight: 600;
-  color: var(--slate-500, #64748b);
-  letter-spacing: 0.01em;
+  line-height: 1.35;
 }
 
 .principle-content {
   margin: 0;
-  line-height: 1.65;
-  color: var(--slate-700, #334155);
+  font-size: 0.93rem;
+  line-height: 1.55;
+  color: var(--slate-600, #475569);
 }
 
-.principle-sublist {
-  margin: 0.65rem 0 0 1.25rem;
-  line-height: 1.6;
-  color: var(--slate-700, #334155);
-}
+@media (max-width: 640px) {
+  .principles-grid {
+    grid-template-columns: 1fr;
+  }
 
-.principle-sublist li {
-  margin-bottom: 0.35rem;
+  .manifesto-card {
+    padding: 1.25rem;
+  }
 }
